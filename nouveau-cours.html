@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Envoyer un nouveau cours</title>
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffe9d6">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Playwrite+FR+Moderne:wght@400&display=swap">
+<link rel="stylesheet" href="cahier.css">
+</head>
+<body>
+<a class="saut" href="#envoi">Aller au formulaire</a>
+
+<header class="couverture couverture--envoi">
+  <div class="couverture__texte">
+    <a class="retour" href="index.html"><span aria-hidden="true">←</span> Mon cahier</a>
+    <p class="surtitre">Mon cahier de santé · Nouveau cours</p>
+    <h1>Un nouveau cours&nbsp;?</h1>
+    <p class="lead">Envoie tes documents à Deva, et ils rejoindront ton cahier.</p>
+  </div>
+  <img class="couverture__dessin" src="dessins/envoi.svg" width="420" height="300" alt="">
+</header>
+
+<main class="cahier cahier--envoi">
+  <div class="feuille">
+    <!--
+      Pour brancher le service d'envoi :
+      coller son adresse dans action="" sur la ligne du formulaire ci-dessous.
+      Les données partent en POST : objet, message et fichiers.
+      Si le service impose d'autres noms de champs, changer les name ci-dessous
+      et le nom « fichiers » dans envoi.js.
+    -->
+    <form class="envoi" id="envoi" action="" method="post" enctype="multipart/form-data">
+      <div class="envoi__champ">
+        <label for="envoi-objet">Objet</label>
+        <input id="envoi-objet" name="objet" type="text" required maxlength="150" autocomplete="off" placeholder="Nouveau cours : anatomie">
+      </div>
+
+      <div class="envoi__champ">
+        <label for="envoi-message">Ton message</label>
+        <textarea id="envoi-message" name="message" rows="6" placeholder="L'UE, la date du contrôle, ce qui est le plus important…"></textarea>
+      </div>
+
+      <div class="envoi__champ">
+        <span class="envoi__label" id="envoi-label-fichiers">Tes documents</span>
+        <label class="envoi__depot" id="envoi-depot">
+          <input id="envoi-fichiers" type="file" multiple aria-labelledby="envoi-label-fichiers" accept=".pdf,.doc,.docx,.odt,.ppt,.pptx,.odp,.xls,.xlsx,.ods,.rtf,.txt,image/*">
+          <strong>Choisis tes fichiers ou glisse-les ici</strong>
+          <span>PDF, Word, PowerPoint, images · 20 Mo au total</span>
+        </label>
+        <ul class="envoi__liste" id="envoi-liste"></ul>
+        <p class="envoi__total" id="envoi-total" hidden></p>
+      </div>
+
+      <p class="envoi__note" id="envoi-note">Pour l'instant, ton appli mail va s'ouvrir avec ton message : ajoutes-y tes fichiers avant d'envoyer.</p>
+      <p class="envoi__etat" id="envoi-etat" role="status" aria-live="polite"></p>
+      <button class="bouton" id="envoi-bouton" type="submit">Envoyer à Deva <span aria-hidden="true">→</span></button>
+    </form>
+
+    <section class="merci" id="envoi-merci" tabindex="-1" hidden>
+      <h2>C'est envoyé !</h2>
+      <p>Tes documents sont partis. Ton nouveau cours arrive bientôt dans ton cahier.</p>
+      <a class="bouton" href="index.html">Retour à mon cahier</a>
+    </section>
+  </div>
+</main>
+
+<footer class="pied">
+  <p class="pied__mot">Une page à la fois.</p>
+  <p>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</p>
+</footer>
+
+<script src="envoi.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

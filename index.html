@@ -3,564 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Révisions RA1 Physiologie</title>
+<title>Le cahier de Yashini</title>
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffe9d6">
+<meta name="description" content="Le cahier de santé de Yashini : tous ses cours rangés au même endroit, en commençant par la physiologie.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
-<link rel="stylesheet" href="style.css">
-<style>
-  /* Accueil : une colonne large, sans sommaire latéral */
-  .home { max-width: 62rem; margin-inline: auto; padding-inline: 16px; padding-block: 2rem 4rem; display: grid; gap: 3rem; }
-  .home > section { display: grid; gap: 1.1rem; min-width: 0; }
-  .hero { gap: 1rem; padding-bottom: 2rem; border-bottom: 1px solid var(--rule); }
-  .hero h1 { font-size: clamp(2rem, 5vw, 3.1rem); max-width: 18ch; }
-  .hero .lead { font-size: 1.2rem; }
-  /* Bande « étiquette de lame » : les couleurs des schémas, comme une lame colorée */
-  .lame { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); height: .55rem; border-radius: 999px; overflow: hidden; max-width: 30rem; }
-  .lame span:nth-child(1) { background: var(--hema); }
-  .lame span:nth-child(2) { background: var(--eosine); }
-  .lame span:nth-child(3) { background: var(--a-nerf); }
-  .lame span:nth-child(4) { background: var(--a-artere); }
-  .lame span:nth-child(5) { background: var(--a-veine); }
-  .lame span:nth-child(6) { background: var(--a-os-d); }
-  .lame span:nth-child(7) { background: var(--a-muscle); }
-  .lame span:nth-child(8) { background: var(--a-actine); }
-  .start { display: flex; flex-wrap: wrap; gap: .6rem; }
-  .home .cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
-  .home td.tab { white-space: nowrap; }
-  .hub { display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
-  .hub.two { grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); }
-  .block { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 1rem 1.1rem; display: grid; gap: .45rem; align-content: start; text-decoration: none; color: var(--ink); min-width: 0; }
-  .block:hover { border-color: var(--hema); }
-  .block.wide { grid-column: 1 / -1; }
-  .block h3 { font-size: 1.12rem; }
-  .block .desc { font-size: var(--fs-sm); color: var(--ink-2); }
-  .block .meta { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .03em; }
-  .block .meta b { color: var(--ink); }
-  .block .go { font-weight: 700; color: var(--hema); font-size: var(--fs-sm); margin-top: .2rem; }
-  .kind { justify-self: start; font-family: var(--f-mono); font-size: var(--fs-xs); font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: .15rem .55rem; border-radius: 999px; border: 1px solid var(--rule); }
-  .kind.apprendre { color: var(--hema); background: var(--hema-soft); border-color: var(--def-bd); }
-  .kind.entrainer { color: var(--eosine); background: var(--eosine-soft); border-color: var(--eosine); }
-  .kind.memoriser { color: var(--mn-ink); background: var(--mn-bg); border-color: var(--mn-bd); }
-  .kind.imprimer { color: var(--ink-2); background: var(--surface-2); }
-  .start a.btn { text-decoration: none; }
-  .card .meta { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .04em; }
-  .card ul { font-size: var(--fs-sm); color: var(--ink-2); display: grid; gap: .15rem; }
-  .card .go { font-weight: 700; color: var(--hema); font-size: var(--fs-sm); margin-top: .3rem; }
-  .sec-head { display: grid; gap: .3rem; padding-top: 1rem; border-top: 2px solid var(--ink); }
-  .sec-head .eyebrow { color: var(--eosine); }
-  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5rem), 1fr)); gap: .5rem; list-style: none; padding: 0; margin: 0; }
-  .swatches li { margin: 0; display: flex; align-items: center; gap: .6rem; font-size: var(--fs-sm); background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: .45rem .6rem; }
-  .swatches svg { flex: none; width: 1.6rem; height: 1rem; }
-  .findings { display: grid; gap: .6rem; max-width: 50rem; }
-  .finding { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .8rem; align-items: start; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: .7rem .9rem; }
-  .finding .where { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .04em; padding-top: .2rem; }
-  .finding p + p { margin-top: .3rem; }
-  @media (max-width: 520px) { .finding { grid-template-columns: minmax(0, 1fr); gap: .2rem; } }
-  /* Programme 7 jours */
-  .prog { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
-  .prog > li.day { margin: 0; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: .9rem 1rem; }
-  .prog > li.day.is-done { border-color: var(--good); background: var(--good-bg); }
-  .day__head { display: grid; align-content: start; gap: .25rem; }
-  .day__n { font-family: var(--f-display); font-weight: 800; font-size: 1.7rem; line-height: 1; color: var(--eosine); }
-  .day.is-done .day__n { color: var(--good); }
-  .day__t, .day__count { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .03em; }
-  .day__body { min-width: 0; }
-  .day__body h3 { font-size: 1.05rem; margin-bottom: .45rem; }
-  .tasks { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
-  .tasks li { margin: 0; display: grid; grid-template-columns: 1.3rem minmax(0, 1fr); gap: .55rem; align-items: start; font-size: var(--fs-sm); }
-  .tasks input { width: 1.1rem; height: 1.1rem; margin: .18rem 0 0; accent-color: var(--good); cursor: pointer; }
-  .tasks label { cursor: pointer; }
-  .tasks input:checked + label { color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--ink-3); }
-  .prog-status { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; font-size: var(--fs-sm); color: var(--ink-2); }
-  .prog-bar { flex: 1 1 12rem; max-width: 22rem; height: .55rem; background: var(--surface-2); border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
-  .prog-bar__fill { height: 100%; width: 0; background: var(--good); }
-  .linkbtn { font: inherit; background: none; border: 0; padding: 0; color: var(--hema); text-decoration: underline; cursor: pointer; }
-  .prog-rules { max-width: none; }
-  @media (max-width: 520px) {
-    .prog > li.day { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
-    .day__head { grid-auto-flow: column; justify-content: start; align-items: baseline; gap: .7rem; }
-  }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Playwrite+FR+Moderne:wght@400&display=swap">
+<link rel="stylesheet" href="cahier.css">
 </head>
 <body>
-<header class="topbar">
-  <div class="topbar__in">
-    <a class="brand" href="index.html"><span class="brand__mark">RA1</span><span class="brand__sub">Grandes fonctions physiologiques</span></a>
-    <nav class="nav" aria-label="Pages">
-      <a href="index.html" aria-current="page">Accueil</a>
-      <a href="cours1.html">1 · Homéostasie</a>
-      <a href="cours2.html">2 · Système nerveux</a>
-      <a href="cours3.html">3 · Locomotion</a>
-      <a href="synthese.html">Liens &amp; synthèse</a>
-    </nav>
+<a class="saut" href="#physiologie">Aller à la physiologie</a>
+
+<header class="couverture">
+  <div class="couverture__texte">
+    <p class="surtitre">Mon cahier de santé · L1 Sciences pour la Santé</p>
+    <h1><span id="salut">Bonjour</span> Yashini</h1>
+    <p class="maintenant"><span id="date"></span> <b id="heure"></b></p>
+    <p class="lead">Tous tes cours au même endroit, et une seule chose à faire maintenant.</p>
+
+    <!-- cahier.js remplit cette carte avec la première case non cochée du programme -->
+    <a class="etape" id="etape" href="physio.html#programme">
+      <span class="etape__icone" aria-hidden="true">
+        <svg viewBox="0 0 48 44"><path d="M24 43C8 32 1 23 1 13 1 6 7 1 13 1c5 0 9 2 11 7 2-5 6-7 11-7 6 0 12 5 12 12 0 10-7 19-23 30z" fill="#F0655A"/><path d="M7 20h11l3-7 5 15 4-10 2 2h9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="etape__texte">
+        <span class="etape__quand" id="etape-quand">Ta prochaine étape</span>
+        <strong class="etape__quoi" id="etape-quoi">Ouvrir ton programme de physiologie</strong>
+      </span>
+      <span class="etape__go"><span id="etape-go">C'est parti</span> <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+  <div class="scene">
+    <img class="couverture__dessin" src="dessins/bureau.svg" width="760" height="640" alt="Une étudiante en blouse blanche écrit dans son cahier en souriant, à son bureau, avec le volcan et la mer de La Réunion par la fenêtre.">
+    <!-- L'horloge accrochée au mur du dessin : cahier.js fait tourner ses aiguilles à la vraie heure -->
+    <svg class="horloge" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="49" fill="#27384F"/>
+      <circle cx="50" cy="50" r="41" fill="#FFFDF8"/>
+      <g stroke="#27384F" stroke-width="2.500" stroke-linecap="round"><path d="M50 12V20" transform="rotate(0 50 50)"/><path d="M50 13.5V18" transform="rotate(30 50 50)"/><path d="M50 13.5V18" transform="rotate(60 50 50)"/><path d="M50 12V20" transform="rotate(90 50 50)"/><path d="M50 13.5V18" transform="rotate(120 50 50)"/><path d="M50 13.5V18" transform="rotate(150 50 50)"/><path d="M50 12V20" transform="rotate(180 50 50)"/><path d="M50 13.5V18" transform="rotate(210 50 50)"/><path d="M50 13.5V18" transform="rotate(240 50 50)"/><path d="M50 12V20" transform="rotate(270 50 50)"/><path d="M50 13.5V18" transform="rotate(300 50 50)"/><path d="M50 13.5V18" transform="rotate(330 50 50)"/></g>
+      <path id="aiguille-h" d="M50 54V30" stroke="#27384F" stroke-width="6" stroke-linecap="round" transform="rotate(305 50 50)"/>
+      <path id="aiguille-m" d="M50 55V19" stroke="#27384F" stroke-width="4" stroke-linecap="round" transform="rotate(60 50 50)"/>
+      <path id="aiguille-s" d="M50 58V16" stroke="#F0655A" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="50" cy="50" r="4.500" fill="#F0655A"/>
+    </svg>
   </div>
 </header>
 
-<main class="home">
+<main class="cahier">
+  <!-- Un onglet par matière. Le nouvel onglet se place avant « Prochain cours ». -->
+  <nav class="onglets" aria-label="Mes matières">
+    <a class="onglet" href="#physiologie" aria-current="true">Physiologie</a>
+    <a class="onglet onglet--vide" href="nouveau-cours.html"><span aria-hidden="true">+</span> Prochain cours</a>
+  </nav>
 
-  <section class="hero">
-    <p class="eyebrow">UE1 · RA1 · Licence 1 Sciences pour la Santé · Université de La Réunion</p>
-    <h1>Grandes fonctions physiologiques</h1>
-    <div class="lame" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-    <p class="lead">Tes trois cours repris notion par notion : explications simples, définitions avec l'origine des mots, exemples du quotidien, schémas, pièges, moyens mnémotechniques. Puis des exercices corrigés pour t'entraîner avant le CC et le CCF.</p>
-    <div class="start">
-      <a class="btn primary" href="#programme">Programme 7 jours</a>
-      <a class="btn" href="cours1.html">Commencer par le cours 1</a>
-      <a class="btn" href="#entrainer">Voir tous les exercices</a>
-      <a class="btn" href="#imprimer">Télécharger les PDF</a>
-    </div>
-  </section>
-
-  <!-- ===================== PROGRAMME 7 JOURS (généré par _tools/make_programme.py) ===================== -->
-  <section aria-labelledby="h-programme" id="programme">
-    <div class="sec-head">
-      <p class="eyebrow">Programme 7 jours</p>
-      <h2 id="h-programme">Le contrôle dans une semaine : le programme</h2>
-    </div>
-    <p class="muted" style="max-width: var(--measure)">Environ 2 h à 2 h 30 par jour. Chaque tâche mène directement à la bonne page. Coche-la quand elle est faite : tes cases restent enregistrées dans ce navigateur.</p>
-    <div class="prog-status">
-      <div class="prog-bar" aria-hidden="true"><div class="prog-bar__fill"></div></div>
-      <span><b id="prog-done">0</b> tâche(s) faite(s) sur <b id="prog-total">23</b></span>
-      <button type="button" class="linkbtn" id="prog-reset">Tout décocher</button>
-    </div>
-    <ol class="prog">
-      <li class="day" id="j1">
-        <div class="day__head"><span class="day__n">J1</span><span class="day__t">2 h</span><span class="day__count">0 / 3</span></div>
-        <div class="day__body">
-          <h3>Cours 1 · Homéostasie</h3>
-          <ul class="tasks">
-            <li><input type="checkbox" id="p-j1-1"><label for="p-j1-1">Lire le <a href="cours1.html">cours 1</a> en entier, schémas compris</label></li>
-            <li><input type="checkbox" id="p-j1-2"><label for="p-j1-2">Faire les <a href="cours1.html#exos">exercices des diapos</a> du cours 1</label></li>
-            <li><input type="checkbox" id="p-j1-3"><label for="p-j1-3">Faire le <a href="cours1.html#serie-n1">niveau 1</a> du cours 1</label></li>
-          </ul>
+  <div class="feuille">
+    <!--
+      Pour ajouter un cours :
+      1. Mettre ses pages dans le dossier, par exemple anatomie.html.
+      2. Copier tout le bloc <section class="matiere"> ci-dessous, juste après celui-ci.
+      3. Changer son id, son titre, ses liens et ses dessins (dossier dessins/).
+      4. Ajouter son onglet dans <nav class="onglets"> avec un lien vers ce nouvel id.
+      5. Ajouter ses pages dans _tools/make_recherche.py, puis relancer ce script pour la loupe.
+    -->
+    <section class="matiere" id="physiologie" aria-labelledby="h-physio">
+      <header class="matiere__tete">
+        <div>
+          <p class="surtitre">UE1 · RA1 · Grandes fonctions physiologiques</p>
+          <h2 id="h-physio">Physiologie</h2>
+          <p class="matiere__resume">Comment le corps fonctionne et garde son équilibre, de la cellule au mouvement.</p>
         </div>
-      </li>
-      <li class="day" id="j2">
-        <div class="day__head"><span class="day__n">J2</span><span class="day__t">2 h 30</span><span class="day__count">0 / 2</span></div>
-        <div class="day__body">
-          <h3>Cours 2 · parties 1 et 2</h3>
-          <ul class="tasks">
-            <li><input type="checkbox" id="p-j2-1"><label for="p-j2-1">Lire le cours 2, <a href="cours2.html#partie1">partie 1</a> (cellules, myéline, nerf) et <a href="cours2.html#partie2">partie 2</a> (encéphale, moelle, méninges)</label></li>
-            <li><input type="checkbox" id="p-j2-2"><label for="p-j2-2">Sans relire avant : <a href="cours1.html#serie-n2">niveau 2</a> du cours 1</label></li>
-          </ul>
-        </div>
-      </li>
-      <li class="day" id="j3">
-        <div class="day__head"><span class="day__n">J3</span><span class="day__t">2 h 30</span><span class="day__count">0 / 4</span></div>
-        <div class="day__body">
-          <h3>Cours 2 · partie 3</h3>
-          <ul class="tasks">
-            <li><input type="checkbox" id="p-j3-1"><label for="p-j3-1">Lire le cours 2, <a href="cours2.html#partie3">partie 3</a> (nerfs, réflexe, sympathique / parasympathique)</label></li>
-            <li><input type="checkbox" id="p-j3-2"><label for="p-j3-2">Faire les <a href="cours2.html#exos">exercices des diapos</a> du cours 2</label></li>
-            <li><input type="checkbox" id="p-j3-3"><label for="p-j3-3">Faire le <a href="cours2.html#serie-n1">niveau 1</a> du cours 2</label></li>
-            <li><input type="checkbox" id="p-j3-4"><label for="p-j3-4">Faire le <a href="cours1.html#serie-n3">niveau 3</a> du cours 1</label></li>
-          </ul>
-        </div>
-      </li>
-      <li class="day" id="j4">
-        <div class="day__head"><span class="day__n">J4</span><span class="day__t">2 h 30</span><span class="day__count">0 / 4</span></div>
-        <div class="day__body">
-          <h3>Cours 3 · Locomotion</h3>
-          <ul class="tasks">
-            <li><input type="checkbox" id="p-j4-1"><label for="p-j4-1">Lire le <a href="cours3.html">cours 3</a> en entier, schémas compris</label></li>
-            <li><input type="checkbox" id="p-j4-2"><label for="p-j4-2">Faire les <a href="cours3.html#exos">exercices des diapos</a> du cours 3</label></li>
-            <li><input type="checkbox" id="p-j4-3"><label for="p-j4-3">Faire le <a href="cours3.html#serie-n1">niveau 1</a> du cours 3</label></li>
-            <li><input type="checkbox" id="p-j4-4"><label for="p-j4-4">Sans relire avant : <a href="cours2.html#serie-n2">niveau 2</a> du cours 2</label></li>
-          </ul>
-        </div>
-      </li>
-      <li class="day" id="j5">
-        <div class="day__head"><span class="day__n">J5</span><span class="day__t">2 h</span><span class="day__count">0 / 3</span></div>
-        <div class="day__body">
-          <h3>Approfondir</h3>
-          <ul class="tasks">
-            <li><input type="checkbox" id="p-j5-1"><label for="p-j5-1">Faire les niveaux <a href="cours3.html#serie-n2">2</a> et <a href="cours3.html#serie-n3">3</a> du cours 3</label></li>
-            <li><input type="checkbox" id="p-j5-2"><label for="p-j5-2">Faire le <a href="cours2.html#serie-n3">niveau 3</a> du cours 2</label></li>
-            <li><input type="checkbox" id="p-j5-3"><label for="p-j5-3">Réviser les lexiques des cours <a href="cours1.html#lexique">1</a> et <a href="cours2.html#lexique">2</a> en mode flashcards</label></li>
-          </ul>
-        </div>
-      </li>
-      <li class="day" id="j6">
-        <div class="day__head"><span class="day__n">J6</span><span class="day__t">2 h</span><span class="day__count">0 / 3</span></div>
-        <div class="day__body">
-          <h3>Relier les cours</h3>
-          <ul class="tasks">
-            <li><input type="checkbox" id="p-j6-1"><label for="p-j6-1">Lire la <a href="synthese.html">synthèse</a> : <a href="synthese.html#frisson">frisson</a>, <a href="synthese.html#carte-liens">liens</a>, <a href="synthese.html#pieges">pièges</a>, <a href="synthese.html#mnemos">mnémos</a></label></li>
-            <li><input type="checkbox" id="p-j6-2"><label for="p-j6-2">Passer le <a href="synthese.html#examen-blanc">premier examen blanc</a>, sans regarder les fiches</label></li>
-            <li><input type="checkbox" id="p-j6-3"><label for="p-j6-3">Faire les questions Moodle du cours (sur Moodle)</label></li>
-          </ul>
-        </div>
-      </li>
-      <li class="day" id="j7">
-        <div class="day__head"><span class="day__n">J7</span><span class="day__t">2 h</span><span class="day__count">0 / 4</span></div>
-        <div class="day__body">
-          <h3>Dernière ligne droite</h3>
-          <ul class="tasks">
-            <li><input type="checkbox" id="p-j7-1"><label for="p-j7-1">Dans chaque série, cliquer sur « Revoir seulement mes erreurs » et les refaire</label></li>
-            <li><input type="checkbox" id="p-j7-2"><label for="p-j7-2">Lexique du <a href="cours3.html#lexique">cours 3</a> en flashcards, puis les 3 cours en « Vue essentielle »</label></li>
-            <li><input type="checkbox" id="p-j7-3"><label for="p-j7-3">Passer le <a href="synthese.html#examen-blanc">deuxième examen blanc</a> : objectif 18/24</label></li>
-            <li><input type="checkbox" id="p-j7-4"><label for="p-j7-4">Lire <a href="synthese.html#essentiel">L'essentiel des 3 cours</a>, puis se coucher tôt</label></li>
-          </ul>
-        </div>
-      </li>
-    </ol>
-    <div class="duo prog-rules">
-      <div class="note retenir">
-        <p class="tag">Les 4 règles</p>
-        <ul>
-          <li><b>Chaque jour, refais un peu des cours d'avant</b> : c'est ce qui remplace des semaines de révisions espacées.</li>
-          <li><b>Réponds toujours avant d'ouvrir la correction.</b> Une erreur comprise s'apprend mieux qu'une page relue.</li>
-          <li><b>« Revoir seulement mes erreurs »</b> fait le tri : à J7, tu ne revois que ce qui t'a résisté.</li>
-          <li><b>Dors.</b> La mémoire se consolide la nuit ; une nuit blanche la veille fait perdre plus qu'elle ne rapporte.</li>
-        </ul>
-      </div>
-      <div class="note ex">
-        <p class="tag">Le signal que tu es prêt(e)</p>
-        <p><b>18/24 ou plus</b> à l'<a href="synthese.html#examen-blanc">examen blanc</a>, sans regarder les fiches. En dessous, refais tes erreurs et repasse-le le lendemain.</p>
-        <p>Il ne couvre que les diapos : complète avec les questions Moodle et ce que le prof a dit en cours.</p>
-      </div>
-    </div>
-  </section>
+        <a class="suivi" href="physio.html#programme">
+          <span class="suivi__titre">Programme 7 jours</span>
+          <span class="suivi__chiffre"><b id="prog-faites">0</b> / <span id="prog-total">23</span> tâches faites</span>
+          <span class="suivi__barre" aria-hidden="true"><span id="prog-barre"></span></span>
+        </a>
+      </header>
 
-  <!-- ===================== HUB : tous les blocs ===================== -->
-  <section aria-labelledby="h-apprendre" id="apprendre">
-    <div class="sec-head">
-      <p class="eyebrow">1 · Apprendre</p>
-      <h2 id="h-apprendre">Les cours, notion par notion</h2>
-    </div>
-    <p class="muted" style="max-width: var(--measure)">Fais-les dans l'ordre la première fois : le cours 3 s'appuie sur le cours 2 (voie motrice, synapse, réflexe).</p>
-    <div class="hub two">
-      <a class="block" href="cours1.html">
-        <span class="kind apprendre">Cours 1 · 50 diapos</span>
-        <h3>Physiologie et homéostasie</h3>
-        <p class="desc">Niveaux d'organisation, cellule, 4 tissus, 11 systèmes, milieu intérieur, homéostasie, rétrocontrôles.</p>
-        <p class="meta"><b data-stat="cours1.notions">13</b> notions · <b data-stat="cours1.svg">13</b> schémas · <b data-stat="cours1.lex">59</b> mots au lexique</p>
-        <span class="go">Ouvrir le cours 1 →</span>
-      </a>
-      <a class="block" href="cours2.html">
-        <span class="kind apprendre">Cours 2 · 38 diapos</span>
-        <h3>Le système nerveux</h3>
-        <p class="desc">SNC / SNP, neurone, glie, myéline, encéphale, moelle, méninges, nerfs, réflexe, sympathique / parasympathique.</p>
-        <p class="meta"><b data-stat="cours2.notions">19</b> notions · <b data-stat="cours2.svg">20</b> schémas · <b data-stat="cours2.lex">116</b> mots au lexique</p>
-        <span class="go">Ouvrir le cours 2 →</span>
-      </a>
-      <a class="block" href="cours3.html">
-        <span class="kind apprendre">Cours 3 · 41 diapos</span>
-        <h3>La fonction locomotrice</h3>
-        <p class="desc">Squelette, os et remodelage, articulations, muscle, contraction, unité motrice, jonction neuromusculaire, posture.</p>
-        <p class="meta"><b data-stat="cours3.notions">23</b> notions · <b data-stat="cours3.svg">29</b> schémas · <b data-stat="cours3.lex">138</b> mots au lexique</p>
-        <span class="go">Ouvrir le cours 3 →</span>
-      </a>
-      <a class="block" href="synthese.html">
-        <span class="kind apprendre">Synthèse · 3 cours</span>
-        <h3>Ce qui relie les trois cours</h3>
-        <p class="desc">Le frisson de A à Z, de l'intention au geste, la carte des liens entre les cours.</p>
-        <p class="meta"><b data-stat="synthese.svg">2</b> grands schémas transversaux</p>
-        <span class="go">Ouvrir la synthèse →</span>
-      </a>
-    </div>
-  </section>
+      <div class="chapitres">
+        <a class="chapitre" href="cours1.html">
+          <img src="dessins/cours1.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Cours 1</span>
+            <span class="chapitre__titre">Homéostasie</span>
+            <span class="chapitre__texte">La physiologie et l'équilibre du milieu intérieur.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="cours2.html">
+          <img src="dessins/cours2.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Cours 2</span>
+            <span class="chapitre__titre">Système nerveux</span>
+            <span class="chapitre__texte">Son anatomie et ses fonctions, du neurone au cerveau.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="cours3.html">
+          <img src="dessins/cours3.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Cours 3</span>
+            <span class="chapitre__titre">Locomotion</span>
+            <span class="chapitre__texte">Os, articulations, muscles et commande nerveuse.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="synthese.html">
+          <img src="dessins/synthese.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Synthèse</span>
+            <span class="chapitre__titre">Les liens</span>
+            <span class="chapitre__texte">Ce qui relie les trois cours, les pièges et l'examen blanc.</span>
+          </span>
+        </a>
+      </div>
 
-  <section aria-labelledby="h-entrainer" id="entrainer">
-    <div class="sec-head">
-      <p class="eyebrow">2 · S'entraîner</p>
-      <h2 id="h-entrainer">Exercices et QCM corrigés</h2>
-    </div>
-    <p class="muted" style="max-width: var(--measure)">Les corrections restent cachées jusqu'à ce que tu cliques. Les questions ratées sont marquées « à revoir » pour la prochaine fois.</p>
-    <div class="hub">
-      <a class="block" href="cours1.html#exos">
-        <span class="kind entrainer">Cours 1 · diapos</span>
-        <h3>Les questions des diapos</h3>
-        <p class="desc">Les questions posées par le cours (il n'y a pas de QCM sur ses diapos), corrigées pas à pas, et une série de Vrai/Faux.</p>
-        <p class="meta"><b data-stat="cours1.exos.qc">6</b> questions · <b data-stat="cours1.exos.vf">8</b> V/F</p>
-        <span class="go">S'exercer →</span>
-      </a>
-      <a class="block" href="cours2.html#exos">
-        <span class="kind entrainer">Cours 2 · diapos</span>
-        <h3>Vrai/Faux et QCM des diapos</h3>
-        <p class="desc">Les exercices des diapos 14 et 38, corrigés option par option.</p>
-        <p class="meta"><b data-stat="cours2.exos.vf">5</b> V/F · <b data-stat="cours2.exos.qcm">4</b> QCM</p>
-        <span class="go">S'exercer →</span>
-      </a>
-      <a class="block" href="cours3.html#exos">
-        <span class="kind entrainer">Cours 3 · diapos</span>
-        <h3>Vrai/Faux et QCM des diapos</h3>
-        <p class="desc">Les exercices des diapos 19 et 39, corrigés option par option.</p>
-        <p class="meta"><b data-stat="cours3.exos.vf">5</b> V/F · <b data-stat="cours3.exos.qcm">4</b> QCM</p>
-        <span class="go">S'exercer →</span>
-      </a>
-      <a class="block" href="cours1.html#entrainement">
-        <span class="kind entrainer">Cours 1 · niveaux 1 → 3</span>
-        <h3>Entraînement homéostasie</h3>
-        <p class="desc">Des bases aux questions type examen et aux pièges.</p>
-        <p class="meta"><b data-stat="cours1.entrainement.qcm">23</b> QCM · <b data-stat="cours1.entrainement.qc">7</b> questions courtes</p>
-        <span class="go">S'entraîner →</span>
-      </a>
-      <a class="block" href="cours2.html#entrainement">
-        <span class="kind entrainer">Cours 2 · niveaux 1 → 3</span>
-        <h3>Entraînement système nerveux</h3>
-        <p class="desc">Des bases aux questions type examen et aux pièges.</p>
-        <p class="meta"><b data-stat="cours2.entrainement.qcm">31</b> QCM · <b data-stat="cours2.entrainement.qc">14</b> questions courtes</p>
-        <span class="go">S'entraîner →</span>
-      </a>
-      <a class="block" href="cours3.html#entrainement">
-        <span class="kind entrainer">Cours 3 · niveaux 1 → 3</span>
-        <h3>Entraînement locomotion</h3>
-        <p class="desc">Des bases aux questions type examen et aux pièges.</p>
-        <p class="meta"><b data-stat="cours3.entrainement.qcm">28</b> QCM · <b data-stat="cours3.entrainement.qc">14</b> questions courtes</p>
-        <span class="go">S'entraîner →</span>
-      </a>
-      <a class="block wide" href="synthese.html#examen-blanc">
-        <span class="kind entrainer">Les 3 cours mélangés</span>
-        <h3>Examen blanc</h3>
-        <p class="desc">Comme au CCF : les questions des trois cours arrivent dans le désordre, avec une ou plusieurs bonnes réponses, puis des questions de réflexion qui traversent les cours. Vise au moins 18/24.</p>
-        <p class="meta"><b data-stat="synthese.examen-blanc.qcm">24</b> QCM · <b data-stat="synthese.examen-blanc.qc">6</b> questions de réflexion</p>
-        <span class="go">Passer l'examen blanc →</span>
-      </a>
-    </div>
-  </section>
+      <div class="raccourcis">
+        <a href="physio.html#entrainer">Exercices et QCM</a>
+        <a href="physio.html#memoriser">Lexiques et mnémos</a>
+        <a href="synthese.html#examen-blanc">Examen blanc</a>
+        <a href="physio.html#imprimer">PDF à imprimer</a>
+        <a class="raccourcis__tout" href="physio.html">Toute la physiologie <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </div>
 
-  <section aria-labelledby="h-memoriser" id="memoriser">
-    <div class="sec-head">
-      <p class="eyebrow">3 · Mémoriser</p>
-      <h2 id="h-memoriser">Lexiques, résumés, mnémos et pièges</h2>
-    </div>
-    <p class="muted" style="max-width: var(--measure)">Pour réviser vite : les lexiques passent en mode flashcards, et le bouton « Vue essentielle » des cours ne garde que l'indispensable.</p>
-    <div class="hub">
-      <a class="block" href="cours1.html#lexique">
-        <span class="kind memoriser">Cours 1 · flashcards</span>
-        <h3>Lexique homéostasie</h3>
-        <p class="desc">Chaque mot technique avec sa définition et l'origine du mot.</p>
-        <p class="meta"><b data-stat="cours1.lex">59</b> mots</p>
-        <span class="go">Réviser les mots →</span>
-      </a>
-      <a class="block" href="cours2.html#lexique">
-        <span class="kind memoriser">Cours 2 · flashcards</span>
-        <h3>Lexique système nerveux</h3>
-        <p class="desc">Chaque mot technique avec sa définition et l'origine du mot.</p>
-        <p class="meta"><b data-stat="cours2.lex">116</b> mots</p>
-        <span class="go">Réviser les mots →</span>
-      </a>
-      <a class="block" href="cours3.html#lexique">
-        <span class="kind memoriser">Cours 3 · flashcards</span>
-        <h3>Lexique locomotion</h3>
-        <p class="desc">Chaque mot technique avec sa définition et l'origine du mot.</p>
-        <p class="meta"><b data-stat="cours3.lex">138</b> mots</p>
-        <span class="go">Réviser les mots →</span>
-      </a>
-      <a class="block" href="cours1.html#resume">
-        <span class="kind memoriser">Cours 1 · résumé</span>
-        <h3>L'essentiel du cours 1</h3>
-        <p class="desc">Ce qu'il faut savoir le jour du contrôle, en quelques points.</p>
-        <span class="go">Lire l'essentiel →</span>
-      </a>
-      <a class="block" href="cours2.html#resume">
-        <span class="kind memoriser">Cours 2 · résumé</span>
-        <h3>L'essentiel du cours 2</h3>
-        <p class="desc">Ce qu'il faut savoir le jour du contrôle, en quelques points.</p>
-        <span class="go">Lire l'essentiel →</span>
-      </a>
-      <a class="block" href="cours3.html#resume">
-        <span class="kind memoriser">Cours 3 · résumé</span>
-        <h3>L'essentiel du cours 3</h3>
-        <p class="desc">Ce qu'il faut savoir le jour du contrôle, en quelques points.</p>
-        <span class="go">Lire l'essentiel →</span>
-      </a>
-      <a class="block" href="synthese.html#mnemos">
-        <span class="kind memoriser">3 cours</span>
-        <h3>Tous les mnémos</h3>
-        <p class="desc">Les phrases et astuces pour retenir les listes : nerfs crâniens, vertèbres, méninges, tissus, systèmes…</p>
-        <span class="go">Voir les mnémos →</span>
-      </a>
-      <a class="block" href="synthese.html#pieges">
-        <span class="kind memoriser">3 cours</span>
-        <h3>Les grands pièges</h3>
-        <p class="desc">Les confusions qui coûtent des points en QCM, avec la bonne distinction.</p>
-        <span class="go">Voir les pièges →</span>
-      </a>
-      <a class="block" href="synthese.html#essentiel">
-        <span class="kind memoriser">3 cours</span>
-        <h3>L'essentiel des 3 cours</h3>
-        <p class="desc">La page à relire juste avant d'entrer dans la salle.</p>
-        <span class="go">Lire →</span>
-      </a>
-    </div>
-  </section>
+  <div class="suite">
+    <section class="page-vide" aria-labelledby="h-suite">
+      <img src="dessins/page-blanche.svg" width="240" height="180" alt="">
+      <div>
+        <h2 id="h-suite">La page suivante t'attend</h2>
+        <p>Tes prochains cours viendront se ranger ici, au fil de l'année.</p>
+        <a class="bouton" href="nouveau-cours.html">Envoyer un nouveau cours <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
 
-  <section aria-labelledby="h-imprimer" id="imprimer">
-    <div class="sec-head">
-      <p class="eyebrow">4 · Imprimer</p>
-      <h2 id="h-imprimer">Les PDF à télécharger</h2>
-    </div>
-    <div class="hub">
-      <a class="block" href="pdf/RA1-1-Fiches-de-cours.pdf">
-        <span class="kind imprimer">PDF · A4</span>
-        <h3>Fiches de cours</h3>
-        <p class="desc">Les trois cours et la synthèse, avec tous les schémas, prêts à imprimer.</p>
-        <span class="go">Ouvrir le PDF →</span>
-      </a>
-      <a class="block" href="pdf/RA1-2-Cahier-d-exercices.pdf">
-        <span class="kind imprimer">PDF · A4</span>
-        <h3>Cahier d'exercices</h3>
-        <p class="desc">Tous les exercices sans les réponses : cases à cocher et lignes pour écrire.</p>
-        <span class="go">Ouvrir le PDF →</span>
-      </a>
-      <a class="block" href="pdf/RA1-3-Corriges.pdf">
-        <span class="kind imprimer">PDF · A4</span>
-        <h3>Corrigés</h3>
-        <p class="desc">Toutes les réponses, cochées en vert et expliquées option par option.</p>
-        <span class="go">Ouvrir le PDF →</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- ===================== Méthode ===================== -->
-  <section aria-labelledby="h-methode">
-    <div class="sec-head">
-      <p class="eyebrow">Méthode</p>
-      <h2 id="h-methode">Comment réviser avec ces fiches</h2>
-    </div>
-    <ol class="steps">
-      <li><span><b>Lis une notion</b> avec son schéma. Le texte est placé à côté de l'image pour que tu n'aies pas à faire des allers-retours.</span></li>
-      <li><span><b>Ferme les yeux et redis-la</b> avec tes mots : définition, exemple, piège. Si tu bloques, relis seulement le passage qui manque.</span></li>
-      <li><span><b>Fais les exercices du cours</b>, puis l'entraînement niveau 1 → 2 → 3. Réponds d'abord, ouvre la correction ensuite.</span></li>
-      <li><span><b>Reviens plus tard</b> : refais les questions ratées 1 jour, 3 jours puis 7 jours après. C'est ce retour espacé qui fixe la mémoire.</span></li>
-      <li><span><b>Mélange les cours</b> avec l'examen blanc de la synthèse : en QCM, les questions arrivent dans le désordre.</span></li>
-    </ol>
-    <div class="note plus">
-      <p class="tag">Pourquoi cette méthode</p>
-      <p>Les deux techniques les mieux notées par la grande revue de Dunlosky et ses collègues (2013) sont <b>se tester</b> et <b>espacer les révisions</b>. Relire passivement, ou surligner, donne l'impression de savoir sans fixer grand-chose (Roediger et Karpicke, 2006). Les schémas annotés et les exemples concrets ajoutent deux autres stratégies validées : le double codage (texte + image) et l'exemple concret.</p>
-    </div>
-    <div class="table-wrap">
-      <table>
-        <caption>Exemple de planning à partir du jour où tu découvres un cours (J0).</caption>
-        <thead><tr><th>Jour</th><th>Ce que tu fais</th><th>Durée</th></tr></thead>
-        <tbody>
-          <tr><th scope="row" class="tab">J0</th><td>Lire le cours en entier + exercices du cours</td><td class="tab">1 h 30</td></tr>
-          <tr><th scope="row" class="tab">J+1</th><td>Entraînement niveau 1 et 2, sans relire avant</td><td class="tab">30 min</td></tr>
-          <tr><th scope="row" class="tab">J+3</th><td>Niveau 3 + refaire les questions ratées</td><td class="tab">30 min</td></tr>
-          <tr><th scope="row" class="tab">J+7</th><td>Lexique (cache les définitions) + « L'essentiel »</td><td class="tab">20 min</td></tr>
-          <tr><th scope="row" class="tab">J+14</th><td>Examen blanc mélangé (synthèse)</td><td class="tab">40 min</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- ===================== Code couleur ===================== -->
-  <section aria-labelledby="h-code">
-    <div class="sec-head">
-      <p class="eyebrow">Code couleur</p>
-      <h2 id="h-code">Ce que veulent dire les couleurs</h2>
-    </div>
-    <h3>Les encadrés</h3>
-    <div class="legende">
-      <span class="note-pill def">Définition</span>
-      <span class="note-pill ex">Exemple concret</span>
-      <span class="note-pill piege">Piège</span>
-      <span class="note-pill mnemo">Mnémo</span>
-      <span class="note-pill plus">Complément hors diapo</span>
-      <span class="note-pill lien">Lien entre cours</span>
-      <span class="note-pill nuance">Nuance</span>
-      <span class="note-pill retenir">À retenir</span>
-    </div>
-    <p class="muted" style="max-width: var(--measure)">« Complément hors diapo » signale ce que j'ai ajouté pour t'aider à comprendre : ce n'est pas sur les diapos de ton enseignant. Les QCM portent surtout sur le cours lui-même.</p>
-    <h3>Les schémas</h3>
-    <p style="max-width: var(--measure)">Les schémas suivent la convention des atlas d'anatomie : les mêmes couleurs veulent toujours dire la même chose, d'un cours à l'autre.</p>
-    <ul class="swatches">
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-nerf"/></svg>Nerf, influx nerveux</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-neurone"/></svg>Neurone (corps cellulaire)</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-myeline s-myeline sw15"/></svg>Myéline</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-artere"/></svg>Artère, sang oxygéné</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-veine"/></svg>Veine</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-os s-os sw15"/></svg>Os</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-cartilage"/></svg>Cartilage</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-muscle"/></svg>Muscle</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-sg"/></svg>Substance grise</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-sb s-rule sw15"/></svg>Substance blanche</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-lcr"/></svg>Liquide céphalo-rachidien</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-actine"/></svg>Actine</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-myosine"/></svg>Myosine</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><circle cx="16" cy="10" r="7" class="f-ca"/></svg>Calcium Ca²⁺</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><circle cx="16" cy="10" r="7" class="f-atp"/></svg>ATP (énergie)</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-symp"/></svg>Sympathique</li>
-      <li><svg viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="4" width="30" height="12" rx="6" class="f-para"/></svg>Parasympathique</li>
-    </ul>
-  </section>
-
-  <!-- ===================== Analyse des diapos ===================== -->
-  <section aria-labelledby="h-analyse">
-    <div class="sec-head">
-      <p class="eyebrow">Analyse de tes diapos</p>
-      <h2 id="h-analyse">Ce que j'ai repéré en lisant les 129 diapos</h2>
-    </div>
-    <p style="max-width: var(--measure)">J'ai lu chaque diapo, texte et images. Voici les points où le cours simplifie, se contredit un peu ou manque d'une info utile. Chaque point est repris dans la fiche concernée, avec ce qu'il faut répondre à l'examen.</p>
-    <div class="findings">
-      <div class="finding">
-        <p class="where">Cours 1 · d.1</p>
-        <div><p><b>Aucun exercice sur les diapos du cours 1.</b> L'enseignant renvoie aux questions Moodle. La fiche te propose à la place les questions que posent les diapos elles-mêmes, corrigées, et un entraînement complet.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 1 · d.32</p>
-        <div><p><b>pH écrit 7,3.</b> La valeur de référence du sang artériel est 7,40 (normale 7,35 à 7,45). Retiens le chiffre du cours pour son QCM, en sachant qu'il est arrondi.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 1 · d.8</p>
-        <div><p><b>« Homéostasie » attribuée à Claude Bernard.</b> Bernard a décrit le milieu intérieur ; le mot homéostasie a été créé plus tard par Walter Cannon (années 1920). L'idée vient bien de Bernard.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 1 · d.13</p>
-        <div><p><b>Les 4 familles de molécules sont masquées</b> par une animation dans le PDF : protéines, lipides, glucides, acides nucléiques. Elles font partie du cours.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 2 · d.8 et 10</p>
-        <div><p><b>« 4 grands types » de cellules gliales.</b> Le cours regroupe oligodendrocytes et cellules de Schwann en « cellules myélinisantes ». Les manuels en comptent souvent 6 (dont les cellules satellites des ganglions). Réponds avec le classement du cours.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 2 · d.14</p>
-        <div><p><b>V/F n°4 « substance grise au centre du cerveau ».</b> La réponse attendue est Faux (cortex en périphérie), même s'il existe des noyaux gris centraux en profondeur. La fiche explique ce piège.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 2 · d.23 et 34</p>
-        <div><p><b>Fin de la moelle « vers L2 » puis « L1–L2 ».</b> Les deux disent la même chose : la moelle s'arrête entre L1 et L2.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 3 · d.26–27</p>
-        <div><p><b>« Type II = blanches », puis les IIa sont rouges.</b> Seules les fibres IIx sont blanches ; les IIa ont beaucoup de myoglobine. Piège probable en QCM.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 3 · d.21</p>
-        <div><p><b>« Plus de 600 muscles dont 570 squelettiques ».</b> Le décompte varie selon les sources (on lit souvent environ 640 muscles squelettiques). Retiens l'ordre de grandeur.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 3 · d.31–32</p>
-        <div><p><b>Parties 9 et 10 inversées</b> dans les diapos (« mouvement volontaire » avant « posture »). La fiche suit le sommaire.</p></div>
-      </div>
-      <div class="finding">
-        <p class="where">Cours 3 · d.40–41</p>
-        <div><p><b>Deux vidéos explicatives</b> sont intégrées au diaporama et ne se lisent pas dans le PDF. Regarde-les sur Moodle ou demande-les.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section aria-labelledby="h-eval">
-    <div class="sec-head">
-      <p class="eyebrow">Évaluation</p>
-      <h2 id="h-eval">Ce qui t'attend</h2>
-    </div>
-    <ul style="max-width: var(--measure)">
-      <li>Au moins un <b>contrôle continu (CC)</b> et un <b>contrôle final (CCF)</b>, souvent en QCM.</li>
-      <li><b>CC inopinés</b> possibles : révise au fil de l'eau, pas seulement la veille.</li>
-      <li>Les <b>questions Moodle</b> servent d'entraînement : fais-les en plus de ces fiches.</li>
-    </ul>
-  </section>
-
-  <footer class="foot">
-    <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
-    <span>D'après les diapos du cours (diffusion interdite) · compléments signalés « hors diapo »</span>
-  </footer>
+    <section class="postit" aria-labelledby="h-postit">
+      <h2 id="h-postit"><label for="postit-texte">Mon post-it</label></h2>
+      <textarea id="postit-texte" rows="5" placeholder="Une idée, une question pour le prof, un truc à revoir…"></textarea>
+      <p>Il reste enregistré sur cet appareil.</p>
+    </section>
+  </div>
 </main>
 
-<script src="quiz.js"></script>
+<footer class="pied">
+  <p class="pied__mot">Une page à la fois.</p>
+  <p>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</p>
+</footer>
+
+<script src="cahier.js"></script>
+<script src="recherche.js"></script>
 </body>
 </html>

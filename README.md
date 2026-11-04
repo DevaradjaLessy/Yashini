@@ -1,10 +1,10 @@
-# Révisions RA1 · Grandes fonctions physiologiques
+# Le cahier de Yashini
 
-L1 Sciences pour la Santé · Université de La Réunion · UE1 – RA1
+L1 Sciences pour la Santé · Université de La Réunion
 
 **Site interactif : https://devaradjalessy.github.io/Yashini/**
 
-Fiches de révision des trois cours du RA1, reprises notion par notion, avec des exercices corrigés.
+La page d'accueil est un cahier général qui range les cours par matière. La physiologie (UE1 – RA1, Grandes fonctions physiologiques) y est déjà : les fiches des trois cours, reprises notion par notion, avec des exercices corrigés.
 
 | | |
 |---|---|
@@ -17,7 +17,11 @@ En tout : 64 schémas, 313 mots au lexique, 114 QCM, 32 Vrai/Faux et 47 question
 
 ## Les fichiers
 
-- `index.html` : la page principale, avec un bloc vers chaque ressource (cours, exercices, lexiques, résumés, mnémos, pièges, PDF).
+- `index.html` : le cahier général, la page d'accueil du site. Le mode d'emploi pour ajouter un cours est écrit en commentaire dans ce fichier.
+- `cahier.css`, `cahier.js`, `dessins/` : le style, les petites attentions (prochaine étape, post-it) et les illustrations du cahier.
+- `nouveau-cours.html`, `envoi.js` : la page pour envoyer les documents d'un nouveau cours. Le service d'envoi se branche dans l'attribut `action` du formulaire.
+- `recherche.js`, `recherche.css`, `recherche.json` : la loupe de recherche, présente sur toutes les pages. L'index se régénère avec `python _tools/make_recherche.py`.
+- `physio.html` : l'accueil de la physiologie, avec un bloc vers chaque ressource (cours, exercices, lexiques, résumés, mnémos, pièges, PDF).
 - `cours1.html`, `cours2.html`, `cours3.html`, `synthese.html` : les fiches interactives (QCM corrigés au clic, vue essentielle, lexique en flashcards, mémoire des questions ratées).
 - `pdf/RA1-1-Fiches-de-cours.pdf` : les cours à imprimer.
 - `pdf/RA1-2-Cahier-d-exercices.pdf` : tous les exercices, sans les réponses.
@@ -32,7 +36,7 @@ En tout : 64 schémas, 313 mots au lexique, 114 QCM, 32 Vrai/Faux et 47 question
 
 ## Programme 7 jours
 
-Environ 2 h à 2 h 30 par jour. La page d'accueil du site contient ce programme avec des cases à cocher et un lien vers chaque tâche.
+Environ 2 h à 2 h 30 par jour. La page `physio.html` contient ce programme avec des cases à cocher et un lien vers chaque tâche.
 
 - J1 : cours 1 en entier, exercices des diapos, niveau 1
 - J2 : cours 2, parties 1 et 2 ; niveau 2 du cours 1 sans relire

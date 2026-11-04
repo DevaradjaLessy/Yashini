@@ -337,7 +337,14 @@
     refresh();
   }
 
+  /* Sur petit écran, les liens défilent : on amène celui de la page en cours dans la vue */
+  function centrerNav() {
+    var nav = $(".nav"), cur = $(".nav [aria-current]");
+    if (nav && cur) nav.scrollLeft = cur.offsetLeft - nav.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2;
+  }
+
   function init() {
+    try { centrerNav(); } catch (e) { console.error(e); }
     try { setupProgramme(); } catch (e) { console.error(e); }
     try { setupModes(); } catch (e) { console.error(e); }
     $all("dl.lexique").forEach(function (d) { try { setupLexique(d); } catch (e) { console.error(e); } });

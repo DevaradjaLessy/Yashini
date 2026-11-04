@@ -225,6 +225,22 @@ kbd, .chip {
 .nav a:hover { background: var(--surface-2); }
 .nav a[aria-current="page"] { color: var(--hema); background: var(--hema-soft); border-color: color-mix(in srgb, var(--hema) 30%, transparent); }
 
+/* Le sous-titre laisse la place aux liens pour tout garder sur une ligne */
+.brand__sub { display: none; }
+
+/* Tablette et téléphone : une seule ligne de liens qui défile au doigt, pour garder l'écran au cours */
+@media (max-width: 1100px) {
+  .topbar__in { gap: .15rem .6rem; padding-block: .35rem; }
+  .nav {
+    order: 5; flex: 0 0 100%; margin-left: 0; flex-wrap: nowrap;
+    overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a { flex: none; white-space: nowrap; }
+  html { scroll-padding-top: 6.5rem; }
+  .chap, .notion { scroll-margin-top: 6.5rem; }
+}
+
 /* ---------------------------------------------------------------------
    Gabarit de page : sommaire + document
    --------------------------------------------------------------------- */
@@ -279,7 +295,7 @@ kbd, .chip {
 .chap { scroll-margin-top: 4.5rem; }
 .chap > header { display: grid; gap: .35rem; margin-bottom: 1.4rem; padding-top: 1rem; border-top: 2px solid var(--ink); }
 .chap > header .eyebrow { color: var(--eosine); }
-.notion { scroll-margin-top: 4.5rem; display: grid; gap: var(--gap); }
+.notion { scroll-margin-top: 4.5rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); }
 .notion + .notion { margin-top: 2.6rem; padding-top: 2rem; border-top: 1px dashed var(--rule); }
 .notion > h3 { display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap; }
 .notion > h3 .num { font-family: var(--f-mono); font-size: var(--fs-sm); color: var(--ink-3); font-weight: 600; }

@@ -1,0 +1,379 @@
+/* =====================================================================
+   Le cahier de Yashini — feuille de style de la page d'accueil
+   Concept : un vrai cahier français posé sur un bureau chaleureux.
+   Papier crème, réglure Seyès, marge rouge, onglets de matières.
+   Les pages de physiologie gardent leur propre style.css.
+   ===================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* — Papier et encre — */
+  --creme: #fff4e6;
+  --papier: #fffdf8;
+  --carte: #ffffff;
+  --encre: #27384f;
+  --encre-2: #56647a;
+  --filet: #f1e2cf;
+
+  /* — Couleurs des dessins — */
+  --corail: #f0655a;
+  --corail-fort: #bf3a2d;
+  --sarcelle: #2a9d8f;
+  --sarcelle-fort: #15736a;
+  --soleil: #f6b93b;
+
+  /* — Réglure Seyès — */
+  --ligne: rgba(84, 132, 214, .1);
+  --ligne-forte: rgba(84, 132, 214, .24);
+  --marge-rouge: rgba(240, 101, 90, .6);
+  --marge: 4.5rem;
+
+  --ombre: 0 14px 30px -18px rgba(122, 78, 40, .45), 0 2px 6px -3px rgba(122, 78, 40, .18);
+  --rayon: 1.25rem;
+
+  --f-main: "Playwrite FR Moderne", "Segoe Script", "Bradley Hand", cursive;
+  --f-titre: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --f-texte: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh;
+  background:
+    radial-gradient(62rem 34rem at 88% -8rem, #ffdcc2 0, transparent 72%) no-repeat,
+    radial-gradient(44rem 30rem at -8% 26rem, #ffecc4 0, transparent 72%) no-repeat,
+    var(--creme);
+  color: var(--encre);
+  font-family: var(--f-texte);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+h1, h2, p { margin: 0; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--sarcelle-fort); outline-offset: 3px; border-radius: .4rem; }
+
+.saut {
+  position: absolute; left: 1rem; top: -4rem; z-index: 5;
+  background: var(--carte); padding: .5rem 1rem; border-radius: .6rem;
+}
+.saut:focus { top: 1rem; }
+
+.surtitre {
+  font-size: .82rem; font-weight: 700; letter-spacing: .05em;
+  color: var(--sarcelle-fort);
+}
+
+/* ---------------------------------------------------------------------
+   La couverture : le bonjour, la prochaine étape, le dessin
+   --------------------------------------------------------------------- */
+.couverture {
+  max-width: 74rem; margin-inline: auto;
+  padding: 2rem max(16px, env(safe-area-inset-right)) 1.5rem max(16px, env(safe-area-inset-left));
+  display: grid; gap: 1.5rem; align-items: center;
+}
+.couverture__texte { display: grid; gap: 1rem; min-width: 0; }
+.couverture h1 {
+  font-family: var(--f-main); font-weight: 400;
+  font-size: clamp(1.9rem, 10vw, 4rem); line-height: 1.5;
+  color: var(--encre);
+}
+.lead { font-size: 1.2rem; color: var(--encre-2); max-width: 28rem; }
+.maintenant { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .6rem; min-height: 2rem; font-weight: 600; color: var(--encre-2); }
+.maintenant b {
+  min-width: 5.8em; text-align: center; font-variant-numeric: tabular-nums;
+  background: var(--carte); color: var(--encre); padding: .08rem .6rem; border-radius: 999px;
+  box-shadow: 0 0 0 1px var(--filet);
+}
+.scene { position: relative; width: 100%; max-width: 34rem; margin-inline: auto; }
+.couverture__dessin { width: 100%; }
+.couverture--envoi .couverture__dessin { max-width: 21rem; margin-inline: auto; }
+/* Placée en pourcentages du dessin, pour rester au même endroit du mur à toutes les tailles */
+.horloge {
+  position: absolute; left: 52.6%; top: 16.6%; width: 11.5%; height: auto;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(3px 4px 0 #e9cdb6);
+}
+
+/* Toute la carte est un seul grand lien : un clic et on travaille */
+.etape {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .35rem 1rem; align-items: center;
+  background: var(--carte); border-radius: var(--rayon); padding: 1rem 1.1rem;
+  box-shadow: var(--ombre); text-decoration: none; max-width: 32rem;
+  transition: transform .18s ease;
+}
+.etape__icone svg { display: block; width: 2.9rem; height: auto; }
+.etape__texte { display: grid; gap: .1rem; min-width: 0; }
+.etape__quand { font-size: .85rem; font-weight: 600; color: var(--encre-2); }
+.etape__quoi { font-family: var(--f-titre); font-size: 1.16rem; font-weight: 600; line-height: 1.3; }
+.etape__go {
+  grid-column: 1 / -1; justify-self: start;
+  background: var(--corail-fort); color: #fff;
+  font-weight: 700; padding: .5rem 1.15rem; border-radius: 999px; margin-top: .4rem;
+}
+
+/* ---------------------------------------------------------------------
+   Le cahier : onglets et feuille à réglure Seyès
+   --------------------------------------------------------------------- */
+.cahier {
+  max-width: 74rem; margin-inline: auto;
+  padding: 0 max(16px, env(safe-area-inset-right)) 3rem max(16px, env(safe-area-inset-left));
+}
+
+.onglets { display: flex; gap: .4rem; padding-left: 1.2rem; overflow-x: auto; scrollbar-width: none; }
+.onglet {
+  flex: none; padding: .55rem 1.15rem .5rem; border-radius: .9rem .9rem 0 0;
+  background: var(--papier); border-top: 5px solid var(--corail);
+  font-family: var(--f-titre); font-weight: 600; text-decoration: none;
+}
+.onglet--vide {
+  background: none; border: 2px dashed #e3cdb2; border-bottom: 0;
+  color: var(--encre-2); font-weight: 600;
+}
+
+
+.feuille {
+  position: relative;
+  background-color: var(--papier);
+  background-image:
+    linear-gradient(to right,
+      transparent calc(var(--marge) - 2px), var(--marge-rouge) calc(var(--marge) - 2px),
+      var(--marge-rouge) var(--marge), transparent var(--marge)),
+    repeating-linear-gradient(to bottom, var(--ligne-forte) 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(to bottom, var(--ligne) 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(to right, var(--ligne) 0 1px, transparent 1px 32px);
+  border-radius: 0 1.5rem 1.5rem 1.5rem;
+  box-shadow: var(--ombre);
+  padding: 1.75rem 1.5rem 2rem calc(var(--marge) + 1.5rem);
+}
+/* Le morceau de ruban adhésif, en haut à droite */
+.feuille::before {
+  content: ""; position: absolute; top: -.8rem; right: 2.5rem;
+  width: 7.5rem; height: 1.7rem; transform: rotate(3deg);
+  background: repeating-linear-gradient(135deg,
+    rgba(246, 185, 59, .85) 0 9px, rgba(255, 214, 130, .85) 9px 18px);
+}
+
+/* Les trous de la feuille perforée, dans la marge */
+.feuille::after {
+  content: ""; position: absolute; left: 1.2rem; top: 1.5rem; bottom: 1.5rem; width: 1.5rem;
+  background: radial-gradient(circle at center,
+    var(--creme) 0 .55rem, #e9d6bf .55rem .68rem, transparent .7rem) center top / 1.5rem 33.4% repeat-y;
+}
+
+.matiere { display: grid; gap: 1.5rem; }
+.matiere__tete { display: flex; flex-wrap: wrap; gap: 1.25rem 2rem; justify-content: space-between; align-items: end; }
+.matiere__tete > div { min-width: min(100%, 20rem); flex: 1 1 20rem; }
+.matiere h2 {
+  font-family: var(--f-main); font-weight: 400;
+  font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.6; margin-bottom: .55rem;
+}
+.matiere__resume { color: var(--encre-2); max-width: 34rem; }
+
+.suivi {
+  display: grid; gap: .3rem; flex: 0 1 16rem; min-width: 13rem;
+  background: var(--carte); border-radius: 1rem; padding: .7rem .95rem;
+  box-shadow: var(--ombre); text-decoration: none;
+}
+.suivi__titre { font-weight: 700; }
+.suivi__chiffre { font-size: .9rem; color: var(--encre-2); }
+.suivi__chiffre b { color: var(--sarcelle-fort); }
+.suivi__barre { height: .55rem; background: var(--filet); border-radius: 999px; overflow: hidden; }
+.suivi__barre span { display: block; height: 100%; width: 0; background: var(--sarcelle); border-radius: 999px; transition: width .5s ease; }
+
+.chapitres { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr)); }
+.chapitre {
+  display: grid; grid-template-rows: auto 1fr;
+  background: var(--carte); border-radius: var(--rayon); overflow: hidden;
+  box-shadow: var(--ombre); text-decoration: none;
+  transition: transform .18s ease;
+}
+.chapitre img { width: 100%; }
+.chapitre__corps { display: grid; gap: .15rem; align-content: start; padding: .85rem 1rem 1.05rem; }
+.chapitre__num { font-size: .8rem; font-weight: 700; letter-spacing: .05em; color: var(--corail-fort); }
+.chapitre__titre { font-family: var(--f-titre); font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+.chapitre__texte { font-size: .95rem; color: var(--encre-2); line-height: 1.4; margin-top: .2rem; }
+
+.raccourcis { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.raccourcis a {
+  background: var(--carte); border-radius: 999px; padding: .4rem .9rem;
+  box-shadow: 0 0 0 1px var(--filet); text-decoration: none; font-weight: 600; font-size: .95rem;
+}
+.raccourcis .raccourcis__tout {
+  margin-left: auto; background: var(--corail-fort); color: #fff; box-shadow: none; font-weight: 700;
+}
+
+/* ---------------------------------------------------------------------
+   La suite : la page blanche des prochains cours et le post-it
+   --------------------------------------------------------------------- */
+.suite { display: grid; gap: 1.5rem; margin-top: 2rem; align-items: stretch; }
+.suite h2 { font-family: var(--f-titre); font-size: 1.3rem; font-weight: 600; line-height: 1.25; }
+
+.page-vide {
+  display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center;
+  border: 2px dashed var(--filet); border-radius: var(--rayon); padding: 1.1rem 1.25rem;
+  color: var(--encre-2);
+}
+.page-vide h2 { color: var(--encre); }
+.page-vide img { width: 9.5rem; flex: none; }
+.page-vide > div { flex: 1 1 12rem; display: grid; gap: .25rem; justify-items: start; }
+.page-vide .bouton { margin-top: .5rem; }
+
+.postit {
+  display: grid; gap: .3rem;
+  background: #ffe99a; color: #4a3b12;
+  padding: 1rem 1.1rem .8rem; border-radius: .25rem .25rem 1.4rem .25rem;
+  box-shadow: var(--ombre); transform: rotate(.7deg);
+}
+.postit textarea {
+  width: 100%; resize: vertical; border: 0; padding: .1rem 0;
+  background: transparent; color: inherit; font: inherit; line-height: 1.6;
+}
+.postit textarea::placeholder { color: #6f5c20; opacity: 1; }
+.postit textarea:focus { outline: none; }
+.postit:focus-within { box-shadow: 0 0 0 3px #15736a; }
+.postit p { font-size: .8rem; color: #6f5c20; }
+
+.pied {
+  max-width: 74rem; margin-inline: auto; padding: 0 16px 2.5rem;
+  display: grid; gap: .6rem;
+  font-size: .85rem; color: var(--encre-2); text-align: center;
+}
+.pied__mot { font-family: var(--f-main); font-size: 1.15rem; line-height: 1.8; color: var(--corail-fort); }
+
+/* ---------------------------------------------------------------------
+   Le bouton commun
+   --------------------------------------------------------------------- */
+.bouton {
+  display: inline-block; border: 0; cursor: pointer;
+  background: var(--corail-fort); color: #fff;
+  font: inherit; font-weight: 700; text-decoration: none;
+  padding: .55rem 1.25rem; border-radius: 999px;
+  transition: transform .18s ease;
+}
+.bouton:disabled { opacity: .6; cursor: wait; transform: none; }
+
+/* ---------------------------------------------------------------------
+   La page d'envoi d'un nouveau cours
+   --------------------------------------------------------------------- */
+.retour { justify-self: start; font-weight: 700; color: var(--sarcelle-fort); text-decoration: none; }
+.couverture--envoi { max-width: 56rem; padding-bottom: .5rem; }
+.couverture--envoi h1 { font-size: clamp(1.8rem, 5.6vw, 3.1rem); }
+.cahier--envoi { max-width: 56rem; padding-top: .75rem; }
+.cahier--envoi .feuille { border-radius: 1.5rem; }
+
+.envoi { display: grid; gap: 1.2rem; justify-items: start; }
+.envoi__champ { display: grid; gap: .35rem; width: 100%; min-width: 0; }
+.envoi label:not(.envoi__depot), .envoi__label { font-family: var(--f-titre); font-size: 1.12rem; font-weight: 600; }
+.envoi input[type="text"], .envoi textarea {
+  width: 100%; padding: .7rem .85rem;
+  background: var(--carte); color: var(--encre);
+  border: 2px solid #ecdcc8; border-radius: .9rem;
+  font: inherit; line-height: 1.5;
+}
+.envoi textarea { resize: vertical; }
+.envoi input[type="text"]::placeholder, .envoi textarea::placeholder { color: var(--encre-2); opacity: .85; }
+.envoi input[type="text"]:focus, .envoi textarea:focus { outline: 3px solid var(--sarcelle-fort); outline-offset: 1px; }
+
+.envoi__depot {
+  position: relative; display: grid; gap: .15rem; justify-items: center; text-align: center;
+  background: var(--carte); border: 2px dashed var(--corail); border-radius: var(--rayon);
+  padding: 1.5rem 1rem; cursor: pointer;
+  font-size: .95rem; color: var(--encre-2);
+  transition: background .18s ease;
+}
+.envoi__depot strong { color: var(--encre); font-size: 1.05rem; }
+.envoi__depot.est-survol { background: #fff0e6; }
+.envoi__depot:focus-within { outline: 3px solid var(--sarcelle-fort); outline-offset: 3px; }
+.envoi__depot input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+
+.envoi__liste { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.envoi__liste:empty { display: none; }
+.envoi__liste li {
+  display: flex; align-items: center; gap: .75rem; min-width: 0;
+  background: var(--carte); border-radius: .75rem; padding: .4rem .7rem;
+  box-shadow: 0 0 0 1px var(--filet);
+}
+.envoi__nom { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.envoi__poids { flex: none; font-size: .85rem; color: var(--encre-2); }
+.envoi__liste button {
+  flex: none; border: 0; background: none; padding: .15rem .25rem; cursor: pointer;
+  color: var(--corail-fort); font: inherit; font-size: .9rem; font-weight: 700;
+}
+.envoi__total { font-size: .9rem; color: var(--encre-2); }
+.envoi__note { font-size: .95rem; color: var(--encre-2); background: #fff3cf; border-radius: .75rem; padding: .55rem .8rem; }
+.envoi__etat { font-weight: 600; color: var(--sarcelle-fort); }
+.envoi__etat:empty { display: none; }
+.est-erreur { color: var(--corail-fort); font-weight: 700; }
+
+.merci { display: grid; gap: .6rem; justify-items: start; padding-block: 1rem; }
+.merci h2 { font-family: var(--f-main); font-weight: 400; font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.6; }
+.merci:focus { outline: none; }
+
+/* ---------------------------------------------------------------------
+   Grands écrans et téléphones
+   --------------------------------------------------------------------- */
+@media (hover: hover) {
+  .etape:hover { transform: translateY(-3px); }
+  .chapitre:hover { transform: translateY(-5px) rotate(-.6deg); }
+  .chapitre:nth-child(even):hover { transform: translateY(-5px) rotate(.6deg); }
+  .raccourcis a:hover { box-shadow: 0 0 0 2px var(--sarcelle); }
+  .bouton:hover { transform: translateY(-2px); }
+  a.onglet--vide:hover { background: var(--papier); color: var(--encre); }
+  .retour:hover { text-decoration: underline; }
+  .envoi__depot:hover { background: #fff0e6; }
+  .envoi__liste button:hover { text-decoration: underline; }
+}
+
+/* Sur écran tactile, des cibles assez grandes pour le pouce */
+@media (pointer: coarse) {
+  .raccourcis a { padding: .6rem 1rem; }
+  .onglet { padding-block: .7rem .65rem; }
+  .bouton { padding-block: .7rem; }
+  .envoi__liste button { padding: .5rem .4rem; }
+}
+
+@media (min-width: 720px) {
+  .couverture { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 2rem; padding-top: 2.5rem; }
+  .couverture h1 { font-size: clamp(2.3rem, 5.2vw, 4rem); }
+  .couverture--envoi { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+  .couverture--envoi h1 { font-size: clamp(1.9rem, 4.4vw, 3.1rem); }
+  .suite { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+}
+
+@media (min-width: 1000px) {
+  .etape { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .etape__go { grid-column: auto; margin-top: 0; white-space: nowrap; }
+}
+
+@media (max-width: 640px) {
+  :root { --marge: 1rem; }
+  .couverture { padding-top: 3.75rem; }
+  .feuille { padding: 1.4rem 1rem 1.5rem calc(var(--marge) + .9rem); border-radius: 0 1.25rem 1.25rem 1.25rem; }
+  .feuille::before { top: auto; bottom: -.7rem; right: 1.5rem; width: 5.5rem; }
+  .feuille::after { display: none; }
+  .couverture--envoi .couverture__dessin { max-width: 15rem; }
+  .onglets { padding-left: .6rem; }
+  .raccourcis .raccourcis__tout { margin-left: 0; }
+  .suivi { flex: 1 1 100%; }
+
+  /* Sur téléphone, deux colonnes : les dessins restent entiers et on défile moins */
+  .chapitres { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .chapitre__corps { padding: .55rem .7rem .7rem; }
+  .chapitre__titre { font-size: 1.08rem; }
+  .chapitre__texte { display: none; }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .couverture { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); padding-top: 1.25rem; }
+  .scene { max-width: 19rem; }
+  .couverture h1 { font-size: clamp(2rem, 5vw, 2.8rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}

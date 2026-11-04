@@ -1,0 +1,116 @@
+/* =====================================================================
+   Le cahier de Yashini — la loupe et son panneau de recherche.
+   Sur les pages de cours, les couleurs viennent de style.css et suivent
+   le mode sombre ; sur le cahier, ce sont les valeurs de secours.
+   ===================================================================== */
+
+/* ---------------- La loupe ---------------- */
+.loupe {
+  display: grid; place-items: center; flex: none; padding: 0;
+  width: 2.75rem; height: 2.75rem; border-radius: 50%; cursor: pointer;
+  color: var(--ink-2, #56647a);
+  transition: color .15s ease, background .15s ease;
+}
+.loupe svg { display: block; width: 1.3rem; height: 1.3rem; }
+.loupe:focus-visible { outline: 3px solid var(--hema, #15736a); outline-offset: 2px; }
+
+.loupe--flottante {
+  position: fixed; z-index: 20;
+  top: max(.75rem, env(safe-area-inset-top));
+  right: max(.75rem, env(safe-area-inset-right));
+  background: #fff; border: 0;
+  box-shadow: 0 6px 16px -8px rgba(122, 78, 40, .5), 0 0 0 1px #f1e2cf;
+}
+.loupe--barre { order: 3; width: 2.25rem; height: 2.25rem; background: none; border: 1px solid var(--rule, #f1e2cf); }
+
+/* Quand les liens passent à la ligne, la loupe reste en haut à droite, à côté du titre */
+@media (max-width: 1100px) {
+  .loupe--barre { order: 1; margin-left: auto; }
+}
+@media (hover: hover) {
+  .loupe:hover { color: var(--hema, #15736a); background: var(--surface-2, #fff7ec); }
+}
+/* Sur écran tactile, une cible assez grande pour le pouce */
+@media (pointer: coarse) {
+  .loupe--barre { width: 2.75rem; height: 2.75rem; }
+}
+
+/* ---------------- Le panneau ---------------- */
+.rech {
+  width: min(40rem, calc(100vw - 1.5rem));
+  max-height: min(38rem, calc(100vh - 7rem));
+  max-height: min(38rem, calc(100dvh - 7rem));
+  margin: min(10vh, 5rem) auto auto; padding: 0;
+  border: 0; border-radius: 1.25rem; overflow: hidden;
+  background: var(--surface, #fffdf8); color: var(--ink, #27384f);
+  font-family: var(--f-body, var(--f-texte, system-ui, sans-serif));
+  font-size: 1.0625rem; line-height: 1.4;
+  box-shadow: 0 28px 60px -22px rgba(29, 26, 42, .6);
+}
+.rech[open] { display: flex; flex-direction: column; }
+.rech::backdrop { background: rgba(39, 56, 79, .35); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
+
+.rech__barre {
+  flex: none; display: flex; align-items: center; gap: .6rem;
+  padding: .55rem .6rem .55rem 1rem; border-bottom: 1px solid var(--rule, #f1e2cf);
+}
+.rech__icone { flex: none; color: var(--ink-2, #56647a); }
+.rech__icone svg { display: block; width: 1.3rem; height: 1.3rem; }
+/* 16 px minimum : sous cette taille, l'iPhone zoome tout seul sur le champ */
+.rech input {
+  flex: 1; min-width: 0; height: 2.5rem; padding: 0; border: 0; outline: 0;
+  background: none; color: inherit; font: inherit; font-size: max(16px, 1.05rem);
+  -webkit-appearance: none; appearance: none;
+}
+.rech input::placeholder { color: var(--ink-2, #56647a); opacity: .85; }
+.rech input::-webkit-search-cancel-button { display: none; }
+.rech__fermer {
+  flex: none; min-height: 2.5rem; padding: 0 .75rem; cursor: pointer;
+  background: none; border: 0; border-radius: .7rem;
+  color: var(--ink-2, #56647a); font: inherit; font-size: .9rem; font-weight: 600;
+}
+.rech__fermer:focus-visible { outline: 3px solid var(--hema, #15736a); }
+
+.rech__liste {
+  flex: 1 1 auto; min-height: 0; margin: 0; padding: .35rem; list-style: none;
+  overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+}
+.rech__liste:empty { display: none; }
+.rech__liste li { margin: 0; padding: 0; border-radius: .85rem; }
+.rech__liste li.est-actif { background: var(--hema-soft, #ffefe0); }
+.rech__liste a {
+  display: grid; gap: .1rem; padding: .55rem .7rem; border-radius: .85rem;
+  color: inherit; text-decoration: none;
+}
+.rech__liste a:focus-visible { outline: 3px solid var(--hema, #15736a); outline-offset: -3px; }
+.rech__tete { display: flex; flex-wrap: wrap; gap: 0 .5rem; align-items: baseline; font-size: .78rem; }
+.rech__sorte { font-weight: 700; color: var(--eosine, #bf3a2d); }
+.rech__ou { color: var(--ink-3, var(--ink-2, #56647a)); }
+.rech__titre { font-weight: 700; overflow-wrap: anywhere; }
+.rech__extrait { font-size: .92rem; color: var(--ink-2, #56647a); overflow-wrap: anywhere; }
+.rech mark { background: var(--mn-bg, #ffe99a); color: inherit; border-radius: .15em; padding: 0 .05em; }
+
+.rech__message { margin: 0; padding: .9rem 1.1rem 1.05rem; font-size: .95rem; color: var(--ink-2, #56647a); }
+
+@media (hover: hover) {
+  .rech__liste li:hover { background: var(--surface-2, #fff4e6); }
+  .rech__liste li.est-actif:hover { background: var(--hema-soft, #ffefe0); }
+  .rech__fermer:hover { background: var(--surface-2, #fff4e6); }
+}
+
+/* Sur téléphone et en paysage peu haut, le panneau se colle en haut pour laisser la place au clavier */
+@media (max-width: 640px), (max-height: 520px) {
+  .rech { margin-top: .75rem; max-height: calc(100vh - 1.5rem); max-height: calc(100dvh - 1.5rem); }
+}
+
+/* ---------------- Le mot trouvé dans le lexique ---------------- */
+.rech-cible { animation: rech-eclat 2.6s ease; border-radius: .5rem; }
+@keyframes rech-eclat {
+  0%, 70% { box-shadow: 0 0 0 3px var(--mn-bd, #f6b93b), 0 0 1.5rem var(--mn-bd, #f6b93b); }
+  100% { box-shadow: 0 0 0 3px transparent, 0 0 1.5rem transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loupe { transition: none; }
+  .rech-cible { animation: none; box-shadow: 0 0 0 3px var(--mn-bd, #f6b93b); }
+}

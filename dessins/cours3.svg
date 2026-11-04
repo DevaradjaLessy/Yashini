@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#D9F2E9"/>
+  <circle cx="162" cy="100" r="84" fill="#ECF9F4"/>
+
+  <!-- Le bras plié : l'humérus et l'avant-bras -->
+  <g fill="#FFF7E6" stroke="#E4CFA5" stroke-width="3">
+    <circle cx="56" cy="38" r="17"/>
+    <circle cx="74" cy="30" r="15"/>
+    <circle cx="160" cy="154" r="17"/>
+    <circle cx="178" cy="150" r="15"/>
+    <circle cx="238" cy="52" r="14"/>
+    <circle cx="256" cy="62" r="14"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M66 36l100 114" stroke="#E4CFA5" stroke-width="26"/>
+    <path d="M172 150l74-90" stroke="#E4CFA5" stroke-width="24"/>
+    <path d="M66 36l100 114" stroke="#FFF7E6" stroke-width="20"/>
+    <path d="M172 150l74-90" stroke="#FFF7E6" stroke-width="18"/>
+  </g>
+  <g fill="#FFF7E6">
+    <circle cx="56" cy="38" r="15.500"/>
+    <circle cx="74" cy="30" r="13.500"/>
+    <circle cx="160" cy="154" r="15.500"/>
+    <circle cx="178" cy="150" r="13.500"/>
+    <circle cx="238" cy="52" r="12.500"/>
+    <circle cx="256" cy="62" r="12.500"/>
+  </g>
+
+  <!-- L'articulation -->
+  <circle cx="168" cy="152" r="8" fill="#2A9D8F"/>
+
+  <!-- Le muscle et ses tendons -->
+  <path d="M84 36c20-4 36 2 50 18M198 112c-4-8-6-14-14-24" fill="none" stroke="#F3E3C5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M110 40c34-12 76 10 88 64 2 8-4 12-10 8-22-16-52-30-76-54-6-6-8-14-2-18z" fill="#F0655A"/>
+  <path d="M126 44c28 6 48 24 62 56M116 50c26 12 46 28 62 50M144 40c20 8 36 26 46 50" fill="none" stroke="#D9483F" stroke-width="3.500" stroke-linecap="round"/>
+  <path d="M136 48c12 2 22 8 30 16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+
+  <!-- L'haltère -->
+  <g transform="rotate(32 262 40)">
+    <rect x="232" y="35" width="60" height="10" rx="5" fill="#27384F"/>
+    <rect x="224" y="18" width="16" height="44" rx="6" fill="#27384F"/>
+    <rect x="284" y="18" width="16" height="44" rx="6" fill="#27384F"/>
+    <rect x="212" y="26" width="10" height="28" rx="4" fill="#F6B93B"/>
+    <rect x="302" y="26" width="10" height="28" rx="4" fill="#F6B93B"/>
+  </g>
+</svg>

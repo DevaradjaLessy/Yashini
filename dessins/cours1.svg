@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#FFE6D6"/>
+  <circle cx="160" cy="96" r="82" fill="#FFF3E8"/>
+
+  <!-- Le chaud -->
+  <g fill="#F6B93B">
+    <circle cx="66" cy="62" r="23"/>
+    <path d="M66 24v-8M66 108v-8M28 62h-8M112 62h-8M39 35l-6-6M99 95l-6-6M93 35l6-6M33 95l6-6" stroke="#F6B93B" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Le froid -->
+  <g fill="none" stroke="#3FA7C9" stroke-width="5" stroke-linecap="round">
+    <path d="M256 104v52M233.500 117l45 26M233.500 143l45-26"/>
+    <path d="M246 108l10 8 10-8M246 152l10-8 10 8M232 127l13-2 4 12M280 127l-13-2-4 12M232 133l13 2 4-12M280 133l-13 2-4-12" stroke-width="3.500"/>
+  </g>
+
+  <!-- Les deux retours vers la consigne -->
+  <g fill="none" stroke="#27384F" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 104c10 14 22 20 36 22"/>
+    <path d="M122 118l10 8-11 6"/>
+    <path d="M228 110c-14 2-26 8-36 16"/>
+    <path d="M203 113l-11 13 16 1"/>
+  </g>
+
+  <!-- Le thermomètre -->
+  <rect x="144" y="20" width="32" height="124" rx="16" fill="#fff"/>
+  <circle cx="160" cy="146" r="26" fill="#fff"/>
+  <circle cx="160" cy="146" r="18" fill="#F0655A"/>
+  <rect x="153" y="66" width="14" height="80" rx="7" fill="#F0655A"/>
+  <path d="M166 40h6M166 54h6M166 82h6M166 96h6M166 110h6" stroke="#C9D3DB" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- La consigne -->
+  <rect x="184" y="52" width="72" height="34" rx="17" fill="#27384F"/>
+  <path d="M186 62l-12 7 12 7z" fill="#27384F"/>
+  <text x="220" y="76" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#fff">37 °C</text>
+</svg>

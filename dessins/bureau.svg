@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" role="img" aria-labelledby="titre desc">
+  <title id="titre">Une étudiante en santé à son bureau</title>
+  <desc id="desc">Une étudiante en blouse blanche, stéthoscope autour du cou, écrit dans son cahier en souriant. Autour d'elle : une lampe allumée, une tasse fumante, des livres, une affiche avec un cœur et, par la fenêtre, le volcan et la mer de La Réunion.</desc>
+  <style>
+    .coeur { transform-box: fill-box; transform-origin: center; animation: bat 2.6s ease-in-out infinite; }
+    .vapeur path { animation: monte 3.4s ease-in-out infinite; }
+    .vapeur path:nth-child(2) { animation-delay: -1.7s; }
+    .flotte { animation: flotte 7s ease-in-out infinite; }
+    .flotte.b { animation-delay: -2.4s; animation-duration: 8s; }
+    .flotte.c { animation-delay: -4.6s; animation-duration: 9s; }
+    @keyframes bat { 0%, 100% { transform: scale(1); } 12% { transform: scale(1.07); } 24% { transform: scale(1); } 36% { transform: scale(1.04); } 48% { transform: scale(1); } }
+    @keyframes monte { 0%, 100% { transform: translateY(4px); opacity: .25; } 50% { transform: translateY(-8px); opacity: .85; } }
+    @keyframes flotte { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="vitre"><path d="M118 376V236c0-58 46-104 102-104s102 46 102 104v140z"/></clipPath>
+    <path id="plus" d="M-5-14h10v9h9v10h-9v9H-5V5h-9V-5h9z"/>
+    <path id="petit-coeur" d="M0 12C-9 6-13 1-13-4c0-4 3-7 7-7 3 0 5 1.500 6 4 1-2.500 3-4 6-4 4 0 7 3 7 7 0 5-4 10-13 16z"/>
+  </defs>
+
+  <!-- Le mur -->
+  <path d="M70 600V292C70 132 200 40 380 40s310 92 310 252v308z" fill="#FFE4CE"/>
+  <path d="M70 600V430c120 40 500 40 620 0v170z" fill="#FFD9BC" opacity=".55"/>
+
+  <!-- La fenêtre : volcan, mer et cocotier -->
+  <g clip-path="url(#vitre)">
+    <rect x="110" y="124" width="220" height="260" fill="#BFE9F3"/>
+    <circle cx="268" cy="188" r="44" fill="#FFE9A8" opacity=".6"/>
+    <circle cx="268" cy="188" r="28" fill="#FFD166"/>
+    <path d="M136 196a11 11 0 0 1 20-7 14 14 0 0 1 26 4 9 9 0 0 1 2 18h-44a9 9 0 0 1-4-15z" fill="#fff"/>
+    <path d="M90 326c56-14 76-62 106-84l14 2 9-9h14l9 11c28 16 52 62 96 80z" fill="#7CC29C"/>
+    <path d="M196 242l14 2 9-9h14l9 11c-6 8-12 3-16 8-5 7-10 1-15 5-6-5-11 1-15-17z" fill="#A8704F"/>
+    <rect x="110" y="318" width="220" height="60" fill="#58BCD6"/>
+    <path d="M214 336h34M268 350h30M146 346h26" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+    <path d="M104 384c30-28 92-30 132 0z" fill="#F3D59B"/>
+    <path d="M152 362c0-26 4-46 12-62" fill="none" stroke="#8A5A3C" stroke-width="7" stroke-linecap="round"/>
+    <path d="M164 300c-14-14-32-14-44-2 14-2 30 0 44 2zM164 300c-10-18-24-22-38-18 12 4 26 10 38 18zM164 300c6-18 22-24 36-18-12 4-26 10-36 18zM164 300c16-8 32-4 40 8-12-6-26-8-40-8zM164 300c-4-16 0-28 12-34-4 12-8 22-12 34z" fill="#3E9B74"/>
+  </g>
+  <path d="M118 376V236c0-58 46-104 102-104s102 46 102 104v140z" fill="none" stroke="#fff" stroke-width="11"/>
+  <path d="M220 132v244M118 256h204" stroke="#fff" stroke-width="5"/>
+  <rect x="104" y="372" width="232" height="14" rx="7" fill="#fff"/>
+  <rect x="104" y="382" width="232" height="6" rx="3" fill="#EFD9C6"/>
+
+  <!-- L'affiche au cœur qui bat -->
+  <g transform="rotate(2.500 568 216)">
+    <rect x="482" y="116" width="172" height="204" rx="10" fill="#E9CDB6"/>
+    <rect x="478" y="110" width="172" height="204" rx="10" fill="#fff"/>
+    <rect x="490" y="122" width="148" height="180" rx="6" fill="#FFF0EC"/>
+    <rect x="534" y="100" width="62" height="20" rx="3" fill="#F6B93B" opacity=".85" transform="rotate(-5 565 110)"/>
+    <g class="coeur">
+      <path d="M564 276c-46-30-66-56-66-86 0-24 18-40 38-40 12 0 22 6 28 18 6-12 16-18 28-18 20 0 38 16 38 40 0 30-20 56-66 86z" fill="#F0655A"/>
+      <path d="M512 206h28l8-18 12 40 11-58 11 44 6-8h24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- L'étagère -->
+  <g>
+    <rect x="522" y="344" width="20" height="62" rx="4" fill="#2A9D8F"/>
+    <rect x="544" y="334" width="16" height="72" rx="4" fill="#F6B93B"/>
+    <rect x="562" y="348" width="22" height="58" rx="4" fill="#27384F"/>
+    <rect x="567" y="360" width="12" height="4" rx="2" fill="#FFE4CE"/>
+    <rect x="592" y="340" width="17" height="66" rx="4" fill="#F0655A" transform="rotate(9 600 406)"/>
+    <path d="M630 382h34l-5 24h-24z" fill="#E98A5B"/>
+    <path d="M647 384c-2-16-14-22-26-22 2 12 12 22 26 22zM647 384c-1-20 8-30 20-34 2 14-6 28-20 34zM647 384c-4-14 0-30 2-40 8 12 6 28-2 40z" fill="#4FA67E"/>
+    <rect x="510" y="406" width="172" height="11" rx="5" fill="#C98550"/>
+  </g>
+
+  <!-- Elle : les cheveux derrière -->
+  <path d="M316 270c-8-104 144-104 136 0 4 62 22 112 10 176H306c-12-64 6-114 10-176z" fill="#2B2233"/>
+
+  <!-- Elle : le corps -->
+  <path d="M278 540c0-104 22-170 66-186h80c44 16 66 82 66 186z" fill="#2A9D8F"/>
+  <rect x="364" y="304" width="40" height="66" rx="16" fill="#A5633F"/>
+  <path d="M352 354h64l-32 46z" fill="#B8734A"/>
+  <path d="M278 540c0-104 22-170 66-186l8 6 22 90-4 90z" fill="#fff"/>
+  <path d="M490 540c0-104-22-170-66-186l-8 6-22 90 4 90z" fill="#fff"/>
+  <path d="M344 354l8 6 22 90-34-30zM424 354l-8 6-22 90 34-30z" fill="#DFE9EF"/>
+
+  <!-- Elle : le stéthoscope -->
+  <path d="M340 358c-10 40 14 72 44 76 30-4 54-36 44-76" fill="none" stroke="#27384F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M384 434v14" fill="none" stroke="#27384F" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="384" cy="460" r="15" fill="#F0655A"/>
+  <circle cx="384" cy="460" r="6" fill="#FFD9D4"/>
+
+  <!-- Elle : le visage -->
+  <circle cx="331" cy="272" r="10" fill="#A5633F"/>
+  <circle cx="437" cy="272" r="10" fill="#A5633F"/>
+  <circle cx="330" cy="287" r="4" fill="#F6B93B"/>
+  <circle cx="438" cy="287" r="4" fill="#F6B93B"/>
+  <ellipse cx="384" cy="264" rx="52" ry="58" fill="#B8734A"/>
+  <path d="M328 268c-6-66 44-92 76-86 38 6 52 52 36 88-4-22-14-40-42-52-20 24-52 26-70 50z" fill="#2B2233"/>
+  <path d="M398 218c12 6 22 14 30 28" fill="none" stroke="#463852" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(436 226) rotate(14)">
+    <g fill="#F0655A">
+      <ellipse cx="0" cy="-10" rx="8" ry="10"/>
+      <ellipse cx="9.500" cy="-3" rx="8" ry="10" transform="rotate(72 9.500 -3)"/>
+      <ellipse cx="6" cy="8" rx="8" ry="10" transform="rotate(144 6 8)"/>
+      <ellipse cx="-6" cy="8" rx="8" ry="10" transform="rotate(216 -6 8)"/>
+      <ellipse cx="-9.500" cy="-3" rx="8" ry="10" transform="rotate(288 -9.500 -3)"/>
+    </g>
+    <circle r="4.500" fill="#F6B93B"/>
+  </g>
+  <ellipse cx="350" cy="292" rx="12" ry="7" fill="#F0655A" opacity=".32"/>
+  <ellipse cx="418" cy="292" rx="12" ry="7" fill="#F0655A" opacity=".32"/>
+  <path d="M344 270q11-11 22 0M402 270q11-11 22 0" fill="none" stroke="#2B2233" stroke-width="4.500" stroke-linecap="round"/>
+  <path d="M348 254q9-5 18-2M402 252q9-3 18 2" fill="none" stroke="#2B2233" stroke-width="3" stroke-linecap="round"/>
+  <path d="M384 276q-5 8 1 11" fill="none" stroke="#94573A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M366 299q18 17 36 0z" fill="#fff" stroke="#7A3B2E" stroke-width="3.500" stroke-linejoin="round"/>
+
+  <!-- Le sol et le bureau -->
+  <ellipse cx="380" cy="632" rx="356" ry="9" fill="#F4D4B8"/>
+  <path d="M56 486h648l44 84H12z" fill="#EBB07A"/>
+  <path d="M56 486h648l6 12H50z" fill="#F4C594"/>
+  <rect x="12" y="570" width="736" height="20" rx="8" fill="#C98550"/>
+  <rect x="64" y="590" width="22" height="42" fill="#B57445"/>
+  <rect x="674" y="590" width="22" height="42" fill="#B57445"/>
+
+  <!-- La lumière de la lampe -->
+  <path d="M136 413l80-37 116 180H104z" fill="#FFE08A" opacity=".36"/>
+
+  <!-- La lampe -->
+  <ellipse cx="118" cy="540" rx="46" ry="12" fill="#27384F"/>
+  <path d="M118 536L90 440l76-66" fill="none" stroke="#27384F" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="90" cy="440" r="9" fill="#F6B93B"/>
+  <g transform="translate(170 382) rotate(-25)">
+    <ellipse cx="0" cy="14" rx="36" ry="9" fill="#FFE9A8"/>
+    <path d="M-15-34h30c4 0 7 3 9 7l20 41c-14 7-74 7-88 0l20-41c2-4 5-7 9-7z" fill="#F0655A"/>
+    <path d="M-30 4c10 4 22 5 32 5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+  </g>
+
+  <!-- Le cahier ouvert -->
+  <path d="M276 512h216l26 58H250z" fill="#D9483F"/>
+  <path d="M282 504h102v58H258z" fill="#fff"/>
+  <path d="M486 504H384v58h126z" fill="#F7F4EE"/>
+  <path d="M278 516h96M273 528h102M268 540h107M263 552h112M394 516h96M394 528h102M394 540h107M394 552h112" stroke="#A9C6EE" stroke-width="2"/>
+  <path d="M298 504l-16 58" stroke="#F0655A" stroke-width="2.500"/>
+  <path d="M384 504v58" stroke="#D8D2C8" stroke-width="3"/>
+  <path d="M286 516h48M282 528h62" stroke="#27384F" stroke-width="3.500" stroke-linecap="round"/>
+
+  <!-- Les bras et les mains -->
+  <path d="M300 420c-30 36-44 70-38 86l36 11" fill="none" stroke="#fff" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M468 420c30 36 44 70 38 84l-40 7" fill="none" stroke="#fff" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M298 448c-8 14-14 26-16 38M470 448c8 14 14 26 16 38" fill="none" stroke="#DFE9EF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M308 499l-11 38M459 492l5 38" fill="none" stroke="#DFE9EF" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="336" cy="529" rx="22" ry="14" fill="#B8734A" transform="rotate(14 336 529)"/>
+  <path d="M396 556l52-78" stroke="#F6B93B" stroke-width="10"/>
+  <path d="M396 556l6-9-8 3z" fill="#27384F" stroke="#27384F" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M448 478l5-7" stroke="#F0655A" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="428" cy="522" rx="22" ry="15" fill="#B8734A" transform="rotate(-10 428 522)"/>
+  <ellipse cx="415" cy="517" rx="11" ry="7" fill="#A5633F" transform="rotate(-54 415 517)"/>
+
+  <!-- La pile de livres et la tasse -->
+  <g>
+    <rect x="596" y="520" width="118" height="20" rx="5" fill="#27384F"/>
+    <rect x="608" y="500" width="96" height="20" rx="5" fill="#F0655A"/>
+    <rect x="602" y="480" width="92" height="20" rx="5" fill="#2A9D8F"/>
+    <path d="M612 487h52M618 507h44M608 527h66" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+  </g>
+  <g class="vapeur" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round">
+    <path d="M552 462c-10-12 10-16 0-30"/>
+    <path d="M572 466c-10-12 10-16 0-30"/>
+  </g>
+  <path d="M584 498h12a14 14 0 0 1 0 28h-14" fill="none" stroke="#F6B93B" stroke-width="8"/>
+  <path d="M530 480h56v50c0 14-10 22-22 22h-12c-12 0-22-8-22-22z" fill="#F6B93B"/>
+  <ellipse cx="558" cy="480" rx="28" ry="7" fill="#8A5A3C"/>
+  <use href="#petit-coeur" transform="translate(558 516) scale(.95)" fill="#fff"/>
+
+  <!-- Petits signes qui flottent autour -->
+  <g class="flotte"><use href="#plus" transform="translate(40 236)" fill="#2A9D8F"/></g>
+  <g class="flotte b"><use href="#plus" transform="translate(716 150) scale(.8)" fill="#F6B93B"/></g>
+  <g class="flotte c"><use href="#petit-coeur" transform="translate(96 112) scale(1.100)" fill="#F0655A"/></g>
+  <g class="flotte b"><use href="#petit-coeur" transform="translate(640 66) scale(.8)" fill="#F0655A"/></g>
+  <g class="flotte c"><g transform="rotate(-32 722 330)">
+    <rect x="696" y="318" width="52" height="24" rx="12" fill="#8FD3E8"/>
+    <path d="M722 318h14a12 12 0 0 1 0 24h-14z" fill="#F0655A"/>
+  </g></g>
+  <circle class="flotte" cx="42" cy="372" r="7" fill="#8FD3E8"/>
+  <circle class="flotte c" cx="222" cy="48" r="6" fill="#F6B93B"/>
+</svg>
