@@ -293,6 +293,70 @@ Plus de pixels = plus de détails, mais aussi **plus de données** à stocker et
 Les rayons utilisés en imagerie (rayons X pour la radio et le scanner, ondes radio pour l'IRM, rayons γ en médecine nucléaire) sont des ondes électromagnétiques : voir le spectre au <a href="mesure1.html#m1-spectre">cours 1</a>. Et l'œil, le premier capteur d'images, au <a href="mesure2.html#m2-oeil">cours 2</a>.
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Le cours parle de numérisation d'images ; voici comment on numérise un signal, comment on code une partie décimale, comment on compresse, et les grandes techniques d'imagerie médicale.</p>
+
+=== m3-echantillonnage | A.1 | Numériser un signal : échantillonner et quantifier | hors cours | Échantillonner et quantifier
+:::steps
+- **Échantillonnage** : on mesure le signal (son, ECG, intensité de lumière) à intervalles réguliers, à une **fréquence d'échantillonnage f_{e}**.
+- **Théorème de Shannon** : pour ne rien perdre, il faut **f_{e} ≥ 2 × f_{max}** (deux fois la plus haute fréquence du signal). CD audio : 44,1 kHz pour des sons jusqu'à 20 kHz.
+- **Quantification** : chaque mesure est arrondie à l'un des **2^{n} niveaux** possibles avec n bits : 8 bits → 256 niveaux ; 12 bits → 4 096 ; 16 bits → 65 536. Plus il y a de bits, plus l'erreur d'arrondi est petite.
+:::
+:::ex | Exemple concret · le scanner et ses niveaux de gris
+Un scanner code chaque pixel sur 12 bits (4 096 niveaux, en **unités Hounsfield** : air −1 000, eau 0, os jusqu'à +1 000 et plus). L'œil ne distingue qu'une centaine de gris : le médecin choisit une **fenêtre** (fenêtre « poumon », fenêtre « os ») pour étaler les gris utiles.
+:::
+
+=== m3-virgule | A.2 | Convertir une partie après la virgule | hors cours | La partie décimale
+- **Base 10 → base 2** : on **multiplie** la partie décimale par 2, on garde le **chiffre avant la virgule** (0 ou 1), et on recommence avec le reste ; on lit les chiffres **de haut en bas**.
+- Exemple : 0,625 × 2 = **1**,25 → 0,25 × 2 = **0**,5 → 0,5 × 2 = **1**,0 → **0,625_{10} = 0,101_{2}**.
+- **Base 2 → base 10** : les poids après la virgule sont 2^{−1} = 0,5 ; 2^{−2} = 0,25 ; 2^{−3} = 0,125… : 0,101_{2} = 0,5 + 0,125 = 0,625.
+
+=== m3-compression | A.3 | Compression, format DICOM et confidentialité | hors cours | Compression et DICOM
+- **Compression sans perte** (ZIP, PNG) : on retrouve l'image exacte. **Avec perte** (JPEG) : le fichier est beaucoup plus petit mais des détails disparaissent. Pour le **diagnostic**, on préfère le **sans perte**.
+- Les images médicales sont enregistrées au format **DICOM**, qui contient l'image **et** des informations (identité du patient, date, appareil, réglages). Elles sont archivées dans un **PACS** (système d'archivage de l'hôpital).
+- Ce sont des **données de santé** : elles sont **confidentielles** et protégées par la loi (secret médical, RGPD).
+
+=== m3-modalites | A.4 | Les grandes techniques d'imagerie médicale | hors cours | Les techniques d'imagerie
+:::table Ce qu'utilise chaque technique
+Technique | Ce qui est utilisé | Rayonnement ionisant ? | Ce qu'on voit bien
+**Radiographie** | rayons X qui traversent le corps | oui | os, poumons
+**Scanner (TDM)** | rayons X tournant autour du corps → coupes | oui | tout le corps en coupes, saignements
+**IRM** | champ magnétique + ondes radio ; signal des protons de l'eau | **non** | cerveau, moelle, muscles, articulations
+**Échographie** | ultrasons (&gt; 20 kHz) et leurs échos ; Doppler pour le flux sanguin | **non** | grossesse, cœur, abdomen
+**Scintigraphie, TEP** | traceur radioactif injecté (^{18}F-FDG pour la TEP) | oui (γ) | fonctionnement des organes, cancers
+:::
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm B
+Pour numériser un son contenant des fréquences jusqu'à 20 kHz, il faut échantillonner à au moins :
+A) 10 kHz || Il faut au moins le double de f_{max}.
+B) 40 kHz || Théorème de Shannon : 2 × 20 kHz.
+C) 20 kHz || C'est la fréquence maximale, pas assez.
+D) n'importe quelle fréquence || Sinon, le signal est déformé.
+:::
+:::qcm C
+Un pixel codé sur 12 bits peut prendre :
+A) 12 valeurs || Le nombre de valeurs est 2^{n}.
+B) 144 valeurs || Ce serait 12².
+C) 4 096 valeurs || 2^{12}.
+D) 256 valeurs || C'est pour 8 bits.
+:::
+:::qcm B
+0,625 s'écrit en binaire :
+A) 0,11 || = 0,75.
+B) 0,101 || 0,5 + 0,125.
+C) 0,011 || = 0,375.
+D) 0,625 || Les chiffres 2, 5, 6 n'existent pas en binaire.
+:::
+:::qcm A,C
+L'IRM :
+A) utilise un champ magnétique et des ondes radio || Principe de l'IRM.
+B) utilise des rayons X || C'est la radiographie et le scanner.
+C) n'expose pas à des rayonnements ionisants || Ondes radio : non ionisantes.
+D) est une technique de médecine nucléaire || C'est la scintigraphie et la TEP.
+:::
+:::
+
 == exos | Exercices du TD 04 | Numérisation : toutes les réponses, avec la méthode | TD 04 corrigé
 :::serie serie-td04 | Série A · TD 04 · Numérisation et imagerie médicale | Fais chaque conversion au brouillon, puis vérifie.
 :::qc Ex. 1a

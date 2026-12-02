@@ -286,6 +286,94 @@ TD6 (N. Diotel) | imagerie, respiration, biologie | l'analyse croisée
 CM4 + évaluation | consignes du rapport ; rendu + épreuve finale | la note
 :::
 
+== plus | Au cas où · hors cours | Ce qui peut aussi tomber autour de la SAé | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Pas dans les documents de la SAé, mais juste à côté : ce que fait chaque cellule du sang, comparer deux groupes différents, quelques mots de toxicologie, et l'histoire de l'ypérite (avec un lien surprenant vers la chimiothérapie).</p>
+
+=== sae-cellules-sang | A.1 | À quoi sert chaque cellule du sang | hors cours | Les cellules du sang
+:::table Les cellules mesurées dans la NFS
+Cellule | Rôle | Durée de vie dans le sang | Si elle manque
+**Globules rouges** (hématies) | transportent l'~O2~ grâce à l'hémoglobine | ≈ 120 jours | **anémie** : fatigue, essoufflement, pâleur
+**Neutrophiles** | détruisent les **bactéries** (première ligne de défense) | ≈ 1 jour | **neutropénie** : infections graves
+**Lymphocytes** (B et T) | **immunité spécifique** (anticorps, cellules tueuses) | variable (jours à années) | **lymphopénie** : infections, surtout virales
+**Plaquettes** | **coagulation** (bouchent les brèches des vaisseaux) | 7 à 10 jours | **thrombopénie** : saignements, bleus
+:::
+Toutes naissent dans la **moelle osseuse rouge** (os plats, vertèbres) à partir de **cellules souches** : c'est l'**hématopoïèse**. Quand la moelle s'arrête, c'est une **aplasie médullaire**.
+
+=== sae-stats-plus | A.2 | Comparer deux groupes différents et d'autres outils | hors cours | Autres outils statistiques
+:::table Quel test pour quelle question ?
+Question | Données | Test
+J0 et J4 chez les **mêmes** personnes | 2 mesures appariées | **test t apparié** (vu dans la SAé)
+G1 contre G4 (des personnes **différentes**) | 2 groupes indépendants | **test t de Student non apparié** (ou de Welch si les écarts-types diffèrent)
+Les 4 groupes à la fois | plus de 2 groupes | **ANOVA** (analyse de variance)
+Proportion de malades par groupe (oui/non) | des comptages | **test du khi-deux** (χ²)
+Lien entre deux grandeurs (dose et lymphocytes) | 2 variables mesurées | **corrélation** (coefficient r, entre −1 et 1)
+:::
+:::ex | Exemple concret · le pH de G1 contre G4
+G1 : moyenne 7,267, écart-type 0,033 (n = 7) ; G4 : 7,399, écart-type 0,018 (n = 20). t ≈ (7,399 − 7,267) / √(0,033²/7 + 0,018²/20) ≈ 0,132 / 0,013 ≈ **10** : bien au-delà du seuil (≈ 2,4) → le pH du groupe 1 est **significativement plus bas**.
+:::
+:::def | Écart-type ou erreur standard ?
+<p>L'**écart-type** (s) décrit la **dispersion des individus**. L'**erreur standard de la moyenne** (**ES = s/√n**) décrit la **précision de la moyenne** : elle diminue quand n augmente. Intervalle de confiance à 95 % de la moyenne ≈ **moyenne ± t_{c} × ES**. La **médiane** (la valeur du milieu) est moins sensible aux valeurs extrêmes que la moyenne.</p>
+:::
+:::piege
+Une **corrélation** n'est pas une **causalité** : deux grandeurs peuvent varier ensemble à cause d'un troisième facteur. Dans la SAé, on parle d'« exposition **présumée** » : on montre un lien, pas une preuve absolue.
+:::
+
+=== sae-toxico | A.3 | Quelques mots de toxicologie | hors cours | Toxicologie
+- **Relation dose-effet** : plus la dose est forte, plus l'effet est intense (et plus il arrive tôt). C'est le fil rouge des résultats.
+- **Voies d'exposition** : **cutanée**, **respiratoire** (inhalation), **oculaire**, digestive.
+- **Toxicocinétique (ADME)** : **A**bsorption, **D**istribution, **M**étabolisme, **É**limination. L'ypérite est éliminée dans l'urine sous forme de **thiodiglycol** et de dérivés ; les **adduits** à l'ADN (comme le N7-HETEG du TD) servent de **biomarqueurs** d'exposition, mesurables longtemps après.
+- **Effets précoces** (yeux, peau, respiration, en heures) et **effets retardés** (moelle osseuse en jours ; cancers en années).
+- **Prise en charge** : se protéger (combinaison, masque, gants : **EPI**), **décontaminer** vite, puis traiter les symptômes. **Il n'existe pas d'antidote** spécifique de l'ypérite.
+
+=== sae-histoire | A.4 | Histoire : de la guerre à la chimiothérapie | hors cours | Histoire de l'ypérite
+- L'ypérite tire son nom de la ville belge d'**Ypres**, où elle a été utilisée pour la première fois en **juillet 1917**.
+- La **Convention sur l'interdiction des armes chimiques** (signée en 1993, en vigueur en 1997, contrôlée par l'**OIAC**) interdit sa fabrication et organise la destruction des stocks… et des obus anciens, comme dans le scénario.
+- Chez des soldats exposés, on a remarqué que les globules blancs chutaient : c'est ce qui a donné l'idée, dans les années 1940, d'utiliser des cousines de l'ypérite, les **moutardes azotées** (la chlorméthine), contre les **cancers du sang**. Ce sont les **premières chimiothérapies** ! Les **agents alkylants** (comme le cyclophosphamide) sont encore utilisés aujourd'hui… avec les mêmes effets indésirables : chute des globules blancs, risque d'infection.
+:::retenir
+Le même mécanisme (alkylation de l'ADN des cellules qui se divisent vite) explique à la fois la **toxicité** de l'ypérite et l'**efficacité** des chimiothérapies alkylantes.
+:::
+
+=== sae-graphiques | A.5 | Faire un bon graphique pour le rapport | hors cours | Un bon graphique
+:::steps
+- Un **titre** qui dit ce qu'on montre (« Lymphocytes à J0 et J4 selon le groupe d'exposition »).
+- Des **axes nommés** avec leurs **unités** (10⁹/L, g/dL).
+- Une **légende** pour chaque série (J0, J4).
+- Des **barres d'erreur** (± écart-type) et le nombre de personnes par groupe (n).
+- Un axe des barres qui **commence à 0**, pas d'effet 3D, des couleurs lisibles aussi en noir et blanc.
+- Une phrase d'**interprétation** sous le graphique (avec la valeur du test : p ou t).
+:::
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm B,C
+Pour comparer le pH du groupe 1 à celui du groupe 4 :
+A) on utilise un test t apparié || Ce ne sont pas les mêmes personnes.
+B) on utilise un test t non apparié (indépendant) || Deux groupes différents.
+C) le pH du groupe 1 est significativement plus bas || t ≈ 10.
+D) une ANOVA est impossible || Elle sert justement à comparer plus de deux groupes.
+:::
+:::qcm A,C
+Une neutropénie :
+A) expose aux infections bactériennes || Les neutrophiles combattent les bactéries.
+B) expose surtout aux saignements || C'est la thrombopénie.
+C) correspond à des neutrophiles sous 1,5 × 10⁹/L || Seuil usuel.
+D) est une anémie || L'anémie concerne l'hémoglobine.
+:::
+:::qcm A,B,D
+À propos de l'ypérite :
+A) elle a été utilisée pour la première fois près d'Ypres en 1917 || D'où son nom.
+B) ses cousines, les moutardes azotées, ont été les premières chimiothérapies || Années 1940.
+C) il existe un antidote spécifique || On décontamine et on traite les symptômes.
+D) elle est interdite par la Convention sur les armes chimiques || 1993.
+:::
+:::qcm C
+L'erreur standard de la moyenne :
+A) est la même chose que l'écart-type || ES = s/√n.
+B) augmente quand l'effectif augmente || Elle diminue.
+C) vaut s/√n || Définition.
+D) décrit la dispersion des individus || C'est l'écart-type qui la décrit.
+:::
+:::
+
 == exos | Exercices | Les questions du TD de chimie de la SAé, avec une réponse modèle | Exercices du TD
 :::serie serie-td | Série A · TD « Mécanismes moléculaires de toxicité de l'ypérite » | Réponds en 2 ou 3 phrases avant d'ouvrir la réponse modèle.
 :::qc A1

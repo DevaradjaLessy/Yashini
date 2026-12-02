@@ -261,6 +261,61 @@ L'annexe du polycopié traduit <i>entgegen</i> par « du même côté » : c'est
 Les règles CIP s'appliquent aussi à un carbone **plan** (sp², comme le C d'un carbonyle) : on parle de **faces prochirales re ou si**, selon le sens de rotation des trois substituants vus depuis une face. Utile pour comprendre comment une enzyme attaque toujours le même côté d'une molécule plane.
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Trois savoir-faire qu'on demande souvent après ce chapitre : trouver R ou S directement sur une projection de Fischer, les conformations du butane, et la forme chaise du glucose.</p>
+
+=== c5-rs-fischer | A.1 | Trouver R ou S sur une projection de Fischer | hors cours | R/S sur Fischer
+:::steps
+- Classe les 4 groupes du C* (règles CIP, par numéro atomique).
+- Regarde **où est le groupe n° 4** (souvent H).
+- S'il est sur la ligne **verticale** (il part vers l'arrière) : lis directement le sens 1 → 2 → 3 (horaire = R, anti-horaire = S).
+- S'il est sur la ligne **horizontale** (il pointe vers toi) : lis le sens 1 → 2 → 3 puis **inverse** la réponse.
+:::
+:::ex | Exemple concret · les acides aminés L sont presque tous S
+L-alanine : COOH en haut, ~CH3~ en bas, ~NH2~ à gauche, H à droite. Priorités : ~NH2~ (1), COOH (2), ~CH3~ (3), H (4). Le sens 1 → 2 → 3 (gauche → haut → bas) est horaire ; H est horizontal, on inverse : **S**. Presque tous les acides aminés L sont S, **sauf la L-cystéine, qui est R** : son ~CH2SH~ passe devant le COOH car S (Z = 16) est plus lourd que O.
+:::
+
+=== c5-butane | A.2 | Les conformations du butane | hors cours | Le butane en Newman
+En regardant le butane ~CH3CH2~–~CH2CH3~ dans l'axe de la liaison centrale, on compare la position des deux ~CH3~ :
+:::table Du plus stable au moins stable
+Conformation | Angle entre les deux ~CH3~ | Stabilité
+**Anti** (décalée) | 180° | **la plus stable** (les ~CH3~ sont le plus loin possible)
+**Gauche** (décalée) | 60° | un peu moins stable (les ~CH3~ se gênent)
+Éclipsée (~CH3~ face à H) | 120° | instable
+**Éclipsée syn** (~CH3~ face à ~CH3~) | 0° | **la moins stable** (gêne stérique maximale)
+:::
+
+=== c5-glucose-chaise | A.3 | La chaise du glucose et la mutarotation | hors cours | Chaise du glucose
+- Dans la chaise du **β-D-glucopyranose**, **tous les groupes OH et le ~CH2OH~ sont en position équatoriale** : c'est la forme la plus stable. En solution, on trouve environ **64 % de β** et **36 % de α** (et très peu de forme ouverte).
+- **Mutarotation** : quand on dissout de l'α-D-glucose pur, son pouvoir rotatoire change peu à peu jusqu'à une valeur d'équilibre : les anomères α et β s'interconvertissent en passant par la **forme ouverte**.
+:::plus | Complément · chiralité et médicaments
+Pour un médicament chiral, l'énantiomère actif s'appelle l'**eutomère**, l'autre le **distomère** (inactif ou responsable d'effets indésirables). Exemples : l'**ibuprofène** est actif sous la forme (S) (la forme R est en partie convertie en S dans le corps) ; la **L-Dopa** est utilisée contre Parkinson, pas la D-Dopa ; la thalidomide (voir <a href="#c5-optique">3.4</a>).
+:::
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm B
+Sur une projection de Fischer, le H (priorité 4) est sur une branche horizontale et le sens 1 → 2 → 3 est horaire. Le carbone est :
+A) R || Il faut inverser quand le n° 4 pointe vers toi.
+B) S || On inverse : horaire devient S.
+C) impossible à déterminer || La règle d'inversion permet de conclure.
+D) méso || La forme méso concerne une molécule entière, pas un carbone.
+:::
+:::qcm A,C
+Les conformations du butane :
+A) la conformation anti est la plus stable || ~CH3~ à 180°.
+B) la conformation gauche est la plus stable || Elle est un peu moins stable que l'anti.
+C) l'éclipsée où les deux ~CH3~ se font face est la moins stable || Gêne stérique maximale.
+D) on peut séparer les conformations du butane || Elles s'interconvertissent par rotation.
+:::
+:::qcm A,D
+Le β-D-glucopyranose :
+A) a tous ses OH en position équatoriale dans sa chaise || D'où sa stabilité.
+B) est moins abondant que l'anomère α en solution || ≈ 64 % de β.
+C) est l'énantiomère de l'α-D-glucopyranose || Ce sont des anomères (diastéréoisomères).
+D) s'interconvertit avec la forme α par mutarotation || En passant par la forme ouverte.
+:::
+:::
+
 == exos | Exercices du TD et du CC | Les questions sur l'isomérie, corrigées | Exercices TD et CC
 :::serie serie-cc | Série A · Contrôle continu (questions 13 à 15) et TD 1 (questions 11-12) | Coche les affirmations exactes parmi A à D, sinon E.
 :::qcm A,B,C,D

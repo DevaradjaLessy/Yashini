@@ -36,6 +36,14 @@ h1: Mesures et modélisation
 @bloc mesure1.html#lexique | memoriser | 3 lexiques · flashcards | Les mots de l'optique et du numérique | En bas de chaque cours, en mode flashcards. | Réviser les mots →
 :::
 
+== aucasou | 4 · Au cas où | Les notions voisines, hors cours
+<p class="muted" style="max-width: var(--measure)">Pas sur les diapos, mais au cœur de « Mesures et modélisation » ou très proches de l'imagerie. Chaque cours a une partie « Au cas où » avec ses QCM.</p>
+:::hub
+@bloc mesure1.html#plus | imprimer | Cours 1 · au cas où | Mesures, incertitudes, rayons X | Unités et préfixes, erreurs et incertitudes, profondeur apparente, dispersion et laser, rayonnements ionisants. | Lire →
+@bloc mesure2.html#plus | imprimer | Cours 2 · au cas où | Modéliser avec les lentilles | Lentilles accolées, relation de Newton, méthode graphique (TD B.6) et de Bessel, l'œil réel. | Lire →
+@bloc mesure3.html#plus | imprimer | Cours 3 · au cas où | Signal et imagerie | Échantillonnage et Shannon, quantification, partie décimale en binaire, DICOM, les techniques d'imagerie. | Lire →
+:::
+
 == formules | Les formules | Tout ce qu'il faut savoir refaire
 :::table Les formules de Mesures et modélisation
 Formule | Signification | Unités

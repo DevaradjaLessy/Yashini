@@ -281,6 +281,95 @@ L'optique géométrique ne peut pas tout expliquer : quand la lumière passe par
 L'optique géométrique ne **s'oppose** pas à l'optique ondulatoire : c'est une **approximation** valable quand les objets sont grands devant la longueur d'onde. La lumière est à la fois décrite comme un rayon (optique géométrique) et comme une onde (optique ondulatoire).
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">La matière s'appelle « Mesures et modélisation » : savoir écrire une mesure avec ses unités et son incertitude fait partie du programme, même si ce n'est pas sur les diapos d'optique. Viennent ensuite trois notions d'optique très classiques.</p>
+
+=== m1-unites | A.1 | Unités, puissances de 10 et angles | hors cours | Unités et puissances de 10
+:::table Les préfixes à connaître
+Préfixe | Symbole | Puissance | Exemple
+giga | G | 10^{9} | 1 GHz
+méga | M | 10^{6} | 1 MeV
+kilo | k | 10^{3} | 1 km
+milli | m | 10^{−3} | 1 mm, 1 mL
+micro | µ | 10^{−6} | 1 µm (une bactérie)
+nano | n | 10^{−9} | 500 nm (la lumière verte)
+pico | p | 10^{−12} | 154 pm (une liaison C–C)
+:::
+- **Notation scientifique** : un seul chiffre avant la virgule × une puissance de 10 : 0,000 5 m = **5 × 10^{−4} m**.
+- **Angles** : la calculatrice doit être en **degrés** pour Snell-Descartes ; π rad = 180°. Pour les petits angles (conditions de Gauss), sin θ ≈ tan θ ≈ θ **en radians**.
+- **Unités dans une formule** : toujours en **unités SI** (m, s, J) avant de calculer : λ = 500 nm = 5 × 10^{−7} m.
+
+=== m1-incertitudes | A.2 | Mesure, erreur et incertitude | hors cours | Mesure et incertitude
+Aucune mesure n'est parfaite. On distingue deux sortes d'erreurs :
+:::duo
+:::def | Erreur aléatoire
+Elle change à chaque mesure (main qui tremble, lecture d'une graduation). On la **réduit en répétant** la mesure et en faisant la **moyenne**. Elle touche la **fidélité** (des mesures resserrées).
+:::
+:::def | Erreur systématique
+Elle va toujours dans le même sens (appareil mal étalonné, zéro décalé). Répéter **ne la corrige pas**. Elle touche la **justesse** (des mesures centrées sur la vraie valeur).
+:::
+:::
+:::def | Écrire un résultat
+<p>**x = valeur ± incertitude, unité**, avec l'incertitude arrondie à 1 ou 2 chiffres significatifs et la valeur arrondie **au même rang** : f' = 18,8 ± 0,3 cm (et pas 18,75 ± 0,3).</p>
+<p>**Incertitude relative** = incertitude / valeur, en % : 0,3 / 18,8 ≈ 1,6 %.</p>
+:::
+:::mnemo
+La cible : **fidèle** = les flèches sont groupées ; **juste** = elles sont centrées ; **exact** = les deux à la fois.
+:::
+
+=== m1-dioptre-plan | A.3 | Le dioptre plan : la profondeur apparente | hors cours | Profondeur apparente
+Quand on regarde un objet au fond de l'eau, presque à la verticale (conditions de Gauss), il paraît **moins profond** qu'il ne l'est :
+:::def | Formule du dioptre plan
+<p>**profondeur apparente = profondeur réelle × n_{observateur} / n_{objet}**</p>
+:::
+:::ex | Exemple concret · la piscine
+Fond à 2 m, regardé depuis l'air : 2 × 1 / 1,33 ≈ **1,5 m**. C'est le poisson de la diapo 47 : il est plus bas qu'il n'en a l'air.
+:::
+
+=== m1-dispersion | A.4 | La dispersion, le prisme et le laser | hors cours | Dispersion et laser
+- L'indice d'un milieu **dépend de la longueur d'onde** : le violet est un peu plus dévié que le rouge. C'est la **dispersion** : un **prisme** décompose la lumière blanche en arc-en-ciel (et l'arc-en-ciel, ce sont des gouttes d'eau qui font la même chose). C'est aussi le principe du filtre chromatique du TD (A.2).
+- Pour un **prisme mince** d'angle A (petit), la déviation vaut environ **D = (n − 1) × A**.
+- Un **laser** donne une lumière **monochromatique** (une seule λ), **directive** et très **concentrée** : c'est pour cela qu'il sert de scalpel optique… et qu'il ne faut **jamais** le regarder directement (lésion de la rétine).
+
+=== m1-rayonnements | A.5 | Rayonnements ionisants et atténuation | hors cours | Rayonnements ionisants
+- Un rayonnement est **ionisant** s'il a assez d'énergie pour **arracher des électrons** aux atomes (au-delà d'environ **10 eV**) : UV lointains, **rayons X**, **rayons γ**. Il peut casser l'ADN. Les ondes radio, l'infrarouge et le visible sont **non ionisants**.
+- **Radioprotection** : on limite le **temps** d'exposition, on augmente la **distance** (l'intensité diminue comme 1/d² : deux fois plus loin, quatre fois moins) et on met un **écran** (plomb, béton).
+- **Atténuation** : en traversant une épaisseur x, l'intensité diminue : **I = I_{0} × e^{−μx}** (μ : coefficient d'atténuation). L'**os**, plus dense et riche en calcium, atténue beaucoup plus que les tissus mous : il apparaît **blanc** sur une radio.
+:::mnemo
+Radioprotection : « **T-D-E** » : **T**emps court, **D**istance grande, **É**cran épais.
+:::
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm C
+500 nm s'écrit :
+A) 5 × 10^{−5} m || Ce serait 50 µm.
+B) 5 × 10^{−9} m || Ce serait 5 nm.
+C) 5 × 10^{−7} m || 500 × 10^{−9} = 5 × 10^{−7}.
+D) 0,5 mm || Bien trop grand.
+:::
+:::qcm A,D
+À propos des mesures :
+A) une erreur systématique touche la justesse || Elle décale toutes les mesures dans le même sens.
+B) répéter une mesure supprime l'erreur systématique || Seule l'erreur aléatoire diminue.
+C) « f' = 18,753 ± 0,3 cm » est bien écrit || Trop de chiffres : 18,8 ± 0,3 cm.
+D) 2,0 ± 0,1 cm correspond à une incertitude relative de 5 % || 0,1 / 2,0.
+:::
+:::qcm B
+Une piscine de 2 m de fond, regardée d'en haut (n_{eau} = 1,33), paraît profonde d'environ :
+A) 2,66 m || Elle paraît moins profonde, pas plus.
+B) 1,5 m || 2 × 1 / 1,33.
+C) 2 m || La réfraction change la profondeur apparente.
+D) 1 m || Erreur de calcul.
+:::
+:::qcm A,C
+Les rayons X :
+A) sont ionisants || Leur énergie dépasse largement 10 eV.
+B) sont moins énergétiques que la lumière visible || Ils sont beaucoup plus énergétiques (λ plus courte).
+C) sont plus atténués par l'os que par les tissus mous || D'où l'os blanc sur la radio.
+D) ont une intensité qui augmente avec l'épaisseur traversée || Elle diminue (I = I_{0}e^{−μx}).
+:::
+:::
+
 == exos | Exercices du TD · série A | Réflexion, réfraction, réflexion totale : corrigés | Exercices série A
 :::serie serie-td-a | Série A · Concepts de l'optique géométrique (TD 1) | Fais le schéma et le calcul avant d'ouvrir la solution.
 :::qc A.1.1

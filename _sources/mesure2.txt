@@ -204,6 +204,62 @@ Défaut | Ce qui se passe | PR | Correction
 - **Lunette terrestre (de Galilée)** : l'oculaire est **divergent** : l'image est **droite**.
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Quatre outils qui servent dans les exercices du TD non corrigés plus haut (B.5 et B.6) et dans les questions sur l'œil.</p>
+
+=== m2-accolees | A.1 | Les lentilles accolées : les vergences s'additionnent | hors cours | Lentilles accolées
+:::def | Association de lentilles minces accolées
+<p>**V = V_{1} + V_{2}** : deux lentilles collées l'une à l'autre se comportent comme une seule lentille de vergence égale à la **somme**.</p>
+:::
+:::ex | Exemple concret · un verre devant l'œil
+Une lentille de contact de **−3 δ** sur un œil trop convergent de 63 δ : l'ensemble vaut 63 − 3 = **60 δ**, la vergence d'un œil normal au repos. C'est pour cela qu'on peut « corriger » l'œil en ajoutant une vergence.
+:::
+
+=== m2-newton | A.2 | La relation de Newton (origine aux foyers) | hors cours | Relation de Newton
+:::def | Relation de Newton
+<p>**FA × F'A' = −f'²** et **γ = −f'/FA = −F'A'/f'** (distances mesurées depuis les foyers, en valeurs algébriques).</p>
+<p>Elle donne les mêmes résultats que la relation de Descartes ; elle est pratique quand on connaît les distances aux foyers (microscope, exercice D.1).</p>
+:::
+
+=== m2-graphique | A.3 | Modéliser : trouver f' avec un graphique (TD B.6) | hors cours | Méthode graphique
+La relation de conjugaison s'écrit **1/OA' = 1/OA + 1/f'**. Si on trace **y = 1/OA'** en fonction de **x = 1/OA**, on obtient une **droite de pente 1** dont l'**ordonnée à l'origine vaut 1/f' = V**. C'est une **modélisation** : on vérifie que les mesures suivent une loi, puis on en tire la grandeur cherchée.
+:::ex | Exemple concret · l'exercice B.6 corrigé
+Points mesurés (1/p ; 1/p') en cm⁻¹ : (−0,2 ; −0,1), (0,2 ; 0,3), (0,05 ; 0,15). Pour chaque point, 1/p' − 1/p = **0,1 cm⁻¹** : les points sont bien sur une droite de pente 1, d'ordonnée à l'origine 0,1 cm⁻¹ → **f' = 10 cm** (réponse 2).
+:::
+:::def | La méthode de Bessel (TD B.5)
+<p>Objet et écran séparés d'une distance D fixe : il existe deux positions de la lentille qui donnent une image nette **si D ≥ 4f'**. Si d est la distance entre ces deux positions : **f' = (D² − d²) / (4D)**. On mesure D et d, on calcule f' : c'est une **méthode focométrique**.</p>
+:::
+
+=== m2-oeil-plus | A.4 | L'œil réel en quelques chiffres | hors cours | L'œil réel
+- La vergence totale de l'œil au repos est d'environ **60 δ** : environ **40 δ pour la cornée** et **20 δ pour le cristallin**. La cornée fait donc l'essentiel du travail ; le cristallin sert surtout à **accommoder**.
+- La **pupille** (le trou de l'iris) joue le rôle de **diaphragme** : 2 mm en plein soleil, jusqu'à 8 mm dans le noir.
+- La **rétine** contient des **cônes** (couleurs, vision fine, concentrés dans la **fovéa**) et des **bâtonnets** (vision de nuit, en noir et blanc). Là où part le nerf optique, il n'y a pas de récepteurs : c'est la **tache aveugle**.
+- Autres défauts : **astigmatisme** (cornée pas parfaitement sphérique, corrigé par un verre **cylindrique**) ; **cataracte** (le cristallin devient opaque, on le remplace par un implant).
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm B
+Une lentille de +4 δ accolée à une lentille de −1,5 δ équivaut à une lentille de :
+A) +5,5 δ || Il faut tenir compte du signe.
+B) +2,5 δ || 4 + (−1,5).
+C) −6 δ || On additionne, on ne multiplie pas.
+D) +4 δ || La seconde lentille compte aussi.
+:::
+:::qcm A,D
+En traçant 1/OA' en fonction de 1/OA pour une lentille mince :
+A) on obtient une droite de pente 1 || 1/OA' = 1/OA + V.
+B) la pente vaut 1/f' || C'est l'ordonnée à l'origine qui vaut 1/f'.
+C) avec les points du TD B.6, f' = −1 cm || 1/f' = 0,1 cm⁻¹.
+D) avec les points du TD B.6, f' = 10 cm || Ordonnée à l'origine 0,1 cm⁻¹.
+:::
+:::qcm C
+La plus grande partie de la vergence de l'œil vient :
+A) du cristallin || Environ 20 δ seulement.
+B) de la rétine || C'est l'écran, pas une lentille.
+C) de la cornée || Environ 40 δ sur 60.
+D) de la pupille || C'est un diaphragme.
+:::
+:::
+
 == exos | Exercices du TD 02 et du TD 1 | Lentilles, miroirs, œil, instruments : corrigés pas à pas | Exercices corrigés
 :::serie serie-td02 | Série A · TD 02 · Lentilles convergentes | Fais le calcul ET la construction à l'échelle sur papier.
 :::qc Ex. 1

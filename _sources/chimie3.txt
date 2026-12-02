@@ -233,6 +233,72 @@ Si le fer de l'hémoglobine est oxydé de Fe(II) en Fe(III), on obtient la **mé
 Le NAD^{+} qui oxyde l'éthanol dans le foie (alcool déshydrogénase) est un autre exemple de rédox biologique : voir <a href="chimie4.html#c4-reactions">chapitre 4</a>.
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Le cours s'arrête à la règle du gamma. Voici la suite logique, souvent vue en L1 : la formule de Nernst, les piles, la dismutation et le stress oxydant.</p>
+
+=== c3-nernst | A.1 | La formule de Nernst | hors cours | La formule de Nernst
+Le potentiel E° est valable dans les conditions standard (concentrations à 1 mol/L). Dans la vraie vie, le potentiel dépend des concentrations :
+:::def | Formule de Nernst (à 25 °C)
+<p>Pour **a Ox + n e⁻ ⇌ b Red** : **E = E° + (0,059 / n) × log ( [Ox]^{a} / [Red]^{b} )**</p>
+<p>Plus il y a d'oxydant, plus E est grand ; les solides et l'eau valent 1.</p>
+:::
+:::ex | Exemple concret · le couple Fe³⁺/Fe²⁺ (E° = 0,77 V)
+Si [Fe^{3+}] = 10 × [Fe^{2+}] : E = 0,77 + 0,059 × log 10 = 0,77 + 0,059 = **0,83 V**.
+:::
+
+=== c3-piles | A.2 | Les piles | hors cours | Les piles
+:::def | Une pile
+<p>Deux demi-piles reliées par un **pont salin** : la réaction rédox se fait à distance, et les électrons passent par un fil : c'est un courant.</p>
+- **Anode** : électrode où a lieu l'**oxydation**, **pôle −** (elle envoie des électrons dans le fil).
+- **Cathode** : électrode où a lieu la **réduction**, **pôle +**.
+- Les électrons vont de l'**anode** vers la **cathode** dans le circuit extérieur.
+- **Force électromotrice** : e = E_{cathode} − E_{anode}.
+:::
+:::ex | Exemple concret · la pile Daniell
+Zn^{2+}/Zn (−0,76 V) et Cu^{2+}/Cu (+0,34 V). Le zinc est oxydé (anode, −), le cuivre se dépose (cathode, +). e = 0,34 − (−0,76) = **1,10 V**.
+:::
+:::mnemo
+« **A**node = **O**xydation (deux voyelles) ; **C**athode = **R**éduction (deux consonnes) ».
+:::
+
+=== c3-dismutation | A.3 | Dismutation et stress oxydant | hors cours | Dismutation et stress oxydant
+:::def | Dismutation
+<p>Réaction où **une même espèce** joue à la fois le rôle d'**oxydant** et de **réducteur**. Exemple : 2 ~H2O2~ → 2 ~H2O~ + ~O2~ ; l'oxygène passe de −1 à −2 (réduction) **et** à 0 (oxydation). Dans le corps, c'est l'enzyme **catalase** qui la réalise. La réaction inverse s'appelle une **médiamutation**.</p>
+:::
+:::plus | Complément · radicaux libres et antioxydants
+- La respiration produit en petite quantité des **espèces réactives de l'oxygène** (ERO) : l'anion superoxyde ~O2^-~, le peroxyde d'hydrogène ~H2O2~, le radical hydroxyle HO• (un **radical** a un électron célibataire, il « vole » des électrons aux molécules voisines).
+- En excès, c'est le **stress oxydant** : il abîme lipides des membranes, protéines et ADN.
+- Les **antioxydants** se laissent oxyder à la place : **vitamine C**, **vitamine E**, **glutathion** (qui porte un groupe –SH), et des enzymes (**superoxyde dismutase**, **catalase**).
+- Les coenzymes **NAD^{+}/NADH** et **FAD/~FADH2~** transportent les électrons du glucose et des acides gras jusqu'à la chaîne respiratoire.
+:::
+:::lien
+L'ypérite consomme aussi le glutathion des cellules (son –SH est nucléophile) et déclenche un stress oxydant : voir la <a href="sae.html">SAé</a>.
+:::
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm A,C
+Dans une pile :
+A) l'anode est le siège de l'oxydation || Définition.
+B) les électrons vont de la cathode vers l'anode dans le fil || De l'anode (−) vers la cathode (+).
+C) la pile Daniell Zn/Cu a une force électromotrice d'environ 1,10 V || 0,34 − (−0,76).
+D) la cathode est le pôle − || C'est le pôle +.
+:::
+:::qcm B
+Pour Fe³⁺/Fe²⁺ (E° = 0,77 V), avec [Fe³⁺] = 10 × [Fe²⁺], le potentiel vaut :
+A) 0,77 V || Seulement si les concentrations sont égales.
+B) 0,83 V || 0,77 + 0,059 × log 10.
+C) 0,71 V || Le signe est inversé.
+D) 1,36 V || Ce n'est pas 0,77 × 10 / …
+:::
+:::qcm A,B,D
+La réaction 2 ~H2O2~ → 2 ~H2O~ + ~O2~ :
+A) est une dismutation || ~H2O2~ est à la fois oxydant et réducteur.
+B) fait passer O de −1 à −2 et à 0 || Réduction et oxydation.
+C) est une simple réduction || C'est les deux à la fois.
+D) est catalysée dans le corps par la catalase || Enzyme antioxydante.
+:::
+:::
+
 == exos | Exercices | Pour t'entraîner à manipuler les électrons | Exercices
 :::serie serie-exos | Série A · Exercices corrigés | Écris tout au brouillon avant d'ouvrir la solution.
 :::qc E1

@@ -58,6 +58,14 @@
             <li><a href="#m3-imagerie">4.2 L'imagerie médicale</a></li>
           </ol>
         </li>
+        <li><a href="#plus">Au cas où (hors cours)</a>
+          <ol>
+            <li><a href="#m3-echantillonnage">A.1 Échantillonner et quantifier</a></li>
+            <li><a href="#m3-virgule">A.2 La partie décimale</a></li>
+            <li><a href="#m3-compression">A.3 Compression et DICOM</a></li>
+            <li><a href="#m3-modalites">A.4 Les techniques d'imagerie</a></li>
+          </ol>
+        </li>
         <li><a href="#exos">TD 04 corrigé</a></li>
         <li><a href="#entrainement">QCM pour vérifier que tu maîtrises le cours</a></li>
         <li><a href="#lexique">Tous les mots techniques du cours</a></li>
@@ -343,6 +351,62 @@
 <div class="note lien">
 <p class="tag">Lien entre cours</p>
 <p>Les rayons utilisés en imagerie (rayons X pour la radio et le scanner, ondes radio pour l'IRM, rayons γ en médecine nucléaire) sont des ondes électromagnétiques : voir le spectre au <a href="mesure1.html#m1-spectre">cours 1</a>. Et l'œil, le premier capteur d'images, au <a href="mesure2.html#m2-oeil">cours 2</a>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="plus">
+      <header>
+        <p class="eyebrow">Au cas où · hors cours</p>
+        <h2>Les notions voisines qui peuvent tomber</h2>
+      </header>
+<p class="muted" style="max-width: var(--measure)">Le cours parle de numérisation d'images ; voici comment on numérise un signal, comment on code une partie décimale, comment on compresse, et les grandes techniques d'imagerie médicale.</p>
+      <article class="notion" id="m3-echantillonnage">
+        <h3><span class="num">A.1</span> Numériser un signal : échantillonner et quantifier <span class="src">hors cours</span></h3>
+<ol class="steps"><li><span><b>Échantillonnage</b> : on mesure le signal (son, ECG, intensité de lumière) à intervalles réguliers, à une <b>fréquence d'échantillonnage f<sub>e</sub></b>.</span></li><li><span><b>Théorème de Shannon</b> : pour ne rien perdre, il faut <b>f<sub>e</sub> ≥ 2 × f<sub>max</sub></b> (deux fois la plus haute fréquence du signal). CD audio : 44,1 kHz pour des sons jusqu'à 20 kHz.</span></li><li><span><b>Quantification</b> : chaque mesure est arrondie à l'un des <b>2<sup>n</sup> niveaux</b> possibles avec n bits : 8 bits → 256 niveaux ; 12 bits → 4 096 ; 16 bits → 65 536. Plus il y a de bits, plus l'erreur d'arrondi est petite.</span></li></ol>
+<div class="note ex">
+<p class="tag">Exemple concret · le scanner et ses niveaux de gris</p>
+<p>Un scanner code chaque pixel sur 12 bits (4 096 niveaux, en <b>unités Hounsfield</b> : air −1 000, eau 0, os jusqu'à +1 000 et plus). L'œil ne distingue qu'une centaine de gris : le médecin choisit une <b>fenêtre</b> (fenêtre « poumon », fenêtre « os ») pour étaler les gris utiles.</p>
+</div>
+      </article>
+      <article class="notion" id="m3-virgule">
+        <h3><span class="num">A.2</span> Convertir une partie après la virgule <span class="src">hors cours</span></h3>
+<ul><li><b>Base 10 → base 2</b> : on <b>multiplie</b> la partie décimale par 2, on garde le <b>chiffre avant la virgule</b> (0 ou 1), et on recommence avec le reste ; on lit les chiffres <b>de haut en bas</b>.</li><li>Exemple : 0,625 × 2 = <b>1</b>,25 → 0,25 × 2 = <b>0</b>,5 → 0,5 × 2 = <b>1</b>,0 → <b>0,625<sub>10</sub> = 0,101<sub>2</sub></b>.</li><li><b>Base 2 → base 10</b> : les poids après la virgule sont 2<sup>−1</sup> = 0,5 ; 2<sup>−2</sup> = 0,25 ; 2<sup>−3</sup> = 0,125… : 0,101<sub>2</sub> = 0,5 + 0,125 = 0,625.</li></ul>
+      </article>
+      <article class="notion" id="m3-compression">
+        <h3><span class="num">A.3</span> Compression, format DICOM et confidentialité <span class="src">hors cours</span></h3>
+<ul><li><b>Compression sans perte</b> (ZIP, PNG) : on retrouve l'image exacte. <b>Avec perte</b> (JPEG) : le fichier est beaucoup plus petit mais des détails disparaissent. Pour le <b>diagnostic</b>, on préfère le <b>sans perte</b>.</li><li>Les images médicales sont enregistrées au format <b>DICOM</b>, qui contient l'image <b>et</b> des informations (identité du patient, date, appareil, réglages). Elles sont archivées dans un <b>PACS</b> (système d'archivage de l'hôpital).</li><li>Ce sont des <b>données de santé</b> : elles sont <b>confidentielles</b> et protégées par la loi (secret médical, RGPD).</li></ul>
+      </article>
+      <article class="notion" id="m3-modalites">
+        <h3><span class="num">A.4</span> Les grandes techniques d'imagerie médicale <span class="src">hors cours</span></h3>
+<div class="table-wrap"><table><caption>Ce qu'utilise chaque technique</caption><thead><tr><th>Technique</th><th>Ce qui est utilisé</th><th>Rayonnement ionisant ?</th><th>Ce qu'on voit bien</th></tr></thead><tbody><tr><td><b>Radiographie</b></td><td>rayons X qui traversent le corps</td><td>oui</td><td>os, poumons</td></tr><tr><td><b>Scanner (TDM)</b></td><td>rayons X tournant autour du corps → coupes</td><td>oui</td><td>tout le corps en coupes, saignements</td></tr><tr><td><b>IRM</b></td><td>champ magnétique + ondes radio ; signal des protons de l'eau</td><td><b>non</b></td><td>cerveau, moelle, muscles, articulations</td></tr><tr><td><b>Échographie</b></td><td>ultrasons (&gt; 20 kHz) et leurs échos ; Doppler pour le flux sanguin</td><td><b>non</b></td><td>grossesse, cœur, abdomen</td></tr><tr><td><b>Scintigraphie, TEP</b></td><td>traceur radioactif injecté (<sup>18</sup>F-FDG pour la TEP)</td><td>oui (γ)</td><td>fonctionnement des organes, cancers</td></tr></tbody></table></div>
+<div class="serie" id="serie-plus">
+<header><h3>Au cas où · QCM sur les notions voisines</h3></header>
+<p class="consigne">Pour vérifier les compléments.</p>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">1</span><span class="q-body">Pour numériser un son contenant des fréquences jusqu'à 20 kHz, il faut échantillonner à au moins :</span></p>
+
+<ol class="opts"><li data-k="A">10 kHz</li><li data-k="B">40 kHz</li><li data-k="C">20 kHz</li><li data-k="D">n'importe quelle fréquence</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il faut au moins le double de f<sub>max</sub>.</li><li class="ok"><b>B — Vrai.</b> Théorème de Shannon : 2 × 20 kHz.</li><li class="ko"><b>C — Faux.</b> C'est la fréquence maximale, pas assez.</li><li class="ko"><b>D — Faux.</b> Sinon, le signal est déformé.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">2</span><span class="q-body">Un pixel codé sur 12 bits peut prendre :</span></p>
+
+<ol class="opts"><li data-k="A">12 valeurs</li><li data-k="B">144 valeurs</li><li data-k="C">4 096 valeurs</li><li data-k="D">256 valeurs</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Le nombre de valeurs est 2<sup>n</sup>.</li><li class="ko"><b>B — Faux.</b> Ce serait 12².</li><li class="ok"><b>C — Vrai.</b> 2<sup>12</sup>.</li><li class="ko"><b>D — Faux.</b> C'est pour 8 bits.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">3</span><span class="q-body">0,625 s'écrit en binaire :</span></p>
+
+<ol class="opts"><li data-k="A">0,11</li><li data-k="B">0,101</li><li data-k="C">0,011</li><li data-k="D">0,625</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> = 0,75.</li><li class="ok"><b>B — Vrai.</b> 0,5 + 0,125.</li><li class="ko"><b>C — Faux.</b> = 0,375.</li><li class="ko"><b>D — Faux.</b> Les chiffres 2, 5, 6 n'existent pas en binaire.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">4</span><span class="q-body">L'IRM :</span></p>
+
+<ol class="opts"><li data-k="A">utilise un champ magnétique et des ondes radio</li><li data-k="B">utilise des rayons X</li><li data-k="C">n'expose pas à des rayonnements ionisants</li><li data-k="D">est une technique de médecine nucléaire</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Principe de l'IRM.</li><li class="ko"><b>B — Faux.</b> C'est la radiographie et le scanner.</li><li class="ok"><b>C — Vrai.</b> Ondes radio : non ionisantes.</li><li class="ko"><b>D — Faux.</b> C'est la scintigraphie et la TEP.</li></ul></div>
+</div>
 </div>
       </article>
     </section>

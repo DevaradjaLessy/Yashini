@@ -44,6 +44,17 @@ h1: Chimie pour le vivant
 @bloc chimie1.html#lexique | memoriser | 6 lexiques · flashcards | Les mots de la chimie | Chaque mot technique avec sa définition et souvent l'origine du mot. Les lexiques sont en bas de chaque chapitre. | Réviser les mots →
 :::
 
+== aucasou | 4 · Au cas où | Les notions voisines, hors cours
+<p class="muted" style="max-width: var(--measure)">Pas sur tes diapos, mais juste à côté et souvent demandé en L1 santé. Chaque chapitre a une partie « Au cas où » avec ses QCM. À lire une fois le chapitre maîtrisé.</p>
+:::hub
+@bloc chimie1.html#plus | imprimer | Ch. 1 · au cas où | Ions, octet, mésomérie | Configurations des ions (Fe²⁺, Fe³⁺), exceptions à l'octet, formes mésomères, tendances du tableau. | Lire →
+@bloc chimie2.html#plus | imprimer | Ch. 2 · au cas où | Dilution, Le Chatelier, gaz du sang | C₁V₁ = C₂V₂, osmolarité, Qr et Le Chatelier, les 4 troubles acido-basiques, courbes de titrage. | Lire →
+@bloc chimie3.html#plus | imprimer | Ch. 3 · au cas où | Nernst, piles, stress oxydant | La formule de Nernst, anode et cathode, dismutation, radicaux libres et antioxydants. | Lire →
+@bloc chimie4.html#plus | imprimer | Ch. 4 · au cas où | Mécanismes de base | Nombre d'insaturations, nucléophiles et électrophiles, SN1/SN2, Markovnikov, saponification. | Lire →
+@bloc chimie5.html#plus | imprimer | Ch. 5 · au cas où | R/S, butane, glucose | Trouver R ou S sur Fischer, conformations du butane, chaise du glucose, chiralité des médicaments. | Lire →
+@bloc chimie6.html#plus | imprimer | Ch. 6 · au cas où | Sucres, oméga-3, ADN | Saccharose et amidon, notation oméga, pHi des acides aminés ionisables, dénaturation, Chargaff. | Lire →
+:::
+
 == analyse | Analyse de tes documents | Ce que j'ai repéré en lisant tes cours
 <p style="max-width: var(--measure)">J'ai lu les 4 diaporamas, les 3 polycopiés, les 2 TD et le CC. Voici les endroits où le support se trompe ou simplifie ; chaque point est repris dans la fiche concernée, avec ce qu'il faut répondre.</p>
 :::findings

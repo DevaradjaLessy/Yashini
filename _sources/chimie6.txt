@@ -276,6 +276,72 @@ Dans l'ADN, il n'y a **jamais d'uracile**, et dans l'ARN **jamais de thymine**. 
 Les bases puriques et pyrimidiques et leurs noms sont au <a href="chimie4.html#c4-nomenclature">chapitre 4</a> ; les liaisons H entre bases sont corrigées dans le TD du <a href="chimie4.html#serie-td">chapitre 4</a>.
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Le polycopié renvoie souvent « au cours de biochimie ». Voici les compléments les plus probables : les autres sucres doubles, l'amidon, les oméga-3, les acides aminés à chaîne ionisable, et l'ADN en chiffres.</p>
+
+=== c6-sucres-plus | A.1 | Saccharose, maltose, amidon | hors cours | Saccharose, maltose, amidon
+:::table Les trois disaccharides à connaître
+Disaccharide | Composition | Liaison | Réducteur ?
+**Lactose** (lait) | galactose + glucose | β(1→4) | **oui** (le glucose garde son carbone anomère libre)
+**Maltose** (digestion de l'amidon) | glucose + glucose | α(1→4) | **oui**
+**Saccharose** (sucre de table) | glucose + fructose | α(1→2)β : les **deux** carbones anomères sont liés | **non**
+:::
+- **Amidon** (réserve des plantes) = **amylose** (glucose α(1→4), chaîne linéaire enroulée en hélice) + **amylopectine** (α(1→4) avec des branches α(1→6), comme le glycogène mais moins ramifiée).
+- Nous digérons l'amidon (amylases de la salive et du pancréas) mais **pas la cellulose** : nous n'avons pas d'enzyme qui coupe les liaisons **β(1→4)** du glucose. Le **lactose** est coupé par la **lactase** ; si elle manque, c'est l'**intolérance au lactose**.
+
+=== c6-ag-plus | A.2 | Nommer un acide gras : la notation oméga | hors cours | Les oméga-3 et oméga-6
+- Notation **C18:1** = 18 carbones, 1 double liaison. **Δ9** = la double liaison part du carbone 9 en comptant **depuis le COOH**.
+- Notation **ω** (oméga) ou n : on compte **depuis le bout ~CH3~** (le carbone ω). **Oméga-3** : la première double liaison est au 3ᵉ carbone à partir du ~CH3~.
+- Deux acides gras sont **essentiels** (apportés par l'alimentation) : l'**acide linoléique** (C18:2, **ω6**) et l'**acide α-linolénique** (C18:3, **ω3**, huiles de colza, de noix, poissons gras).
+- Les acides gras **trans** (industriels) augmentent le risque cardiovasculaire.
+
+=== c6-aa-plus | A.3 | Acides aminés à chaîne ionisable et dénaturation | hors cours | pHi et dénaturation
+:::def | pHi d'un acide aminé à chaîne latérale ionisable
+<p>On prend la **moyenne des deux pKa qui encadrent la forme neutre** (comme pour les peptides du chapitre 2).</p>
+- **Acide aspartique** (pKa 2,1 ; chaîne 3,9 ; 9,8) : pHi = (2,1 + 3,9)/2 ≈ **3,0** (acide).
+- **Lysine** (pKa 2,2 ; 9,0 ; chaîne 10,5) : pHi = (9,0 + 10,5)/2 ≈ **9,7** (basique).
+- À un pH **inférieur** au pHi, la molécule est **chargée +** ; supérieur, **chargée −**. En **électrophorèse**, une molécule + migre vers la **cathode (−)**, une molécule − vers l'**anode (+)**.
+:::
+:::def | Dénaturation d'une protéine
+<p>Perte de la **structure 3D** (secondaire, tertiaire, quaternaire) **sans** coupure des liaisons peptidiques (la structure **primaire** reste). Causes : **chaleur** (le blanc d'œuf qui cuit), **pH extrême**, solvants, détergents, agents réducteurs (qui cassent les ponts disulfure). Une enzyme dénaturée perd son activité : chaque enzyme a un **pH optimal** et une **température optimale** (≈ 37 °C chez l'humain).</p>
+:::
+
+=== c6-adn-plus | A.4 | L'ADN en chiffres : règles de Chargaff et température de fusion | hors cours | Chargaff et fusion de l'ADN
+- **Règles de Chargaff** (ADN double brin) : **%A = %T** et **%G = %C**, donc **A + G = T + C = 50 %**. Si un ADN contient 30 % de A : 30 % de T, et 20 % de G et 20 % de C.
+- **Fusion (dénaturation) de l'ADN** : en chauffant, les deux brins se séparent. La **température de fusion Tm** est **plus élevée** si l'ADN est riche en **G–C** (3 liaisons H au lieu de 2).
+- **Dogme central** : l'ADN est **répliqué** (copié, de façon semi-conservative), **transcrit** en ARN messager, puis l'ARNm est **traduit** en protéine sur les ribosomes.
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm B,C
+Le saccharose :
+A) est un sucre réducteur || Ses deux carbones anomères sont engagés : non réducteur.
+B) est formé de glucose et de fructose || Le sucre de table.
+C) a ses deux carbones anomères engagés dans la liaison osidique || α(1→2)β.
+D) a une liaison β(1→4) || C'est le lactose.
+:::
+:::qcm A,C
+La lysine (pKa 2,2 ; 9,0 ; chaîne latérale 10,5) :
+A) a un pHi d'environ 9,7 || (9,0 + 10,5)/2.
+B) a un pHi d'environ 5,6 || Ce serait (2,2 + 9,0)/2, mais la forme neutre est entre 9,0 et 10,5.
+C) est chargée positivement à pH 7 || pH &lt; pHi.
+D) migre vers l'anode (+) en électrophorèse à pH 7 || Chargée +, elle va vers la cathode (−).
+:::
+:::qcm A,C,D
+Un ADN double brin contient 30 % d'adénine :
+A) il contient 30 % de thymine || A = T.
+B) il contient 30 % de guanine || G = C = (100 − 60)/2 = 20 %.
+C) il contient 20 % de cytosine || Règles de Chargaff.
+D) A + G = 50 % || Purines = pyrimidines.
+:::
+:::qcm B,D
+L'acide α-linolénique (C18:3, ω3) :
+A) est saturé || 3 doubles liaisons.
+B) est un acide gras essentiel || Apporté par l'alimentation.
+C) a sa première double liaison au carbone 3 compté depuis le COOH || Compté depuis le bout ~CH3~ (ω).
+D) possède 3 doubles liaisons || C18:**3**.
+:::
+:::
+
 == entrainement | Entraînement | QCM pour vérifier que tu maîtrises le chapitre
 :::serie serie-n1 | Niveau 1 · Les bases | Ce qu'il faut connaître par cœur.
 :::qcm A,C | N1

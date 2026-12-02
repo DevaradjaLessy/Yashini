@@ -383,6 +383,99 @@ Réaction | Définition
 Ces réactions sont partout dans le métabolisme : la **décarboxylation** (une élimination de ~CO2~) de la L-Dopa en dopamine, la **phosphorylation** du glucose, l'**hydrolyse** des triglycérides : voir <a href="chimie6.html">chapitre 6</a>.
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Le polycopié cite addition, élimination et substitution sans entrer dans les mécanismes. Voici ce qu'on voit souvent juste après : le nombre d'insaturations, nucléophiles et électrophiles, les mécanismes de base et quelques fonctions de plus.</p>
+
+=== c4-insaturations | A.1 | Le nombre d'insaturations | hors cours | Nombre d'insaturations
+:::def | Degré d'insaturation (DI)
+<p>**DI = (2C + 2 + N − H − X) / 2** (C : carbones, N : azotes, H : hydrogènes, X : halogènes ; l'oxygène ne compte pas). Chaque **double liaison** ou **cycle** vaut 1, chaque **triple liaison** vaut 2.</p>
+:::
+:::ex | Exemple concret · trois calculs
+- ~C4H10O~ : (8 + 2 − 10)/2 = **0** → ni double liaison ni cycle (d'où la question 3 du TD).
+- ~C4H8~ : (8 + 2 − 8)/2 = **1** → un alcène **ou** un cycle (but-1-ène, but-2-ène, cyclobutane…).
+- Benzène ~C6H6~ : (12 + 2 − 6)/2 = **4** → 1 cycle + 3 doubles liaisons.
+:::
+
+=== c4-nucleo | A.2 | Nucléophiles, électrophiles et flèches courbes | hors cours | Nucléophiles et électrophiles
+:::duo
+:::def | Nucléophile (« aime les noyaux », les charges +)
+Espèce **riche en électrons** qui **donne un doublet** : ~OH^-~, ~H2O~, ~NH3~, une amine, un alcool, le S d'un thiol, un carbanion.
+:::
+:::def | Électrophile (« aime les électrons »)
+Espèce **pauvre en électrons** qui **accepte un doublet** : H^{+}, le carbone δ+ d'un C=O ou d'une liaison C–X (X = halogène), un **carbocation** (C^{+}).
+:::
+:::
+Dans un mécanisme, une **flèche courbe** montre le déplacement d'un **doublet** : elle part toujours du doublet (le nucléophile) et va vers l'atome qui le reçoit (l'électrophile).
+:::lien
+C'est exactement le mécanisme de l'ypérite : le N7 de la guanine (nucléophile) attaque un carbone δ+ (électrophile) : <a href="sae.html#sae-mecanisme">SAé</a>.
+:::
+
+=== c4-mecanismes | A.3 | Substitutions SN1 et SN2, addition sur un alcène | hors cours | SN1, SN2 et addition
+:::table Les deux substitutions nucléophiles
+| SN2 | SN1
+Nombre d'étapes | **une seule** (le nucléophile arrive pendant que le groupe partant s'en va) | **deux** (le groupe partant s'en va d'abord : **carbocation**)
+Carbone favorable | **primaire** (peu encombré) | **tertiaire** (carbocation stable)
+Stéréochimie | **inversion** de configuration (« parapluie qui se retourne », inversion de Walden) | **racémisation** (le carbocation est plan, attaqué des deux côtés)
+:::
+:::def | Addition électrophile sur un alcène (règle de Markovnikov)
+<p>Un réactif H–X s'additionne sur la double liaison : le **H** se fixe sur le carbone **qui porte déjà le plus d'hydrogènes**, X sur l'autre (on passe par le carbocation le plus stable). Exemple : propène + HBr → **2-bromopropane** (et pas 1-bromopropane). Avec de l'eau (en milieu acide) : propène → **propan-2-ol** (hydratation).</p>
+:::
+:::mnemo
+« **On ne prête qu'aux riches** » : le H va au carbone déjà le plus riche en H (Markovnikov).
+:::
+
+=== c4-autres-fonctions | A.4 | Quelques fonctions de plus et la saponification | hors cours | Autres fonctions
+:::table Fonctions souvent rencontrées en biochimie
+Fonction | Formule | Exemple
+**Éther-oxyde** | R–O–R' | éthoxyéthane (ancien anesthésique)
+**Thiol** | R–SH | la **cystéine** ; deux –SH s'oxydent en **pont disulfure** –S–S– qui stabilise les protéines
+**Thioéther** | R–S–R' | la méthionine… et l'**ypérite**
+**Halogénoalcane** | R–X (X = F, Cl, Br, I) | le chloroforme ~CHCl3~
+**Nitrile** | R–C≡N | (suffixe -nitrile)
+:::
+:::ex | Exemple concret · nommer un ester et fabriquer du savon
+- Un ester se nomme « **…oate de …yle** » : ~CH3COOCH2CH3~ = **éthanoate d'éthyle** (acétate d'éthyle, l'odeur du dissolvant).
+- **Saponification** : un ester + une base forte (NaOH) → un **alcool** + un **carboxylate de sodium**. Avec un **triglycéride**, on obtient du **glycérol** et des carboxylates d'acides gras : du **savon** (molécules amphiphiles). Contrairement à l'estérification, elle est **totale**.
+:::
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm C
+Le degré d'insaturation du glucose en forme ouverte ~C6H12O6~ vaut :
+A) 0 || (12 + 2 − 12)/2 = 1.
+B) 6 || L'oxygène ne compte pas.
+C) 1 || La double liaison C=O de l'aldéhyde.
+D) 2 || Il n'y a qu'une seule insaturation.
+:::
+:::qcm A,B
+Sont des nucléophiles :
+A) ~OH^-~ || Riche en électrons, porte des doublets.
+B) ~NH3~ || Son doublet libre peut attaquer.
+C) H⁺ || Il n'a aucun électron : électrophile.
+D) un carbocation || Il lui manque des électrons : électrophile.
+:::
+:::qcm A,C
+La substitution SN2 :
+A) se fait en une seule étape || Mécanisme concerté.
+B) passe par un carbocation || C'est la SN1.
+C) inverse la configuration du carbone attaqué || Inversion de Walden.
+D) est favorisée sur un carbone tertiaire || Trop encombré : c'est la SN1 qui y est favorisée.
+:::
+:::qcm B
+L'addition de HBr sur le propène donne majoritairement :
+A) le 1-bromopropane || Ce serait contraire à Markovnikov.
+B) le 2-bromopropane || H sur le ~CH2~, Br sur le carbone central.
+C) le propan-2-ol || Ce serait l'addition d'eau.
+D) le propane || Ce serait une hydrogénation.
+:::
+:::qcm A,D
+La saponification d'un triglycéride par la soude :
+A) libère du glycérol || Les 3 liaisons ester sont coupées.
+B) libère des acides gras sous forme R–COOH || En milieu basique, ils sont sous forme R–~COO^-~.
+C) est une réaction limitée, réversible || Elle est totale.
+D) produit du savon || Les carboxylates de sodium d'acides gras.
+:::
+:::
+
 == exos | Exercices du TD 1 et du CC | Les questions sans dessin du TD 1 (Dr Sélambarom) et du contrôle continu, corrigées | Exercices TD et CC
 <p class="muted">Pour chaque question, coche les affirmations exactes parmi A à D, sinon coche E. Les questions qui reposent sur un dessin que je n'ai pas pu reproduire sont réécrites avec la molécule décrite en toutes lettres.</p>
 :::serie serie-cc | Série A · Contrôle continu du 1er octobre | Questions 1, 3, 9, 10 et 11 du CC.

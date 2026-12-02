@@ -553,6 +553,80 @@ Liaison covalente : 150 à 800 kJ/mol ; liaison hydrogène : environ 10 à 40 kJ
 La liaison hydrogène revient partout : dissolution du méthanol (<a href="chimie2.html#c2-solutions">chapitre 2</a>), effet électrostatique sur l'acidité (<a href="chimie2.html#c2-effets">chapitre 2</a>), appariement des bases de l'ADN et forme des protéines (<a href="chimie6.html">chapitre 6</a>).
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Ces notions ne sont pas sur les diapos, mais elles sont juste à côté et reviennent souvent en L1 santé (et dans les QCM des autres facs). Lis-les une fois le chapitre maîtrisé ; si ton enseignante en parle en cours, tu seras prête.</p>
+
+=== c1-config-ions | A.1 | La notation abrégée, les ions et les deux exceptions | hors cours | Configurations : ions et exceptions
+- **Notation abrégée** : on remplace les couches internes par le gaz noble qui précède entre crochets. Sodium (Z = 11) : 1s² 2s² 2p⁶ 3s¹ = **[Ne] 3s¹**.
+- **Pour un cation**, on enlève d'abord les électrons de la couche **n la plus grande** (4s avant 3d). Fer (Z = 26) : [Ar] 4s² 3d⁶ → **Fe^{2+} = [Ar] 3d⁶** → **Fe^{3+} = [Ar] 3d⁵**.
+- **Deux exceptions à connaître** : le **chrome** (Z = 24) est [Ar] **4s¹ 3d⁵** et le **cuivre** (Z = 29) est [Ar] **4s¹ 3d^{10}** : une sous-couche d **à moitié pleine ou pleine** est particulièrement stable.
+:::lien
+Fe^{2+} et Fe^{3+}, ce sont les deux formes du fer de l'hémoglobine et de la ferritine du <a href="chimie3.html#c3-biologie">chapitre 3</a>.
+:::
+
+=== c1-exceptions-octet | A.2 | Quand la règle de l'octet ne marche pas | hors cours | Exceptions à l'octet
+:::table Les 3 cas d'exception
+Cas | Exemple | Électrons autour de l'atome central
+**Octet incomplet** | ~BeCl2~ (Be), ~BF3~ (B) | 4 pour Be, 6 pour B : il leur reste une **case vide** (ils sont **accepteurs** de doublet, acides de Lewis)
+**Octet étendu (hypervalence)** | ~PCl5~ (P), ~SF6~ (S) | 10 pour P, 12 pour S : possible seulement à partir de la **3ᵉ période** (n = 3), qui a des orbitales d disponibles
+**Nombre impair d'électrons** | NO (monoxyde d'azote, un messager du corps), ~NO2~ | un électron célibataire : c'est un **radical**, très réactif
+:::
+:::ex | Exemple concret · VSEPR quand n + m vaut 5 ou 6
+~PCl5~ : AX_{5}, **bipyramide à base triangulaire** (angles 120° et 90°). ~SF6~ : AX_{6}, **octaèdre** (tous les angles à 90°). Ce sont les deux dernières lignes du tableau VSEPR de la <a href="#c1-vsepr">notion 6.1</a>.
+:::
+
+=== c1-mesomerie | A.3 | La mésomérie (résonance) en chimie minérale | hors cours | La mésomérie
+Parfois, une seule structure de Lewis ne suffit pas : les électrons π (et la charge) sont **étalés** sur plusieurs atomes. On écrit alors plusieurs **formes mésomères** (formes limites) reliées par une flèche double ↔ ; la molécule réelle est un **hybride** de toutes ces formes.
+:::ex | Exemple concret · l'ion carbonate ~CO3^2-~
+On peut dessiner la double liaison C=O sur chacun des 3 oxygènes : **3 formes limites**. En réalité, les **3 liaisons C–O sont identiques** (longueur entre simple et double) et la charge 2− est **répartie** sur les 3 oxygènes. Même chose pour l'ozone ~O3~ (2 formes) et le benzène (2 formes).
+:::
+:::retenir
+La délocalisation **stabilise** : c'est la même idée que la résonance qui rend le phénol et les acides carboxyliques plus acides (<a href="chimie2.html#c2-effets">chapitre 2</a>) et qui rend la liaison peptidique plane (<a href="chimie6.html#c6-peptides">chapitre 6</a>).
+:::
+
+=== c1-tendances | A.4 | Rayon, énergie d'ionisation, ions isoélectroniques | hors cours | Tendances du tableau
+:::table Comment varient les grandeurs dans le tableau périodique
+Grandeur | De gauche à droite (période) | De haut en bas (colonne)
+**Rayon atomique** | diminue | augmente
+**Énergie de 1ʳᵉ ionisation** (énergie pour arracher un électron) | augmente | diminue
+**Électronégativité** | augmente | diminue
+**Caractère métallique** | diminue | augmente
+:::
+:::ex | Exemple concret · les ions isoélectroniques
+O^{2−}, F^{−}, Na^{+} et Mg^{2+} ont tous **10 électrons** (la configuration du néon). Pourtant leur taille diminue de O^{2−} à Mg^{2+} : avec le même nombre d'électrons, plus le noyau a de protons (8, 9, 11, 12), plus il les attire et plus l'ion est **petit**.
+:::
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm A,C
+Quelles molécules ne respectent pas la règle de l'octet pour leur atome central ?
+A) ~BF3~ || Le bore n'a que 6 électrons autour de lui.
+B) ~CH4~ || 4 liaisons : 8 électrons, octet respecté.
+C) ~SF6~ || 12 électrons autour du soufre (hypervalence).
+D) ~H2O~ || 2 liaisons + 2 doublets = 8 électrons.
+:::
+:::qcm B
+La configuration de l'ion Fe²⁺ (Z = 26) est :
+A) [Ar] 4s² 3d⁴ || On enlève les électrons 4s en premier, pas les 3d.
+B) [Ar] 3d⁶ || Fe = [Ar] 4s² 3d⁶ ; on retire les 2 électrons 4s.
+C) [Ar] 4s² 3d⁶ || C'est l'atome neutre.
+D) [Ar] 3d⁵ || C'est Fe^{3+}.
+:::
+:::qcm A,D
+Les ions O²⁻, F⁻, Na⁺ et Mg²⁺ :
+A) possèdent tous 10 électrons || Ils sont isoélectroniques du néon.
+B) ont tous la même taille || La taille diminue quand Z augmente.
+C) Na⁺ est plus gros que F⁻ || F^{−} (9 protons) est plus gros que Na^{+} (11 protons).
+D) Mg²⁺ est le plus petit des quatre || 12 protons pour 10 électrons.
+:::
+:::qcm C
+Dans l'ion carbonate ~CO3^2-~ :
+A) il y a une double liaison C=O fixe et deux simples || La double liaison est délocalisée.
+B) on peut écrire 2 formes mésomères || On en écrit 3 (une par oxygène).
+C) les trois liaisons C–O ont la même longueur || La molécule réelle est l'hybride des 3 formes.
+D) la charge 2− est portée par le carbone || Elle est répartie sur les oxygènes.
+:::
+:::
+
 == exos | Exercices du cours et du TD 1 | Les questions des diapos et du TD 1, corrigées | Exercices du cours et du TD
 <p class="muted">Cherche d'abord seul(e) au brouillon, puis ouvre la solution. Les QCM sont ceux du TD 1 : une ou plusieurs réponses sont justes, sinon c'est E.</p>
 :::serie serie-diapos | Série A · Les questions posées par les diapos | Rédige ta réponse en quelques lignes avant d'ouvrir la solution.

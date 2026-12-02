@@ -461,6 +461,107 @@ Le bicarbonate est effondré : c'est une **acidose métabolique**. La Pa~CO2~ ba
 Toute la SAé est reprise, côté hématologie, dans la fiche <a href="sae.html">Alerte à l'ypérite</a>.
 :::
 
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+<p class="muted" style="max-width: var(--measure)">Pas sur les diapos, mais très utiles en santé : préparer une solution, comprendre l'osmolarité, prévoir le sens d'un équilibre, et lire un gaz du sang complet.</p>
+
+=== c2-dilution | A.1 | Diluer une solution et l'osmolarité | hors cours | Dilution et osmolarité
+:::def | La dilution
+<p>Quand on ajoute du solvant, la **quantité de soluté ne change pas** : **C_{1} × V_{1} = C_{2} × V_{2}** (solution mère 1, solution fille 2). Le **facteur de dilution** vaut F = C_{1}/C_{2} = V_{2}/V_{1}.</p>
+:::
+:::ex | Exemple concret · préparer 100 mL à 0,1 mol/L à partir d'une solution à 1 mol/L
+V_{1} = C_{2} × V_{2} / C_{1} = 0,1 × 100 / 1 = **10 mL** de solution mère, complétés à 100 mL avec de l'eau dans une fiole jaugée (facteur de dilution 10).
+:::
+:::def | Osmolarité
+<p>Nombre de **particules dissoutes** par litre (en osmol/L). Un sel se dissocie : 1 mol de NaCl donne **2** osmoles (Na^{+} + Cl^{−}). Le plasma est à environ **290 mOsm/L**.</p>
+:::
+:::ex | Exemple concret · le sérum physiologique
+NaCl à **0,9 %** = 9 g/L = 9/58,5 ≈ 0,154 mol/L → osmolarité ≈ 2 × 154 = **308 mOsm/L** : proche du plasma, il est **isotonique**. Dans une solution **hypotonique** (eau pure), les globules rouges gonflent et éclatent (**hémolyse**) ; dans une solution **hypertonique**, ils se ratatinent.
+:::
+
+=== c2-le-chatelier | A.2 | Prévoir le sens d'un équilibre : Qr et Le Chatelier | hors cours | Qr et Le Chatelier
+La diapo I-12 pose la question « dans quel sens évoluera la réaction ? ». La réponse :
+:::def | Le quotient de réaction Qr
+<p>Qr s'écrit comme K, mais avec les activités **à l'instant t** (pas à l'équilibre). On compare :</p>
+- **Qr &lt; K** : il manque des produits → la réaction avance dans le **sens direct** (1) ;
+- **Qr &gt; K** : trop de produits → **sens inverse** (−1) ;
+- **Qr = K** : le système est **à l'équilibre**.
+:::
+:::def | Principe de Le Chatelier
+<p>Quand on perturbe un équilibre, il **se déplace pour s'opposer** à la perturbation : si on **ajoute** un réactif, il en consomme (sens direct) ; si on **retire** un produit, il en refabrique (sens direct) ; la température et la pression (pour les gaz) agissent aussi.</p>
+:::
+:::ex | Exemple concret · respirer change le pH
+~CO2~ + ~H2O~ ⇌ ~H2CO3~ ⇌ ~HCO3^-~ + H^{+}. Si on **hyperventile**, on retire du ~CO2~ : l'équilibre se déplace **vers la gauche**, les H^{+} sont consommés et le **pH monte** (c'est l'alcalose respiratoire). Si on **hypoventile**, le ~CO2~ s'accumule, l'équilibre va **vers la droite** : le pH baisse.
+:::
+
+=== c2-gaz-du-sang | A.3 | Lire un gaz du sang : les 4 troubles et la formule du sang | hors cours | Lire un gaz du sang
+:::def | Henderson-Hasselbalch appliquée au sang
+<p>**pH = 6,1 + log ( [~HCO3^-~] / (0,03 × Pa~CO2~) )**, avec ~HCO3^-~ en mmol/L, Pa~CO2~ en mmHg, et 6,1 le pKa du couple ~H2CO3~/~HCO3^-~ dans le plasma.</p>
+<p>Valeurs normales : 24 / (0,03 × 40) = 20 → log 20 = 1,3 → **pH = 7,40**.</p>
+:::
+:::table Les 4 troubles acido-basiques
+Trouble | Cause première | pH | Pa~CO2~ | ~HCO3^-~ | Compensation | Exemple
+**Acidose respiratoire** | hypoventilation | ↓ | **↑** (cause) | ↑ un peu | les reins gardent du ~HCO3^-~ | atteinte pulmonaire (ypérite), overdose d'opiacés
+**Acidose métabolique** | acides en trop ou perte de bases | ↓ | ↓ | **↓** (cause) | hyperventilation | acidocétose diabétique, diarrhée sévère
+**Alcalose respiratoire** | hyperventilation | ↑ | **↓** (cause) | ↓ un peu | les reins éliminent du ~HCO3^-~ | crise d'angoisse, haute altitude
+**Alcalose métabolique** | perte d'acide ou excès de base | ↑ | ↑ | **↑** (cause) | hypoventilation | vomissements répétés
+:::
+:::steps
+- Regarde le **pH** : &lt; 7,38 = acidose, &gt; 7,42 = alcalose.
+- Cherche **qui va dans le même sens que le pH** : si le ~HCO3^-~ bouge **dans le même sens** que le pH, c'est **métabolique** ; si la Pa~CO2~ bouge **en sens inverse** du pH, c'est **respiratoire**.
+- L'autre paramètre bouge **dans le même sens que la cause** : c'est la **compensation**.
+:::
+:::mnemo
+« **ROME** » : **R**espiratoire = **O**pposé (pH et ~CO2~ vont en sens opposés) ; **M**étabolique = **E**qual (pH et ~HCO3^-~ vont dans le même sens).
+:::
+
+=== c2-courbes | A.4 | Les courbes de titrage et les polyacides | hors cours | Courbes de titrage
+:::table Ce qu'il faut savoir lire sur une courbe pH = f(V)
+Titrage | pH de départ | Demi-équivalence | pH à l'équivalence | Indicateur
+**Acide fort par base forte** | bas (−log C) | rien de particulier | **= 7** | bleu de bromothymol
+**Acide faible par base forte** | moins bas | **pH = pKa** (zone tampon) | **&gt; 7** (la base conjuguée est là) | phénolphtaléine
+**Base faible par acide fort** | élevé | pH = pKa | **&lt; 7** | rouge de méthyle
+:::
+- L'équivalence se repère par le **saut de pH** (méthode des **tangentes** ou maximum de la **dérivée** dpH/dV).
+- **Polyacide** : ~H3PO4~ a 3 pKa (≈ **2,1 ; 7,2 ; 12,4**) donc 3 sauts possibles. Le couple ~H2PO4^-~/~HPO4^2-~ (pKa 7,2) est le **tampon phosphate**, le principal tampon **à l'intérieur des cellules**.
+
+:::serie serie-plus | Au cas où · QCM sur les notions voisines | Pour vérifier les compléments.
+:::qcm B
+Pour préparer 100 mL d'une solution à 0,1 mol/L à partir d'une solution à 1 mol/L, on prélève :
+A) 1 mL || Facteur 100 : trop dilué.
+B) 10 mL || C_{1}V_{1} = C_{2}V_{2} → 0,1 × 100 / 1.
+C) 100 mL || Ce serait la solution mère pure.
+D) 0,1 mL || Erreur d'un facteur 100.
+:::
+:::qcm A,C
+Le sérum physiologique (NaCl à 0,9 %) :
+A) contient 9 g/L de NaCl || 0,9 g pour 100 mL.
+B) contient 0,9 g/L de NaCl || 0,9 % = 0,9 g pour 100 mL, donc 9 g/L.
+C) est isotonique au plasma || ≈ 308 mOsm/L contre ≈ 290.
+D) fait éclater les globules rouges || C'est l'eau pure (hypotonique) qui les fait éclater.
+:::
+:::qcm A,D
+Prévoir l'évolution d'un équilibre :
+A) si Qr &lt; K, la réaction avance dans le sens direct || Il manque des produits.
+B) si Qr &gt; K, la réaction avance dans le sens direct || Sens inverse.
+C) ajouter un réactif déplace l'équilibre vers les réactifs || Il le déplace vers les produits.
+D) l'hyperventilation, en retirant du ~CO2~, fait monter le pH || Le Chatelier : l'équilibre va vers la gauche et consomme des H^{+}.
+:::
+:::qcm C
+Un patient a pH = 7,52, Pa~CO2~ = 25 mmHg, ~HCO3^-~ = 22 mmol/L :
+A) acidose métabolique || Le pH est haut.
+B) alcalose métabolique || Le bicarbonate n'est pas élevé.
+C) alcalose respiratoire || pH ↑ et ~CO2~ ↓ (sens opposés) : respiratoire.
+D) acidose respiratoire || pH haut, ~CO2~ bas.
+:::
+:::qcm B,C
+Titrage d'un acide faible par une base forte :
+A) le pH à l'équivalence vaut 7 || Il est supérieur à 7.
+B) à la demi-équivalence, pH = pKa || Zone tampon.
+C) la phénolphtaléine est un bon indicateur || Elle vire entre 8 et 9,8.
+D) il n'y a pas de zone tampon || Il y en a une autour du pKa.
+:::
+:::
+
 == exos | Exercices du cours | Les 6 exercices du « Test d'application », corrigés pas à pas | Exercices corrigés
 :::serie serie-exos | Série A · Les exercices de la diapo II | Fais le calcul au brouillon avec ta calculatrice avant d'ouvrir la solution.
 :::qc Ex. 1

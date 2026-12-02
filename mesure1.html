@@ -60,6 +60,15 @@
             <li><a href="#m1-limites">4.3 Les limites</a></li>
           </ol>
         </li>
+        <li><a href="#plus">Au cas où (hors cours)</a>
+          <ol>
+            <li><a href="#m1-unites">A.1 Unités et puissances de 10</a></li>
+            <li><a href="#m1-incertitudes">A.2 Mesure et incertitude</a></li>
+            <li><a href="#m1-dioptre-plan">A.3 Profondeur apparente</a></li>
+            <li><a href="#m1-dispersion">A.4 Dispersion et laser</a></li>
+            <li><a href="#m1-rayonnements">A.5 Rayonnements ionisants</a></li>
+          </ol>
+        </li>
         <li><a href="#exos">Exercices série A</a></li>
         <li><a href="#entrainement">QCM pour vérifier que tu maîtrises le cours</a></li>
         <li><a href="#lexique">Tous les mots techniques du cours</a></li>
@@ -355,6 +364,94 @@
 <div class="note retenir">
 <p class="tag">À retenir</p>
 <p>L'optique géométrique ne <b>s'oppose</b> pas à l'optique ondulatoire : c'est une <b>approximation</b> valable quand les objets sont grands devant la longueur d'onde. La lumière est à la fois décrite comme un rayon (optique géométrique) et comme une onde (optique ondulatoire).</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="plus">
+      <header>
+        <p class="eyebrow">Au cas où · hors cours</p>
+        <h2>Les notions voisines qui peuvent tomber</h2>
+      </header>
+<p class="muted" style="max-width: var(--measure)">La matière s'appelle « Mesures et modélisation » : savoir écrire une mesure avec ses unités et son incertitude fait partie du programme, même si ce n'est pas sur les diapos d'optique. Viennent ensuite trois notions d'optique très classiques.</p>
+      <article class="notion" id="m1-unites">
+        <h3><span class="num">A.1</span> Unités, puissances de 10 et angles <span class="src">hors cours</span></h3>
+<div class="table-wrap"><table><caption>Les préfixes à connaître</caption><thead><tr><th>Préfixe</th><th>Symbole</th><th>Puissance</th><th>Exemple</th></tr></thead><tbody><tr><td>giga</td><td>G</td><td>10<sup>9</sup></td><td>1 GHz</td></tr><tr><td>méga</td><td>M</td><td>10<sup>6</sup></td><td>1 MeV</td></tr><tr><td>kilo</td><td>k</td><td>10<sup>3</sup></td><td>1 km</td></tr><tr><td>milli</td><td>m</td><td>10<sup>−3</sup></td><td>1 mm, 1 mL</td></tr><tr><td>micro</td><td>µ</td><td>10<sup>−6</sup></td><td>1 µm (une bactérie)</td></tr><tr><td>nano</td><td>n</td><td>10<sup>−9</sup></td><td>500 nm (la lumière verte)</td></tr><tr><td>pico</td><td>p</td><td>10<sup>−12</sup></td><td>154 pm (une liaison C–C)</td></tr></tbody></table></div>
+<ul><li><b>Notation scientifique</b> : un seul chiffre avant la virgule × une puissance de 10 : 0,000 5 m = <b>5 × 10<sup>−4</sup> m</b>.</li><li><b>Angles</b> : la calculatrice doit être en <b>degrés</b> pour Snell-Descartes ; π rad = 180°. Pour les petits angles (conditions de Gauss), sin θ ≈ tan θ ≈ θ <b>en radians</b>.</li><li><b>Unités dans une formule</b> : toujours en <b>unités SI</b> (m, s, J) avant de calculer : λ = 500 nm = 5 × 10<sup>−7</sup> m.</li></ul>
+      </article>
+      <article class="notion" id="m1-incertitudes">
+        <h3><span class="num">A.2</span> Mesure, erreur et incertitude <span class="src">hors cours</span></h3>
+<p>Aucune mesure n'est parfaite. On distingue deux sortes d'erreurs :</p>
+<div class="duo">
+<div class="note def">
+<p class="tag">Erreur aléatoire</p>
+<p>Elle change à chaque mesure (main qui tremble, lecture d'une graduation). On la <b>réduit en répétant</b> la mesure et en faisant la <b>moyenne</b>. Elle touche la <b>fidélité</b> (des mesures resserrées).</p>
+</div>
+<div class="note def">
+<p class="tag">Erreur systématique</p>
+<p>Elle va toujours dans le même sens (appareil mal étalonné, zéro décalé). Répéter <b>ne la corrige pas</b>. Elle touche la <b>justesse</b> (des mesures centrées sur la vraie valeur).</p>
+</div>
+</div>
+<div class="note def">
+<p class="tag">Écrire un résultat</p>
+<p><b>x = valeur ± incertitude, unité</b>, avec l'incertitude arrondie à 1 ou 2 chiffres significatifs et la valeur arrondie <b>au même rang</b> : f' = 18,8 ± 0,3 cm (et pas 18,75 ± 0,3).</p>
+<p><b>Incertitude relative</b> = incertitude / valeur, en % : 0,3 / 18,8 ≈ 1,6 %.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>La cible : <b>fidèle</b> = les flèches sont groupées ; <b>juste</b> = elles sont centrées ; <b>exact</b> = les deux à la fois.</p>
+</div>
+      </article>
+      <article class="notion" id="m1-dioptre-plan">
+        <h3><span class="num">A.3</span> Le dioptre plan : la profondeur apparente <span class="src">hors cours</span></h3>
+<p>Quand on regarde un objet au fond de l'eau, presque à la verticale (conditions de Gauss), il paraît <b>moins profond</b> qu'il ne l'est :</p>
+<div class="note def">
+<p class="tag">Formule du dioptre plan</p>
+<p><b>profondeur apparente = profondeur réelle × n<sub>observateur</sub> / n<sub>objet</sub></b></p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · la piscine</p>
+<p>Fond à 2 m, regardé depuis l'air : 2 × 1 / 1,33 ≈ <b>1,5 m</b>. C'est le poisson de la diapo 47 : il est plus bas qu'il n'en a l'air.</p>
+</div>
+      </article>
+      <article class="notion" id="m1-dispersion">
+        <h3><span class="num">A.4</span> La dispersion, le prisme et le laser <span class="src">hors cours</span></h3>
+<ul><li>L'indice d'un milieu <b>dépend de la longueur d'onde</b> : le violet est un peu plus dévié que le rouge. C'est la <b>dispersion</b> : un <b>prisme</b> décompose la lumière blanche en arc-en-ciel (et l'arc-en-ciel, ce sont des gouttes d'eau qui font la même chose). C'est aussi le principe du filtre chromatique du TD (A.2).</li><li>Pour un <b>prisme mince</b> d'angle A (petit), la déviation vaut environ <b>D = (n − 1) × A</b>.</li><li>Un <b>laser</b> donne une lumière <b>monochromatique</b> (une seule λ), <b>directive</b> et très <b>concentrée</b> : c'est pour cela qu'il sert de scalpel optique… et qu'il ne faut <b>jamais</b> le regarder directement (lésion de la rétine).</li></ul>
+      </article>
+      <article class="notion" id="m1-rayonnements">
+        <h3><span class="num">A.5</span> Rayonnements ionisants et atténuation <span class="src">hors cours</span></h3>
+<ul><li>Un rayonnement est <b>ionisant</b> s'il a assez d'énergie pour <b>arracher des électrons</b> aux atomes (au-delà d'environ <b>10 eV</b>) : UV lointains, <b>rayons X</b>, <b>rayons γ</b>. Il peut casser l'ADN. Les ondes radio, l'infrarouge et le visible sont <b>non ionisants</b>.</li><li><b>Radioprotection</b> : on limite le <b>temps</b> d'exposition, on augmente la <b>distance</b> (l'intensité diminue comme 1/d² : deux fois plus loin, quatre fois moins) et on met un <b>écran</b> (plomb, béton).</li><li><b>Atténuation</b> : en traversant une épaisseur x, l'intensité diminue : <b>I = I<sub>0</sub> × e<sup>−μx</sup></b> (μ : coefficient d'atténuation). L'<b>os</b>, plus dense et riche en calcium, atténue beaucoup plus que les tissus mous : il apparaît <b>blanc</b> sur une radio.</li></ul>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Radioprotection : « <b>T-D-E</b> » : <b>T</b>emps court, <b>D</b>istance grande, <b>É</b>cran épais.</p>
+</div>
+<div class="serie" id="serie-plus">
+<header><h3>Au cas où · QCM sur les notions voisines</h3></header>
+<p class="consigne">Pour vérifier les compléments.</p>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">1</span><span class="q-body">500 nm s'écrit :</span></p>
+
+<ol class="opts"><li data-k="A">5 × 10<sup>−5</sup> m</li><li data-k="B">5 × 10<sup>−9</sup> m</li><li data-k="C">5 × 10<sup>−7</sup> m</li><li data-k="D">0,5 mm</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Ce serait 50 µm.</li><li class="ko"><b>B — Faux.</b> Ce serait 5 nm.</li><li class="ok"><b>C — Vrai.</b> 500 × 10<sup>−9</sup> = 5 × 10<sup>−7</sup>.</li><li class="ko"><b>D — Faux.</b> Bien trop grand.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">2</span><span class="q-body">À propos des mesures :</span></p>
+
+<ol class="opts"><li data-k="A">une erreur systématique touche la justesse</li><li data-k="B">répéter une mesure supprime l'erreur systématique</li><li data-k="C">« f' = 18,753 ± 0,3 cm » est bien écrit</li><li data-k="D">2,0 ± 0,1 cm correspond à une incertitude relative de 5 %</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Elle décale toutes les mesures dans le même sens.</li><li class="ko"><b>B — Faux.</b> Seule l'erreur aléatoire diminue.</li><li class="ko"><b>C — Faux.</b> Trop de chiffres : 18,8 ± 0,3 cm.</li><li class="ok"><b>D — Vrai.</b> 0,1 / 2,0.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">3</span><span class="q-body">Une piscine de 2 m de fond, regardée d'en haut (n<sub>eau</sub> = 1,33), paraît profonde d'environ :</span></p>
+
+<ol class="opts"><li data-k="A">2,66 m</li><li data-k="B">1,5 m</li><li data-k="C">2 m</li><li data-k="D">1 m</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elle paraît moins profonde, pas plus.</li><li class="ok"><b>B — Vrai.</b> 2 × 1 / 1,33.</li><li class="ko"><b>C — Faux.</b> La réfraction change la profondeur apparente.</li><li class="ko"><b>D — Faux.</b> Erreur de calcul.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">4</span><span class="q-body">Les rayons X :</span></p>
+
+<ol class="opts"><li data-k="A">sont ionisants</li><li data-k="B">sont moins énergétiques que la lumière visible</li><li data-k="C">sont plus atténués par l'os que par les tissus mous</li><li data-k="D">ont une intensité qui augmente avec l'épaisseur traversée</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Leur énergie dépasse largement 10 eV.</li><li class="ko"><b>B — Faux.</b> Ils sont beaucoup plus énergétiques (λ plus courte).</li><li class="ok"><b>C — Vrai.</b> D'où l'os blanc sur la radio.</li><li class="ko"><b>D — Faux.</b> Elle diminue (I = I<sub>0</sub>e<sup>−μx</sup>).</li></ul></div>
+</div>
 </div>
       </article>
     </section>

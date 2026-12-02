@@ -52,6 +52,14 @@
             <li><a href="#m2-instruments">3.3 Loupe, microscope, lunette</a></li>
           </ol>
         </li>
+        <li><a href="#plus">Au cas où (hors cours)</a>
+          <ol>
+            <li><a href="#m2-accolees">A.1 Lentilles accolées</a></li>
+            <li><a href="#m2-newton">A.2 Relation de Newton</a></li>
+            <li><a href="#m2-graphique">A.3 Méthode graphique</a></li>
+            <li><a href="#m2-oeil-plus">A.4 L'œil réel</a></li>
+          </ol>
+        </li>
         <li><a href="#exos">Exercices corrigés</a></li>
         <li><a href="#entrainement">QCM pour vérifier que tu maîtrises le cours</a></li>
         <li><a href="#lexique">Tous les mots techniques du cours</a></li>
@@ -261,6 +269,71 @@
 <div class="note plus">
 <p class="tag">Complément hors cours · les instruments</p>
 <ul><li><b>Loupe</b> : lentille convergente ; l'objet est placé entre F et O (ou en F pour regarder sans accommoder, image à l'infini). <b>Grossissement</b> G = α'/α (angle sous lequel on voit l'image / angle de l'objet vu à l'œil nu au PP). Sans accommoder : <b>G = d<sub>m</sub>/f'</b> ; <b>grossissement commercial</b> G<sub>c</sub> = 0,25 × V (avec d<sub>m</sub> = 25 cm).</li><li><b>Microscope</b> : un <b>objectif</b> (très convergent) donne une image réelle agrandie, observée avec un <b>oculaire</b> qui sert de loupe. <b>Puissance intrinsèque</b> P<sub>i</sub> = Δ / (f'<sub>1</sub> × f'<sub>2</sub>), où Δ est l'intervalle optique (distance F'<sub>1</sub>F<sub>2</sub>) ; <b>grossissement commercial</b> G<sub>c</sub> = P<sub>i</sub> / 4.</li><li><b>Lunette astronomique</b> : objectif de grande focale + oculaire de petite focale, F'<sub>1</sub> = F<sub>2</sub> (système <b>afocal</b> : image à l'infini) ; <b>G = f'<sub>1</sub> / f'<sub>2</sub></b> ; image <b>renversée</b>. Le <b>cercle oculaire</b> (image de l'objectif par l'oculaire) est l'endroit où placer l'œil.</li><li><b>Lunette terrestre (de Galilée)</b> : l'oculaire est <b>divergent</b> : l'image est <b>droite</b>.</li></ul>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="plus">
+      <header>
+        <p class="eyebrow">Au cas où · hors cours</p>
+        <h2>Les notions voisines qui peuvent tomber</h2>
+      </header>
+<p class="muted" style="max-width: var(--measure)">Quatre outils qui servent dans les exercices du TD non corrigés plus haut (B.5 et B.6) et dans les questions sur l'œil.</p>
+      <article class="notion" id="m2-accolees">
+        <h3><span class="num">A.1</span> Les lentilles accolées : les vergences s'additionnent <span class="src">hors cours</span></h3>
+<div class="note def">
+<p class="tag">Association de lentilles minces accolées</p>
+<p><b>V = V<sub>1</sub> + V<sub>2</sub></b> : deux lentilles collées l'une à l'autre se comportent comme une seule lentille de vergence égale à la <b>somme</b>.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · un verre devant l'œil</p>
+<p>Une lentille de contact de <b>−3 δ</b> sur un œil trop convergent de 63 δ : l'ensemble vaut 63 − 3 = <b>60 δ</b>, la vergence d'un œil normal au repos. C'est pour cela qu'on peut « corriger » l'œil en ajoutant une vergence.</p>
+</div>
+      </article>
+      <article class="notion" id="m2-newton">
+        <h3><span class="num">A.2</span> La relation de Newton (origine aux foyers) <span class="src">hors cours</span></h3>
+<div class="note def">
+<p class="tag">Relation de Newton</p>
+<p><b>FA × F'A' = −f'²</b> et <b>γ = −f'/FA = −F'A'/f'</b> (distances mesurées depuis les foyers, en valeurs algébriques).</p>
+<p>Elle donne les mêmes résultats que la relation de Descartes ; elle est pratique quand on connaît les distances aux foyers (microscope, exercice D.1).</p>
+</div>
+      </article>
+      <article class="notion" id="m2-graphique">
+        <h3><span class="num">A.3</span> Modéliser : trouver f' avec un graphique (TD B.6) <span class="src">hors cours</span></h3>
+<p>La relation de conjugaison s'écrit <b>1/OA' = 1/OA + 1/f'</b>. Si on trace <b>y = 1/OA'</b> en fonction de <b>x = 1/OA</b>, on obtient une <b>droite de pente 1</b> dont l'<b>ordonnée à l'origine vaut 1/f' = V</b>. C'est une <b>modélisation</b> : on vérifie que les mesures suivent une loi, puis on en tire la grandeur cherchée.</p>
+<div class="note ex">
+<p class="tag">Exemple concret · l'exercice B.6 corrigé</p>
+<p>Points mesurés (1/p ; 1/p') en cm⁻¹ : (−0,2 ; −0,1), (0,2 ; 0,3), (0,05 ; 0,15). Pour chaque point, 1/p' − 1/p = <b>0,1 cm⁻¹</b> : les points sont bien sur une droite de pente 1, d'ordonnée à l'origine 0,1 cm⁻¹ → <b>f' = 10 cm</b> (réponse 2).</p>
+</div>
+<div class="note def">
+<p class="tag">La méthode de Bessel (TD B.5)</p>
+<p>Objet et écran séparés d'une distance D fixe : il existe deux positions de la lentille qui donnent une image nette <b>si D ≥ 4f'</b>. Si d est la distance entre ces deux positions : <b>f' = (D² − d²) / (4D)</b>. On mesure D et d, on calcule f' : c'est une <b>méthode focométrique</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="m2-oeil-plus">
+        <h3><span class="num">A.4</span> L'œil réel en quelques chiffres <span class="src">hors cours</span></h3>
+<ul><li>La vergence totale de l'œil au repos est d'environ <b>60 δ</b> : environ <b>40 δ pour la cornée</b> et <b>20 δ pour le cristallin</b>. La cornée fait donc l'essentiel du travail ; le cristallin sert surtout à <b>accommoder</b>.</li><li>La <b>pupille</b> (le trou de l'iris) joue le rôle de <b>diaphragme</b> : 2 mm en plein soleil, jusqu'à 8 mm dans le noir.</li><li>La <b>rétine</b> contient des <b>cônes</b> (couleurs, vision fine, concentrés dans la <b>fovéa</b>) et des <b>bâtonnets</b> (vision de nuit, en noir et blanc). Là où part le nerf optique, il n'y a pas de récepteurs : c'est la <b>tache aveugle</b>.</li><li>Autres défauts : <b>astigmatisme</b> (cornée pas parfaitement sphérique, corrigé par un verre <b>cylindrique</b>) ; <b>cataracte</b> (le cristallin devient opaque, on le remplace par un implant).</li></ul>
+<div class="serie" id="serie-plus">
+<header><h3>Au cas où · QCM sur les notions voisines</h3></header>
+<p class="consigne">Pour vérifier les compléments.</p>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">1</span><span class="q-body">Une lentille de +4 δ accolée à une lentille de −1,5 δ équivaut à une lentille de :</span></p>
+
+<ol class="opts"><li data-k="A">+5,5 δ</li><li data-k="B">+2,5 δ</li><li data-k="C">−6 δ</li><li data-k="D">+4 δ</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il faut tenir compte du signe.</li><li class="ok"><b>B — Vrai.</b> 4 + (−1,5).</li><li class="ko"><b>C — Faux.</b> On additionne, on ne multiplie pas.</li><li class="ko"><b>D — Faux.</b> La seconde lentille compte aussi.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">2</span><span class="q-body">En traçant 1/OA' en fonction de 1/OA pour une lentille mince :</span></p>
+
+<ol class="opts"><li data-k="A">on obtient une droite de pente 1</li><li data-k="B">la pente vaut 1/f'</li><li data-k="C">avec les points du TD B.6, f' = −1 cm</li><li data-k="D">avec les points du TD B.6, f' = 10 cm</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> 1/OA' = 1/OA + V.</li><li class="ko"><b>B — Faux.</b> C'est l'ordonnée à l'origine qui vaut 1/f'.</li><li class="ko"><b>C — Faux.</b> 1/f' = 0,1 cm⁻¹.</li><li class="ok"><b>D — Vrai.</b> Ordonnée à l'origine 0,1 cm⁻¹.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">3</span><span class="q-body">La plus grande partie de la vergence de l'œil vient :</span></p>
+
+<ol class="opts"><li data-k="A">du cristallin</li><li data-k="B">de la rétine</li><li data-k="C">de la cornée</li><li data-k="D">de la pupille</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Environ 20 δ seulement.</li><li class="ko"><b>B — Faux.</b> C'est l'écran, pas une lentille.</li><li class="ok"><b>C — Vrai.</b> Environ 40 δ sur 60.</li><li class="ko"><b>D — Faux.</b> C'est un diaphragme.</li></ul></div>
+</div>
 </div>
       </article>
     </section>
