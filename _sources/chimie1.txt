@@ -1,0 +1,842 @@
+---
+fichier: chimie1.html
+titre: Chimie 1 · Atomes, liaisons et molécules
+description: Fiche de révision du chapitre 1 de chimie (UE3 RA1) : structure de l'atome, orbitales, Lewis, liaisons, VSEPR, hybridation, polarité, interactions intermoléculaires, avec QCM corrigés.
+matiere: chimie
+eyebrow: Chapitre 1 sur 6 · Chimie générale · Notions fondamentales · Dr Marine Lacritick, Pr Chaker El Kalamouni · 49 diapos
+h1: Atomes, liaisons et molécules
+precedent: chimie.html | ← Chimie
+suivant: chimie2.html | Ch. 2 · Équilibres, acides et bases →
+---
+!lead Tout le vivant est fait de molécules, et toute molécule est faite d'atomes reliés par des liaisons. Ce chapitre part de l'intérieur de l'atome (noyau, électrons, orbitales), explique pourquoi et comment les atomes se lient, quelle forme prennent les molécules dans l'espace, et comment elles s'attirent entre elles. C'est la base de tout le reste : acides et bases, oxydoréduction, chimie organique et biomolécules.
+:::objectifs Le plan du chapitre [[diapo 2]]
+1. Structure atomique
+2. Orbitales atomiques
+3. Notation de Lewis et classification des éléments
+4. Formation des liaisons chimiques
+5. Liaisons chimiques : structure de Lewis
+6. Géométrie des molécules : hybridation
+7. Moments dipolaires et polarité des molécules
+8. Attractions (interactions) intermoléculaires
+:::
+<p class="muted">Comment lire cette fiche : chaque notion est expliquée avec des mots simples, mais tous les mots scientifiques du cours sont gardés (en gras) parce que ce sont eux qu'on attend à l'examen. Rien du cours n'a été supprimé.</p>
+
+== partie1 | Partie 1 · diapos 3 à 6 | La structure de l'atome | 1 · Structure de l'atome
+
+=== c1-noyau | 1.1 | Le noyau et ses trois nombres : A, Z et q | diapo 3 | Le noyau : A, Z, q
+Un atome, c'est un tout petit **noyau** (qui contient des **protons**, chargés +, et des **neutrons**, sans charge) entouré d'**électrons** (chargés −). Protons et neutrons sont appelés ensemble les **nucléons**. Presque toute la masse de l'atome est dans le noyau ; autour, c'est surtout du vide.
+Pour décrire un atome précis, le cours utilise le **nucléide** : une espèce atomique dont on fixe le nombre de protons (N_{p}), de neutrons (N_{n}) et d'électrons (N_{e}). On l'écrit avec trois nombres autour du symbole X :
+:::schema <b>Schéma 1</b> L'écriture d'un nucléide : trois nombres autour du symbole chimique.
+<svg class="w-md" viewBox="0 0 560 220" role="img" aria-labelledby="ch1-s1-t">
+<title id="ch1-s1-t">Notation d'un nucléide : A en haut à gauche, Z en bas à gauche, q en haut à droite</title>
+<rect x="190" y="40" width="150" height="150" rx="14" class="sv-boxh"/>
+<text x="265" y="150" text-anchor="middle" style="font: 700 96px var(--f-display); fill: var(--hema)">X</text>
+<text x="200" y="78" class="sv-te" style="font-size:30px">A</text>
+<text x="200" y="182" class="sv-th" style="font-size:30px">Z</text>
+<text x="318" y="78" class="sv-tb" style="font-size:28px">q</text>
+<line x1="188" y1="70" x2="120" y2="52" class="sv-le"/>
+<text x="20" y="40" class="sv-tb">A = nombre de masse</text>
+<text x="20" y="58" class="sv-ts">protons + neutrons</text>
+<line x1="188" y1="175" x2="120" y2="195" class="sv-lh"/>
+<text x="20" y="200" class="sv-tb">Z = numéro atomique</text>
+<text x="20" y="216" class="sv-ts">nombre de protons</text>
+<line x1="342" y1="70" x2="390" y2="52" class="sv-l"/>
+<text x="395" y="48" class="sv-tb">q = charge</text>
+<text x="395" y="66" class="sv-ts">0 si l'atome est neutre</text>
+<text x="395" y="140" class="sv-tb">Neutrons = A − Z</text>
+<text x="395" y="160" class="sv-tb">Électrons = Z − q</text>
+</svg>
+:::
+:::def | Définitions
+<p><dfn>Nombre de masse A</dfn> : nombre entier, sans unité, égal au nombre de nucléons : A = N_{p} + N_{n}.</p>
+<p><dfn>Numéro atomique Z</dfn> : nombre entier, sans unité, égal au nombre de protons : Z = N_{p}. C'est lui qui définit l'élément chimique (Z = 6 : toujours du carbone).</p>
+<p><dfn>Charge atomique q</dfn> : si q = 0, l'atome est neutre et N_{p} = N_{e} (autant de + que de −).</p>
+:::
+:::ex | Exemple concret · lire un nucléide
+Le chlore ^{35}_{17}Cl : Z = 17 donc 17 protons ; A = 35 donc 35 − 17 = **18 neutrons** ; neutre donc **17 électrons**.
+L'ion chlorure ^{35}_{17}Cl^{−} : même noyau, mais q = −1, il a gagné un électron : **18 électrons**.
+L'ion sodium Na^{+} (Z = 11) : il a perdu un électron, il en a **10**.
+:::
+:::piege
+Un ion **positif a perdu** des électrons (il en a moins que de protons). Beaucoup d'étudiants pensent l'inverse parce que « + » fait penser à « ajouter ». Retiens : les électrons sont négatifs, donc en enlever rend plus positif.
+:::
+:::retenir
+A = protons + neutrons · Z = protons · électrons = Z − q. C'est Z qui fixe l'identité de l'élément.
+:::
+
+=== c1-isotopes | 1.2 | Les isotopes | diapo 4 | Les isotopes
+Deux atomes peuvent avoir le même nombre de protons mais pas le même nombre de neutrons. Ce sont des **isotopes** : le même élément, avec un noyau un peu plus lourd ou plus léger.
+:::def | Définition
+<p><dfn>Isotopes</dfn> : atomes d'un même élément (même Z) qui diffèrent par leur nombre de neutrons (donc par A).</p>
+- Si le nombre de **protons** change → on change d'**élément**.
+- Si le nombre de **neutrons** change → on change d'**isotope**.
+:::
+:::ex | Exemple concret · les trois hydrogènes
+- **Protium** ^{1}_{1}H : 1 proton, 0 neutron (A = 1), le plus courant.
+- **Deutérium** ^{2}_{1}H (noté D) : 1 proton, 1 neutron (A = 2).
+- **Tritium** ^{3}_{1}H (noté T) : 1 proton, 2 neutrons (A = 3).
+Le carbone existe aussi en carbone-12, carbone-13 et carbone-14 (voir le <a href="chimie4.html#c4-atomes">cours de chimie organique</a>).
+:::
+:::plus | Complément hors cours · à quoi servent les isotopes en santé
+Certains isotopes sont **radioactifs** : leur noyau instable émet un rayonnement. En médecine nucléaire, on en fixe sur des molécules (radiopharmaceutiques) pour voir un organe en imagerie, par exemple le fluor-18 pour le PET-scan. Le cours de chimie organique cite ^{18}F et ^{123}I.
+:::
+
+=== c1-modeles | 1.3 | Des modèles de l'atome à la mécanique quantique | diapos 5-6 | Les modèles de l'atome
+L'idée qu'on se fait de l'atome a changé au cours du temps. Le cours présente quatre étapes :
+:::steps
+- **Thomson (1899)** : les électrons sont plantés dans une boule de matière positive, « comme des raisins dans un cake ».
+- **Rutherford (1911)** : un petit noyau positif au centre, et les électrons qui tournent autour, comme des planètes autour du Soleil (modèle **planétaire**).
+- **Bohr (1913)** : l'énergie des électrons est **quantifiée** : ils ne peuvent tourner que sur certaines orbites circulaires stables, appelées **niveaux d'énergie**.
+- **Schrödinger (1925)** : on ne parle plus d'orbite précise, mais de **régions de l'espace où l'électron a une forte probabilité de se trouver** (mécanique quantique).
+:::
+Pourquoi abandonner l'orbite précise ? À cause du **principe d'incertitude d'Heisenberg** : on ne peut pas connaître en même temps, avec précision, la position et la quantité de mouvement (donc la vitesse) d'une particule. Pour un électron, il est donc impossible de dire exactement où il est et à quelle vitesse il va.
+Grâce aux **fonctions d'onde** Ψ (psi) de l'**équation de Schrödinger** (HΨ = EΨ), on peut en revanche calculer la probabilité de trouver l'électron dans un petit volume : dP/dV = Ψ². La région où cette probabilité est forte s'appelle une **orbitale**.
+:::def | Définitions
+<p><dfn>Principe d'incertitude d'Heisenberg</dfn> : la position et la quantité de mouvement d'une particule ne peuvent pas être connues précisément en même temps.</p>
+<p><dfn>Orbitale atomique</dfn> : région de l'espace autour du noyau où la probabilité de présence de l'électron est grande (≠ orbite, qui est une trajectoire précise).</p>
+:::
+:::mnemo
+Ordre des modèles : **T-R-B-S**, « **T**ous les **R**ayons **B**rillent au **S**oleil » : Thomson (cake), Rutherford (planètes), Bohr (orbites quantifiées), Schrödinger (nuage de probabilité).
+:::
+:::piege
+« Orbite » et « orbitale » ne sont pas synonymes. L'**orbite** (Bohr) est un chemin précis ; l'**orbitale** (Schrödinger) est un nuage de probabilité. En mécanique quantique, on parle d'orbitales.
+:::
+
+== partie2 | Partie 2 · diapos 7 à 13 | Les orbitales atomiques | 2 · Orbitales atomiques
+
+=== c1-nombres-quantiques | 2.1 | Les 4 nombres quantiques : l'adresse d'un électron | diapos 7 à 11 | Les 4 nombres quantiques
+Chaque électron d'un atome a une sorte d'« adresse » faite de **4 nombres quantiques**. C'est comme une adresse postale : la ville, la rue, le numéro, l'étage.
+:::table Les 4 nombres quantiques
+Nombre | Symbole et valeurs | Ce qu'il décrit | Comparaison
+quantique **principal** | n : 1 ≤ n ≤ ∞ (n = 1, 2, 3…) | la **taille** de l'orbitale et le niveau d'énergie (la couche : K, L, M, N pour n = 1, 2, 3, 4) | la ville
+quantique **secondaire** ou **azimutal** | l : 0 ≤ l ≤ n − 1 | la **forme** de l'orbitale (s, p, d, f pour l = 0, 1, 2, 3) | la rue
+quantique **magnétique** | m : −l ≤ m ≤ +l | l'**orientation** de l'orbitale dans l'espace | le numéro
+quantique **de spin** | m_{s} = +½ ou −½ | le sens de rotation de l'électron sur lui-même | l'étage
+:::
+==== Les formes et le nombre d'orbitales
+:::table Types d'orbitales [[diapo 11]]
+Type d'orbitale | l | valeurs de m | Nombre d'orbitales | Nombre d'e⁻ au maximum
+s | 0 | 0 | 1 | 2
+p | 1 | −1, 0, +1 | 3 | 6
+d | 2 | −2 à +2 | 5 | 10
+f | 3 | −3 à +3 | 7 | 14
+:::
+- Une orbitale **s** est une **sphère** ; elle grossit quand n augmente (1s, 2s, 3s de plus en plus grosses).
+- Les 3 orbitales **p** ont une forme d'**haltère** (deux lobes), orientées selon les trois axes : 2p_{x}, 2p_{y}, 2p_{z}.
+- Les 5 orbitales **d** ont des formes à 4 lobes (3d_{xy}, 3d_{xz}, 3d_{yz}, 3d_{x²−y²}) ou en haltère avec un anneau (3d_{z²}).
+- Chaque orbitale contient **au maximum 2 électrons**, de spins opposés (+½ et −½).
+- Une couche n contient n² orbitales et donc au maximum **2n² électrons** : 1 orbitale pour n = 1, 4 pour n = 2, 9 pour n = 3, 16 pour n = 4.
+:::ex | Exemple concret · combien d'orbitales dans la couche n = 3 ?
+l peut valoir 0, 1 ou 2 (car l ≤ n − 1 = 2). Donc 1 orbitale 3s + 3 orbitales 3p + 5 orbitales 3d = **9 orbitales**, soit **18 électrons** au maximum.
+:::
+:::mnemo
+« **n** = **N**iveau (taille) · **l** = **L**ook (forme) · **m** = **M**ap (orientation) · **s** = **S**pin ». Et les formes : **s** = sphère, **p** = « peanut » (cacahuète, deux lobes).
+:::
+:::piege
+l va de 0 à **n − 1**, pas jusqu'à n. Il n'existe donc pas d'orbitale « 1p » ni « 2d » : la couche 1 n'a que 1s, la couche 2 a seulement 2s et 2p.
+:::
+
+=== c1-remplissage | 2.2 | Remplir les couches : Pauli, Klechkowski et Hund | diapos 12-13 | Pauli, Klechkowski, Hund
+Pour savoir où se placent les électrons d'un atome (sa **configuration électronique**), on suit **3 critères fondamentaux** :
+:::steps
+- **Principe d'exclusion de Pauli** : 2 électrons d'un même atome ne peuvent pas avoir les 4 mêmes nombres quantiques. Conséquence : une orbitale (une « case ») contient au plus 2 électrons, de spins opposés (↑↓).
+- **Principe de stabilité (Aufbau)** : on remplit d'abord les couches et sous-couches **les plus basses en énergie**. L'ordre est donné par la **règle de Klechkowski** : 1s &lt; 2s &lt; 2p &lt; 3s &lt; 3p &lt; 4s &lt; 3d &lt; 4p &lt; 5s &lt; 4d &lt; 5p &lt; 6s &lt; 4f…
+- **Règle de Hund** : dans des orbitales de même énergie (par exemple les 3 cases 2p), on met d'abord **un électron par case**, tous de même spin, avant de former des paires.
+:::
+:::schema <b>Schéma 2</b> La règle de Klechkowski : on lit les flèches en diagonale, de haut en bas, en commençant par 1s.
+<svg class="w-sm" viewBox="0 0 360 330" role="img" aria-labelledby="ch1-s2-t">
+<title id="ch1-s2-t">Diagramme de Klechkowski : sous-couches rangées en tableau et lues en diagonale</title>
+<defs><marker id="ch1-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<g class="sv-tb" style="font-size:17px">
+<text x="30" y="40">1s</text>
+<text x="30" y="80">2s</text><text x="90" y="80">2p</text>
+<text x="30" y="120">3s</text><text x="90" y="120">3p</text><text x="150" y="120">3d</text>
+<text x="30" y="160">4s</text><text x="90" y="160">4p</text><text x="150" y="160">4d</text><text x="210" y="160">4f</text>
+<text x="30" y="200">5s</text><text x="90" y="200">5p</text><text x="150" y="200">5d</text><text x="210" y="200">5f</text>
+<text x="30" y="240">6s</text><text x="90" y="240">6p</text><text x="150" y="240">6d</text>
+<text x="30" y="280">7s</text><text x="90" y="280">7p</text>
+</g>
+<g class="sv-le" marker-end="url(#ch1-fl)">
+<path d="M56 22 L22 48"/><path d="M58 62 L22 90"/><path d="M118 62 L22 130"/><path d="M118 102 L22 170"/><path d="M178 102 L22 210"/><path d="M178 142 L22 250"/><path d="M238 142 L22 290"/>
+</g>
+<text x="250" y="40" class="sv-ts">ordre de remplissage :</text>
+<text x="250" y="60" class="sv-ts">1s 2s 2p 3s 3p</text>
+<text x="250" y="78" class="sv-ts">4s 3d 4p 5s 4d</text>
+<text x="250" y="96" class="sv-ts">5p 6s 4f…</text>
+</svg>
+:::
+:::ex | Exemple concret · l'oxygène (Z = 8) [[diapo 14]]
+8 électrons à placer : 1s² (2 électrons) puis 2s² (2) puis 2p⁴ (4). Configuration : **1s² 2s² 2p⁴**.
+Dans les 3 cases 2p, la règle de Hund donne ↑↓ | ↑ | ↑ : un **doublet** d'électrons appariés et **2 électrons célibataires** (non appariés).
+Les électrons de la dernière couche (n = 2 : 2s² 2p⁴, soit 6) sont les **électrons de valence** ; ceux de 1s sont les **électrons de cœur**.
+:::
+:::def | Définitions
+<p><dfn>Électrons de valence</dfn> : électrons de la couche externe (n le plus grand) ; ce sont eux qui forment les liaisons.</p>
+<p><dfn>Électrons de cœur</dfn> : électrons des couches internes, qui ne participent pas aux liaisons.</p>
+<p><dfn>Doublet</dfn> : 2 électrons appariés dans la même case (spins opposés) ; <dfn>électron célibataire</dfn> : électron seul dans sa case.</p>
+:::
+:::nuance | Nuance · modèle de Bohr et modèle actuel [[diapo 13]]
+Dans le modèle de Bohr, tous les électrons d'une même couche n (K, L, M, N) ont la même énergie. Dans le modèle actuel, chaque couche est découpée en **sous-couches** d'énergies différentes (2s plus bas que 2p ; 4s plus bas que 3d). C'est pour cela que l'ordre de Klechkowski n'est pas simplement « couche par couche ».
+:::
+:::piege
+Après 3p, on remplit **4s avant 3d** (4s est plus bas en énergie). C'est le piège classique de Klechkowski.
+:::
+:::mnemo
+Pour Hund : « **dans le bus, chacun prend une place seul avant de s'asseoir à côté de quelqu'un** ». On écrit ↑↓ | ↑ | ↑ et pas ↑↓ | ↑↓ | vide.
+:::
+
+== partie3 | Partie 3 · diapos 14-15 | Notation de Lewis et classification des éléments | 3 · Lewis et tableau périodique
+
+=== c1-lewis-atome | 3.1 | La représentation de Lewis d'un atome | diapo 14 | Lewis d'un atome
+La **représentation de Lewis** d'un atome montre seulement ses **électrons de valence**, autour du symbole : un **point** pour un électron célibataire, un **trait** pour un doublet.
+:::ex | Exemple concret · la question de la diapo : carbone et fluor
+**Carbone** (Z = 6) : 1s² 2s² 2p², soit **4 électrons de valence**. Dans ses molécules, il « désapparie » son doublet 2s (voir <a href="#c1-hybridation">6.2</a>) : il présente alors **4 électrons célibataires**, d'où ses 4 liaisons (il est **tétravalent**). En Lewis : un C entouré de 4 points.
+**Fluor** (Z = 9) : 1s² 2s² 2p⁵, soit **7 électrons de valence** : **3 doublets** et **1 électron célibataire**. Il forme donc 1 seule liaison (il est **monovalent**). En Lewis : F entouré de 3 traits et 1 point.
+:::
+:::def | Définition
+<p><dfn>Valence</dfn> : nombre de liaisons qu'un atome peut former, égal à son nombre d'électrons célibataires (H : 1, O : 2, N : 3, C : 4).</p>
+:::
+
+=== c1-tableau | 3.2 | Le tableau périodique de Mendeleïev | diapo 15 | Le tableau périodique
+Mendeleïev a rangé les éléments dans un tableau. Les **lignes** sont les **périodes** (une ligne = une couche n qui se remplit). Les **colonnes** sont les **familles** : les éléments d'une même colonne ont le même nombre d'électrons de valence, donc des propriétés chimiques proches.
+:::mnemo | Mnémo · les deux premières lignes du cours [[diapo 15]]
+Période 2 : « **Li**li **Be**che **B**ien **C**hez **N**otre **O**ncle **F**erdinand **Ne**stor » → Li, Be, B, C, N, O, F, Ne.
+Période 3 : « **Na**poléon **M**an**g**ea **Al**a fois **Si**x **P**oulets **S**ans **Cl**aquer d'**Ar**gent » → Na, Mg, Al, Si, P, S, Cl, Ar.
+:::
+- À **gauche**, les **métaux** perdent facilement des électrons et forment des **cations** M^{n+}. Exemple : Na → Na^{+} + 1 e⁻.
+- À **droite**, les **non-métaux** gagnent des électrons et forment des **anions** X^{n−}. Exemple : Cl + 1 e⁻ → Cl^{−}.
+- Tout à droite, les **gaz nobles** (He, Ne, Ar…) ont une couche externe pleine : ils sont très stables. En gagnant un électron, Cl^{−} prend la même structure électronique que l'argon : c'est la « **structure des gaz inertes** », que les atomes cherchent à atteindre.
+:::retenir
+Les atomes forment des ions ou des liaisons pour atteindre la structure électronique stable d'un gaz noble.
+:::
+
+== partie4 | Partie 4 · diapos 16 à 27 | La formation des liaisons chimiques | 4 · Former une liaison
+
+=== c1-energie-liaison | 4.1 | Pourquoi deux atomes se lient : l'énergie de liaison | diapos 16 à 18 | L'énergie de liaison
+Approchons deux atomes d'hydrogène. Trois forces entrent en jeu : les deux **noyaux se repoussent**, les deux **électrons se repoussent**, mais **chaque noyau attire les deux électrons**. À une certaine distance, l'attraction l'emporte : les deux atomes se lient.
+:::schema <b>Schéma 3</b> Énergie potentielle de deux atomes H en fonction de la distance entre leurs noyaux.
+<svg class="w-md" viewBox="0 0 560 300" role="img" aria-labelledby="ch1-s3-t">
+<title id="ch1-s3-t">Courbe d'énergie potentielle : trop près l'énergie monte, trop loin elle tend vers zéro, le minimum correspond à la liaison</title>
+<defs><marker id="ch1-fl3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrow"/></marker></defs>
+<line x1="60" y1="280" x2="60" y2="20" class="sv-l" marker-end="url(#ch1-fl3)"/>
+<line x1="60" y1="120" x2="540" y2="120" class="sv-l" marker-end="url(#ch1-fl3)"/>
+<text x="68" y="30" class="sv-ts">Énergie potentielle</text>
+<text x="470" y="140" class="sv-ts">Distance</text>
+<text x="40" y="124" class="sv-ts">0</text>
+<path d="M95 25 C105 150 120 235 150 240 C185 245 220 170 300 140 C370 122 450 120 530 119" class="sv-le" style="fill:none"/>
+<line x1="150" y1="240" x2="150" y2="120" class="sv-lt"/>
+<line x1="60" y1="240" x2="150" y2="240" class="sv-lt"/>
+<text x="20" y="244" class="sv-ts">E_eq</text>
+<text x="120" y="270" class="sv-ts">distance d'équilibre</text>
+<line x1="200" y1="122" x2="200" y2="236" class="sv-lh" marker-end="url(#ch1-fl3)" marker-start="url(#ch1-fl3)"/>
+<text x="210" y="190" class="sv-tb" style="fill:var(--hema)">énergie de liaison</text>
+<rect x="330" y="40" width="190" height="50" rx="8" class="sv-box2"/>
+<text x="342" y="60" class="sv-tb">Ep &gt; 0 : atomes séparés</text>
+<text x="342" y="78" class="sv-ts">(trop loin : pas d'attraction)</text>
+<rect x="230" y="200" width="200" height="50" rx="8" class="sv-boxh"/>
+<text x="242" y="220" class="sv-tb">Ep &lt; 0 : atomes liés</text>
+<text x="242" y="238" class="sv-ts">H–H, la molécule est stable</text>
+<text x="105" y="60" class="sv-ts">trop près :</text>
+<text x="105" y="76" class="sv-ts">répulsion</text>
+</svg>
+:::
+- Si les atomes sont **trop loin**, ils ne se « sentent » pas : énergie proche de 0.
+- S'ils sont **trop près**, les répulsions dominent : l'énergie monte très vite.
+- Entre les deux, il existe une **distance optimale** où les forces attractives sont plus grandes que les forces répulsives : l'énergie est minimale (E_{eq}). C'est là que la liaison se forme, par **recouvrement** des deux orbitales atomiques.
+:::def | Définitions
+<p><dfn>Énergie de liaison</dfn> : énergie **libérée** quand la liaison se forme (ou qu'il faut fournir pour la casser). Exemples : 345 kJ/mol pour C–C, 356 kJ/mol pour C–O.</p>
+<p><dfn>Longueur de liaison</dfn> : distance entre les deux noyaux liés, de l'ordre de la **centaine de picomètres** (1 pm = 10^{−12} m). Exemples : 154 pm pour C–C, 143 pm pour C–O.</p>
+:::
+:::retenir
+**Plus une liaison est forte, plus elle est courte.** Entre deux mêmes éléments, les liaisons **multiples** sont plus fortes et plus courtes que les simples : C–C 154 pm ; C=C **134 pm, 615 kJ/mol** ; C≡C **120 pm, 812 kJ/mol**.
+:::
+:::table Quelques énergies de liaison (kJ·mol⁻¹) [[diapo 18]]
+Liaison | Énergie | Liaison | Énergie | Liaison | Énergie | Liaison | Énergie
+H–H | 436 | C–H | 415 | N–H | 391 | O–H | 463
+H–F | 563 | C–C | 344 | N–N | 159 | O–O | 143
+H–Cl | 432 | C–Cl | 328 | N–O | 175 | O–F | 212
+H–Br | 366 | C–N | 292 | N–F | 270 | S–H | 368
+H–I | 299 | C–O | 350 | N–Cl | 200 | S–S | 266
+:::
+:::nuance | Nuance · deux valeurs pour C–C et C–O
+Le texte de la diapo 18 donne 345 kJ/mol (C–C) et 356 kJ/mol (C–O), le tableau juste en dessous 344 et 350. Ce sont des moyennes tirées de sources différentes : retiens l'ordre de grandeur (environ 350 kJ/mol) et l'idée, pas la décimale.
+:::
+:::ex | Exemple concret · lire le tableau
+H–F (563) est plus forte que H–I (299) : en descendant dans la colonne des halogènes (F, Cl, Br, I), l'atome grossit, la liaison avec H s'allonge et s'affaiblit. C'est aussi pour cela que HI cède son H^{+} plus facilement que HF (voir <a href="chimie2.html#c2-effets">acidité, chapitre 2</a>).
+:::
+
+=== c1-sigma-pi | 4.2 | Liaisons σ et π : deux façons de recouvrir les orbitales | diapos 19 à 21 | Liaisons σ et π
+Quand deux orbitales atomiques se recouvrent, elles forment des **orbitales moléculaires** : une **liante** (σ, plus basse en énergie que les orbitales de départ, donc stable) et une **antiliante** (σ*, plus haute). Pour H_{2}, les 2 électrons se placent dans l'orbitale liante σ : la molécule est plus stable que les deux atomes séparés.
+:::duo
+:::def | Liaison σ (sigma) = recouvrement axial
+Les orbitales se recouvrent **dans l'axe** qui relie les deux noyaux, « tête contre tête ». Le recouvrement est grand : c'est une **liaison forte**.
+Exemples : H_{2} (1s(H)–1s(H)), H–F (2p_{x}(F)–1s(H)), F_{2} (2p_{x}(F)–2p_{x}(F)).
+:::
+:::def | Liaison π (pi) = recouvrement latéral
+Deux orbitales p parallèles se recouvrent **sur le côté**, au-dessus et au-dessous de l'axe. Le recouvrement est plus petit : c'est une **liaison faible**.
+Exemple : l'éthylène ~CH2=CH2~, recouvrement 2p_{z}(C)–2p_{z}(C).
+:::
+:::
+:::retenir
+Une liaison **simple** = 1 σ. Une **double** = 1 σ + 1 π. Une **triple** = 1 σ + 2 π. La liaison π, plus faible, est la plus facile à « ouvrir » dans une réaction (addition sur une double liaison, voir <a href="chimie4.html#c4-reactions">chapitre 4</a>).
+:::
+:::plus | Complément hors cours · pourquoi He₂ n'existe pas
+Avec deux atomes d'hélium, il y aurait 4 électrons : 2 dans σ (stabilisant) et 2 dans σ* (déstabilisant). Les deux effets s'annulent : aucune liaison. C'est ce que montrent les diagrammes d'orbitales moléculaires de la diapo 20.
+:::
+
+=== c1-types-liaisons | 4.3 | Liaison ionique, covalente, polaire ou de coordination | diapos 22 à 27 | Les types de liaisons
+Les atomes se lient **pour atteindre une structure électronique stable** (celle d'un gaz noble). Tout dépend d'une grandeur : l'**électronégativité** (χ, « khi »).
+:::def | Définition
+<p><dfn>Électronégativité</dfn> : capacité d'un atome à **attirer vers lui les électrons de la liaison**. Le fluor est le plus électronégatif.</p>
+:::
+:::table Le type de liaison dépend de la différence d'électronégativité Δχ [[diapo 23]]
+Δχ entre les deux atomes | Type de liaison | Ce qui se passe | Exemple
+Δχ &gt; 1,7 | **ionique** | un atome arrache l'électron à l'autre : interactions électrostatiques entre **ions** (charges entières) | NaCl : Na^{+} Cl^{−}
+0,4 &lt; Δχ &lt; 1,7 | **covalente polaire** | électrons partagés mais attirés vers le plus électronégatif : **charges partielles** δ+ et δ− | HCl : H^{δ+}–Cl^{δ−}
+0 &lt; Δχ &lt; 0,4 | **covalente** (apolaire) | électrons partagés à égalité, nuage symétrique | Cl_{2}
+:::
+- **Liaison covalente** : mise en commun de deux électrons, un apporté par chaque atome.
+- **Liaison covalente de coordination** (ou dative) : les **deux électrons viennent du même atome**, le **donneur**, qui possède un doublet ; l'autre, l'**accepteur**, a une case vide. On la note par une flèche X→Y, ou avec des charges ^{+}X–Y^{−}. Exemple : la formation de l'ion ammonium ~NH4^+~ (le doublet de N capte un H^{+}).
+==== Comment varie l'électronégativité dans le tableau [[diapos 25 à 27]]
+:::steps
+- Dans une **ligne** (de gauche à droite), χ **augmente** : le noyau a plus de protons et attire plus fort.
+- Dans une **colonne** (de bas en haut), χ **augmente** : les atomes sont plus petits, les électrons plus proches du noyau.
+- L'électronégativité varie **comme l'énergie de première ionisation** (EI_{1}), et **en sens inverse du rayon atomique** R.
+:::
+:::mnemo
+Le fluor est en **haut à droite** du tableau (sans compter les gaz nobles) : c'est le « **roi** » de l'électronégativité. Plus on s'approche de lui, plus χ est grand. Ordre utile : **F &gt; O &gt; N ≈ Cl &gt; C ≈ S &gt; H**.
+:::
+:::piege
+Un petit atome est **plus** électronégatif qu'un gros (pas l'inverse) : électronégativité et rayon varient en sens contraire.
+:::
+
+== partie5 | Partie 5 · diapo 28 | Les liaisons chimiques : structure de Lewis des molécules | 5 · Structure de Lewis
+
+=== c1-octet | 5.1 | La règle de l'octet et la charge formelle | diapo 28 | Octet et charge formelle
+:::def | Règle de l'octet
+<p>Un atome tend à s'entourer de **8 électrons** sur sa couche de valence, c'est-à-dire à former des liaisons pour obtenir la configuration électronique des **gaz nobles**. (L'hydrogène, lui, se contente de 2 : règle du **duet**.)</p>
+:::
+Pour vérifier qu'une structure de Lewis est juste, on calcule la **charge formelle** de chaque atome :
+:::def | Charge formelle d'un atome dans une molécule
+<p>Charge formelle = (nombre d'e⁻ de valence de l'atome libre) − (nombre d'e⁻ des doublets libres) − ½ (nombre d'e⁻ partagés).</p>
+:::
+:::steps
+- Compter les électrons de valence de tous les atomes (et ajouter/retirer la charge de l'ion).
+- Relier les atomes par des liaisons simples (atome central = souvent le moins électronégatif, jamais H).
+- Compléter les octets avec des doublets libres ; s'il manque des électrons, transformer des doublets libres en liaisons doubles ou triples.
+- Calculer les charges formelles : leur somme doit égaler la charge totale.
+:::
+:::ex | Exemple concret · les 4 molécules de la diapo 28
+- **~F2~** : 2 × 7 = 14 e⁻. Une liaison simple F–F (σ, recouvrement 2p_{x}–2p_{x}), 3 doublets libres sur chaque F. Charges formelles : 7 − 6 − 1 = 0.
+- **~NH3~** : 5 + 3 = 8 e⁻. N au centre, 3 liaisons σ N–H, **1 doublet libre** sur N. Charge formelle de N : 5 − 2 − 3 = 0.
+- **~NH4^+~** : 5 + 4 − 1 = 8 e⁻. 4 liaisons N–H, plus de doublet libre. Charge formelle de N : 5 − 0 − 4 = **+1** : la charge de l'ion est portée par l'azote. La 4ᵉ liaison est une liaison de **coordination** (le doublet de N capte H^{+}).
+- **~CO2~** : 4 + 2 × 6 = 16 e⁻. O=C=O : 2 liaisons doubles (chacune 1 σ + 1 π), 2 doublets libres sur chaque O. Toutes les charges formelles valent 0.
+:::
+:::piege
+Dans ~NH4^+~, on ne met pas la charge + « sur un H » : le calcul de la charge formelle montre qu'elle est sur l'**azote**.
+:::
+
+== partie6 | Partie 6 · diapos 29 à 37 | La géométrie des molécules et l'hybridation | 6 · Géométrie et hybridation
+
+=== c1-vsepr | 6.1 | Le modèle VSEPR de Gillespie : AXnEm | diapos 29 à 31, 34 | Le modèle VSEPR
+VSEPR veut dire **Valence Shell Electron Pair Repulsion** : répulsion des paires d'électrons de la couche de valence. L'idée est simple : autour d'un atome central, les paires d'électrons (liaisons et doublets libres) se **repoussent** et s'éloignent le plus possible les unes des autres. C'est ce qui donne sa forme à la molécule. Les **règles de Gillespie** traduisent cette idée.
+:::def | La notation AX_{n}E_{m}
+<p>**A** : l'atome central · **n** : le nombre d'atomes liés à A (X) · **m** : le nombre de **paires électroniques libres** (doublets non liants) portées par A (E).</p>
+<p>La somme **n + m** donne la figure de base.</p>
+:::
+:::table Les figures de base selon n + m [[diapo 29]]
+n + m | Figure de répulsion | Angles
+2 | linéaire | 180°
+3 | triangle plan (trigonale) | 120°
+4 | tétraèdre | 109,5°
+5 | bipyramide à base triangulaire | 120° et 90°
+6 | octaèdre | 90°
+:::
+:::table Les géométries des molécules à connaître [[diapos 31 et 34]]
+Type | Géométrie | Angle | Exemple
+AX_{4} | tétraèdre | = 109,5° | ~CH4~ (méthane)
+AX_{3}E_{1} | pyramide à base triangulaire | &lt; 109,5° | ~NH3~ (ammoniac)
+AX_{2}E_{2} | coudée | &lt; 109,5° | ~H2O~ (eau)
+AX_{3} | trigonale (triangle plan) | = 120° | C d'une double liaison (C=)
+AX_{2}E_{1} | trigonale, coudée | &lt; 120° | N d'une imine (=N–)
+AX_{1}E_{2} | trigonale | — | O d'un carbonyle (C=O)
+AX_{2} | linéaire | = 180° | C d'une triple liaison (–C≡), ~CO2~
+AX_{1}E_{1} | linéaire | — | N d'un nitrile (N≡C)
+:::
+:::schema <b>Schéma 4</b> Trois géométries à reconnaître : un doublet libre « pousse » plus fort qu'une liaison et referme les angles.
+<svg class="w-md" viewBox="0 0 600 230" role="img" aria-labelledby="ch1-s4-t">
+<title id="ch1-s4-t">Méthane tétraédrique, ammoniac pyramidal et eau coudée</title>
+<g transform="translate(100 105)">
+<line x1="0" y1="0" x2="0" y2="-70" class="sv-l" style="stroke-width:3"/>
+<line x1="0" y1="0" x2="-62" y2="38" class="sv-l" style="stroke-width:3"/>
+<polygon points="0,0 55,30 50,44" class="f-hema"/>
+<line x1="0" y1="0" x2="28" y2="50" class="sv-lt" style="stroke-width:3"/>
+<circle r="17" class="sv-boxh"/><text y="6" text-anchor="middle" class="sv-tb">C</text>
+<circle cy="-78" r="11" class="sv-box"/><text y="-73" text-anchor="middle" class="sv-ts">H</text>
+<circle cx="-70" cy="43" r="11" class="sv-box"/><text x="-70" y="48" text-anchor="middle" class="sv-ts">H</text>
+<circle cx="60" cy="42" r="11" class="sv-box"/><text x="60" y="47" text-anchor="middle" class="sv-ts">H</text>
+<circle cx="32" cy="58" r="11" class="sv-box"/><text x="32" y="63" text-anchor="middle" class="sv-ts">H</text>
+<text y="100" text-anchor="middle" class="sv-tb">CH₄ · AX₄</text>
+<text y="118" text-anchor="middle" class="sv-ts">tétraèdre, 109,5°</text>
+</g>
+<g transform="translate(300 105)">
+<ellipse cx="0" cy="-48" rx="13" ry="26" class="sv-boxe"/>
+<text x="0" y="-44" text-anchor="middle" class="sv-te">••</text>
+<line x1="0" y1="0" x2="-62" y2="38" class="sv-l" style="stroke-width:3"/>
+<polygon points="0,0 55,30 50,44" class="f-hema"/>
+<line x1="0" y1="0" x2="28" y2="50" class="sv-lt" style="stroke-width:3"/>
+<circle r="17" class="sv-boxh"/><text y="6" text-anchor="middle" class="sv-tb">N</text>
+<circle cx="-70" cy="43" r="11" class="sv-box"/><text x="-70" y="48" text-anchor="middle" class="sv-ts">H</text>
+<circle cx="60" cy="42" r="11" class="sv-box"/><text x="60" y="47" text-anchor="middle" class="sv-ts">H</text>
+<circle cx="32" cy="58" r="11" class="sv-box"/><text x="32" y="63" text-anchor="middle" class="sv-ts">H</text>
+<text y="100" text-anchor="middle" class="sv-tb">NH₃ · AX₃E₁</text>
+<text y="118" text-anchor="middle" class="sv-ts">pyramide, ≈ 107°</text>
+</g>
+<g transform="translate(500 105)">
+<ellipse cx="-22" cy="-44" rx="12" ry="24" transform="rotate(-25 -22 -44)" class="sv-boxe"/>
+<ellipse cx="22" cy="-44" rx="12" ry="24" transform="rotate(25 22 -44)" class="sv-boxe"/>
+<text x="-24" y="-42" text-anchor="middle" class="sv-te">••</text>
+<text x="24" y="-42" text-anchor="middle" class="sv-te">••</text>
+<line x1="0" y1="0" x2="-55" y2="45" class="sv-l" style="stroke-width:3"/>
+<line x1="0" y1="0" x2="55" y2="45" class="sv-l" style="stroke-width:3"/>
+<circle r="17" class="sv-boxe"/><text y="6" text-anchor="middle" class="sv-tb">O</text>
+<circle cx="-62" cy="50" r="11" class="sv-box"/><text x="-62" y="55" text-anchor="middle" class="sv-ts">H</text>
+<circle cx="62" cy="50" r="11" class="sv-box"/><text x="62" y="55" text-anchor="middle" class="sv-ts">H</text>
+<text y="100" text-anchor="middle" class="sv-tb">H₂O · AX₂E₂</text>
+<text y="118" text-anchor="middle" class="sv-ts">coudée, ≈ 104,5°</text>
+</g>
+</svg>
+:::
+:::ex | Exemple concret · CH₄, NH₃, H₂O ont tous n + m = 4
+Les trois ont 4 paires autour de l'atome central, donc une base tétraédrique. Mais un **doublet libre prend plus de place** qu'une liaison : il pousse les liaisons et ferme les angles. ~CH4~ (0 doublet) : 109,5° ; ~NH3~ (1 doublet) : environ 107° ; ~H2O~ (2 doublets) : environ 104,5°. Les valeurs 107° et 104,5° sont un complément : le cours écrit seulement « &lt; 109,5° ».
+:::
+:::piege
+On ne regarde pas seulement les atomes : les **doublets libres comptent** dans n + m. ~H2O~ n'est pas linéaire (comme on pourrait le croire en voyant H–O–H) : avec ses 2 doublets, elle est **coudée**.
+:::
+
+=== c1-hybridation | 6.2 | L'hybridation du carbone : sp³, sp² et sp | diapos 30 à 36 | Hybridation sp³, sp², sp
+Le carbone (Z = 6) a pour configuration 1s² 2s² 2p² : il n'a que **2 électrons célibataires**. Pourtant il forme **4 liaisons**. Explication en deux étapes :
+:::steps
+- **Désappariement** : un électron 2s monte dans la case 2p vide : 1s² 2s¹ 2p³. Le carbone a maintenant 4 électrons célibataires.
+- **Hybridation** : les orbitales 2s et 2p se « mélangent » pour former de nouvelles orbitales identiques, de **même énergie**, appelées **orbitales hybrides**.
+:::
+:::table Les trois hybridations du carbone [[diapos 31 à 35]]
+Hybridation | Orbitales mélangées | Résultat | Géométrie | Liaisons du carbone
+**sp³** | 1 s + 3 p | 4 orbitales hybrides sp³ | **tétraédrique**, 109,5° | 4 liaisons simples
+**sp²** | 1 s + 2 p | 3 orbitales hybrides sp² + **1 orbitale p non hybridée** | **trigonale** (plane), 120° | 1 liaison double + 2 simples
+**sp** | 1 s + 1 p | 2 orbitales hybrides sp + **2 orbitales p non hybridées** | **linéaire**, 180° | 1 liaison triple + 1 simple (ou 2 doubles)
+:::
+Les orbitales hybrides forment les liaisons **σ** ; les orbitales **p non hybridées** servent à former les liaisons **π** (une par orbitale p restante).
+:::mnemo
+Compte les « voisins » du carbone (atomes liés) : **4 voisins → sp³, 3 voisins → sp², 2 voisins → sp**. Le chiffre en exposant + 1 = nombre de voisins (sp³ : 3 + 1 = 4 ; sp² : 2 + 1 = 3 ; sp : 1 + 1 = 2).
+:::
+:::ex | Exemple concret · l'allène CH₂=C=CH₂ (question de la diapo 34)
+- Les deux carbones des bouts (~CH2~) ont 3 voisins (2 H + le C central) et une double liaison : **sp²**, trigonaux. Chacun garde 1 orbitale p.
+- Le carbone central a 2 voisins et **deux doubles liaisons** : **sp**, linéaire (C=C=C à 180°). Il garde 2 orbitales p perpendiculaires.
+- Orbitales impliquées : les liaisons σ C–H viennent du recouvrement sp²(C)–1s(H) ; les σ C–C de sp²(C)–sp(C) ; chaque liaison π vient d'une orbitale p du carbone central avec la p d'un carbone du bout. Les deux liaisons π sont **perpendiculaires** entre elles.
+:::
+:::ex | Exemple concret · la molécule de la diapo 36
+La diapo montre une molécule qui contient un aldéhyde (H–C=O), un C portant OH et NH, une imine (C=N–H), une double liaison C=C et un nitrile (–C≡N). Méthode : pour chaque atome, compte ses voisins et ses doublets libres (n + m).
+- C de l'aldéhyde (C=O) : 3 voisins → **sp²**. O de C=O : AX_{1}E_{2}, trigonal.
+- C central à 4 liaisons simples (C, O, N, C) : **sp³**.
+- C de l'imine (C=N) : 3 voisins → **sp²** ; N de l'imine : 2 voisins + 1 doublet (AX_{2}E_{1}) → trigonal (sp²).
+- Les deux C de C=C : **sp²**.
+- C du nitrile (–C≡N) : 2 voisins → **sp** ; N du nitrile : AX_{1}E_{1}, linéaire (sp).
+- O de –OH et N de –NH_{2} : 4 paires (n + m = 4) → base tétraédrique (sp³).
+:::
+:::piege
+Ne confonds pas le nombre de **liaisons** et le nombre de **voisins** : dans O=C=O, le carbone a 4 liaisons mais seulement **2 voisins** → sp, linéaire.
+:::
+
+== partie7 | Partie 7 · diapos 37 à 42 | Moments dipolaires et polarité des molécules | 7 · Polarité
+
+=== c1-moment | 7.1 | Le moment dipolaire d'une liaison | diapos 37-38 | Le moment dipolaire
+Dans une liaison polaire, le nuage d'électrons est **déplacé** vers l'atome le plus électronégatif : la densité électronique réelle n'est pas celle qu'on attendrait avec un partage égal. On a deux pôles, δ+ et δ− : un **dipôle**. On le mesure avec le **moment dipolaire** μ, un **vecteur**.
+:::def | Définition
+<p><dfn>Moment dipolaire</dfn> : μ = δ × d, avec δ la charge partielle (en coulombs, C) et d la longueur de la liaison (en mètres) : μ s'exprime en **C·m**.</p>
+<p>En pratique on utilise une unité mieux adaptée, le **Debye** : 1 D = 3,33 × 10^{−30} C·m.</p>
+:::
+Du plus symétrique au plus déséquilibré, on passe de la **liaison purement covalente** (μ = 0, ex. H_{2}) à la **liaison covalente polarisée** (ex. H–Cl) puis à la **liaison ionique**.
+:::nuance | Nuance · le sens de la flèche
+La diapo 37 dessine le vecteur μ **du δ− vers le δ+** (convention des physiciens). Beaucoup de livres de chimie font l'inverse (flèche vers l'atome δ−). Garde la convention de ton cours pour l'examen, l'important est de bien placer δ+ et δ−.
+:::
+
+=== c1-polarite | 7.2 | La polarité d'une molécule : additionner les vecteurs | diapos 38 à 40 | Polarité d'une molécule
+Une molécule peut contenir des liaisons polaires et être **apolaire** au total. Pourquoi ? Parce que **les moments dipolaires de chaque liaison s'additionnent comme des vecteurs** (comme des forces qui tirent sur une corde). Leur **résultante** est le moment dipolaire global de la molécule.
+:::retenir
+Une molécule est **polaire** si elle a des liaisons polaires **et** si la somme vectorielle de leurs moments n'est **pas nulle**. La **géométrie** décide de tout.
+:::
+:::duo
+:::ex | CO₂ : apolaire
+~CO2~ est de type AX_{2} : **linéaire**. Les deux liaisons C=O sont polarisées, mais elles tirent avec la même force dans des sens opposés : la résultante est **nulle**. La molécule est **apolaire**.
+:::
+:::ex | SO₂ : polaire
+~SO2~ a un doublet libre sur S : elle est **coudée**. Les deux liaisons S=O polarisées ne s'annulent plus : résultante **non nulle**, la molécule est **polaire**.
+:::
+:::
+:::nuance | Nuance · SO₂ est AX₂E₁
+La diapo 39 classe ~SO2~ en AX_{2}E_{2}. Avec deux doubles liaisons S=O, le soufre a en fait 2 voisins et **1 doublet libre** : AX_{2}E_{1}, coudée à environ 119°. La conclusion ne change pas : SO₂ est coudée, donc polaire.
+:::
+- **Molécules symétriques** de type AX_{2} (linéaire), AX_{3} (triangle) ou AX_{4} (tétraèdre) avec 4 fois le même atome : moments qui s'annulent → **apolaires**. Exemple : ~CCl4~ (tétraèdre, 4 liaisons C–Cl polaires qui s'annulent).
+- Dès que la symétrie est cassée (un atome différent, ou un doublet libre), la molécule devient polaire : ~CHCl3~, ~H2O~, ~NH3~.
+:::ex | Exemple concret · les questions des diapos 38 et 40
+- **~H2O~** : AX_{2}E_{2}, **coudée** ; les deux liaisons O–H sont polaires et ne s'annulent pas → **polaire**.
+- **~O2~** : deux atomes identiques, liaison non polarisée → **apolaire**.
+- **~CO2~** : linéaire, symétrique → **apolaire**.
+- **HCl** : une seule liaison, polaire (Δχ ≈ 1) → **polaire**.
+- **~CHCl3~** : tétraèdre mais avec 1 H et 3 Cl, la symétrie est cassée → **polaire**.
+:::
+
+=== c1-polarisabilite | 7.3 | La polarisabilité : un nuage qui se déforme | diapo 41 | La polarisabilité
+Le nuage d'électrons d'une molécule n'est pas rigide. Si on approche une charge (ou une molécule polaire), le champ électrique qu'elle crée **déforme** le nuage d'une molécule même **neutre et apolaire** : il apparaît un **moment dipolaire induit**. On dit que le nuage est **polarisable**.
+:::def | Définition
+<p><dfn>Polarisabilité</dfn> : facilité avec laquelle le nuage électronique d'une molécule se déforme sous l'effet d'un champ électrique extérieur, créant un dipôle induit.</p>
+:::
+:::retenir
+Plus un atome est **gros** (électrons loin du noyau, peu retenus), plus il est **polarisable** : I &gt; Br &gt; Cl &gt; F. La liaison H–I est plus polarisable que H–Cl, elle-même plus polarisable que H–F.
+:::
+
+== partie8 | Partie 8 · diapos 42 à 49 | Les interactions intermoléculaires | 8 · Interactions intermoléculaires
+
+=== c1-etats | 8.1 | Agitation thermique contre cohésion : les états de la matière | diapos 42-43 | Les états de la matière
+Entre les molécules, deux tendances s'opposent :
+- la tendance à **se disperser**, due à l'**agitation thermique** (énergie cinétique, qui augmente avec la température T) : c'est l'E_{thermique} ;
+- la tendance à **s'associer**, due aux **forces intermoléculaires** (interactions de Van der Waals et ponts hydrogène) : c'est l'E_{cohésion}.
+:::table Les trois états [[diapo 43]]
+État | Volume propre ? | Forme propre ? | Bilan d'énergie
+Gaz | non | non | E_{cohésion} &lt; E_{thermique}
+Liquide | oui | non | E_{cohésion} ≈ E_{thermique}
+Solide | oui | oui | E_{cohésion} &gt; E_{thermique}
+:::
+Chauffer fait passer de solide à liquide puis à gaz ; refroidir fait l'inverse. Plus les interactions entre molécules sont fortes, plus il faut chauffer pour les séparer : **les températures de fusion et d'ébullition sont un reflet des interactions intermoléculaires**.
+
+=== c1-vdw | 8.2 | Les forces de Van der Waals : Keesom, Debye, London | diapos 44-45 | Van der Waals
+Les **interactions de Van der Waals** sont des attractions **électrostatiques** faibles entre molécules (de l'ordre de la **dizaine de kJ/mol**, contre plusieurs centaines pour une liaison covalente). Il en existe trois sortes :
+:::table Les 3 interactions de Van der Waals [[diapo 44]]
+Nom | Entre… | Autre nom | Exemple
+**Keesom** | deux **dipôles permanents** (2 molécules polaires) | forces d'**orientation** | acétone–acétone, HCl–HCl
+**Debye** | un **dipôle permanent** et un **dipôle induit** (molécule polaire + molécule apolaire) | forces d'**induction** | eau–dioxygène
+**London** | deux **dipôles instantanés** (même entre molécules apolaires) | forces de **dispersion** | entre molécules d'un alcane, de diiode
+:::
+:::mnemo
+« **K-D-L : 2-1-0** » : Keesom = **2** dipôles permanents, Debye = **1** permanent, London = **0** permanent (que de l'instantané). Et dans l'ordre alphabétique **D-K-L** : Debye induit, Keesom oriente, London disperse.
+:::
+:::retenir
+Les forces de **London existent entre toutes les molécules** (polaires ou non) et sont d'autant plus fortes que les molécules sont **grosses** (plus polarisables).
+:::
+:::ex | Exemple concret · butane et acétone (diapo 45)
+Les deux molécules ont la **même masse molaire** (58 g/mol). Pourtant :
+- **butane** : T_{fusion} = −138 °C, T_{ébullition} = −0,5 °C (gaz à température ambiante) ;
+- **acétone** : T_{fusion} = −95 °C, T_{ébullition} = 56 °C (liquide).
+Explication : le butane est **apolaire**, ses molécules ne s'attirent que par les forces de **London**. L'acétone porte une liaison C=O **polaire** : en plus de London, ses molécules s'attirent par des forces de **Keesom**. Plus d'attraction → il faut plus d'énergie (une température plus haute) pour les séparer.
+:::
+
+=== c1-liaison-h | 8.3 | La liaison hydrogène (pont H) | diapos 46 à 49 | La liaison hydrogène
+La **liaison hydrogène** est une interaction **plus forte que Van der Waals**. Elle est responsable de la vie sur Terre : grâce à elle, l'eau est **liquide** (et non gazeuse) à température ambiante, et les biomolécules (protéines, ADN) gardent la forme nécessaire à leur rôle.
+:::def | Définition [[diapo 47]]
+<p>La liaison hydrogène résulte de l'interaction électrostatique entre :</p>
+- un **atome d'hydrogène lié à un élément très électronégatif** (A–H, liaison covalente fortement polarisée, H^{δ+}) ;
+- et un **élément très électronégatif portant au moins un doublet non liant** (B^{δ−}).
+<p>On l'écrit A–H···B (pointillés).</p>
+:::
+:::mnemo
+Les atomes qui permettent un pont H : « **F**ais **O**ublier **N**os soucis » → **F, O, N**. Un H lié à C ne fait **pas** de liaison hydrogène (C n'est pas assez électronégatif).
+:::
+:::ex | Exemple concret · méthanol et éthane (diapos 48-49)
+Le **méthanol** ~CH3OH~ et l'**éthane** ~CH3CH3~ ont presque la même masse molaire. À 25 °C, le méthanol est **liquide** et l'éthane **gazeux** : les molécules de méthanol sont reliées par des **liaisons hydrogène** (grâce au groupe O–H), pas celles d'éthane.
+Le méthanol est aussi **soluble dans l'eau** (l'éthane non) : ses groupes OH font des liaisons H avec les molécules d'eau.
+:::
+:::plus | Complément hors cours · ordres de grandeur
+Liaison covalente : 150 à 800 kJ/mol ; liaison hydrogène : environ 10 à 40 kJ/mol ; Van der Waals : environ 1 à 10 kJ/mol. Les liaisons faibles se font et se défont sans cesse, ce qui rend le vivant « souple ».
+:::
+:::lien
+La liaison hydrogène revient partout : dissolution du méthanol (<a href="chimie2.html#c2-solutions">chapitre 2</a>), effet électrostatique sur l'acidité (<a href="chimie2.html#c2-effets">chapitre 2</a>), appariement des bases de l'ADN et forme des protéines (<a href="chimie6.html">chapitre 6</a>).
+:::
+
+== exos | Exercices du cours et du TD 1 | Les questions des diapos et du TD 1, corrigées | Exercices du cours et du TD
+<p class="muted">Cherche d'abord seul(e) au brouillon, puis ouvre la solution. Les QCM sont ceux du TD 1 : une ou plusieurs réponses sont justes, sinon c'est E.</p>
+:::serie serie-diapos | Série A · Les questions posées par les diapos | Rédige ta réponse en quelques lignes avant d'ouvrir la solution.
+:::qc E1
+Diapo 14 · Combien d'électrons de valence ont le carbone et le fluor ? Donne leur représentation de Lewis.
+**Carbone** : Z = 6, 1s² 2s² 2p² → 4 électrons de valence. Après désappariement, 4 électrons célibataires : un C entouré de 4 points (tétravalent).
+**Fluor** : Z = 9, 1s² 2s² 2p⁵ → 7 électrons de valence : 3 doublets (traits) et 1 électron célibataire (point) ; il forme 1 liaison.
+:::
+:::qc E2
+Diapo 28 · Donne la structure de Lewis de ~F2~, ~NH3~, ~NH4^+~ et ~CO2~ ; précise le type de liaisons, les orbitales impliquées et la charge.
+**~F2~** : F–F, liaison σ (2p_{x}–2p_{x}), 3 doublets libres par F, charges nulles.
+**~NH3~** : 3 liaisons σ N–H (orbitale hybride sp³ de N avec 1s de H), 1 doublet libre sur N, charges nulles.
+**~NH4^+~** : 4 liaisons σ N–H dont une de **coordination** (le doublet de N capte H^{+}), charge formelle +1 sur N.
+**~CO2~** : O=C=O, chaque double liaison = 1 σ (sp du C avec p de O) + 1 π (p du C avec p de O), 2 doublets libres par O, charges nulles.
+:::
+:::qc E3
+Diapo 34 · Quelle est l'hybridation des atomes de carbone dans l'allène ~CH2CCH2~ ? Décris les orbitales impliquées.
+Carbones des bouts : 3 voisins → **sp²** (3 hybrides sp² + 1 p). Carbone central : 2 voisins, 2 doubles liaisons → **sp** (2 hybrides sp + 2 p perpendiculaires).
+Liaisons σ : sp²–1s (C–H) et sp²–sp (C–C). Liaisons π : p du carbone central avec p de chaque carbone du bout ; les deux π sont perpendiculaires.
+:::
+:::qc E4
+Diapo 38 · La molécule ~H2O~ est-elle polaire ? Précise la géométrie.
+O porte 2 atomes H et 2 doublets libres : **AX_{2}E_{2}**, géométrie **coudée** (angle &lt; 109,5°). Les deux liaisons O–H sont polaires (O plus électronégatif) et, comme la molécule est coudée, leurs moments ne s'annulent pas : **H₂O est polaire**.
+:::
+:::qc E5
+Diapo 40 · Les molécules ~O2~, ~CO2~, HCl et ~CHCl3~ sont-elles polaires ?
+~O2~ : apolaire (2 atomes identiques). ~CO2~ : apolaire (liaisons polaires mais linéaire, les moments s'annulent). HCl : polaire. ~CHCl3~ : polaire (tétraèdre non symétrique).
+:::
+:::qc E6
+Diapo 45 · Butane et acétone ont la même masse molaire (58 g/mol). Explique pourquoi l'acétone fond et bout à des températures beaucoup plus élevées.
+Le butane est apolaire : seules les forces de **London** l'unissent. L'acétone a une liaison C=O polaire : en plus de London, des forces de **Keesom** (dipôle permanent–dipôle permanent). Les interactions entre molécules d'acétone sont plus fortes, il faut donc plus d'énergie thermique pour les séparer : T_{fusion} et T_{ébullition} plus hautes.
+:::
+:::
+:::serie serie-td-ouvert | Série B · TD 1, questions ouvertes | Les questions 3 et 4 du TD portent sur des structures dessinées : refais-les avec ton enseignante en séance.
+:::qc TD1
+Écris la représentation de Lewis de Cl, P, Si et S ; précise le nombre d'électrons de valence et la valence minimale.
+**Cl** (Z = 17, 3s² 3p⁵) : **7** électrons de valence (3 doublets + 1 célibataire) → valence **1**.
+**P** (Z = 15, 3s² 3p³) : **5** électrons de valence (1 doublet + 3 célibataires) → valence **3**.
+**Si** (Z = 14, 3s² 3p²) : **4** électrons de valence ; après désappariement, 4 célibataires → valence **4** (comme le carbone, dans la même colonne).
+**S** (Z = 16, 3s² 3p⁴) : **6** électrons de valence (2 doublets + 2 célibataires) → valence **2** (comme l'oxygène).
+:::
+:::qc TD2
+Les molécules ~H2S~, ~BeCl2~, ~SiO2~ et HI sont-elles polaires ?
+**~H2S~** : AX_{2}E_{2}, coudée comme l'eau → **polaire**.
+**~BeCl2~** : Be n'a que 2 électrons de valence, pas de doublet libre : AX_{2}, **linéaire** → les deux moments Be–Cl s'annulent → **apolaire**.
+**~SiO2~** (vue comme la molécule O=Si=O) : AX_{2}, linéaire comme ~CO2~ → **apolaire**. (Complément : dans la réalité, la silice solide forme un réseau géant, mais l'exercice vise la géométrie AX_{2}.)
+**HI** : une seule liaison, légèrement polaire (Δχ faible ≈ 0,5) → **polaire** (faiblement), mais très **polarisable**.
+:::
+:::
+:::serie serie-td-qcm | Série C · TD 1, les QCM | Une ou plusieurs réponses justes ; si aucune ne l'est, coche E.
+:::qcm A,B,C,D
+À propos des liaisons chimiques :
+A) La liaison H–Cl est plus polarisable que la liaison H–F. || Cl est plus gros que F : son nuage électronique se déforme plus facilement.
+B) L'association des molécules d'acétone par les interactions de Keesom explique en partie sa température de fusion plus élevée que celle du butane. || L'acétone est polaire (Keesom + London), le butane apolaire (London seul). « En partie » est juste, car London compte aussi.
+C) L'association des molécules du méthanol par des liaisons hydrogène explique son état liquide à 25 °C alors que l'éthane, de masse molaire identique, est gazeux. || C'est exactement l'exemple des diapos 48-49.
+D) L'association des molécules d'eau par des liaisons hydrogène explique sa température d'ébullition anormalement élevée. || Sans ponts H, une si petite molécule (18 g/mol) bouillirait bien en dessous de 0 °C.
+E) Aucune des propositions ci-dessus n'est vraie. || A, B, C et D sont vraies.
+:::
+:::qcm A,B,C
+À propos des interactions intermoléculaires :
+A) La présence des liaisons hydrogène dans un corps donné peut avoir un effet sur sa température de changement d'état. || Plus de cohésion → il faut chauffer plus.
+B) Une molécule neutre polarisable peut subir des interactions de Debye. || Debye = dipôle permanent (d'une molécule polaire voisine) + dipôle **induit** dans la molécule polarisable.
+C) Les températures de changement d'état sont des mesures des interactions intermoléculaires. || Elles reflètent l'énergie de cohésion à vaincre par l'agitation thermique.
+D) La solubilité du monochlorure d'iode (ICl) dans l'eau est due aux forces d'induction. || ICl est **polaire** (I et Cl n'ont pas la même électronégativité) : avec l'eau, polaire aussi, ce sont surtout des forces d'**orientation** (Keesom), pas d'induction.
+E) Aucune des propositions ci-dessus n'est vraie. || A, B et C sont vraies.
+:::
+:::qcm B,C,D
+À propos des interactions moléculaires :
+A) Plus les molécules d'un soluté engagent des interactions avec un solvant, plus la solubilité de ce soluté dans ce solvant diminue. || C'est l'inverse : plus elles interagissent avec le solvant, **plus** le soluté est soluble.
+B) Les corps qui ont des températures de changement d'état peu élevées sont des corps dont les interactions intermoléculaires sont faibles. || Peu de cohésion → peu d'énergie à fournir.
+C) Les forces d'orientation existent entre deux dipôles permanents. || Forces d'orientation = Keesom.
+D) Les forces d'orientation ne concernent que les molécules polaires. || Il faut un dipôle permanent de chaque côté, donc deux molécules polaires.
+E) Aucune des propositions ci-dessus n'est vraie. || B, C et D sont vraies.
+:::
+:::qcm B
+À propos des interactions moléculaires :
+A) Les interactions entre une espèce polaire et une espèce apolaire sont d'autant plus fortes que le moment dipolaire de l'espèce polaire est grand et que la polarisabilité de l'espèce apolaire est faible. || Il faut au contraire une polarisabilité **forte** : un nuage qui se déforme facilement donne un grand dipôle induit.
+B) Les forces de dispersion sont d'autant plus fortes que les espèces considérées possèdent des tailles importantes. || Gros nuage = très polarisable = London plus fort.
+C) La présence d'une liaison hydrogène intramoléculaire dans un corps donné a un effet direct sur la température de changement de phase de ce corps. || Un changement d'état sépare des molécules les unes des autres : il dépend des liaisons **entre** molécules. Une liaison H **à l'intérieur** d'une molécule n'agit que de façon indirecte (elle « occupe » des groupes qui ne feront plus de ponts H avec les voisines).
+D) La présence d'une liaison hydrogène correspond à une liaison chimique entre un atome d'hydrogène et un atome de carbone. || Le pont H relie un H porté par F, O ou N à un autre atome F, O ou N ; et c'est une interaction, pas une liaison covalente.
+E) Aucune des propositions ci-dessus n'est vraie. || Seule B est vraie.
+:::
+:::qcm A
+Les interactions intermoléculaires de Van der Waals sont dues à des forces :
+A) de nature électrostatique. || Attractions entre charges partielles (dipôles).
+B) de type chimique. || Elles sont physiques : aucun électron n'est mis en commun.
+C) d'énergie de liaison jusqu'à 400 kJ·mol⁻¹. || C'est l'ordre de grandeur d'une liaison **covalente** ; Van der Waals ≈ une dizaine de kJ/mol.
+D) qui diminuent lentement en fonction de la distance entre les molécules par rapport aux forces coulombiennes. || Elles diminuent au contraire **très vite** avec la distance (elles n'agissent qu'entre molécules proches).
+E) Aucune des propositions ci-dessus n'est vraie. || A est vraie.
+:::
+:::qcm B,C,D
+À propos des interactions intermoléculaires :
+A) La polarité d'une solution se mesure par sa miscibilité dans l'eau. || La polarité se mesure par le moment dipolaire (ou la constante diélectrique) ; se mélanger à l'eau n'en est qu'un indice.
+B) L'acide méthanoïque est plus soluble dans l'eau que l'acide butanoïque. || Même groupe COOH, mais la chaîne carbonée (hydrophobe) est plus longue dans l'acide butanoïque.
+C) Les forces de London existent dans toutes les molécules. || Tous les nuages électroniques fluctuent et créent des dipôles instantanés.
+D) L'existence des liaisons hydrogène entre les molécules d'eau et de méthanol explique la solubilité de ce dernier dans l'eau. || Exemple de la diapo 49.
+E) Aucune des propositions ci-dessus n'est vraie. || B, C et D sont vraies.
+:::
+<div class="note ex"><p class="tag">Contexte des questions 8 et 9 du TD</p><p>L'huile essentielle de citronnelle, utilisée comme répulsif anti-moustique, est analysée par chromatographie en phase gazeuse couplée à la spectrométrie de masse (CPG-SM). Deux composés majoritaires : le <b>myrcène</b> (~C10H16~, un hydrocarbure avec trois doubles liaisons, sans oxygène) et le <b>géraniol</b> (~C10H18O~, même squelette mais avec une fonction alcool –OH).</p></div>
+:::qcm A,B,D
+À propos du myrcène et du géraniol :
+A) Le principe de la séparation par chromatographie en phase gazeuse repose sur la température d'ébullition des composés à séparer. || Les composés les plus volatils (Teb basse) avancent plus vite dans la colonne chauffée et sortent les premiers.
+B) La température de fusion varie dans le sens : T°f Géraniol &gt; T°f Myrcène. || Le géraniol fait des liaisons hydrogène (OH) en plus des forces de Van der Waals : plus de cohésion.
+C) La température d'ébullition varie dans le sens : T°eb Géraniol &lt; T°eb Myrcène. || C'est l'inverse : grâce aux ponts H, le géraniol bout plus haut (environ 230 °C contre 167 °C pour le myrcène, valeurs hors cours).
+D) Le myrcène est élué avant le géraniol. || Plus volatil, il sort le premier de la colonne.
+E) Aucune des propositions ci-dessus n'est vraie. || A, B et D sont vraies.
+:::
+:::qcm A,C,D
+À propos du myrcène et du géraniol (suite) :
+A) La solubilité dans l'eau varie dans le sens : S Géraniol &gt; S Myrcène. || Le OH du géraniol fait des ponts H avec l'eau ; le myrcène est un hydrocarbure apolaire.
+B) La densité varie dans le sens : d Myrcène &gt; d Géraniol. || C'est l'inverse : les molécules de géraniol, attirées par les ponts H, sont plus serrées (environ 0,89 contre 0,79, valeurs hors cours).
+C) Les seules interactions qui existent entre deux molécules de myrcène sont des interactions de London. || Hydrocarbure (C et H seulement) : apolaire, donc seulement des forces de dispersion.
+D) Le géraniol peut former des liaisons hydrogène. || Il a un groupe O–H.
+E) Aucune des propositions ci-dessus n'est vraie. || A, C et D sont vraies.
+:::
+:::
+
+== entrainement | Entraînement | QCM pour vérifier que tu maîtrises le chapitre
+!lead Trois niveaux. Une ou plusieurs réponses peuvent être justes. Coche, clique sur « Vérifier », puis lis la correction de chaque proposition.
+:::serie serie-n1 | Niveau 1 · Les bases | Définitions et règles à connaître par cœur.
+:::qcm B,D | N1
+L'atome ^{40}_{20}Ca^{2+} possède :
+A) 40 protons || 40 = A = protons + neutrons.
+B) 20 protons || Z = 20.
+C) 22 électrons || Un ion 2+ a **perdu** 2 électrons : 20 − 2 = 18.
+D) 20 neutrons || A − Z = 40 − 20 = 20.
+E) 20 électrons || Ce serait vrai pour l'atome neutre, pas pour l'ion Ca^{2+}.
+:::
+:::qcm A,C | N1
+Deux isotopes d'un même élément :
+A) ont le même numéro atomique Z || C'est la définition d'un même élément.
+B) ont le même nombre de masse A || Non : leur nombre de neutrons, donc A, est différent.
+C) diffèrent par leur nombre de neutrons || Définition des isotopes.
+D) diffèrent par leur nombre de protons || Ce seraient deux éléments différents.
+:::
+:::qcm C | N1
+Le nombre quantique secondaire l :
+A) décrit la taille de l'orbitale || C'est n.
+B) peut valoir n || l va de 0 à n − 1.
+C) décrit la forme de l'orbitale (s, p, d, f) || l = 0 : s ; 1 : p ; 2 : d ; 3 : f.
+D) vaut +½ ou −½ || C'est le spin m_{s}.
+:::
+:::qcm A,D | N1
+Selon la règle de Klechkowski :
+A) 4s se remplit avant 3d || 4s est plus bas en énergie.
+B) 3d se remplit avant 4s || C'est le piège classique.
+C) 2p se remplit avant 2s || 2s (l = 0) est avant 2p.
+D) 3p se remplit avant 4s || L'ordre est … 3s, 3p, 4s, 3d…
+:::
+:::qcm B,C | N1
+L'électronégativité :
+A) diminue de gauche à droite dans une période || Elle **augmente** vers la droite.
+B) est la capacité d'un atome à attirer les électrons d'une liaison || Définition du cours.
+C) varie en sens inverse du rayon atomique || Petit atome = électrons proches du noyau = forte attraction.
+D) est maximale pour le césium || Le césium est en bas à gauche : il est le moins électronégatif. Le plus électronégatif est le fluor.
+:::
+:::qcm A,B,D | N1
+Les interactions de Van der Waals :
+A) comprennent les forces de Keesom, de Debye et de London || Les trois effets du cours.
+B) sont de nature électrostatique || Attractions entre dipôles.
+C) sont plus fortes qu'une liaison covalente || Environ 10 kJ/mol contre plusieurs centaines.
+D) existent aussi entre molécules apolaires (London) || Dipôles instantanés.
+:::
+:::
+:::serie serie-n2 | Niveau 2 · Comprendre | Il faut appliquer une règle à un cas.
+:::qcm A,C | N2
+La configuration électronique de l'azote (Z = 7) :
+A) est 1s² 2s² 2p³ || 2 + 2 + 3 = 7.
+B) comporte 5 électrons de cœur || Seuls les 2 électrons de 1s sont de cœur ; les 5 de n = 2 sont de valence.
+C) montre 3 électrons célibataires en 2p (règle de Hund) || ↑ | ↑ | ↑ : un électron par case.
+D) montre un doublet et un célibataire en 2p || Contraire à la règle de Hund.
+:::
+:::qcm B,C | N2
+La molécule d'ammoniac ~NH3~ :
+A) est de type AX_{3}, trigonale plane || L'azote porte un doublet libre : AX_{3}E_{1}.
+B) est pyramidale à base triangulaire || n + m = 4, dont un doublet libre.
+C) a des angles H–N–H inférieurs à 109,5° || Le doublet libre referme les angles (≈ 107°).
+D) est apolaire || Pyramidale, ses moments N–H ne s'annulent pas : elle est polaire.
+:::
+:::qcm D | N2
+Dans l'éthyne (acétylène) H–C≡C–H, chaque carbone est :
+A) hybridé sp³ || Il aurait 4 voisins.
+B) hybridé sp² || Il aurait 3 voisins.
+C) de géométrie trigonale || Avec 2 voisins, il est linéaire.
+D) hybridé sp, avec 2 orbitales p non hybridées qui forment les 2 liaisons π || Triple liaison = 1 σ + 2 π.
+:::
+:::qcm A,D | N2
+Quelles molécules sont apolaires ?
+A) ~CCl4~ || Tétraèdre parfait : les 4 moments C–Cl s'annulent.
+B) ~CH2Cl2~ || La symétrie est cassée : polaire.
+C) ~H2O~ || Coudée : polaire.
+D) ~CO2~ || Linéaire : apolaire.
+:::
+:::qcm B,C | N2
+Une liaison covalente de coordination :
+A) se forme quand chaque atome apporte un électron || C'est la covalente « normale ».
+B) se forme quand un atome donneur apporte un doublet à un atome accepteur || Définition (liaison dative).
+C) intervient dans la formation de ~NH4^+~ || Le doublet de N capte H^{+}.
+D) n'existe que dans les solides ioniques || Elle est covalente.
+:::
+:::
+:::serie serie-n3 | Niveau 3 · Type examen et pièges | Plusieurs notions à relier.
+:::qcm A,C | N3
+À 25 °C, le méthanol (32 g/mol) est liquide alors que l'éthane (30 g/mol) est gazeux. On peut en déduire :
+A) que les interactions entre molécules de méthanol sont plus fortes || Il faut chauffer plus pour les séparer.
+B) que la masse molaire explique la différence || Les masses sont presque identiques : ce n'est pas la cause.
+C) que le groupe O–H permet des liaisons hydrogène entre molécules de méthanol || L'éthane n'a que des H liés à C.
+D) que l'éthane fait des liaisons hydrogène avec l'eau || Il est insoluble dans l'eau.
+:::
+:::qcm B,D | N3
+On compare H–F (563 kJ/mol) et H–I (299 kJ/mol) :
+A) H–I est la liaison la plus courte || I est le plus gros atome : H–I est la plus longue.
+B) H–F est la liaison la plus forte || 563 &gt; 299.
+C) H–F est la plus polarisable || F, petit, est le moins polarisable.
+D) plus une liaison est forte, plus elle est courte || Règle de la diapo 18.
+:::
+:::qcm C | N3
+Dans le formaldéhyde H₂C=O :
+A) le carbone est sp³ || Il a 3 voisins et une double liaison.
+B) l'oxygène porte 1 doublet libre || Il en porte 2 (AX_{1}E_{2}).
+C) le carbone est sp² et la molécule est plane || 3 voisins → sp², trigonale, 120°.
+D) la double liaison C=O comporte deux liaisons σ || Une double = 1 σ + 1 π.
+:::
+:::qcm A,B,D | N3
+Le diiode ~I2~ (apolaire) est solide à température ambiante alors que le difluor ~F2~ (apolaire) est gazeux. Cela s'explique par :
+A) des forces de London plus fortes entre molécules de ~I2~ || I est beaucoup plus gros, donc plus polarisable.
+B) la plus grande polarisabilité de l'iode || Gros nuage électronique facilement déformable.
+C) des liaisons hydrogène entre molécules de ~I2~ || Il n'y a pas d'hydrogène.
+D) le fait que les forces de dispersion augmentent avec la taille des molécules || Question 4B du TD.
+:::
+:::
+== lexique | Lexique | Tous les mots techniques du chapitre
+:::lexique
+Atome | Plus petite particule d'un élément : un noyau (protons + neutrons) entouré d'électrons. | grec <i>atomos</i>, « qu'on ne peut couper »
+Nucléon | Particule du noyau : proton ou neutron. | latin <i>nucleus</i>, « noyau »
+Nucléide | Espèce atomique dont les nombres de protons, de neutrons et d'électrons sont fixés. | de « noyau »
+Nombre de masse (A) | Nombre de nucléons : protons + neutrons. |
+Numéro atomique (Z) | Nombre de protons ; il définit l'élément chimique. |
+Isotopes | Atomes d'un même élément (même Z) qui diffèrent par leur nombre de neutrons. | grec <i>isos</i>, « égal », et <i>topos</i>, « lieu » : même case du tableau
+Ion | Atome ou molécule chargé : cation (+, a perdu des e⁻) ou anion (−, a gagné des e⁻). | grec <i>ion</i>, « qui va »
+Orbitale atomique | Région de l'espace où la probabilité de trouver l'électron est forte. | latin <i>orbita</i>, « trace d'une roue »
+Principe d'incertitude | Heisenberg : on ne peut connaître précisément à la fois la position et la vitesse d'une particule. |
+Nombre quantique principal (n) | Taille de l'orbitale, couche K, L, M, N (n = 1, 2, 3, 4). | latin <i>quantum</i>, « combien »
+Nombre quantique secondaire (l) | Forme de l'orbitale (s, p, d, f) ; 0 ≤ l ≤ n − 1. Aussi appelé azimutal. |
+Nombre quantique magnétique (m) | Orientation de l'orbitale ; −l ≤ m ≤ +l. |
+Spin (m_{s}) | Sens de rotation de l'électron : +½ ou −½. | anglais <i>to spin</i>, « tourner »
+Principe de Pauli | Deux électrons d'un atome ne peuvent avoir les 4 mêmes nombres quantiques : 2 e⁻ maximum par orbitale. |
+Règle de Klechkowski | Ordre de remplissage des sous-couches : 1s 2s 2p 3s 3p 4s 3d… |
+Règle de Hund | Dans des orbitales de même énergie, un électron par case avant d'apparier. |
+Électrons de valence | Électrons de la couche externe, qui forment les liaisons. | latin <i>valere</i>, « valoir »
+Représentation de Lewis | Schéma qui montre les électrons de valence : points (célibataires) et traits (doublets). | du chimiste G. N. Lewis
+Règle de l'octet | Un atome tend à s'entourer de 8 électrons de valence (2 pour H : règle du duet). | latin <i>octo</i>, « huit »
+Charge formelle | e⁻ de valence de l'atome libre − e⁻ des doublets libres − ½ e⁻ partagés. |
+Électronégativité | Capacité d'un atome à attirer vers lui les électrons d'une liaison. |
+Liaison ionique | Attraction électrostatique entre ions de charges opposées (Δχ &gt; 1,7). |
+Liaison covalente | Mise en commun d'une paire d'électrons entre deux atomes. | latin <i>co</i>, « ensemble », et <i>valere</i>
+Liaison covalente polaire | Liaison covalente avec des charges partielles δ+ et δ− (0,4 &lt; Δχ &lt; 1,7). |
+Liaison de coordination | Liaison covalente où les deux électrons viennent du même atome (donneur → accepteur). | aussi appelée dative
+Énergie de liaison | Énergie libérée quand la liaison se forme (à fournir pour la rompre). |
+Liaison σ (sigma) | Liaison forte par recouvrement axial des orbitales. |
+Liaison π (pi) | Liaison plus faible par recouvrement latéral de deux orbitales p. |
+VSEPR | Modèle de la répulsion des paires électroniques de valence (Gillespie) : AX_{n}E_{m}. | Valence Shell Electron Pair Repulsion
+Hybridation | Mélange d'orbitales s et p qui donne des orbitales hybrides de même énergie (sp³, sp², sp). | latin <i>hybrida</i>, « de sang mêlé »
+Moment dipolaire | Vecteur μ = δ × d qui mesure la polarité ; unité pratique le Debye (1 D = 3,33 × 10^{−30} C·m). |
+Polarisabilité | Facilité du nuage électronique à se déformer et à créer un dipôle induit. |
+Forces de Keesom | Interactions d'orientation entre deux dipôles permanents. |
+Forces de Debye | Interactions d'induction entre un dipôle permanent et un dipôle induit. |
+Forces de London | Interactions de dispersion entre dipôles instantanés ; existent entre toutes les molécules. |
+Liaison hydrogène | Interaction entre un H lié à un atome très électronégatif et un autre atome très électronégatif porteur d'un doublet (F, O, N). | aussi appelée pont hydrogène
+:::
+== resume | L'essentiel | Ce qu'il faut savoir le jour du contrôle
+:::recap
+- ^{A}_{Z}X^{q} : A = protons + neutrons, Z = protons, électrons = Z − q. Les **isotopes** ont le même Z mais pas le même nombre de neutrons.
+- Modèles : Thomson → Rutherford → Bohr (orbites quantifiées) → Schrödinger (orbitales = régions de forte probabilité). **Heisenberg** : position et vitesse ne sont pas connues ensemble.
+- **4 nombres quantiques** : n (taille, 1 à ∞), l (forme, 0 à n − 1 : s, p, d, f), m (orientation, −l à +l), m_{s} (spin ±½). s : 1 orbitale/2 e⁻ ; p : 3/6 ; d : 5/10 ; f : 7/14.
+- Remplissage : **Pauli** (2 e⁻ max par case, spins opposés), **Aufbau + Klechkowski** (1s 2s 2p 3s 3p **4s 3d** 4p…), **Hund** (un e⁻ par case avant d'apparier).
+- **Lewis** : électrons de valence en points et traits. Métaux → cations ; non-métaux → anions ; but : la structure d'un **gaz noble** (octet).
+- Liaison = minimum d'énergie ; **plus forte = plus courte** ; C≡C (120 pm, 812 kJ/mol) &gt; C=C (134 pm, 615) &gt; C–C (154 pm, ≈ 345).
+- **σ** = recouvrement axial (fort) ; **π** = latéral (faible). Simple = σ ; double = σ + π ; triple = σ + 2π.
+- Δχ &gt; 1,7 : **ionique** ; 0,4 à 1,7 : **covalente polaire** ; &lt; 0,4 : **covalente**. χ augmente vers la droite et vers le haut, comme EI_{1}, à l'inverse du rayon.
+- Charge formelle = valence libre − e⁻ libres − ½ e⁻ partagés (ex. +1 sur N dans ~NH4^+~).
+- **VSEPR AX_{n}E_{m}** : n + m = 2 linéaire 180°, 3 trigonal 120°, 4 tétraèdre 109,5°. ~CH4~ AX_{4}, ~NH3~ AX_{3}E_{1} pyramide, ~H2O~ AX_{2}E_{2} coudée.
+- Carbone : 4 voisins **sp³** (tétraèdre), 3 voisins **sp²** (plan, 1 p libre → 1 π), 2 voisins **sp** (linéaire, 2 p → 2 π).
+- Molécule polaire = liaisons polaires **et** somme vectorielle non nulle (~H2O~, ~SO2~, ~CHCl3~ polaires ; ~CO2~, ~CCl4~ apolaires). μ = δ·d ; 1 D = 3,33 × 10^{−30} C·m.
+- Van der Waals (≈ 10 kJ/mol) : **Keesom** (2 permanents), **Debye** (permanent + induit), **London** (instantanés, partout, augmente avec la taille).
+- **Liaison H** : H lié à F, O ou N + atome F, O ou N avec doublet ; plus forte que VdW ; explique l'eau liquide, le méthanol liquide et soluble.
+:::

@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mesure 2 · Lentilles, œil et instruments</title>
+<meta name="description" content="Fiche de révision du CM2 de Mesure et modélisation : stigmatisme, conditions de Gauss, foyers, lentilles minces, vergence, construction des images, relation de conjugaison, grandissement, et pour le TD : miroirs, œil, défauts de la vision, loupe, microscope, lunette, avec exercices corrigés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="mesure.html"><span class="brand__mark">RA2</span><span class="brand__sub">Mesures et modélisation</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="mesure.html">Mesure &amp; modélisation</a>
+      <a href="mesure1.html">1 · Optique</a>
+      <a href="mesure2.html" aria-current="page">2 · Lentilles</a>
+      <a href="mesure3.html">3 · Imagerie</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">I · Objets et images</a>
+          <ol>
+            <li><a href="#m2-conjugues">1.1 Points conjugués</a></li>
+            <li><a href="#m2-gauss">1.2 Conditions de Gauss</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">II · Les lentilles minces</a>
+          <ol>
+            <li><a href="#m2-lentille">2.1 La lentille mince</a></li>
+            <li><a href="#m2-foyers">2.2 Centre optique et foyers</a></li>
+            <li><a href="#m2-construction">2.3 Construire une image</a></li>
+            <li><a href="#m2-relations">2.4 Conjugaison et grandissement</a></li>
+          </ol>
+        </li>
+        <li><a href="#complements">III · Compléments pour le TD</a>
+          <ol>
+            <li><a href="#m2-miroirs">3.1 Les miroirs</a></li>
+            <li><a href="#m2-oeil">3.2 L'œil et ses défauts</a></li>
+            <li><a href="#m2-instruments">3.3 Loupe, microscope, lunette</a></li>
+          </ol>
+        </li>
+        <li><a href="#exos">Exercices corrigés</a></li>
+        <li><a href="#entrainement">QCM pour vérifier que tu maîtrises le cours</a></li>
+        <li><a href="#lexique">Tous les mots techniques du cours</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Cours 2 sur 3 · Mesures et modélisation · CM2 Lentilles et construction géométrique · Ouadi Beya · 34 diapos + compléments du TD</p>
+      <h1>Lentilles, œil et instruments d'optique</h1>
+<p class="lead">Une <b>lentille</b> est un morceau de verre qui dévie la lumière pour former une <b>image</b>. Ton œil en contient une (le cristallin), tes lunettes aussi, et tous les instruments de santé qui « voient » (microscope, endoscope, ophtalmoscope) en utilisent. Ce cours t'apprend à <b>construire</b> l'image donnée par une lentille et à la <b>calculer</b>. La deuxième moitié de la fiche ajoute ce dont tu as besoin pour le grand TD : les miroirs, l'œil et ses défauts, la loupe, le microscope et la lunette.</p>
+<div class="objectifs">
+<h2>Le plan du cours <span class="src">diapo 2</span></h2>
+<ol><li>Introduction : objet et image, réels ou virtuels</li><li>Stigmatisme et aplanétisme</li><li>Approximation de Gauss</li><li>Propriétés d'une lentille ; lentille convergente ou divergente</li><li>Construction géométrique et relations (conjugaison, grandissement)</li><li>Pour le TD : miroirs, œil, instruments (compléments hors diapos)</li></ol>
+</div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Partie I · diapos 3 à 9</p>
+        <h2>Objets, images et conditions de Gauss</h2>
+      </header>
+
+      <article class="notion" id="m2-conjugues">
+        <h3><span class="num">1.1</span> Objet, image, points conjugués <span class="src">diapos 3 à 6</span></h3>
+<p>Soit un système optique (S) et une source ponctuelle de lumière en A. Si toute la lumière issue de A <b>converge en A'</b> après avoir traversé (S), alors <b>A' est l'image de A</b> à travers (S). On dit que A et A' sont <b>conjugués</b> par le système.</p>
+<ul><li>Les rayons qui partent de A, <b>avant</b> le système, appartiennent à l'<b>espace objet</b>.</li><li>Les rayons qui sortent du système et convergent vers A' appartiennent à l'<b>espace image</b>.</li></ul>
+<div class="table-wrap"><table><caption>Les 4 situations <span class="src">diapos 4-5</span></caption><thead><tr><th>Situation</th><th>Faisceau</th></tr></thead><tbody><tr><td><b>Objet réel</b></td><td>le faisceau incident <b>diverge</b> à partir d'un point A situé dans l'espace objet</td></tr><tr><td><b>Objet virtuel</b></td><td>le faisceau diverge à partir d'un point A qui n'est <b>pas</b> dans l'espace objet (il converge vers un point derrière le système)</td></tr><tr><td><b>Image réelle</b></td><td>le faisceau émergent <b>converge</b> vers un point A' de l'espace image</td></tr><tr><td><b>Image virtuelle</b></td><td>sinon : ce sont les <b>prolongements</b> des rayons (en pointillés) qui se coupent en A'</td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>En pratique : un <b>objet est réel si on peut le toucher</b> ; une <b>image est réelle si on peut la recueillir sur un écran</b> sans utiliser un autre système optique. Les prolongements de rayons (trajets que la lumière ne suit pas vraiment) se dessinent <b>en pointillés</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="m2-gauss">
+        <h3><span class="num">1.2</span> Stigmatisme, aplanétisme et conditions de Gauss <span class="src">diapos 7 à 9</span></h3>
+<div class="note def">
+<p class="tag">Stigmatisme rigoureux</p>
+<p>Un système est <b>rigoureusement stigmatique</b> pour le couple (A, A') si <b>tous</b> les rayons issus de A passent par A' après le système. Seul le <b>miroir plan</b> est rigoureusement stigmatique pour tous les points.</p>
+</div>
+<div class="note def">
+<p class="tag">Aplanétisme rigoureux</p>
+<p>A et A' sont conjugués sur l'axe optique ; B est un point du <b>plan transverse</b> (perpendiculaire à l'axe) passant par A. Le système est <b>aplanétique</b> si l'image B' de B se trouve dans le plan transverse passant par A'. Un <b>plan objet</b> donne alors un <b>plan image</b> (pas d'image courbée).</p>
+</div>
+<div class="note def">
+<p class="tag">Conditions de Gauss (stigmatisme approché)</p>
+<p>On n'utilise que des rayons <b>proches de l'axe optique</b> (rayons proches du centre de la lentille) et <b>peu inclinés</b> sur l'axe. Les angles sont alors si petits qu'on peut les confondre avec leur sinus ou leur tangente : <b>sin θ ≈ tan θ ≈ θ</b> (en radians). Le système est alors <b>approximativement stigmatique et aplanétique</b> : l'image est nette.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · pourquoi on ferme le diaphragme</p>
+<p>Les rayons qui passent par le bord d'une lentille sont mal focalisés (image floue). En fermant le diaphragme d'un appareil photo (ou quand ta pupille se resserre en plein soleil), on ne garde que les rayons centraux : on se rapproche des conditions de Gauss et l'image est plus nette.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Partie II · diapos 10 à 26</p>
+        <h2>Les lentilles minces</h2>
+      </header>
+
+      <article class="notion" id="m2-lentille">
+        <h3><span class="num">2.1</span> Qu'est-ce qu'une lentille mince ? <span class="src">diapos 12 à 16</span></h3>
+<div class="note def">
+<p class="tag">Lentille sphérique et lentille mince</p>
+<p>Une <dfn>lentille sphérique</dfn> est un milieu transparent (le plus souvent du verre) limité par <b>deux calottes sphériques</b> (ou une calotte et une face plane).</p>
+<p>Une <dfn>lentille mince</dfn> est une lentille dont l'<b>épaisseur e sur l'axe est petite</b> devant les rayons des calottes.</p>
+</div>
+<div class="duo">
+<div class="note def">
+<p class="tag">Lentille convergente</p>
+<p><b>Bords minces</b> (plus épaisse au centre). Elle <b>rabat</b> les rayons vers l'axe : un faisceau parallèle ressort <b>convergent</b> en F'.</p>
+<p>Symbole : un trait vertical avec deux flèches tournées <b>vers l'extérieur</b> (↕).</p>
+</div>
+<div class="note def">
+<p class="tag">Lentille divergente</p>
+<p><b>Bords épais</b> (plus mince au centre). Elle <b>écarte</b> les rayons de l'axe : un faisceau parallèle ressort <b>divergent</b>.</p>
+<p>Symbole : un trait vertical avec deux flèches tournées <b>vers l'intérieur</b>.</p>
+</div>
+</div>
+<div class="note def">
+<p class="tag">Formule des lunettiers <span class="src">diapo 13</span></p>
+<p><b>V = 1/f' = (n − 1) × (1/R<sub>1</sub> − 1/R<sub>2</sub>)</b></p>
+<p>n : indice du verre ; R<sub>1</sub> et R<sub>2</sub> : rayons de courbure algébriques des deux faces (mesurés depuis la face vers son centre, positifs dans le sens de la lumière).</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Bords minces = Bonne convergence</b> » ; une loupe (convergente) est <b>bombée au centre</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="m2-foyers">
+        <h3><span class="num">2.2</span> Centre optique, foyers, distance focale <span class="src">diapos 10-11, 17 à 23</span></h3>
+<div class="table-wrap"><table><caption>Les points remarquables d'une lentille</caption><thead><tr><th>Point</th><th>Définition</th><th>Propriété</th></tr></thead><tbody><tr><td><b>Centre optique O</b></td><td>point où l'axe optique rencontre la lentille</td><td>tout rayon qui passe par O <b>n'est pas dévié</b></td></tr><tr><td><b>Foyer principal image F'</b></td><td>image d'un objet à l'<b>infini</b> sur l'axe</td><td>(convergente) les rayons incidents parallèles à l'axe <b>convergent</b> en F' ; (divergente) ils <b>semblent provenir</b> de F'</td></tr><tr><td><b>Foyer principal objet F</b></td><td>point dont l'image est <b>rejetée à l'infini</b></td><td>un rayon dont la direction passe par F ressort <b>parallèle à l'axe</b></td></tr><tr><td><b>Plan focal image</b></td><td>plan perpendiculaire à l'axe contenant F'</td><td>des rayons parallèles entre eux mais inclinés sur l'axe convergent en un point de ce plan</td></tr><tr><td><b>Plan focal objet</b></td><td>plan perpendiculaire à l'axe contenant F</td><td></td></tr></tbody></table></div>
+<ul><li>On oriente l'axe <b>dans le sens de la lumière</b>. La <b>distance focale</b> est la valeur algébrique <b>f' = OF'</b> : <b>positive</b> pour une lentille convergente, <b>négative</b> pour une divergente.</li><li>F et F' sont <b>symétriques</b> par rapport à O : <b>OF' = −OF</b>.</li></ul>
+<div class="note def">
+<p class="tag">Vergence</p>
+<p><b>V = 1 / f'</b>, avec f' en <b>mètres</b> : V s'exprime en <b>dioptries</b> (symbole δ).</p>
+<p><b>V &gt; 0</b> : lentille <b>convergente</b> · <b>V &lt; 0</b> : lentille <b>divergente</b>.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · les lunettes</p>
+<p>Une ordonnance « −2,00 » veut dire V = −2 δ : lentille divergente de distance focale f' = 1/(−2) = −0,5 m = <b>−50 cm</b> (verre de myope). « +3 » : convergente, f' = 33 cm (verre de presbyte).</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>La vergence se calcule avec f' <b>en mètres</b>, pas en centimètres : f' = 20 cm → V = 1/0,20 = <b>5 δ</b> (et non 1/20).</p>
+</div>
+      </article>
+      <article class="notion" id="m2-construction">
+        <h3><span class="num">2.3</span> Construire une image : les 3 rayons <span class="src">diapos 24 à 26</span></h3>
+<p>Pour trouver l'image A'B' d'un objet AB (A sur l'axe, B en haut), on trace <b>deux</b> des <b>trois rayons particuliers</b> issus de B ; leur intersection donne B', et A' est au pied de B' sur l'axe.</p>
+<ol class="steps"><li><span>Le rayon qui passe par le <b>centre optique O</b> n'est <b>pas dévié</b>.</span></li><li><span>Le rayon issu de B <b>parallèle à l'axe</b> ressort en passant par le <b>foyer image F'</b>.</span></li><li><span>Le rayon issu de B qui passe par le <b>foyer objet F</b> ressort <b>parallèle à l'axe</b>.</span></li></ol>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 600 270" role="img" aria-labelledby="m2-s1-t">
+<title id="m2-s1-t">Objet AB, lentille convergente, foyers F et F prime, trois rayons qui se croisent en B prime sous l'axe</title>
+<defs><marker id="m2-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowh"/></marker>
+<marker id="m2-fle" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<line x1="40" y1="150" x2="580" y2="150" class="sv-l"/>
+<line x1="300" y1="40" x2="300" y2="260" class="sv-l" style="stroke-width:2.5" marker-start="url(#m2-fl)" marker-end="url(#m2-fl)"/>
+<circle cx="300" cy="150" r="3.5" class="f-ink"/><text x="306" y="168" class="sv-ts">O</text>
+<circle cx="220" cy="150" r="3.5" class="f-ink"/><text x="214" y="170" class="sv-tb">F</text>
+<circle cx="380" cy="150" r="3.5" class="f-ink"/><text x="376" y="170" class="sv-tb">F'</text>
+<line x1="140" y1="150" x2="140" y2="100" class="sv-lh" style="stroke-width:3" marker-end="url(#m2-fl)"/>
+<text x="134" y="170" class="sv-tb">A</text><text x="130" y="94" class="sv-tb">B</text>
+<line x1="460" y1="150" x2="460" y2="200" class="sv-lh" style="stroke-width:3" marker-end="url(#m2-fl)"/>
+<text x="456" y="140" class="sv-tb">A'</text><text x="466" y="214" class="sv-tb">B'</text>
+<polyline points="140,100 300,100 460,200" class="sv-le" style="fill:none"/>
+<line x1="140" y1="100" x2="460" y2="200" class="sv-le" style="stroke-dasharray:6 4"/>
+<polyline points="140,100 300,200 460,200" class="sv-le" style="fill:none;opacity:.6"/>
+<text x="170" y="92" class="sv-ts">① parallèle → ressort par F'</text>
+<text x="330" y="132" class="sv-ts">② par O : pas dévié</text>
+<text x="96" y="230" class="sv-ts">③ par F → ressort parallèle</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> Construction de l'image d'un objet réel placé à 2f' devant une lentille convergente : l'image est réelle, renversée, de même taille (γ = −1).</figcaption>
+</figure>
+<ul><li><b>Lentille convergente</b>, objet réel <b>avant F</b> : image <b>réelle</b>, <b>renversée</b>, de l'autre côté de la lentille.</li><li><b>Lentille convergente</b>, objet <b>entre F et O</b> : les rayons ressortent divergents ; leurs <b>prolongements</b> donnent une image <b>virtuelle</b>, <b>droite</b> et <b>agrandie</b>, du même côté que l'objet : c'est la <b>loupe</b>.</li><li><b>Lentille divergente</b>, objet réel : image toujours <b>virtuelle</b>, <b>droite</b> et <b>plus petite</b>, entre F' et O.</li></ul>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Parallèle → par F' ; par F → parallèle ; par O → tout droit</b> ».</p>
+</div>
+      </article>
+      <article class="notion" id="m2-relations">
+        <h3><span class="num">2.4</span> La relation de conjugaison et le grandissement <span class="src">diapos 27 à 33</span></h3>
+<div class="note def">
+<p class="tag">Relation de conjugaison de Descartes (origine au centre O)</p>
+<p><b>1/OA' − 1/OA = 1/f' = V</b></p>
+<p>OA et OA' sont des <b>valeurs algébriques</b> (axe orienté dans le sens de la lumière) : un objet réel a <b>OA &lt; 0</b> ; une image réelle (après la lentille) a <b>OA' &gt; 0</b> ; une image virtuelle a OA' &lt; 0.</p>
+</div>
+<div class="note def">
+<p class="tag">Grandissement</p>
+<p><b>γ = A'B' / AB = OA' / OA</b> (sans unité)</p>
+<ul><li><b>γ &gt; 0</b> : image <b>droite</b> (même sens que l'objet) ; <b>γ &lt; 0</b> : image <b>renversée</b>.</li><li><b>|γ| &gt; 1</b> : image <b>agrandie</b> ; <b>|γ| &lt; 1</b> : image <b>rétrécie</b>.</li><li>Le grandissement dépend de la <b>lentille</b> et de la <b>position de l'objet</b>.</li></ul>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · la méthode de calcul</p>
+<p>Lentille convergente f' = 10 cm, objet réel de 2 cm à 30 cm devant : OA = −30 cm.</p>
+<p>1/OA' = 1/f' + 1/OA = 1/10 − 1/30 = 2/30 → <b>OA' = +15 cm</b> (image réelle, après la lentille).</p>
+<p>γ = OA'/OA = 15/(−30) = <b>−0,5</b> → image <b>renversée</b> et <b>2 fois plus petite</b> : A'B' = −0,5 × 2 = −1 cm.</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Le signe « − » de la relation est sur 1/OA : <b>1/OA' − 1/OA</b>. Et n'oublie pas qu'un objet réel donne <b>OA négatif</b> : 1/OA' = 1/f' + 1/OA (on ajoute un nombre négatif).</p>
+</div>
+<div class="table-wrap"><table><caption>Où est l'image ? (lentille convergente, objet réel)</caption><thead><tr><th>Position de l'objet</th><th>Image</th><th>Exemple</th></tr></thead><tbody><tr><td>très loin (à l'infini)</td><td>dans le plan focal image F'</td><td>appareil photo, œil au repos</td></tr><tr><td>au-delà de 2f</td><td>réelle, renversée, plus petite, entre F' et 2f'</td><td>appareil photo</td></tr><tr><td>à 2f</td><td>réelle, renversée, même taille (γ = −1), à 2f'</td><td>photocopie 1:1</td></tr><tr><td>entre 2f et F</td><td>réelle, renversée, agrandie, au-delà de 2f'</td><td>projecteur</td></tr><tr><td>en F</td><td>rejetée à l'infini</td><td>œil qui regarde sans accommoder dans une loupe</td></tr><tr><td>entre F et O</td><td>virtuelle, droite, agrandie</td><td>loupe</td></tr></tbody></table></div>
+      </article>
+    </section>
+
+    <section class="chap" id="complements">
+      <header>
+        <p class="eyebrow">Compléments pour le TD · hors diapos</p>
+        <h2>Miroirs, œil et instruments</h2>
+      </header>
+<p class="muted" style="max-width: var(--measure)">Le grand TD d'optique (séries B, C et D) utilise des notions qui ne sont pas sur les diapos du CM. Elles sont expliquées ici, en encadrés « Complément hors cours » quand il le faut, avec la même méthode que pour les lentilles.</p>
+      <article class="notion" id="m2-miroirs">
+        <h3><span class="num">3.1</span> Les miroirs <span class="src">TD série B</span></h3>
+<div class="note plus">
+<p class="tag">Complément hors cours · miroir plan et miroirs sphériques</p>
+<ul><li><b>Miroir plan</b> : il donne d'un objet réel une image <b>virtuelle</b>, <b>droite</b>, de même taille, <b>symétrique</b> de l'objet par rapport au miroir. Il est rigoureusement stigmatique.</li><li><b>Miroir sphérique</b> : une calotte de sphère réfléchissante, de <b>centre C</b> et de <b>sommet S</b> ; rayon de courbure R = SC. <b>Concave</b> (creux, convergent, C devant) ou <b>convexe</b> (bombé, divergent, C derrière).</li><li>Le <b>foyer</b> F (objet et image confondus) est au <b>milieu de SC</b> : <b>SF = SC/2</b>.</li><li><b>Relation de conjugaison</b> (origine au sommet) : <b>1/SA' + 1/SA = 2/SC = 1/SF</b>. <b>Grandissement</b> : <b>γ = −SA'/SA</b>.</li></ul>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · le miroir du dentiste (TD B.9)</p>
+<p>Placé à 5 mm d'une dent, il en donne une image <b>droite</b> et <b>agrandie 3 fois</b> : γ = +3. SA = −0,5 cm → SA' = −γ × SA = <b>+1,5 cm</b> (image virtuelle, derrière le miroir). 1/SF = 1/1,5 + 1/(−0,5) = −1,333 → <b>SF = −0,75 cm</b> ; R = SC = 2 SF = −1,5 cm : miroir <b>concave</b>, R = 1,5 cm. Un miroir concave grossit quand l'objet est entre le foyer et le miroir (comme le miroir de maquillage).</p>
+</div>
+      </article>
+      <article class="notion" id="m2-oeil">
+        <h3><span class="num">3.2</span> L'œil : un appareil photo vivant <span class="src">TD série C</span></h3>
+<div class="note plus">
+<p class="tag">Complément hors cours · le modèle simplifié de l'œil</p>
+<ul><li>Le <b>cristallin</b> est une <b>lentille convergente</b> de vergence <b>variable</b> ; la <b>rétine</b> est l'<b>écran</b>, à distance fixe (15 mm dans le TD). Pour voir net, l'image doit se former <b>sur la rétine</b>.</li><li><b>Accommodation</b> : le cristallin se bombe (sa vergence augmente) pour voir net de près.</li><li><b>Punctum remotum (PR)</b> : le point le plus <b>éloigné</b> vu net <b>sans accommoder</b> (œil au repos). <b>Punctum proximum (PP)</b> : le point le plus <b>proche</b> vu net en accommodant au <b>maximum</b>.</li><li><b>Amplitude d'accommodation</b> : A = V<sub>max</sub> − V<sub>min</sub> = 1/d<sub>PP</sub> − 1/d<sub>PR</sub> (distances en m, en valeur positive).</li><li><b>Œil normal (emmétrope)</b> : PR à l'<b>infini</b>, PP ≈ <b>25 cm</b> chez l'adulte.</li></ul>
+</div>
+<div class="table-wrap"><table><caption>Les défauts de la vision (amétropies)</caption><thead><tr><th>Défaut</th><th>Ce qui se passe</th><th>PR</th><th>Correction</th></tr></thead><tbody><tr><td><b>Myopie</b></td><td>œil <b>trop convergent</b> (ou trop long) : l'image d'un objet lointain se forme <b>devant</b> la rétine</td><td>à distance <b>finie</b> (on voit flou de loin)</td><td>lentille <b>divergente</b>, f' = −d<sub>PR</sub> (verre collé à l'œil)</td></tr><tr><td><b>Hypermétropie</b></td><td>œil <b>pas assez convergent</b> (ou trop court) : l'image se forme <b>derrière</b> la rétine</td><td>« au-delà de l'infini » (virtuel)</td><td>lentille <b>convergente</b></td></tr><tr><td><b>Presbytie</b></td><td>avec l'âge, le cristallin perd sa souplesse : l'<b>amplitude d'accommodation diminue</b>, le PP s'éloigne</td><td>inchangé</td><td>lentille <b>convergente</b> pour voir de près (verres à double foyer, progressifs)</td></tr></tbody></table></div>
+<div class="note def">
+<p class="tag">Acuité visuelle (TD C.4)</p>
+<p>Capacité à distinguer deux points proches. On mesure le plus petit angle α (en <b>minutes d'arc</b>, 1° = 60', 1' = 60'') sous lequel on les sépare. <b>AV = 1/α</b> exprimée en <b>dixièmes</b> : α = 1' → AV = <b>10/10</b> (vision normale) ; α = 2' → 5/10. Les acuités des deux yeux <b>ne s'additionnent pas</b>.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« Le <b>myope</b> voit bien de <b>près</b> et mal de loin : il porte des verres <b>creux</b> (divergents) ». « L'<b>hypermétrope</b> et le <b>presbyte</b> ont besoin d'un coup de <b>pouce</b> convergent ».</p>
+</div>
+      </article>
+      <article class="notion" id="m2-instruments">
+        <h3><span class="num">3.3</span> Loupe, microscope et lunettes <span class="src">TD série D</span></h3>
+<div class="note plus">
+<p class="tag">Complément hors cours · les instruments</p>
+<ul><li><b>Loupe</b> : lentille convergente ; l'objet est placé entre F et O (ou en F pour regarder sans accommoder, image à l'infini). <b>Grossissement</b> G = α'/α (angle sous lequel on voit l'image / angle de l'objet vu à l'œil nu au PP). Sans accommoder : <b>G = d<sub>m</sub>/f'</b> ; <b>grossissement commercial</b> G<sub>c</sub> = 0,25 × V (avec d<sub>m</sub> = 25 cm).</li><li><b>Microscope</b> : un <b>objectif</b> (très convergent) donne une image réelle agrandie, observée avec un <b>oculaire</b> qui sert de loupe. <b>Puissance intrinsèque</b> P<sub>i</sub> = Δ / (f'<sub>1</sub> × f'<sub>2</sub>), où Δ est l'intervalle optique (distance F'<sub>1</sub>F<sub>2</sub>) ; <b>grossissement commercial</b> G<sub>c</sub> = P<sub>i</sub> / 4.</li><li><b>Lunette astronomique</b> : objectif de grande focale + oculaire de petite focale, F'<sub>1</sub> = F<sub>2</sub> (système <b>afocal</b> : image à l'infini) ; <b>G = f'<sub>1</sub> / f'<sub>2</sub></b> ; image <b>renversée</b>. Le <b>cercle oculaire</b> (image de l'objectif par l'oculaire) est l'endroit où placer l'œil.</li><li><b>Lunette terrestre (de Galilée)</b> : l'oculaire est <b>divergent</b> : l'image est <b>droite</b>.</li></ul>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="exos">
+      <header>
+        <p class="eyebrow">Exercices du TD 02 et du TD 1</p>
+        <h2>Lentilles, miroirs, œil, instruments : corrigés pas à pas</h2>
+      </header>
+<div class="serie" id="serie-td02">
+<header><h3>Série A · TD 02 · Lentilles convergentes</h3></header>
+<p class="consigne">Fais le calcul ET la construction à l'échelle sur papier.</p>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 1</span><span class="q-body">Une lentille convergente a une vergence V = 5 δ. Un objet AB de 10 mm est à 30 cm du centre optique. 1) Position de l'image. 2) Caractéristiques. 3) Grandissement.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>Focale</b> : f' = 1/V = 1/5 = 0,2 m = <b>20 cm</b>.</p>
+<p><b>1)</b> OA = −30 cm. 1/OA' = 1/20 + 1/(−30) = 3/60 − 2/60 = 1/60 → <b>OA' = +60 cm</b>.</p>
+<p><b>3)</b> γ = OA'/OA = 60/(−30) = <b>−2</b> → A'B' = −2 × 10 = <b>−20 mm</b>.</p>
+<p><b>2)</b> Image <b>réelle</b> (OA' &gt; 0, captable sur un écran), <b>renversée</b> (γ &lt; 0), <b>2 fois plus grande</b> (|γ| = 2). L'objet est entre 2f (40 cm) et F (20 cm) : cohérent avec le tableau.</p>
+<p><b>Construction</b> (échelle horizontale 1/10) : F à 2 cm de O, F' à 2 cm, objet à 3 cm ; on trace le rayon parallèle (→ F') et le rayon par O.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 2</span><span class="q-body">Pour chaque cas, où placer l'objet ? 1) image virtuelle ; 2) l'œil n'accommode pas ; 3) image réelle ; 4) image dans F' ; 5) grandissement positif ; 6) γ = −1.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>1)</b> Objet <b>entre F et O</b> (loupe).</p>
+<p><b>2)</b> L'œil n'accommode pas quand l'image est <b>à l'infini</b> : objet <b>dans le plan focal objet F</b>.</p>
+<p><b>3)</b> Objet réel <b>avant F</b> (plus loin que F).</p>
+<p><b>4)</b> Image en F' : objet <b>à l'infini</b>.</p>
+<p><b>5)</b> γ &gt; 0 (image droite) : objet <b>entre F et O</b> (image virtuelle).</p>
+<p><b>6)</b> γ = −1 : objet à <b>2f</b> devant (OA = −2f'), image à <b>2f'</b> derrière (schéma 1 de cette fiche).</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 3</span><span class="q-body">Un objet réel AB, droit, de 1 cm, est à 6 cm devant une lentille convergente de focale 4 cm. 1) Vergence ? 2) Position, taille, nature de l'image. 4) Grandissement.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>1)</b> V = 1/0,04 = <b>25 δ</b>.</p>
+<p><b>2)</b> OA = −6 cm : 1/OA' = 1/4 − 1/6 = 3/12 − 2/12 = 1/12 → <b>OA' = +12 cm</b>.</p>
+<p><b>4)</b> γ = 12/(−6) = <b>−2</b> → A'B' = <b>−2 cm</b>.</p>
+<p><b>Nature</b> : image <b>réelle</b>, <b>renversée</b>, <b>2 fois plus grande</b>, à 12 cm derrière la lentille.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 4</span><span class="q-body">Un objet AB de 10 mm donne une image agrandie avec γ = −3. Calcule la distance focale sachant que AA' = 100 mm.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>Étape 1</b> : γ = OA'/OA = −3 → OA' = −3 × OA.</p>
+<p><b>Étape 2</b> : AA' = OA' − OA = −3 OA − OA = −4 OA = 100 mm → <b>OA = −25 mm</b>, <b>OA' = +75 mm</b>.</p>
+<p><b>Étape 3</b> : 1/f' = 1/OA' − 1/OA = 1/75 + 1/25 = 1/75 + 3/75 = 4/75 → <b>f' = 18,75 mm</b>.</p>
+</div></details>
+</div>
+</div>
+<div class="serie" id="serie-td1-b">
+<header><h3>Série B · TD 1 · Lentilles minces et miroirs</h3></header>
+<p class="consigne">B.2, B.3, B.8 et B.9.</p>
+<div class="qc">
+<p class="q"><span class="qn">B.2</span><span class="q-body">L1 donne d'un objet réel à 20 cm une image réelle à 1 m. L2 donne d'un objet virtuel situé à 2,9 cm une image réelle à 4,5 cm. 1) Vergence et focale de L1. 2) De L2. 3) L1 est équiconvexe, n = 1,5 : rayon de courbure ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>1)</b> OA = −20 cm, OA' = +100 cm : 1/f' = 1/100 + 1/20 = 0,06 cm⁻¹ → <b>f'<sub>1</sub> ≈ 16,7 cm</b>, <b>V<sub>1</sub> = 6 δ</b> (convergente).</p>
+<p><b>2)</b> Objet virtuel → OA = <b>+2,9 cm</b> ; OA' = +4,5 cm : 1/f' = 1/4,5 − 1/2,9 = 0,222 − 0,345 = −0,123 cm⁻¹ → <b>f'<sub>2</sub> ≈ −8,2 cm</b>, <b>V<sub>2</sub> ≈ −12,3 δ</b> (divergente).</p>
+<p><b>3)</b> Équiconvexe : R<sub>1</sub> = R, R<sub>2</sub> = −R → V = (n − 1) × 2/R → R = 2 × 0,5 / 6 = <b>0,167 m ≈ 16,7 cm</b>.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">B.3</span><span class="q-body">Lentille divergente f' = −10 cm. Un objet virtuel AB de 1 cm est placé à 5 cm du centre optique. Position de l'image et grandissement ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Objet virtuel : <b>OA = +5 cm</b>. 1/OA' = 1/f' + 1/OA = −1/10 + 1/5 = 1/10 → <b>OA' = +10 cm</b> → réponse <b>(a)</b>.</p>
+<p>γ = OA'/OA = 10/5 = <b>2</b> → réponse <b>(c)</b> : image réelle, droite, 2 fois plus grande.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">B.8</span><span class="q-body">Nature et focale d'un miroir sphérique qui donne d'un objet réel placé à 120 cm du sommet : 1) une image réelle à 80 cm ; 2) une image virtuelle à 60 cm ; 3) une image réelle dans le plan du centre de courbure.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>On oriente l'axe dans le sens de la lumière incidente : SA = −120 cm ; une image réelle est devant le miroir (SA' &lt; 0), une virtuelle derrière (SA' &gt; 0).</p>
+<p><b>1)</b> SA' = −80 : 1/SF = 1/(−80) + 1/(−120) = −5/240 → <b>SF = −48 cm</b> : miroir <b>concave</b>, focale 48 cm.</p>
+<p><b>2)</b> SA' = +60 : 1/SF = 1/60 − 1/120 = 1/120 → <b>SF = +120 cm</b> : miroir <b>convexe</b> (image virtuelle, droite, 2 fois plus petite).</p>
+<p><b>3)</b> Le centre C est conjugué avec lui-même : si l'image est en C, l'objet aussi → SC = −120 cm → <b>SF = −60 cm</b> : miroir <b>concave</b>.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">B.9</span><span class="q-body">Miroir d'inspection du dentiste : placé à 5 mm d'une dent, il renvoie une image droite agrandie 3 fois. Trouve SA', la focale, le rayon et la nature du miroir.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>SA = −0,5 cm ; γ = −SA'/SA = +3 → <b>SA' = +1,5 cm</b> → réponse <b>(c)</b>.</p>
+<p>1/SF = 1/1,5 + 1/(−0,5) = 0,667 − 2 = −1,333 → <b>f' = SF = −0,75 cm</b> → réponse <b>(b)</b>.</p>
+<p>SC = 2 × SF = −1,5 cm : <b>R = 1,5 cm, miroir concave</b> → réponse <b>(c)</b>.</p>
+</div></details>
+</div>
+</div>
+<div class="serie" id="serie-td1-c">
+<header><h3>Série C · TD 1 · L'œil</h3></header>
+<p class="consigne">C.1, C.2, C.3 et C.4 (on place les verres contre l'œil sauf indication).</p>
+<div class="qc">
+<p class="q"><span class="qn">C.1</span><span class="q-body">Le PR d'un myope est à 1,50 m. Quelle focale doivent avoir ses verres pour voir net à l'infini sans accommoder ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Le verre doit donner d'un objet à l'infini une image <b>au PR</b> (où l'œil voit net sans effort). Image d'un objet à l'infini = foyer image : <b>f' = −1,50 m</b> (verre divergent), V ≈ <b>−0,67 δ</b>.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">C.2</span><span class="q-body">Œil emmétrope, distance cristallin-rétine 15 mm. 1) V<sub>max</sub> et V<sub>min</sub> (PP = 25 cm). 2) Amplitude A. 3) La vergence ne peut plus varier que de 4,5 δ, 1 δ et 0,25 δ à 33, 45 et 70 ans : PP correspondants ? 4) Plus petit détail visible si α = 10<sup>−3</sup> rad ? 5) Myope fort, PR = 11 cm, verres à 2 cm de l'œil : vergence ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>1)</b> Au repos (objet à l'infini, image sur la rétine à 15 mm) : V<sub>min</sub> = 1/0,015 = <b>66,7 δ</b>. Au PP (25 cm) : V<sub>max</sub> = 1/0,015 + 1/0,25 = 66,7 + 4 = <b>70,7 δ</b>.</p>
+<p><b>2)</b> A = V<sub>max</sub> − V<sub>min</sub> = <b>4 δ</b>.</p>
+<p><b>3)</b> PP = 1/A : 33 ans → 1/4,5 = <b>22 cm</b> ; 45 ans → <b>1 m</b> ; 70 ans → <b>4 m</b>.</p>
+<p><b>4)</b> Taille = α × PP : <b>0,22 mm</b>, <b>1 mm</b>, <b>4 mm</b>.</p>
+<p><b>5)</b> Le verre doit donner de l'infini une image au PR, situé à 11 − 2 = 9 cm du verre : <b>f' = −9 cm</b>, <b>V ≈ −11 δ</b>.</p>
+<p><b>6-7)</b> Avec un verre très divergent, ses yeux paraissent <b>plus petits</b> dans le miroir (d'où les lentilles de contact) ; un hypermétrope (verres convergents) voit ses yeux <b>agrandis</b>.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">C.3</span><span class="q-body">Un œil totalement presbyte ne voit net qu'à 2 m. Quelles focales pour des verres à double foyer (voir le paysage et lire à 25 cm) ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>Paysage</b> : l'infini doit avoir son image à 2 m devant l'œil → <b>f' = −2 m</b> (V = −0,5 δ, partie haute du verre).</p>
+<p><b>Lecture</b> : un objet à 25 cm (OA = −0,25 m) doit avoir son image à 2 m (OA' = −2 m) : V = 1/OA' − 1/OA = −0,5 + 4 = <b>3,5 δ</b> → <b>f' ≈ 28,6 cm</b> (partie basse du verre).</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">C.4</span><span class="q-body">Un individu ne voit pas net au-delà de 2 m ; amplitude d'accommodation 9 δ. 1) Défaut et PP ? 2-3) Lentille L1 pour mettre le PR à l'infini ? 4) Nouveau PP ? 5) Lentille L2 pour un PR à 20 m (permis) ? 6) PP avec L2 ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>1)</b> <b>Myopie</b> (PR = 2 m). 1/d<sub>PP</sub> = A + 1/d<sub>PR</sub> = 9 + 0,5 = 9,5 → <b>PP ≈ 10,5 cm</b>.</p>
+<p><b>2-3)</b> L1 <b>divergente</b>, f' = −2 m → <b>V<sub>1</sub> = −0,5 δ</b>.</p>
+<p><b>4)</b> L'objet doit avoir son image au PP (−0,105 m) : 1/OA = 1/OA' − V = −9,5 + 0,5 = −9 → <b>PP ≈ 11,1 cm</b>.</p>
+<p><b>5)</b> Un objet à 20 m doit avoir son image à 2 m : V<sub>2</sub> = 1/(−2) − 1/(−20) = −0,5 + 0,05 = <b>−0,45 δ</b>.</p>
+<p><b>6)</b> 1/OA = −9,5 + 0,45 = −9,05 → <b>PP ≈ 11,05 cm</b>.</p>
+<p><b>7)</b> Avec 1 cm entre verre et œil, le calcul change à peine (V ≈ −0,45 δ) : l'approximation est justifiée.</p>
+</div></details>
+</div>
+</div>
+<div class="serie" id="serie-td1-d">
+<header><h3>Série D · TD 1 · Instruments</h3></header>
+<p class="consigne">D.1, D.2 et D.3.</p>
+<div class="qc">
+<p class="q"><span class="qn">D.1</span><span class="q-body">Microscope : f'<sub>1</sub> = 10 mm (objectif), f'<sub>2</sub> = 30 mm (oculaire), intervalle optique Δ = 150 mm, réglé pour une vision sans accommodation. Puissance intrinsèque, grossissement commercial, distance objet-objectif ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>P<sub>i</sub></b> = Δ / (f'<sub>1</sub> × f'<sub>2</sub>) = 0,15 / (0,01 × 0,03) = <b>500 δ</b>. <b>G<sub>c</sub></b> = P<sub>i</sub>/4 = <b>125</b>.</p>
+<p>Sans accommodation, l'image intermédiaire est en F<sub>2</sub> : F'<sub>1</sub>A<sub>1</sub> = 150 mm. Relation de Newton F<sub>1</sub>A × F'<sub>1</sub>A<sub>1</sub> = −f'<sub>1</sub>² → F<sub>1</sub>A = −100/150 ≈ −0,67 mm → l'objet est à <b>≈ 10,67 mm</b> de l'objectif.</p>
+<p>Vérification : grandissement de l'objectif γ<sub>1</sub> = −Δ/f'<sub>1</sub> = <b>−15</b> ; puissance de l'oculaire 1/0,03 = 33,3 δ ; 15 × 33,3 = 500 δ ✓ ; grossissement de l'oculaire 0,25/0,03 = 8,33 ; 15 × 8,33 = 125 ✓.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">D.2</span><span class="q-body">Lunette astronomique : f'<sub>1</sub> = 60 cm, f'<sub>2</sub> = 2 cm, diamètre de l'objectif D = 10 cm. Image ? Grossissement ? Position et diamètre du cercle oculaire ? Puis oculaire divergent pour une lunette terrestre qui sépare deux points distants de 10 cm à 1 000 m (α<sub>œil</sub> = 3 × 10<sup>−4</sup> rad).</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>Image</b> : à l'infini (système afocal, F'<sub>1</sub> = F<sub>2</sub>) et <b>renversée</b>.</p>
+<p><b>G</b> = f'<sub>1</sub>/f'<sub>2</sub> = 60/2 = <b>30</b>.</p>
+<p><b>Cercle oculaire</b> : image de l'objectif (à 62 cm devant l'oculaire) : 1/O<sub>2</sub>C = 1/2 − 1/62 → O<sub>2</sub>C ≈ 2,07 cm → <b>O<sub>1</sub>C ≈ 64,1 cm</b>. Diamètre d = D × 2,07/62 ≈ <b>3,3 mm</b> (= D/G). Il est plus petit que la pupille (8 mm) : <b>toute la lumière entre dans l'œil</b>.</p>
+<p><b>Lunette terrestre</b> : avec un oculaire divergent, l'image est <b>droite</b>. Les deux points sont vus sous 0,1/1000 = 10<sup>−4</sup> rad ; il faut G ≥ 3 × 10<sup>−4</sup>/10<sup>−4</sup> = 3 → |f'<sub>2</sub>| ≤ 60/3 = <b>20 cm</b>, soit <b>f'<sub>2</sub> = −20 cm</b> au plus.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">D.3</span><span class="q-body">Loupe de focale f' = 2 cm, utilisateur à vue normale (d<sub>m</sub> = 25 cm). G sans accommoder ? G' en accommodant au maximum ? Puis myope (vision nette de 9,4 à 25 cm), sans accommoder ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>G</b> (image à l'infini) = d<sub>m</sub>/f' = 25/2 = <b>12,5</b>.</p>
+<p><b>G'</b> (image au PP, œil contre la loupe) = d<sub>m</sub>/f' + 1 = <b>13,5</b>.</p>
+<p><b>Myope sans accommoder</b> : l'image doit être à son PR (25 cm) : 1/OA = −1/25 − 1/2 → OA ≈ −1,85 cm ; il voit l'objet sous l'angle AB/1,85, alors qu'à l'œil nu (au PP, 9,4 cm) il le voit sous AB/9,4 → <b>G'' ≈ 9,4/1,85 ≈ 5,1</b>. La loupe aide moins un myope, qui voit déjà de près.</p>
+</div></details>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>QCM pour vérifier que tu maîtrises le cours</h2>
+      </header>
+<div class="serie" id="serie-n1">
+<header><h3>Niveau 1 · Les bases</h3></header>
+<p class="consigne">Définitions et règles.</p>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">1</span><span class="q-body">Une lentille convergente :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">a des bords minces</li><li data-k="B">a une vergence négative</li><li data-k="C">fait converger un faisceau parallèle en F'</li><li data-k="D">donne toujours une image virtuelle</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Plus épaisse au centre.</li><li class="ko"><b>B — Faux.</b> V &gt; 0.</li><li class="ok"><b>C — Vrai.</b> Définition du foyer image.</li><li class="ko"><b>D — Faux.</b> Réelle si l'objet est avant F.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Les conditions de Gauss :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">utilisent des rayons très inclinés</li><li data-k="B">utilisent des rayons proches de l'axe</li><li data-k="C">donnent un stigmatisme rigoureux</li><li data-k="D">permettent de confondre sin θ, tan θ et θ</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Peu inclinés.</li><li class="ok"><b>B — Vrai.</b> Rayons paraxiaux.</li><li class="ko"><b>C — Faux.</b> Approché seulement.</li><li class="ok"><b>D — Vrai.</b> Petits angles.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">3</span><span class="q-body">Une lentille de distance focale f' = −25 cm a une vergence de :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">−25 δ</li><li data-k="B">+4 δ</li><li data-k="C">−4 δ</li><li data-k="D">−0,04 δ</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> f' doit être en mètres.</li><li class="ko"><b>B — Faux.</b> Le signe est négatif.</li><li class="ok"><b>C — Vrai.</b> 1/(−0,25).</li><li class="ko"><b>D — Faux.</b> Erreur d'unité.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n2">
+<header><h3>Niveau 2 · Comprendre</h3></header>
+<p class="consigne">Construire et calculer.</p>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">1</span><span class="q-body">Un objet réel est placé entre F et O d'une lentille convergente :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">l'image est réelle</li><li data-k="B">l'image est virtuelle, droite et agrandie</li><li data-k="C">γ &lt; 0</li><li data-k="D">l'image est du même côté que l'objet</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Les rayons ressortent divergents.</li><li class="ok"><b>B — Vrai.</b> C'est la loupe.</li><li class="ko"><b>C — Faux.</b> Image droite : γ &gt; 0.</li><li class="ok"><b>D — Vrai.</b> OA' &lt; 0.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A">
+<p class="q"><span class="qn">2</span><span class="q-body">Lentille f' = 5 cm, objet réel à 10 cm (OA = −10 cm). L'image est à :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">OA' = +10 cm, γ = −1</li><li data-k="B">OA' = +5 cm</li><li data-k="C">OA' = −10 cm</li><li data-k="D">l'infini</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> 1/OA' = 1/5 − 1/10 = 1/10.</li><li class="ko"><b>B — Faux.</b> Ce serait pour un objet à l'infini.</li><li class="ko"><b>C — Faux.</b> Elle est réelle, donc positive.</li><li class="ko"><b>D — Faux.</b> C'est quand l'objet est en F (5 cm).</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">3</span><span class="q-body">Un myope :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">voit mal de près</li><li data-k="B">a un œil trop convergent</li><li data-k="C">se corrige avec une lentille divergente</li><li data-k="D">a un punctum remotum à l'infini</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il voit bien de près.</li><li class="ok"><b>B — Vrai.</b> L'image d'un objet lointain se forme devant la rétine.</li><li class="ok"><b>C — Vrai.</b> f' = −d<sub>PR</sub>.</li><li class="ko"><b>D — Faux.</b> Son PR est à distance finie.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Niveau 3 · Type examen et pièges</h3></header>
+<p class="consigne">Signes et cas limites.</p>
+<div class="qcm" data-answer="C,D">
+<p class="q"><span class="qn">1</span><span class="q-body">Une lentille divergente f' = −10 cm et un objet réel à 10 cm (OA = −10 cm) :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">l'image est à l'infini</li><li data-k="B">l'image est réelle</li><li data-k="C">OA' = −5 cm</li><li data-k="D">γ = 0,5 : image droite, 2 fois plus petite</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est le cas d'une convergente avec l'objet en F.</li><li class="ko"><b>B — Faux.</b> Lentille divergente + objet réel → image virtuelle.</li><li class="ok"><b>C — Vrai.</b> 1/OA' = −1/10 − 1/10 = −2/10.</li><li class="ok"><b>D — Vrai.</b> (−5)/(−10) = 0,5.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">2</span><span class="q-body">Un œil a une amplitude d'accommodation de 4 δ et un PR à l'infini :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">son PP est à 25 cm</li><li data-k="B">il est emmétrope</li><li data-k="C">il est presbyte</li><li data-k="D">il lui faut des verres divergents</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> 1/A = 1/4 m.</li><li class="ok"><b>B — Vrai.</b> PR à l'infini.</li><li class="ko"><b>C — Faux.</b> Il garde une bonne accommodation.</li><li class="ko"><b>D — Faux.</b> Aucune correction nécessaire.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Tous les mots techniques du cours</h2>
+      </header>
+<dl class="lexique"><div><dt>Accommodation</dt><dd>Augmentation de la vergence du cristallin pour voir net de près.</dd></div><div><dt>Acuité visuelle</dt><dd>Inverse du plus petit angle séparé (en minutes d'arc), en dixièmes ; 1' → 10/10.</dd><dd class="etym">latin <i>acuitas</i>, « pointe »</dd></div><div><dt>Aplanétisme</dt><dd>Un plan perpendiculaire à l'axe a pour image un plan perpendiculaire à l'axe.</dd><dd class="etym">grec <i>a-planêtês</i>, « qui n'erre pas »</dd></div><div><dt>Centre optique (O)</dt><dd>Point de la lentille sur l'axe ; un rayon qui y passe n'est pas dévié.</dd></div><div><dt>Cercle oculaire</dt><dd>Image de l'objectif par l'oculaire ; endroit où placer l'œil.</dd></div><div><dt>Conditions de Gauss</dt><dd>Rayons proches de l'axe et peu inclinés ; stigmatisme et aplanétisme approchés.</dd><dd class="etym">du mathématicien C. F. Gauss</dd></div><div><dt>Cristallin</dt><dd>Lentille convergente de l'œil, de vergence variable.</dd><dd class="etym">latin <i>crystallinus</i>, « transparent comme le cristal »</dd></div><div><dt>Distance focale (f')</dt><dd>Valeur algébrique OF' ; positive pour une convergente.</dd></div><div><dt>Emmétrope</dt><dd>Œil normal : PR à l'infini.</dd><dd class="etym">grec <i>emmetros</i>, « dans la mesure »</dd></div><div><dt>Espace objet / espace image</dt><dd>Région des rayons avant / après le système optique.</dd></div><div><dt>Formule des lunettiers</dt><dd>V = (n − 1)(1/R<sub>1</sub> − 1/R<sub>2</sub>).</dd></div><div><dt>Foyer image (F')</dt><dd>Image d'un objet à l'infini sur l'axe.</dd></div><div><dt>Foyer objet (F)</dt><dd>Point de l'axe dont l'image est à l'infini.</dd></div><div><dt>Grandissement (γ)</dt><dd>γ = A'B'/AB = OA'/OA ; signe = sens de l'image, valeur absolue = taille.</dd></div><div><dt>Grossissement</dt><dd>Rapport de l'angle sous lequel on voit l'image à celui sous lequel on voit l'objet à l'œil nu.</dd></div><div><dt>Hypermétropie</dt><dd>Œil pas assez convergent ; correction convergente.</dd></div><div><dt>Lentille convergente / divergente</dt><dd>À bords minces (V &gt; 0) / à bords épais (V &lt; 0).</dd></div><div><dt>Lentille mince</dt><dd>Lentille dont l'épaisseur est petite devant les rayons de courbure.</dd><dd class="etym">latin <i>lens</i>, « lentille (le légume) »</dd></div><div><dt>Miroir sphérique</dt><dd>Calotte réfléchissante de centre C et sommet S ; concave (convergent) ou convexe (divergent).</dd></div><div><dt>Myopie</dt><dd>Œil trop convergent ; PR à distance finie ; correction divergente.</dd><dd class="etym">grec <i>muôps</i>, « qui cligne des yeux »</dd></div><div><dt>Plan focal</dt><dd>Plan perpendiculaire à l'axe passant par un foyer.</dd></div><div><dt>Points conjugués</dt><dd>Un point A et son image A' à travers un système optique.</dd></div><div><dt>Presbytie</dt><dd>Perte d'accommodation avec l'âge ; PP qui s'éloigne.</dd><dd class="etym">grec <i>presbus</i>, « vieillard »</dd></div><div><dt>Puissance intrinsèque</dt><dd>Pour un microscope : P<sub>i</sub> = Δ/(f'<sub>1</sub>f'<sub>2</sub>), en dioptries.</dd></div><div><dt>Punctum proximum (PP)</dt><dd>Point le plus proche vu net en accommodant au maximum.</dd><dd class="etym">latin, « point le plus proche »</dd></div><div><dt>Punctum remotum (PR)</dt><dd>Point le plus éloigné vu net sans accommoder.</dd><dd class="etym">latin, « point éloigné »</dd></div><div><dt>Relation de conjugaison</dt><dd>1/OA' − 1/OA = 1/f'.</dd></div><div><dt>Stigmatisme rigoureux</dt><dd>Tous les rayons issus de A passent exactement par A'.</dd></div><div><dt>Système afocal</dt><dd>Système dont l'image d'un objet à l'infini est à l'infini (lunette astronomique).</dd></div><div><dt>Vergence (V)</dt><dd>V = 1/f' (f' en m), en dioptries (δ).</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span>A' est l'<b>image</b> de A si toute la lumière issue de A converge en A' : A et A' sont <b>conjugués</b>. Objet réel = on le touche ; image réelle = sur un écran ; prolongements en pointillés.</span></li><li><span><b>Stigmatisme</b> (point → point), <b>aplanétisme</b> (plan → plan) ; <b>conditions de Gauss</b> : rayons proches de l'axe et peu inclinés, sin θ ≈ tan θ ≈ θ.</span></li><li><span>Lentille mince : <b>bords minces = convergente (V &gt; 0)</b>, <b>bords épais = divergente (V &lt; 0)</b>. Lunettiers : V = (n − 1)(1/R<sub>1</sub> − 1/R<sub>2</sub>).</span></li><li><span><b>O</b> : pas de déviation ; <b>F'</b> : image de l'infini ; <b>F</b> : image rejetée à l'infini ; OF' = −OF ; <b>f' = OF'</b> ; <b>V = 1/f'</b> (f' en m, dioptries δ).</span></li><li><span><b>3 rayons</b> : par O → tout droit ; parallèle → par F' ; par F → parallèle.</span></li><li><span><b>1/OA' − 1/OA = 1/f'</b> (objet réel : OA &lt; 0) ; <b>γ = OA'/OA</b> : γ &gt; 0 droite, γ &lt; 0 renversée ; |γ| &gt; 1 agrandie.</span></li><li><span>Convergente : objet avant F → image réelle renversée ; entre F et O → virtuelle, droite, agrandie (loupe) ; en F → image à l'infini. Divergente : image virtuelle, droite, réduite.</span></li><li><span>Miroir sphérique : 1/SA' + 1/SA = 2/SC, SF = SC/2, γ = −SA'/SA ; concave convergent.</span></li><li><span>Œil : cristallin = lentille variable, rétine = écran ; PR (sans accommoder), PP (≈ 25 cm), A = 1/d<sub>PP</sub> − 1/d<sub>PR</sub>. Myopie → divergente (f' = −d<sub>PR</sub>) ; hypermétropie et presbytie → convergente.</span></li><li><span>Loupe G = d<sub>m</sub>/f' ; microscope P<sub>i</sub> = Δ/(f'<sub>1</sub>f'<sub>2</sub>), G<sub>c</sub> = P<sub>i</sub>/4 ; lunette astronomique G = f'<sub>1</sub>/f'<sub>2</sub>, image renversée ; lunette de Galilée, image droite.</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="mesure1.html">← Cours 1 · La lumière</a>
+      <a href="mesure3.html">Cours 3 · Numérisation et imagerie →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+---
+fichier: sae.html
+titre: Alerte à l'ypérite · l'enquête des 47
+description: Cours facile à apprendre sur la SAé UE3 S1 « Analyse de résultats biologiques suite à un accident industriel » : l'ypérite, son mécanisme, les symptômes, la prise de sang J0/J4, le pH, le test t apparié, le rapport, avec réponses aux TD et QCM.
+matiere: sae
+eyebrow: SAé · UE3 S1 · Analyse de résultats biologiques suite à un accident industriel · tout l'essentiel, sans le superflu
+h1: Alerte à l'ypérite : l'enquête des 47
+source: D'après le scénario, les TD et les données de la SAé (diffusion interdite) · seulement l'essentiel, reformulé pour apprendre
+---
+!lead Ce cours ne reprend pas les documents mot à mot : il garde **ce qu'il faut comprendre et retenir** pour les TD, le rapport de groupe et l'épreuve finale. Tout tient en une histoire : un gaz toxique s'échappe, 47 personnes sont touchées plus ou moins fort, et tu dois montrer avec la chimie, la biologie et les statistiques **pourquoi elles ne vont pas toutes aussi mal**.
+:::retenir | Si tu ne retiens que 5 choses
+1. L'**ypérite** (gaz moutarde) est un **agent alkylant bifonctionnel** : elle s'accroche à l'**ADN** (sur la guanine) et peut le « ponter ».
+2. Plus on était **près** de la fuite, plus les signes sont **fréquents, forts et rapides** (yeux, peau, respiration).
+3. La prise de sang est **normale à J0** et **anormale à J4** dans le **groupe 1** : les cellules de la **moelle osseuse**, qui se divisent vite, sont touchées, mais l'effet n'apparaît qu'avec un **retard**.
+4. Le groupe 1 a aussi un **pH sanguin bas** (acidose).
+5. On compare J0 et J4 **chez la même personne** avec un **test t apparié** : un effet est dit **significatif** si |t_{obs}| dépasse la valeur de la table de Student (risque de 5 %).
+:::
+
+== histoire | Partie 1 | L'histoire et la mission | 1 · L'histoire
+
+=== sae-scenario | 1.1 | Le scénario en 6 étapes | scénario | Le scénario
+:::steps
+- Des **obus anciens** (XXᵉ siècle) sont découverts dans le sol ; certains contiennent de l'**ypérite**, le « **gaz moutarde** » de la Première Guerre mondiale.
+- Ils sont emmenés dans un **site industriel** spécialisé, pour être découpés et neutralisés **dans une enceinte confinée**.
+- Pendant une découpe, le **confinement lâche** : des **vapeurs d'ypérite** se répandent dans plusieurs zones.
+- Alarme, évacuation… mais des opérateurs et des membres de l'équipe d'intervention ont été **exposés**, plus ou moins selon leur **distance**, la **ventilation** et le **temps passé** dans la zone.
+- Dans les heures qui suivent, des **symptômes** apparaissent, très **variables** d'une personne à l'autre.
+- On fait des **prélèvements** : sang (pH, numération à J0 et J4), et prélèvements dans les locaux (environnement).
+:::
+:::table Les 4 groupes : à connaître par cœur
+Groupe | Où ? | Effectif | Exposition
+**G1** | **périmètre proche** de la fuite | **7** | **forte** (la plus élevée)
+**G2** | zone **intermédiaire** | **10** | **modérée**
+**G3** | zone **éloignée** ou traversée brièvement | **10** | **faible ou brève**
+**G4** | hors de la zone touchée | **20** | **aucune** : c'est le **groupe témoin**
+:::
+:::mnemo
+« **7-10-10-20 = 47** » : du plus exposé au témoin. Et retiens que **le témoin est le plus gros groupe** (20).
+:::
+:::def | Ta mission (la problématique)
+<p>Tu fais partie de la **cellule d'analyse scientifique**. Tu dois **exploiter, analyser et décrire** les données cliniques et biologiques pour **expliquer les différences entre les personnes** : les groupes ont-ils des profils différents, et ces différences suivent-elles le **niveau d'exposition** ?</p>
+:::
+
+== chimie | Partie 2 | L'ypérite : pourquoi une si petite molécule fait autant de dégâts | 2 · La chimie de l'ypérite
+
+=== sae-molecule | 2.1 | La molécule et ses 4 propriétés | TD chimie, partie B | La molécule
+L'ypérite a pour formule brute **~C4H8Cl2S~** : **Cl–~CH2~–~CH2~–S–~CH2~–~CH2~–Cl**. Un soufre au milieu, deux « bras » de deux carbones, un chlore au bout de chaque bras.
+:::table Ses deux types de sites réactifs (formule de Lewis)
+Site | Pourquoi | Rôle
+le **soufre S** | il porte **2 doublets non liants** | site **donneur** = **nucléophile**
+les **carbones liés au chlore** | la liaison C–Cl est **polarisée** (Cl plus électronégatif) : C est **δ+**, pauvre en électrons | sites **accepteurs** = **électrophiles**
+:::
+:::table Ses 4 propriétés physiques et leurs conséquences sur le terrain
+Propriété | Conséquence
+**liquide huileux** | il se dépose et colle aux surfaces, aux vêtements, aux sols
+**peu volatil, mais forme des vapeurs** | les vapeurs se répandent dans les locaux, surtout près de la source ; la contamination **dure** (environ une semaine)
+**très liposoluble** (aime les graisses) | il **traverse la peau** et les muqueuses, pénètre dans les cellules
+**lentement hydrolysé** par l'eau | il n'est **pas détruit tout de suite** au contact de l'eau ou de l'humidité : il **persiste** dans l'environnement
+:::
+Autres caractéristiques du TD : **odeur d'ail ou de moutarde**, couleur jaune à brune quand il n'est pas pur, peu soluble dans l'eau. Toxicité : **cytotoxique** (tue les cellules), **mutagène** (abîme l'ADN), **cancérogène**. C'est un **vésicant** : il provoque des **cloques** (vésicules).
+:::lien
+Polarité de la liaison C–Cl, doublets non liants, liposolubilité : tout vient des chapitres <a href="chimie1.html#c1-types-liaisons">1</a> et <a href="chimie4.html#c4-polarite">4</a> de chimie.
+:::
+
+=== sae-mecanisme | 2.2 | Le mécanisme en 3 étapes : comment l'ypérite abîme l'ADN | TD chimie, B3 | Le mécanisme
+:::schema <b>Schéma 1</b> Le mécanisme simplifié : un bras se referme en cycle très réactif, puis s'accroche à l'ADN ; le deuxième bras recommence.
+<svg class="w-md" viewBox="0 0 640 230" role="img" aria-labelledby="sae-s1-t">
+<title id="sae-s1-t">Étape 1 cyclisation en ion sulfonium, étape 2 alkylation de la guanine N7, étape 3 second bras et pontage</title>
+<defs><marker id="sae-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<rect x="10" y="30" width="190" height="150" rx="12" class="sv-boxh"/>
+<text x="105" y="56" text-anchor="middle" class="sv-th">1 · Cyclisation</text>
+<text x="105" y="84" text-anchor="middle" class="sv-t">S attaque le C de son</text>
+<text x="105" y="102" text-anchor="middle" class="sv-t">propre bras, Cl⁻ part</text>
+<text x="105" y="130" text-anchor="middle" class="sv-tb">→ cycle à 3 atomes</text>
+<text x="105" y="148" text-anchor="middle" class="sv-ts">(ion sulfonium, très</text>
+<text x="105" y="164" text-anchor="middle" class="sv-ts">électrophile)</text>
+<line x1="202" y1="105" x2="228" y2="105" class="sv-le" marker-end="url(#sae-fl)"/>
+<rect x="230" y="30" width="190" height="150" rx="12" class="sv-boxe"/>
+<text x="325" y="56" text-anchor="middle" class="sv-th">2 · Alkylation</text>
+<text x="325" y="84" text-anchor="middle" class="sv-t">le N7 de la guanine</text>
+<text x="325" y="102" text-anchor="middle" class="sv-t">(nucléophile) ouvre</text>
+<text x="325" y="120" text-anchor="middle" class="sv-t">le cycle</text>
+<text x="325" y="148" text-anchor="middle" class="sv-tb">→ l'ypérite est</text>
+<text x="325" y="166" text-anchor="middle" class="sv-tb">collée à l'ADN</text>
+<line x1="422" y1="105" x2="448" y2="105" class="sv-le" marker-end="url(#sae-fl)"/>
+<rect x="450" y="30" width="180" height="150" rx="12" class="sv-box2"/>
+<text x="540" y="56" text-anchor="middle" class="sv-th">3 · Pontage</text>
+<text x="540" y="84" text-anchor="middle" class="sv-t">le 2ᵉ bras refait</text>
+<text x="540" y="102" text-anchor="middle" class="sv-t">1 puis 2 sur une</text>
+<text x="540" y="120" text-anchor="middle" class="sv-t">autre guanine</text>
+<text x="540" y="148" text-anchor="middle" class="sv-tb">→ les 2 brins</text>
+<text x="540" y="166" text-anchor="middle" class="sv-tb">sont « agrafés »</text>
+<text x="320" y="214" text-anchor="middle" class="sv-ts">ADN ponté → la cellule ne peut plus copier son ADN ni se diviser → elle meurt</text>
+</svg>
+:::
+:::def | Les 4 mots à savoir définir
+<p><dfn>Nucléophile</dfn> : atome riche en électrons qui **donne un doublet** pour former une liaison (le N7 de la guanine, le S de l'ypérite, l'eau).</p>
+<p><dfn>Électrophile</dfn> : atome pauvre en électrons (δ+) qui **accepte un doublet** (le C lié au Cl).</p>
+<p><dfn>Agent alkylant</dfn> : molécule qui **fixe une chaîne carbonée** (un groupe « alkyle ») sur une autre molécule, ici l'ADN.</p>
+<p><dfn>Bifonctionnel</dfn> : qui a **deux** bras réactifs, donc peut s'accrocher **deux fois** et relier (ponter) deux points de l'ADN.</p>
+:::
+:::retenir
+**Étape 1 = réaction intramoléculaire** : le soufre attaque un carbone **de la même molécule**. Comme S et C sont tout proches (3 atomes plus loin), cette réaction est **très rapide même à faible concentration** : pas besoin qu'une autre molécule vienne à la rencontre.
+:::
+:::ex | Exemple concret · se décontaminer
+L'**eau** est aussi un nucléophile : elle finit par détruire l'ypérite (**hydrolyse**) : Cl–~CH2CH2~–S–~CH2CH2~–Cl + 2 ~H2O~ → HO–~CH2CH2~–S–~CH2CH2~–OH (le **thiodiglycol**, peu toxique) + 2 HCl. Comme elle est lente, on **lave abondamment** la peau à l'eau savonneuse (le savon aide à enlever une molécule grasse) et on rince les surfaces ; les surfaces peuvent aussi être traitées avec un oxydant comme l'eau de Javel diluée (complément hors cours).
+:::
+
+=== sae-symptomes | 2.3 | De la chimie aux symptômes | TD chimie, partie C | Chimie → symptômes
+:::table Relier chaque observation à un événement chimique (question C1 du TD)
+Observation | Explication en une phrase
+**Larmoiement, irritation des yeux, photophobie** (les plus précoces) | l'œil est une muqueuse **humide et nue** : la vapeur s'y dissout tout de suite et alkyle les cellules de la cornée et de la conjonctive, tissu très sensible
+**Érythème puis vésicules et phlyctènes, brûlure** | la molécule liposoluble **traverse la peau** ; les cellules de la base de l'épiderme meurent, la couche superficielle se décolle : **cloques** (d'où « vésicant »)
+**Toux, voix rauque, gêne respiratoire** | les vapeurs **inhalées** alkylent la muqueuse des voies respiratoires, qui s'enflamme et se détruit
+**Prise de sang anormale à J4, normale à J0** | l'ADN des **cellules souches de la moelle osseuse** est ponté : elles ne se divisent plus ; mais les cellules **déjà dans le sang** vivent encore quelques jours, d'où le **retard**
+**Délai variable, personnes sans symptômes** | la **dose** dépend de la distance, du temps passé, de la ventilation, de la protection ; il faut un **temps de latence** (absorption, cyclisation, mort des cellules) avant les signes
+:::
+:::def | Pourquoi la moelle osseuse est la plus touchée (question C2)
+<p>Un agent qui ponte l'ADN empêche la cellule de **copier son ADN** et donc de **se diviser**. Les **cellules souches de la moelle** se divisent **très vite** (elles fabriquent sans arrêt les cellules du sang) : ce sont elles qui souffrent le plus, comme dans une chimiothérapie.</p>
+:::
+:::plus | Complément hors cours · pourquoi J4 et pas J0
+Les cellules du sang ont des **durées de vie** différentes : **neutrophiles** environ **1 jour** dans le sang, **plaquettes** 7 à 10 jours, **globules rouges** **120 jours**. Si la moelle s'arrête, les neutrophiles manquent très vite, les plaquettes baissent un peu, et l'hémoglobine bouge à peine. C'est exactement ce que montrent les données du groupe 1 (voir partie 3). Les **lymphocytes**, eux, sont directement tués par l'ypérite (ils sont très sensibles aux lésions de l'ADN).
+:::
+
+== resultats | Partie 3 | Ce que montrent les données | 3 · Les résultats
+
+=== sae-cliniques | 3.1 | Les symptômes : un gradient très net | fichier « Symptômes J0 » | Les symptômes
+:::table Les signes par groupe (résumé du fichier des 47 patients)
+Groupe | Personnes avec au moins 1 signe | Délai moyen des premiers signes | Signes typiques
+**G1 · proche** | **7 / 7** | **≈ 3 h** (1,3 à 4,9 h) | yeux (tous), peau rouge (tous), toux (tous), cloques (4 / 7), voix rauque, parfois dyspnée
+**G2 · intermédiaire** | **10 / 10** | **≈ 7 h** | yeux, démangeaisons ou brûlure, toux ; atteinte modérée
+**G3 · éloigné** | **10 / 10** | **≈ 15 h** (jusqu'à 22 h) | signes légers et tardifs : un peu de rougeur des yeux, d'érythème, de toux
+**G4 · témoin** | **2 / 20** (signes isolés, non spécifiques) | — | rien d'attribuable à l'ypérite
+:::
+:::retenir
+**Plus l'exposition est forte, plus les signes sont fréquents, nombreux, intenses et précoces.** C'est une relation **dose-effet**. Les **yeux** sont touchés en premier et même à faible dose.
+:::
+
+=== sae-nfs | 3.2 | La prise de sang à J0 et J4 | fichier « NFS J0 et J4 » | La prise de sang
+**NFS** = **numération-formule sanguine** : on compte les cellules du sang.
+:::table Moyennes par groupe à J0 → J4 (valeurs usuelles de l'adulte entre parenthèses)
+Paramètre | G1 · proche | G2 · intermédiaire | G3 · éloigné | G4 · témoin
+**Leucocytes** (4 à 10 × 10⁹/L) | **8,05 → 2,75** | 7,56 → 7,58 | 7,34 → 7,20 | 7,58 → 7,21
+**Neutrophiles** (1,5 à 7 × 10⁹/L) | **4,78 → 1,05** | 4,45 → 4,43 | 4,50 → 4,57 | 4,61 → 4,38
+**Lymphocytes** (1 à 4 × 10⁹/L) | **2,43 → 0,70** | 2,05 → 2,03 | 2,00 → 2,08 | 2,12 → 2,05
+**Plaquettes** (150 à 400 × 10⁹/L) | **237 → 177** | 252 → 240 | 272 → 256 | 262 → 255
+**Hémoglobine** (12 à 17 g/dL) | 14,2 → 13,9 | 14,1 → 14,0 | 14,4 → 14,4 | 14,4 → 14,3
+:::
+:::schema <b>Schéma 2</b> Les lymphocytes moyens à J0 et J4 : seul le groupe 1 s'effondre, sous la limite basse.
+<svg class="w-md" viewBox="0 0 600 300" role="img" aria-labelledby="sae-s2-t">
+<title id="sae-s2-t">Lymphocytes moyens à J0 et J4 par groupe : seul le groupe 1 chute, de 2,43 à 0,70 milliard par litre</title>
+<line x1="56" y1="232.0" x2="585" y2="232.0" class="sv-l"/>
+<text x="48" y="236.0" text-anchor="end" class="sv-tm">0</text>
+<line x1="56" y1="165.3" x2="585" y2="165.3" class="sv-lt"/>
+<text x="48" y="169.3" text-anchor="end" class="sv-tm">1</text>
+<line x1="56" y1="98.7" x2="585" y2="98.7" class="sv-lt"/>
+<text x="48" y="102.7" text-anchor="end" class="sv-tm">2</text>
+<line x1="56" y1="32.0" x2="585" y2="32.0" class="sv-lt"/>
+<text x="48" y="36.0" text-anchor="end" class="sv-tm">3</text>
+<line x1="56" y1="165.3" x2="585" y2="165.3" style="stroke:var(--bad);stroke-width:1.5;stroke-dasharray:6 4"/>
+
+<text x="14" y="140" transform="rotate(-90 14 140)" text-anchor="middle" class="sv-ts">lymphocytes (10⁹/L)</text>
+<path d="M90,232 V74.0 Q90,70.0 94,70.0 H120 Q124,70.0 124,74.0 V232 Z" fill="#5a4fb0"><title>G1 · proche, J0 : 2,43 × 10⁹/L</title></path>
+<text x="107.0" y="64.0" text-anchor="middle" class="sv-tb" style="font-size:13px">2,43</text>
+<path d="M126,232 V189.3 Q126,185.3 130,185.3 H156 Q160,185.3 160,189.3 V232 Z" fill="#d55e00"><title>G1 · proche, J4 : 0,7 × 10⁹/L</title></path>
+<text x="143.0" y="179.3" text-anchor="middle" class="sv-tb" style="font-size:13px">0,7</text>
+<text x="125" y="252" text-anchor="middle" class="sv-ts">G1 · proche</text>
+<path d="M220,232 V99.3 Q220,95.3 224,95.3 H250 Q254,95.3 254,99.3 V232 Z" fill="#5a4fb0"><title>G2 · intermédiaire, J0 : 2,05 × 10⁹/L</title></path>
+<path d="M256,232 V100.7 Q256,96.7 260,96.7 H286 Q290,96.7 290,100.7 V232 Z" fill="#d55e00"><title>G2 · intermédiaire, J4 : 2,03 × 10⁹/L</title></path>
+<text x="255" y="252" text-anchor="middle" class="sv-ts">G2 · intermédiaire</text>
+<path d="M350,232 V102.7 Q350,98.7 354,98.7 H380 Q384,98.7 384,102.7 V232 Z" fill="#5a4fb0"><title>G3 · éloigné, J0 : 2,0 × 10⁹/L</title></path>
+<path d="M386,232 V97.3 Q386,93.3 390,93.3 H416 Q420,93.3 420,97.3 V232 Z" fill="#d55e00"><title>G3 · éloigné, J4 : 2,08 × 10⁹/L</title></path>
+<text x="385" y="252" text-anchor="middle" class="sv-ts">G3 · éloigné</text>
+<path d="M480,232 V94.7 Q480,90.7 484,90.7 H510 Q514,90.7 514,94.7 V232 Z" fill="#5a4fb0"><title>G4 · témoin, J0 : 2,12 × 10⁹/L</title></path>
+<path d="M516,232 V99.3 Q516,95.3 520,95.3 H546 Q550,95.3 550,99.3 V232 Z" fill="#d55e00"><title>G4 · témoin, J4 : 2,05 × 10⁹/L</title></path>
+<text x="515" y="252" text-anchor="middle" class="sv-ts">G4 · témoin</text>
+<rect x="370" y="18" width="12" height="12" rx="2" fill="#5a4fb0"/><text x="388" y="29" class="sv-ts">J0 (jour de l'accident)</text>
+<rect x="370" y="38" width="12" height="12" rx="2" fill="#d55e00"/><text x="388" y="49" class="sv-ts">J4 (4 jours après)</text>
+<line x1="368" y1="64" x2="384" y2="64" style="stroke:var(--bad);stroke-width:1.5;stroke-dasharray:4 3"/><text x="388" y="68" class="sv-ts">limite basse usuelle ≈ 1,0</text>
+<text x="300" y="292" text-anchor="middle" class="sv-ts">moyennes des groupes (n = 7, 10, 10, 20) ; survoler une barre affiche sa valeur</text>
+</svg>
+:::
+:::retenir
+- À **J0**, tout le monde est **normal** : les dégâts ne se voient pas encore.
+- À **J4**, seul le **groupe 1** est **anormal** : **leucopénie** (leucocytes bas), **neutropénie** (neutrophiles bas), **lymphopénie** (lymphocytes bas). Les plaquettes baissent d'environ 25 % mais restent dans les normes ; l'hémoglobine bouge à peine (les globules rouges vivent 120 jours).
+- **G2 et G3** ont des symptômes, mais **pas** d'atteinte de la moelle : la dose n'a pas suffi.
+:::
+:::def | Les mots en « -pénie »
+<p>**-pénie** = « manque » (grec <i>penia</i>, « pauvreté ») : **leucopénie**, **neutropénie**, **lymphopénie**, **thrombopénie** (plaquettes). Le danger d'une neutropénie : les **infections**.</p>
+:::
+
+=== sae-ph | 3.3 | Le pH sanguin : l'acidose du groupe 1 | fichier « pH » et TD3 | Le pH sanguin
+:::table pH sanguin moyen par groupe (normale 7,38 à 7,42)
+Groupe | pH moyen | Valeurs
+**G1 · proche** | **7,27** | 7,22 à 7,31 : tous en **acidose**
+G2 · intermédiaire | 7,42 | 7,36 à 7,49
+G3 · éloigné | 7,41 | 7,35 à 7,46
+G4 · témoin | 7,40 | 7,37 à 7,43
+:::
+- **Acidose respiratoire** : les poumons abîmés éliminent mal le ~CO2~ (**hypoventilation**) → le ~CO2~ s'accumule → plus d'acide → **pH ↓**.
+- **Acidose métabolique** : le **bicarbonate** (~HCO3^-~) chute → pH ↓ ; le corps **compense** en respirant plus vite (**hyperventilation**) pour rejeter du ~CO2~.
+- Tampon du sang : **~CO2~ + ~H2O~ ⇌ ~H2CO3~ ⇌ ~HCO3^-~ + H^{+}** ; traitement d'une acidose métabolique : **bicarbonate de sodium**.
+:::lien
+Tout le détail (normes, cas du patient à pH 7,25, traitement) est dans le <a href="chimie2.html#c2-sang">chapitre 2 de chimie</a>.
+:::
+
+== stats | Partie 4 | Les outils pour prouver une différence | 4 · Les statistiques
+
+=== sae-stats | 4.1 | Moyenne, écart-type et test t apparié | mail de TD2 et TP Excel | Le test t apparié
+Pour décrire un groupe, on donne sa **moyenne** (la valeur « au centre ») et son **écart-type** (la **dispersion** : est-ce que les valeurs sont serrées ou étalées ?). Pour savoir si J4 est **vraiment** différent de J0, on fait un **test statistique**.
+:::def | Pourquoi un test « apparié »
+<p>Chaque personne est mesurée **deux fois** (J0 et J4). On compare donc **chaque personne à elle-même** : elle est **son propre témoin**. On élimine ainsi les différences entre individus (âge, sexe : une femme a en moyenne moins de globules rouges qu'un homme…) et on voit mieux l'effet de l'exposition.</p>
+:::
+:::steps
+- Pour chaque personne : **d_{i} = x_{i} − y_{i}** (valeur J0 moins valeur J4).
+- **Moyenne des différences** : z = (d_{1} + … + d_{n}) / n.
+- **Écart-type des différences** : s = √( Σ(d_{i} − z)² / (n − 1) ).
+- **t_{obs} = z / (s / √n)**.
+- On lit dans la **table de Student**, à la ligne **ddl = n − 1** et pour **α = 5 %**, la valeur seuil **t_{c}**.
+- **Si |t_{obs}| &gt; t_{c}** : on **rejette H0** (H0 : « pas de différence entre J0 et J4 ») → différence **significative** au risque de 5 %. Sinon : différence **non significative**.
+:::
+:::table Les seuils dont tu as besoin (test bilatéral, α = 5 %)
+Groupe | n | ddl = n − 1 | t_{c}
+G1 | 7 | 6 | **2,447**
+G2 et G3 | 10 | 9 | **2,262**
+G4 | 20 | 19 | **2,093**
+:::
+:::duo
+:::def | Test bilatéral
+H1 : « J0 ≠ J4 » (une différence dans un sens ou dans l'autre). C'est le test de base.
+:::
+:::def | Test unilatéral
+H1 : « J0 &gt; J4 » (une **diminution**) si t_{obs} &gt; 0, ou « J0 &lt; J4 » (une **augmentation**) si t_{obs} &lt; 0. On utilise alors la colonne **α = 10 %** de la table pour un risque de 5 % d'un seul côté.
+:::
+:::
+:::ex | Exemple concret · les lymphocytes avec Excel (TP)
+- **=MOYENNE(plage)** et **=ECARTYPE.STANDARD(plage)** pour chaque groupe à J0 et à J4.
+- **=T.TEST(plage J0 ; plage J4 ; 2 ; 1)** donne la **p-value** (2 = bilatéral, 1 = apparié). Si **p &lt; 0,05** : différence **significative**.
+- Résultat : **G1 : p ≈ 0,00001** → chute significative (−71 %) ; G2 (p = 0,90), G3 (p = 0,40), G4 (p = 0,20) : **non significatif**.
+- On présente le tout en **histogramme** (barres J0 et J4 côte à côte pour chaque groupe, avec moyenne ± écart-type), titre et axes nommés, puis export en PDF.
+:::
+:::piege
+**« Significatif » ne veut pas dire « grave ».** Dans le groupe **témoin**, les leucocytes passent de 7,58 à 7,21 : avec 20 personnes, le test donne t_{obs} ≈ 2,9 &gt; 2,093, donc **significatif**… alors que tout reste parfaitement normal. Inversement, **non significatif** ne prouve pas l'absence d'effet (les groupes sont petits). Il faut toujours **interpréter biologiquement** : la valeur reste-t-elle dans les normes ?
+:::
+:::mnemo
+« **t plus grand que la table, H0 est jetable** » : |t_{obs}| &gt; t_{c} → on rejette H0 → c'est significatif.
+:::
+
+=== sae-hematies | 4.2 | Le TD2 : compter les globules rouges | TD2 et rendu | Le TD2 hématies
+On compte les hématies au microscope sur une **lame** (hématimètre), puis :
+:::def | Les deux formules du TD2
+<p>**GR (10¹²/L) = N × 0,05** (N : nombre d'hématies comptées)</p>
+<p>**TCMH (pg) = Hb (g/dL) × 10 / GR (10¹²/L)** : la **teneur corpusculaire moyenne en hémoglobine**, c'est-à-dire la quantité d'hémoglobine dans **un** globule rouge. Valeurs usuelles : **27 à 32 pg**.</p>
+:::
+:::table Les 4 questions du TD2 et ce qu'il faut répondre
+Question | Réponse attendue
+Le nombre d'hématies diminue-t-il entre J0 et J4 ? Quel test ? | Pas forcément dans tous les groupes (il peut même augmenter un peu) ; on utilise le **test t apparié** (deux mesures sur les mêmes personnes)
+Pourquoi comparer chaque individu à lui-même ? | Chaque personne a ses propres valeurs (homme/femme, âge…) : la comparer à elle-même isole l'effet de l'exposition
+Principale source d'imprécision d'un comptage à l'hématimètre ? | l'**erreur humaine** du comptage manuel : hématies oubliées ou comptées deux fois, surtout si elles sont nombreuses ou mal réparties (et une petite surface comptée)
+Les résultats sont-ils cohérents avec l'hémoglobine (TCMH) ? | oui si la TCMH reste entre 27 et 32 pg à J0 et à J4 : globules rouges et hémoglobine évoluent ensemble ; l'hémoglobine change peu en 4 jours (durée de vie des GR : 120 jours)
+:::
+
+== rapport | Partie 5 | Le rapport et le calendrier | 5 · Le rapport
+
+=== sae-rapport | 5.1 | Le plan du rapport scientifique et les séances | consignes | Le rapport
+:::steps
+- **Contexte et problématique** : l'accident, les 47 personnes, la question posée.
+- **Hypothèses** : par exemple « plus l'exposition est forte, plus les signes et les anomalies sanguines sont importants ».
+- **Démarche d'analyse** : quelles données, comparées comment (aux valeurs de référence, entre J0 et J4, entre groupes).
+- **Traitement statistique** : moyennes, écarts-types, tests t appariés, graphiques.
+- **Résultats** : tableaux et histogrammes clairs (titre, axes, unités).
+- **Interprétation biologique et toxicologique** : relier aux mécanismes (alkylation de l'ADN, moelle, poumons, pH).
+- **Limites** : petits effectifs inégaux (7, 10, 10, 20), dose réelle inconnue, comptage manuel, test qui ne prouve pas la causalité.
+- **Conclusion** : les conséquences de l'accident et les différences entre groupes.
+:::
+:::table Les séances de la SAé (fiche descriptive)
+Séance | Thème | Ce que tu y gagnes
+CM1-CM2 | présentation, scénario, données initiales | le contexte
+TD1 (Dr Sélambarom) | mécanismes moléculaires de toxicité | la partie 2 de ce cours
+TD2 (N. Diotel) | lames histologiques et numération | le comptage des hématies, la TCMH
+CM3 | point d'étape, méthode du rapport | le lien entre chimie, cellules et sang
+TD3 (Dr Lacritick) | toxicité secondaire : pH, ~CO2~, bicarbonate | l'acidose
+TD4 (Dr Sélambarom) | organisation et traitement des données | croiser exposition et résultats
+TD5 (O. Chau) | analyse et représentation des données | statistiques et graphiques
+TD6 (N. Diotel) | imagerie, respiration, biologie | l'analyse croisée
+CM4 + évaluation | consignes du rapport ; rendu + épreuve finale | la note
+:::
+
+== exos | Exercices | Les questions du TD de chimie de la SAé, avec une réponse modèle | Exercices du TD
+:::serie serie-td | Série A · TD « Mécanismes moléculaires de toxicité de l'ypérite » | Réponds en 2 ou 3 phrases avant d'ouvrir la réponse modèle.
+:::qc A1
+Comment une molécule aussi simple (4 C, 2 Cl, 1 S) peut-elle toucher à la fois les yeux, la peau, les poumons et, 4 jours plus tard, le sang ?
+Parce qu'elle attaque une cible **commune à toutes les cellules** : l'**ADN** (et d'autres macromolécules). Elle est **liposoluble**, donc pénètre partout où elle est en contact (yeux, peau, voies respiratoires). Et elle touche surtout les cellules qui **se divisent vite** (moelle osseuse), avec un **retard** lié à leur renouvellement.
+:::
+:::qc A2
+Pourquoi les signes apparaissent-ils vite chez certains, tard chez d'autres, et pas du tout chez d'autres ?
+Côté **circonstances** : distance à la source, temps passé dans la zone, ventilation, protection, voie d'exposition. Côté **chimie** : il faut que la molécule pénètre, se cyclise puis alkyle, et que les cellules meurent : il y a un **temps de latence** d'autant plus long que la **dose** est faible.
+:::
+:::qc B3c
+Pourquoi l'ypérite est-elle un agent alkylant bifonctionnel, capable de ponter l'ADN ?
+Elle a **deux bras** Cl–~CH2CH2~– identiques autour du soufre. Chacun peut se cycliser puis réagir avec un nucléophile de l'ADN (N7 d'une guanine) : la même molécule s'accroche donc **deux fois**, reliant deux guanines (sur le même brin ou sur les deux brins) : c'est un **pontage**.
+:::
+:::qc B4
+Quel est le produit d'hydrolyse complet de l'ypérite ? Comment décontaminer ?
+L'eau remplace les deux Cl par des OH : on obtient le **thiodiglycol** HO–~CH2CH2~–S–~CH2CH2~–OH et **2 HCl**. Décontamination : retirer les vêtements, **laver abondamment** la peau et les yeux à l'eau (savonneuse pour la peau) le plus tôt possible, rincer les surfaces des locaux.
+:::
+:::qc C3
+Pourquoi les yeux sont-ils touchés les premiers, même à faible exposition ?
+L'œil est une **muqueuse humide** (larmes) directement **exposée à l'air**, sans couche cornée protectrice comme la peau ; la vapeur s'y dissout immédiatement ; la cornée et la conjonctive sont des tissus **très sensibles** et très innervés.
+:::
+:::
+
+== entrainement | Entraînement | QCM pour vérifier que tu as l'essentiel
+:::serie serie-n1 | Niveau 1 · Le scénario et la chimie | Les bases.
+:::qcm B,D | N1
+Les groupes de la SAé :
+A) le groupe témoin est le plus exposé || Il n'est **pas** exposé.
+B) le groupe 1 compte 7 personnes, au plus près de la fuite || Exposition la plus forte.
+C) il y a 50 personnes au total || 7 + 10 + 10 + 20 = **47**.
+D) le groupe 4 compte 20 personnes non exposées || C'est le témoin.
+:::
+:::qcm A,C | N1
+L'ypérite :
+A) a pour formule brute ~C4H8Cl2S~ || Cl–~CH2CH2~–S–~CH2CH2~–Cl.
+B) est très soluble dans l'eau et vite détruite || Peu soluble et **lentement** hydrolysée.
+C) est liposoluble et traverse la peau || D'où les atteintes cutanées.
+D) agit sur les protéines seulement || Sa cible principale est l'**ADN**.
+:::
+:::qcm B,C | N1
+Dans le mécanisme de l'ypérite :
+A) le chlore est le site nucléophile || Le **soufre** (doublets non liants) est nucléophile ; les C liés à Cl sont électrophiles.
+B) la première étape est une cyclisation intramoléculaire || S attaque le C de son propre bras.
+C) le N7 de la guanine joue le rôle de nucléophile || Il donne un doublet au carbone électrophile.
+D) l'ypérite ne peut s'accrocher qu'une seule fois || Elle est **bifonctionnelle** : deux fois.
+:::
+:::
+:::serie serie-n2 | Niveau 2 · Les résultats | Lire les données.
+:::qcm A,D | N2
+À J4, dans le groupe 1 :
+A) les neutrophiles ont chuté sous les valeurs normales || 4,78 → 1,05 × 10⁹/L : neutropénie.
+B) l'hémoglobine s'est effondrée || 14,2 → 13,9 g/dL : quasi stable (GR vivent 120 jours).
+C) les résultats étaient déjà anormaux à J0 || J0 est normal : l'effet est **retardé**.
+D) les lymphocytes ont baissé d'environ 70 % || 2,43 → 0,70.
+:::
+:::qcm B,C | N2
+Le pH sanguin :
+A) est normal dans le groupe 1 || 7,27 en moyenne : acidose.
+B) est normal dans les groupes 2, 3 et 4 || Autour de 7,40.
+C) peut baisser par accumulation de ~CO2~ si les poumons sont atteints || Acidose respiratoire.
+D) monte en cas d'acidose || Acidose = pH **bas**.
+:::
+:::qcm C | N2
+Les symptômes du groupe 3 :
+A) sont absents chez tout le monde || 10 / 10 ont au moins un signe, léger.
+B) apparaissent plus tôt que dans le groupe 1 || Plus tard : ≈ 15 h contre ≈ 3 h.
+C) sont légers et tardifs || Faible exposition = petite dose.
+D) comprennent des anomalies sanguines à J4 || La NFS du groupe 3 reste normale.
+:::
+:::
+:::serie serie-n3 | Niveau 3 · Statistiques et pièges | Raisonner comme dans le rapport.
+:::qcm A,B | N3
+Pour comparer les lymphocytes à J0 et à J4 dans un groupe :
+A) on utilise un test t apparié || Les mêmes personnes sont mesurées deux fois.
+B) le nombre de degrés de liberté vaut n − 1 || 6 pour le groupe 1.
+C) on compare la moyenne du groupe 1 à J0 avec celle du groupe 4 à J4 || On compare J0 et J4 **dans le même groupe**.
+D) si |t_{obs}| &lt; t_{c}, la différence est significative || C'est l'inverse : |t_{obs}| &gt; t_{c}.
+:::
+:::qcm B,D | N3
+Dans le groupe témoin, les leucocytes passent de 7,58 à 7,21 × 10⁹/L avec t_{obs} ≈ 2,9 (t_{c} = 2,093) :
+A) les témoins ont donc été intoxiqués || Ils n'ont aucun signe et restent dans les normes.
+B) la différence est statistiquement significative || 2,9 &gt; 2,093.
+C) la différence est cliniquement grave || 7,21 est parfaitement normal (4 à 10).
+D) il faut distinguer significativité statistique et importance biologique || Le grand effectif (20) détecte de petites variations sans gravité.
+:::
+:::qcm A,C | N3
+Une bonne partie « limites » du rapport mentionne :
+A) les petits effectifs inégaux (7, 10, 10, 20) || Ils limitent la puissance des tests.
+B) que le test t prouve que l'ypérite est la cause || Un test montre une différence, pas une causalité.
+C) l'imprécision du comptage manuel des hématies || Erreur humaine.
+D) que la dose reçue est connue exactement || Elle est seulement **présumée** d'après la localisation.
+:::
+:::
+== lexique | Lexique | Les mots de la SAé
+:::lexique
+Ypérite | Gaz moutarde, ~C4H8Cl2S~ ; agent vésicant et alkylant de la Première Guerre mondiale. | de la ville belge d'Ypres
+Vésicant | Qui provoque des vésicules (cloques) sur la peau. | latin <i>vesica</i>, « vessie, ampoule »
+Phlyctène | Grosse cloque remplie de liquide. | grec <i>phluktaina</i>
+Érythème | Rougeur de la peau. | grec <i>eruthros</i>, « rouge »
+Photophobie | Gêne douloureuse à la lumière. | grec <i>phôs</i>, « lumière », et <i>phobos</i>, « peur »
+Agent alkylant | Molécule qui fixe une chaîne carbonée sur une autre (ici l'ADN). |
+Bifonctionnel | Qui possède deux sites réactifs et peut faire deux liaisons. |
+Nucléophile | Atome riche en électrons qui donne un doublet. | « qui aime les noyaux » (charges +)
+Électrophile | Atome pauvre en électrons (δ+) qui accepte un doublet. | « qui aime les électrons »
+Pontage de l'ADN | Liaison qui relie deux bases (souvent deux guanines) et bloque la copie de l'ADN. |
+Hydrolyse | Destruction par l'eau ; l'ypérite donne du thiodiglycol + HCl. |
+Groupe témoin | Groupe non exposé qui sert de comparaison. |
+NFS | Numération-formule sanguine : comptage des cellules du sang. |
+Leucopénie / neutropénie / lymphopénie | Manque de leucocytes / de neutrophiles / de lymphocytes. | grec <i>penia</i>, « pauvreté »
+Thrombopénie | Manque de plaquettes. |
+TCMH | Teneur corpusculaire moyenne en hémoglobine (27-32 pg) = Hb × 10 / GR. |
+Acidose | pH sanguin trop bas ; respiratoire (~CO2~ ↑) ou métabolique (~HCO3^-~ ↓). |
+Écart-type | Mesure de la dispersion des valeurs autour de la moyenne. |
+Test t apparié | Test qui compare deux mesures sur les mêmes individus (J0 / J4). |
+Hypothèse H0 | « Pas de différence » ; on la rejette si la valeur absolue de t_{obs} dépasse t_{c}. |
+Degrés de liberté (ddl) | n − 1 pour un test apparié sur n personnes. |
+p-value | Probabilité d'observer une telle différence si H0 est vraie ; significatif si p &lt; 0,05. |
+Significatif | Différence qu'on ne peut pas attribuer au hasard (risque 5 %) ; ce n'est pas forcément grave. |
+:::
+== resume | L'essentiel | La fiche à relire avant l'épreuve
+:::recap
+- Fuite d'**ypérite** lors du démantèlement d'obus ; **47** personnes : **G1** proche (7), **G2** intermédiaire (10), **G3** éloigné (10), **G4** témoin (20).
+- Ypérite = **~C4H8Cl2S~**, liquide huileux à vapeurs, **liposoluble**, **lentement hydrolysée** (persiste), **vésicante**, cytotoxique, mutagène, cancérogène.
+- Mécanisme : **cyclisation intramoléculaire** (S attaque C, Cl^{−} part) → **alkylation** du **N7 de la guanine** → second bras → **pontage de l'ADN**. **Agent alkylant bifonctionnel**. Nucléophile = donne un doublet ; électrophile = l'accepte.
+- Décontamination : **eau** (hydrolyse → thiodiglycol + HCl) et savon, au plus vite.
+- Symptômes (yeux en premier, peau, respiration) : **dose-effet** : G1 tous, ≈ 3 h ; G2 ≈ 7 h ; G3 léger, ≈ 15 h ; G4 rien.
+- **NFS normale à J0**, **G1 anormal à J4** : leucocytes 8,0 → 2,7, neutrophiles 4,8 → 1,0, lymphocytes 2,4 → 0,7 ; plaquettes −25 % ; Hb stable. Cause : **moelle osseuse** (cellules qui se divisent vite) + durée de vie des cellules sanguines.
+- **pH du G1 ≈ 7,27** : acidose (respiratoire : ~CO2~ ↑ ; métabolique : ~HCO3^-~ ↓, compensée par hyperventilation).
+- **Test t apparié** : d_{i} = J0 − J4, t_{obs} = z / (s/√n), ddl = n − 1 ; **|t_{obs}| &gt; t_{c}** (2,447 ; 2,262 ; 2,093) → significatif ; Excel : =T.TEST(J0;J4;2;1), p &lt; 0,05.
+- **Significatif ≠ grave** ; non significatif ≠ absence d'effet ; un test ne prouve pas la cause.
+- TD2 : **GR = N × 0,05** (10¹²/L) ; **TCMH = Hb × 10 / GR**, normale **27-32 pg**.
+- Rapport : contexte, hypothèses, démarche, statistiques, résultats, interprétation, **limites**, conclusion.
+:::

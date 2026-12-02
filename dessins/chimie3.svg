@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#FFF0C4"/>
+  <circle cx="160" cy="95" r="84" fill="#FFF8E0"/>
+  <!-- Une pile : des électrons qui passent -->
+  <rect x="70" y="62" width="150" height="70" rx="14" fill="#27384F"/>
+  <rect x="220" y="82" width="16" height="30" rx="4" fill="#27384F"/>
+  <rect x="80" y="72" width="62" height="50" rx="9" fill="#F0655A"/>
+  <text x="111" y="106" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',sans-serif" font-size="28" font-weight="700" fill="#fff">−</text>
+  <text x="182" y="106" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',sans-serif" font-size="28" font-weight="700" fill="#F6B93B">+</text>
+  <path d="M110 58c20-40 90-40 110 0" fill="none" stroke="#F6B93B" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <path d="M214 50l8 10-12 3" fill="none" stroke="#F6B93B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="160" cy="30" r="9" fill="#F6B93B"/>
+</svg>

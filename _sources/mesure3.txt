@@ -1,0 +1,492 @@
+---
+fichier: mesure3.html
+titre: Mesure 3 · Numérisation et imagerie médicale
+description: Fiche de révision du CM6 de Mesure et modélisation : bases de numération (binaire, octal, hexadécimal), conversions, opérations, codes-barres et QR codes, synthèse des couleurs, bits et octets, résolution d'une image, imagerie médicale, avec le TD 04 entièrement corrigé.
+matiere: mesure
+eyebrow: Cours 3 sur 3 · Mesures et modélisation · CM6 Imagerie médicale : numérisation · Ouadi Beya · 72 diapos
+h1: Numérisation et imagerie médicale
+precedent: mesure2.html | ← Cours 2 · Lentilles et œil
+suivant: mesure.html | Retour à Mesure et modélisation →
+---
+!lead Une radiographie, une IRM ou un scanner ne sont plus des films : ce sont des **images numériques**, c'est-à-dire des tableaux de **nombres** stockés en **binaire** (des 0 et des 1). Pour comprendre comment un ordinateur « voit » une image, il faut savoir compter dans d'autres bases que la base 10, puis comprendre ce que sont un pixel, un octet et la résolution.
+:::objectifs Les objectifs du cours [[diapo 2]]
+- Comprendre le **principe de la numérisation**.
+- Savoir **analyser** différents systèmes de numération, **utiliser** différentes bases et **calculer** dans ces bases.
+- Avoir une **introduction à l'imagerie médicale** (codes, couleurs, quantité d'information, résolution).
+:::
+
+== partie1 | Partie I · diapos 4 à 16 | Les bases de numération | I · Les bases
+
+=== m3-base | 1.1 | Qu'est-ce qu'une base ? | diapos 4 à 7 | Qu'est-ce qu'une base ?
+:::def | Base de numération
+<p>Dans un système en **base X**, il faut **X symboles différents** pour écrire les chiffres, **de 0 à X − 1**.</p>
+:::
+:::table Les bases du cours
+Système | Base | Symboles
+**Binaire** | 2 | 0, 1
+(base 5) | 5 | 0, 1, 2, 3, 4
+**Octal** | 8 | 0 à 7
+**Décimal** | 10 | 0 à 9
+**Hexadécimal** | 16 | 0 à 9, puis **A** (10), **B** (11), **C** (12), **D** (13), **E** (14), **F** (15)
+:::
+:::table Compter de 0 à 12 dans les 4 bases [[diapo 6]]
+Décimal | Binaire | Octal | Hexadécimal
+0 | 0000 | 0 | 0
+1 | 0001 | 1 | 1
+2 | 0010 | 2 | 2
+3 | 0011 | 3 | 3
+4 | 0100 | 4 | 4
+5 | 0101 | 5 | 5
+6 | 0110 | 6 | 6
+7 | 0111 | 7 | 7
+8 | 1000 | 10 | 8
+9 | 1001 | 11 | 9
+10 | 1010 | 12 | A
+11 | 1011 | 13 | B
+12 | 1100 | 14 | C
+:::
+:::def | Conversion
+<p>Changer la **représentation** d'un même nombre N d'une base vers une autre. Le nombre (la quantité) ne change pas, seule son écriture change. Exemple du cours : **25_{10} = 11001_{2} = 31_{8} = 19_{16}**.</p>
+:::
+:::piege
+On note toujours la base en indice : « 101 » peut valoir cinq (en base 2), dix (en base 3) ou cent un (en base 10). Sans la base, le nombre ne veut rien dire.
+:::
+
+=== m3-principe | 1.2 | Le principe : chaque chiffre a un poids | diapos 8 à 13 | Le poids des chiffres
+Dans notre base 10, **3732** veut dire 3 groupes de 1 000 + 7 groupes de 100 + 3 groupes de 10 + 2 unités :
+3732 = 3 × 10^{3} + 7 × 10^{2} + 3 × 10^{1} + 2 × 10^{0}.
+:::def | Représentation d'un nombre N en base a
+<p>**N = Σ b_{i} × a^{i}** : b_{i} est le chiffre de **rang i** (en comptant à partir de 0, à droite), a^{i} est la puissance de la base, appelée **poids** du chiffre.</p>
+<p>Le chiffre de gauche est le chiffre de **poids fort**, celui de droite le chiffre de **poids faible**.</p>
+:::
+==== Convertir une base X vers la base 10 : on développe [[diapos 13 à 15]]
+:::ex | Exemple concret · trois conversions du cours
+- **(745)_{8}** = 7 × 8² + 4 × 8¹ + 5 × 8⁰ = 7 × 64 + 4 × 8 + 5 = 448 + 32 + 5 = **(485)_{10}**.
+- **(10110)_{2}** = 1 × 2⁴ + 0 × 2³ + 1 × 2² + 1 × 2¹ + 0 × 2⁰ = 16 + 4 + 2 = **(22)_{10}**.
+- **(5AF)_{16}** = 5 × 16² + 10 × 16¹ + 15 × 16⁰ = 1 280 + 160 + 15 = **(1455)_{10}**.
+:::
+:::mnemo
+Les puissances de 2 à connaître par cœur : **1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024**. Pour lire un binaire, on écrit ces poids au-dessus des chiffres (de droite à gauche) et on additionne ceux qui sont sous un 1.
+:::
+
+=== m3-divisions | 1.3 | De la base 10 vers une base X : divisions et soustractions | diapos 16 à 32 | Divisions successives
+Deux méthodes pour passer de la base 10 à une base X :
+:::def | Méthode des divisions successives
+- On **divise** N par la base X, puis le quotient par X, et ainsi de suite **jusqu'à obtenir un quotient égal à 0**.
+- On écrit les **restes** de chaque division **de la dernière à la première** (de bas en haut).
+:::
+:::schema <b>Schéma 1</b> 125 en binaire par divisions successives : on lit les restes de bas en haut.
+<svg class="w-sm" viewBox="0 0 420 270" role="img" aria-labelledby="m3-s1-t">
+<title id="m3-s1-t">125 divisé par 2 successivement jusqu'à 0, restes 1 0 1 1 1 1 1 lus de bas en haut : 1111101</title>
+<defs><marker id="m3-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<g class="sv-t" style="font-size:15px">
+<text x="20" y="30">125 ÷ 2 = 62</text><text x="20" y="62">62 ÷ 2 = 31</text><text x="20" y="94">31 ÷ 2 = 15</text><text x="20" y="126">15 ÷ 2 = 7</text><text x="20" y="158">7 ÷ 2 = 3</text><text x="20" y="190">3 ÷ 2 = 1</text><text x="20" y="222">1 ÷ 2 = 0</text>
+</g>
+<g class="sv-te" style="font-size:15px">
+<text x="150" y="30">reste 1</text><text x="150" y="62">reste 0</text><text x="150" y="94">reste 1</text><text x="150" y="126">reste 1</text><text x="150" y="158">reste 1</text><text x="150" y="190">reste 1</text><text x="150" y="222">reste 1</text>
+</g>
+<line x1="235" y1="222" x2="235" y2="26" class="sv-le" marker-end="url(#m3-fl)"/>
+<text x="250" y="120" class="sv-ts">on lit</text><text x="250" y="136" class="sv-ts">de bas en haut</text>
+<rect x="20" y="238" width="380" height="28" rx="8" class="sv-boxh"/>
+<text x="210" y="258" text-anchor="middle" class="sv-tb">125 (base 10) = 1111101 (base 2)</text>
+</svg>
+:::
+:::ex | Exemple concret · les conversions du cours [[diapos 18 à 27]]
+- **38_{10}** = 100110_{2} ; **58_{10}** = **111010_{2}** = **2011_{3}** (même méthode en divisant par 3).
+- En base 16, un reste de 10 à 15 s'écrit avec une lettre : **2652_{10}** = (10)(5)(12) = **A5C_{16}** ; **2015_{10}** = (7)(13)(15) = **7DF_{16}** ; **2301_{10}** = (8)(15)(13) = **8FD_{16}**.
+:::
+:::def | Méthode des soustractions successives [[diapos 31-32]]
+- On **retire** à N la **plus grande puissance de X** inférieure ou égale à N, autant de fois que possible, puis on passe à la puissance suivante ; on répète jusqu'à 0.
+- Le chiffre de chaque rang = le **nombre de fois** où sa puissance a été retirée.
+:::
+:::ex | Exemple concret · 235 en base 8
+Puissances de 8 : 1, 8, 64, 512 (trop grand). 235 − 64 − 64 − 64 = 43 (**3** × 64) ; 43 − 8 × 5 = 3 (**5** × 8) ; 3 − 1 × 3 = 0 (**3** × 1). Donc **235_{10} = 353_{8}** (3 × 64 + 5 × 8 + 3 = 235 ✓).
+:::
+
+=== m3-hexa | 1.4 | Binaire ↔ octal ↔ hexadécimal : la méthode rapide | diapos 28-29 | Binaire et hexadécimal
+Comme 8 = 2³ et 16 = 2⁴, on peut passer du binaire à l'octal ou à l'hexadécimal **sans passer par la base 10** :
+- **binaire → hexadécimal** : on coupe le nombre en **groupes de 4 bits** en partant de la **droite**, et on remplace chaque groupe par son chiffre hexadécimal ;
+- **binaire → octal** : même chose avec des **groupes de 3 bits** ;
+- dans l'autre sens, chaque chiffre devient 4 (ou 3) bits.
+:::ex | Exemple concret · deux conversions du cours
+- **1101 0000 1100_{2}** = D | 0 | C = **D0C_{16}**.
+- **1AF3_{16}** = 0001 | 1010 | 1111 | 0011 = **0001101011110011_{2}**.
+- **11101010_{2}** = 011 | 101 | 010 = **352_{8}** ; = 1110 | 1010 = **EA_{16}**.
+:::
+:::retenir
+Pour la **partie après la virgule**, on fait des groupes **à partir de la virgule vers la droite**, en complétant par des 0 à la fin. Exemple : 0,11001010_{2} = 0,1100 1010 = **0,CA_{16}**.
+:::
+:::table Les 16 groupes de 4 bits à connaître
+Binaire | Hexa | Binaire | Hexa | Binaire | Hexa | Binaire | Hexa
+0000 | 0 | 0100 | 4 | 1000 | 8 | 1100 | C
+0001 | 1 | 0101 | 5 | 1001 | 9 | 1101 | D
+0010 | 2 | 0110 | 6 | 1010 | A | 1110 | E
+0011 | 3 | 0111 | 7 | 1011 | B | 1111 | F
+:::
+
+=== m3-operations | 1.5 | Calculer dans une autre base | TD 04 | Opérations
+On pose les opérations **comme en base 10**, mais on fait une **retenue dès qu'on atteint la base** (2 en binaire, 5 en base 5…).
+:::ex | Exemple concret · une addition en binaire
+1010 + 0101 = **1111** (pas de retenue). Et 1 + 1 = **10** en binaire (on écrit 0 et on retient 1), car « deux » s'écrit 10.
+:::
+:::ex | Exemple concret · une addition en base 5
+(423)_{5} + (434)_{5} : 3 + 4 = 7 = 1 × 5 + 2 → on écrit **2**, retenue 1 ; 2 + 3 + 1 = 6 = 5 + 1 → **1**, retenue 1 ; 4 + 4 + 1 = 9 = 5 + 4 → **4**, retenue 1. Résultat : **(1412)_{5}**. Vérification en base 10 : 113 + 119 = 232 = 1 × 125 + 4 × 25 + 1 × 5 + 2 ✓.
+:::
+
+== partie2 | Partie II · diapos 33 à 46 | Le numérique dans la vie de tous les jours | II · Codes et couleurs
+
+=== m3-codes | 2.1 | Codes-barres et QR codes | diapos 33 à 40 | Codes-barres et QR codes
+- Une **séquence binaire** (ex. 111011) peut s'écrire avec des barres hautes (1) et basses (0) : c'est un signal numérique.
+- **Code-barres EAN 13** (le code des produits) : 13 chiffres qui codent le **pays d'origine**, le **code du fabricant**, le **code du produit** et une **clé de contrôle** (qui vérifie la lecture), entre des **barres de garde**. Chaque chiffre est codé par une suite de 7 modules noirs ou blancs (éléments A, B ou C).
+- **Le lecteur (scanner)** : des **diodes laser** envoient un faisceau qu'un **miroir rotatif** fait balayer sur le code ; un **phototransistor** capte la lumière renvoyée (forte sur le blanc, faible sur le noir) et la transforme en 0 et 1.
+- **Image en pixels** : une image peut être un tableau (hauteur en **lignes** × largeur en **colonnes**) de cases noires (1) ou blanches (0), comme le smiley de la diapo 37.
+:::table Les codes bidimensionnels (2D) [[diapo 38]]
+Famille | Principe | Lecture
+**Codes empilés** | des codes 1D empilés les uns sur les autres (Code 16k, **PDF417**) | lisibles par un lecteur 1D qui balaie le code
+**Codes bidimensionnels** | motifs formant un carré ou un rectangle (**QR code**) ; la forme matricielle enregistre beaucoup plus d'informations | seulement par une **prise de photo** (téléphone, tablette)
+:::
+:::ex | Exemple concret · en santé
+Les boîtes de médicaments portent un **code Datamatrix** (un code 2D) avec le numéro de lot et la date de péremption ; les bracelets des patients hospitalisés portent un code-barres pour éviter les erreurs d'identité.
+:::
+
+=== m3-couleurs | 2.2 | Les couleurs : synthèse additive et soustractive | diapos 41 à 46 | Les couleurs
+La couleur se comprend avec trois regards : la **physique** (la lumière blanche est un mélange de longueurs d'onde), la **physiologie** (l'œil possède trois sortes de cônes, sensibles au rouge, au vert et au bleu, et le cerveau fait la synthèse) et la **chimie** (les pigments absorbent certaines couleurs).
+:::duo
+:::def | Synthèse additive (la lumière, les écrans)
+On **ajoute des lumières** : **rouge + vert + bleu = blanc** (RVB, en anglais RGB).
+Rouge + vert = **jaune** ; vert + bleu = **cyan** ; bleu + rouge = **magenta**.
+C'est le principe des **écrans** (et de l'œil).
+:::
+:::def | Synthèse soustractive (la matière, les encres)
+On **superpose des pigments** qui **absorbent** chacun une partie de la lumière : **cyan + magenta + jaune = noir**.
+C'est le principe des **imprimantes** (cartouches CMJ + noir) et des billets.
+:::
+:::
+:::schema <b>Schéma 2</b> La synthèse additive : trois lumières colorées qui se superposent donnent du blanc au centre.
+<svg class="w-sm" viewBox="0 0 320 280" role="img" aria-labelledby="m3-s2-t">
+<title id="m3-s2-t">Trois disques rouge, vert et bleu superposés ; jaune, cyan, magenta aux intersections, blanc au centre</title>
+<rect width="320" height="280" rx="12" fill="#111"/>
+<g style="mix-blend-mode:screen">
+<circle cx="160" cy="105" r="72" fill="#ff0000" style="mix-blend-mode:screen"/>
+<circle cx="118" cy="178" r="72" fill="#00ff00" style="mix-blend-mode:screen"/>
+<circle cx="202" cy="178" r="72" fill="#0000ff" style="mix-blend-mode:screen"/>
+</g>
+<text x="160" y="64" text-anchor="middle" fill="#fff" style="font: 700 14px var(--f-body)">rouge</text>
+<text x="84" y="214" text-anchor="middle" fill="#111" style="font: 700 14px var(--f-body)">vert</text>
+<text x="238" y="214" text-anchor="middle" fill="#fff" style="font: 700 14px var(--f-body)">bleu</text>
+<text x="160" y="160" text-anchor="middle" fill="#111" style="font: 700 13px var(--f-body)">blanc</text>
+<text x="110" y="128" text-anchor="middle" fill="#111" style="font: 700 12px var(--f-body)">jaune</text>
+<text x="212" y="128" text-anchor="middle" fill="#fff" style="font: 700 12px var(--f-body)">magenta</text>
+<text x="160" y="222" text-anchor="middle" fill="#111" style="font: 700 12px var(--f-body)">cyan</text>
+</svg>
+:::
+:::def | Coder une couleur en nombres [[diapos 44 à 46]]
+<p>Sur un écran, chaque couleur = 3 nombres de **0 à 255** (un octet chacun) pour le **R**ouge, le **V**ert et le **B**leu. On les écrit souvent en **hexadécimal** : **#RRVVBB**.</p>
+- **#008000** = (0, 128, 0) : un **vert** (00 de rouge, 80_{16} = 128 de vert, 00 de bleu).
+- **#EE82EE** = (238, 130, 238) : un **violet** clair.
+- **#FFFFFF** = (255, 255, 255) : **blanc** ; #000000 : noir.
+- Il existe aussi le code **HSL** (teinte, saturation, luminosité) : le vert #008000 s'écrit HSL(120°, 100 %, 25 %).
+:::
+:::ex | Exemple concret · combien de couleurs ?
+3 octets = 24 bits par pixel : 2^{24} ≈ **16,7 millions** de couleurs différentes.
+:::
+:::mnemo
+« **Écran = Éclairer = Additif** (RVB → blanc) ; **Encre = Enlever = Soustractif** (CMJ → noir) ».
+:::
+
+== partie3 | Partie III · diapos 47 à 52 | La quantité d'information | III · Bits et octets
+
+=== m3-bits | 3.1 | Bit, quartet, octet, mot | diapos 47 à 50 | Bit, octet, mot
+:::table Les unités de base de l'information [[diapos 47-48]]
+Unité | Taille | Remarque
+**Bit** | 1 chiffre binaire, vaut 0 ou 1 | de l'anglais <i>binary digit</i>
+**Quartet** | 4 bits | = 1 chiffre hexadécimal
+**Octet** (byte) | **8 bits** | peut prendre **2^{8} = 256** valeurs (0 à 255)
+**Mot** | 2 octets (16 bits) dans l'exemple du cours |
+:::
+:::def | Bit de poids faible (LSB)
+<p>Le **LSB** (Least Significant Bit) est le bit le plus à droite. **LSB = 0 → nombre pair** (ex. 1101 1110) ; **LSB = 1 → nombre impair** (ex. 1101 1111). Le bit le plus à gauche est le **MSB** (bit de poids fort).</p>
+:::
+:::table Les multiples de l'octet [[diapos 49-50]]
+Unité | S'écrit | Valeur (préfixes décimaux) | Préfixes binaires | Ordre de grandeur
+octet | o | 8 bits | — | un caractère
+kilooctet | ko | 1 000 octets (10³) | kibioctet Kio = 1 024 (2^{10}) | un fichier texte
+mégaoctet | Mo | 1 000 ko (10^{6}) | Mio = 2^{20} | une image
+gigaoctet | Go | 1 000 Mo (10^{9}) | Gio = 2^{30} | une vidéo
+téraoctet | To | 1 000 Go (10^{12}) | Tio = 2^{40} | un disque dur
+:::
+Les préfixes continuent : **péta** (10^{15}), **exa** (10^{18}), **zetta** (10^{21}), **yotta** (10^{24}).
+:::piege
+« 1 ko = 1 000 octets » (préfixe décimal) mais « 1 Kio = 1 024 octets » (préfixe binaire). Les deux sont utilisés ; dans un calcul, précise lequel. Et attention : **1 octet = 8 bits** : un débit de 8 Mbit/s = 1 Mo/s.
+:::
+
+=== m3-stockage | 3.2 | Stocker l'information | diapo 51 | Le stockage
+:::table Ordres de grandeur et stockage [[diapo 51]]
+Support | Capacité
+Disquette | 1,4 Mo
+CD | 640 à 700 Mo (≈ 457 disquettes)
+DVD (simple couche) | 4,7 Go (≈ 7 CD)
+Disque dur (en 2006) | 200 Go
+Une chanson MP3 de 5 minutes | ≈ 4 Mo
+Une photo pour le web | ≈ 60 ko (1,4 Mo ≈ 23 photos)
+:::
+:::ex | Exemple concret · la taille d'une image médicale
+Une image de scanner de **512 × 512 pixels**, chaque pixel codé sur **2 octets** (16 bits, pour 65 536 niveaux de gris) : 512 × 512 × 2 = 524 288 octets ≈ **512 Kio** par coupe. Un examen de 300 coupes pèse donc environ **150 Mo**.
+:::
+
+== partie4 | Partie IV · diapos 53 à 71 | La résolution d'une image et l'imagerie médicale | IV · Résolution et imagerie
+
+=== m3-pixels | 4.1 | Pixels, niveaux de gris et résolution | diapos 53 à 62 | Pixels et résolution
+:::def | Image numérique
+<p>Une image numérique est un **tableau (une matrice) de pixels**. Chaque **pixel** (« picture element ») est un petit carré qui porte un **nombre** : en noir et blanc, son **niveau de gris** (de 0 = noir à 255 = blanc sur un octet) ; en couleur, **trois** nombres (une matrice pour le rouge, une pour le vert, une pour le bleu).</p>
+:::
+:::schema <b>Schéma 3</b> Une image vue de près : chaque pixel est un nombre (niveau de gris de 0 = noir à 255 = blanc).
+<svg class="w-sm" viewBox="0 0 440 200" role="img" aria-labelledby="m3-s3-t">
+<title id="m3-s3-t">Grille de 4 sur 4 pixels gris et la même grille en nombres</title>
+<g transform="translate(20 20)">
+<rect x="0" y="0" width="40" height="40" fill="#aaaaaa"/><rect x="40" y="0" width="40" height="40" fill="#eeeeee"/><rect x="80" y="0" width="40" height="40" fill="#555555"/><rect x="120" y="0" width="40" height="40" fill="#ffffff" stroke="#ddd"/>
+<rect x="0" y="40" width="40" height="40" fill="#444444"/><rect x="40" y="40" width="40" height="40" fill="#888888"/><rect x="80" y="40" width="40" height="40" fill="#111111"/><rect x="120" y="40" width="40" height="40" fill="#aaaaaa"/>
+<rect x="0" y="80" width="40" height="40" fill="#dddddd"/><rect x="40" y="80" width="40" height="40" fill="#000000"/><rect x="80" y="80" width="40" height="40" fill="#eeeeee"/><rect x="120" y="80" width="40" height="40" fill="#888888"/>
+<rect x="0" y="120" width="40" height="40" fill="#777777"/><rect x="40" y="120" width="40" height="40" fill="#ffffff" stroke="#ddd"/><rect x="80" y="120" width="40" height="40" fill="#555555"/><rect x="120" y="120" width="40" height="40" fill="#dddddd"/>
+</g>
+<text x="205" y="105" class="sv-tb">→</text>
+<g transform="translate(240 20)" class="sv-t" style="font-size:14px">
+<rect x="0" y="0" width="180" height="160" class="sv-box2"/>
+<text x="10" y="26">170</text><text x="55" y="26">238</text><text x="100" y="26">85</text><text x="140" y="26">255</text>
+<text x="10" y="66">68</text><text x="55" y="66">136</text><text x="100" y="66">17</text><text x="140" y="66">170</text>
+<text x="10" y="106">221</text><text x="55" y="106">0</text><text x="100" y="106">238</text><text x="140" y="106">136</text>
+<text x="10" y="146">119</text><text x="55" y="146">255</text><text x="100" y="146">85</text><text x="140" y="146">221</text>
+</g>
+<text x="100" y="196" text-anchor="middle" class="sv-ts">ce que tu vois</text>
+<text x="330" y="196" text-anchor="middle" class="sv-ts">ce que l'ordinateur stocke</text>
+</svg>
+:::
+:::def | Résolution
+<p>La **résolution** dit combien de pixels on met dans une longueur donnée. On la mesure en **dpi** (dots per inch) = **ppp** (points par pouce), avec **1 pouce = 2,54 cm**.</p>
+:::
+- 3 dpi = 3 points par pouce ; 8 dpi ; 16 dpi : plus il y a de points par pouce, plus les carrés sont **petits** et plus l'image est **fine** (moins « pixelisée »).
+- À taille de pixel égale, une image de 2 pouces contient 2 × 2 = 4 fois plus de pixels qu'une image de 1 pouce.
+- Agrandir une image sans ajouter de pixels donne une image **pixelisée** (la voiture rouge de la diapo 60).
+- Les logiciels d'image indiquent la taille (par exemple 600 × 400 pixels) et la résolution : environ **72 ppp pour le web**, **300 ppp pour l'impression**.
+:::ex | Exemple concret · calculer une taille en pixels
+Une photo imprimée de 10 cm × 15 cm à 300 ppp : 10/2,54 × 300 ≈ 1 181 pixels et 15/2,54 × 300 ≈ 1 772 pixels, soit environ **2,1 millions de pixels** (2 mégapixels). En couleur (3 octets par pixel), environ **6,3 Mo** non compressés.
+:::
+
+=== m3-imagerie | 4.2 | L'imagerie médicale numérique | diapos 63 à 71 | L'imagerie médicale
+L'imagerie médicale numérique (IRM, scanner, échographie, médecine nucléaire) transforme le corps en **nombres**.
+:::steps
+- L'**objet physique** (le corps) est **continu** ; on le découpe en petits volumes, les **voxels** (pixels en 3D, « volume elements »).
+- La **numérisation** mesure une grandeur dans chaque voxel (densité, signal IRM…) et la transforme en **nombre**.
+- L'**image** est une **représentation discrète** (découpée en cases) faite de **pixels** (en 2D) ou de voxels (en 3D), chacun avec sa valeur.
+:::
+:::table Ce qui rend une image médicale plus nette [[diapos 66 à 70]]
+Paramètre | Effet
+**Taille de la matrice** | une IRM en **256 × 256** est bien plus fine qu'en **64 × 64** (16 fois plus de pixels)
+**Champ magnétique** de l'IRM | à **3 T**, **7 T** puis **11,7 T** (teslas), les détails du cerveau sont de plus en plus fins
+**Temps d'acquisition** | les séquences accélérées (2 min 30 au lieu de 3 min 50) gardent une bonne qualité grâce au traitement informatique
+**Fausses couleurs** | on peut colorer les niveaux de gris (cartes de couleurs) pour mieux voir une zone active
+:::
+:::retenir
+Plus de pixels = plus de détails, mais aussi **plus de données** à stocker et souvent un **examen plus long**. L'imagerie est toujours un compromis entre résolution, temps et quantité d'information.
+:::
+:::lien
+Les rayons utilisés en imagerie (rayons X pour la radio et le scanner, ondes radio pour l'IRM, rayons γ en médecine nucléaire) sont des ondes électromagnétiques : voir le spectre au <a href="mesure1.html#m1-spectre">cours 1</a>. Et l'œil, le premier capteur d'images, au <a href="mesure2.html#m2-oeil">cours 2</a>.
+:::
+
+== exos | Exercices du TD 04 | Numérisation : toutes les réponses, avec la méthode | TD 04 corrigé
+:::serie serie-td04 | Série A · TD 04 · Numérisation et imagerie médicale | Fais chaque conversion au brouillon, puis vérifie.
+:::qc Ex. 1a
+Trouve l'équivalent décimal de : (111)_{2}, (10110)_{2}, (100101011)_{2}, (11100100)_{2}.
+Méthode : on additionne les poids (1, 2, 4, 8, 16, 32, 64, 128, 256) sous les 1.
+- (111)_{2} = 4 + 2 + 1 = **7**
+- (10110)_{2} = 16 + 4 + 2 = **22**
+- (100101011)_{2} = 256 + 32 + 8 + 2 + 1 = **299**
+- (11100100)_{2} = 128 + 64 + 32 + 4 = **228**
+:::
+:::qc Ex. 1b
+Équivalent décimal de : (333)_{8}, (175)_{8}, (627)_{8}, (4721)_{8}.
+Poids : 1, 8, 64, 512.
+- (333)_{8} = 3 × 64 + 3 × 8 + 3 = **219**
+- (175)_{8} = 64 + 56 + 5 = **125**
+- (627)_{8} = 384 + 16 + 7 = **407**
+- (4721)_{8} = 4 × 512 + 7 × 64 + 2 × 8 + 1 = 2 048 + 448 + 16 + 1 = **2513**
+:::
+:::qc Ex. 1c
+Équivalent décimal de : (A4B)_{16}, (5AC)_{16}, (EF1)_{16}, (59D)_{16}.
+Poids : 1, 16, 256 ; A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.
+- (A4B)_{16} = 10 × 256 + 4 × 16 + 11 = **2635**
+- (5AC)_{16} = 1 280 + 160 + 12 = **1452**
+- (EF1)_{16} = 14 × 256 + 15 × 16 + 1 = 3 584 + 240 + 1 = **3825**
+- (59D)_{16} = 1 280 + 144 + 13 = **1437**
+:::
+:::qc Ex. 1d
+Équivalent décimal de : (123)_{4}, (103)_{4}, (001)_{4}, (200)_{4}.
+Poids : 1, 4, 16.
+- (123)_{4} = 16 + 8 + 3 = **27**
+- (103)_{4} = 16 + 0 + 3 = **19**
+- (001)_{4} = **1**
+- (200)_{4} = 2 × 16 = **32**
+:::
+:::qc Ex. 1e
+Trouve la base de chaque nombre et son équivalent binaire : (101), (102), (19), (33), (627), (932), (532), (1202).
+**Règle** : un chiffre doit être **strictement plus petit que la base**. La base **minimale** = plus grand chiffre + 1.
+- (101) : base ≥ 2 → en base 2, c'est déjà du binaire : **101_{2}** (= 5).
+- (102) : base ≥ 3 → 102_{3} = 11 → **1011_{2}**.
+- (19) : base ≥ 10 → 19 → **10011_{2}**.
+- (33) : base ≥ 4 → 33_{4} = 15 → **1111_{2}**.
+- (627) : base ≥ 8 → 627_{8} = 407 → **110010111_{2}**.
+- (932) : base ≥ 10 → 932 → **1110100100_{2}**.
+- (532) : base ≥ 6 → 532_{6} = 200 → **11001000_{2}**.
+- (1202) : base ≥ 3 → 1202_{3} = 47 → **101111_{2}**.
+:::
+:::qc Ex. 1f
+Convertis vers l'octal et l'hexadécimal : 150, 210, 1500, 2018 et 2230 (base 10).
+Par divisions successives (par 8, puis par 16) :
+- 150 = **226_{8}** = **96_{16}**
+- 210 = **322_{8}** = **D2_{16}**
+- 1500 = **2734_{8}** = **5DC_{16}**
+- 2018 = **3742_{8}** = **7E2_{16}**
+- 2230 = **4266_{8}** = **8B6_{16}**
+:::
+:::qc Ex. 1g
+Convertis vers l'octal et l'hexadécimal : (11101010)_{2}, (1100110010)_{2}, (101010011010)_{2}.
+Groupes de 3 (octal) ou de 4 (hexa) **à partir de la droite** :
+- 11101010 → 011 101 010 = **352_{8}** ; 1110 1010 = **EA_{16}**
+- 1100110010 → 001 100 110 010 = **1462_{8}** ; 0011 0011 0010 = **332_{16}**
+- 101010011010 → 101 010 011 010 = **5232_{8}** ; 1010 1001 1010 = **A9A_{16}**
+:::
+:::qc Ex. 2
+Équivalent binaire de (4432)_{5} et (56243)_{7}, par la méthode indirecte (via la base 10).
+- (4432)_{5} = 4 × 125 + 4 × 25 + 3 × 5 + 2 = 500 + 100 + 15 + 2 = **617** → divisions par 2 → **1001101001_{2}**.
+- (56243)_{7} = 5 × 2 401 + 6 × 343 + 2 × 49 + 4 × 7 + 3 = 12 005 + 2 058 + 98 + 28 + 3 = **14 192** → **11011101110000_{2}**.
+:::
+:::qc Ex. 3
+a) Sachant que (25)_{10} = (100)_{b}, trouve b. b) Même question pour (545)_{10} = (1406)_{b}.
+**a)** (100)_{b} = 1 × b² → b² = 25 → **b = 5**.
+**b)** (1406)_{b} = b³ + 4b² + 0 × b + 6 = 545 → b³ + 4b² = 539. On essaie : b = 7 → 343 + 196 = 539 ✓ → **b = 7** (et le chiffre 6 impose b ≥ 7).
+:::
+:::qc Ex. 4
+Convertis en base 4, 8 et 16 : 1111001010110,11001010 ; 101010101011,001010111 ; 11111111,000111 (binaires).
+Groupes de 2 (base 4), 3 (base 8) ou 4 (base 16) **à partir de la virgule** : vers la gauche pour la partie entière, vers la droite pour la partie décimale (on complète avec des 0).
+- 1111001010110,11001010 → **1321112,3022_{4}** ; **17126,624_{8}** ; **1E56,CA_{16}**
+- 101010101011,001010111 → **222223,02232_{4}** ; **5253,127_{8}** ; **AAB,2B8_{16}**
+- 11111111,000111 → **3333,013_{4}** ; **377,07_{8}** ; **FF,1C_{16}**
+:::
+:::qc Ex. 5
+Calcule : 1010 + 0101 ; 10110 − 1100 ; 1011 × 11 (binaire) ; (423)_{5} + (434)_{5} ; (506)_{7} − (433)_{7} ; (542)_{7} × (64)_{7}.
+- 1010 + 0101 = **1111_{2}** (10 + 5 = 15)
+- 10110 − 1100 = **1010_{2}** (22 − 12 = 10)
+- 1011 × 11 = **100001_{2}** (11 × 3 = 33)
+- (423)_{5} + (434)_{5} = **(1412)_{5}** (113 + 119 = 232)
+- (506)_{7} − (433)_{7} = **(43)_{7}** (251 − 220 = 31 = 4 × 7 + 3)
+- (542)_{7} × (64)_{7} = **(51611)_{7}** (275 × 46 = 12 650)
+**Astuce** : en cas de doute, convertis en base 10, calcule, puis reconvertis.
+:::
+:::
+
+== entrainement | Entraînement | QCM pour vérifier que tu maîtrises le cours
+:::serie serie-n1 | Niveau 1 · Les bases | Vocabulaire et conversions simples.
+:::qcm B,C | N1
+En base 16 :
+A) on utilise les chiffres de 0 à 16 || De 0 à 15 (F).
+B) la lettre A vaut 10 || A = 10, B = 11… F = 15.
+C) un chiffre correspond à 4 bits || 16 = 2⁴.
+D) 10_{16} vaut 10 || 10_{16} = 16.
+:::
+:::qcm C | N1
+(1101)_{2} vaut en base 10 :
+A) 11 || 8 + 2 + 1 = 11 serait 1011.
+B) 1101 || C'est l'écriture binaire.
+C) 13 || 8 + 4 + 1.
+D) 15 || Ce serait 1111.
+:::
+:::qcm A,D | N1
+Un octet :
+A) contient 8 bits || Définition.
+B) peut prendre 128 valeurs || 2^{8} = 256 valeurs.
+C) vaut 1 024 bits || Non : 8 bits.
+D) peut coder un niveau de gris de 0 à 255 || 256 valeurs.
+:::
+:::
+:::serie serie-n2 | Niveau 2 · Comprendre | Méthodes de conversion.
+:::qcm B | N2
+100_{10} en binaire vaut :
+A) 0010011 || Ce sont les restes lus de haut en bas : il faut les lire de bas en haut.
+B) 1100100 || 64 + 32 + 4 = 100.
+C) 1010101 || = 85.
+D) 1000000 || = 64.
+:::
+:::qcm A,C | N2
+Synthèse des couleurs :
+A) rouge + vert + bleu (lumières) donnent du blanc || Synthèse additive.
+B) cyan + magenta + jaune (encres) donnent du blanc || Ils donnent du **noir** (synthèse soustractive).
+C) un écran utilise la synthèse additive || Pixels RVB.
+D) #FF0000 est du bleu || C'est du rouge (FF = 255 de rouge).
+:::
+:::qcm B,C,D | N2
+Le binaire 10110111 :
+A) est un nombre pair || Son LSB vaut 1 : il est impair.
+B) vaut B7 en hexadécimal || 1011 = B, 0111 = 7.
+C) vaut 267 en octal || Groupes de 3 depuis la droite : 010 110 111 = 2, 6, 7 (vérification : 2 × 64 + 6 × 8 + 7 = 183).
+D) vaut 183 en décimal || 128 + 32 + 16 + 4 + 2 + 1 = 183.
+:::
+:::
+:::serie serie-n3 | Niveau 3 · Type examen et pièges | Calculs d'images.
+:::qcm C | N3
+Une image en niveaux de gris de 256 × 256 pixels, codée sur 1 octet par pixel, pèse :
+A) 256 octets || Il faut multiplier les deux dimensions.
+B) 512 octets || 256 + 256 n'est pas le nombre de pixels.
+C) 65 536 octets, soit 64 Kio || 256 × 256 = 65 536.
+D) 8 Mo || Bien trop.
+:::
+:::qcm A,B | N3
+Passer d'une matrice IRM 64 × 64 à 256 × 256 :
+A) multiplie le nombre de pixels par 16 || (256/64)² = 4² = 16.
+B) donne une image plus détaillée || Pixels plus petits.
+C) divise la taille du fichier par 4 || Elle est multipliée.
+D) ne change rien à la résolution || C'est justement la résolution qui augmente.
+:::
+:::
+== lexique | Lexique | Tous les mots techniques du cours
+:::lexique
+Numérisation | Transformation d'une grandeur continue (image, son) en nombres. |
+Base de numération | Nombre de symboles utilisés pour écrire les nombres (2, 8, 10, 16…). |
+Binaire | Base 2 (chiffres 0 et 1). | latin <i>bini</i>, « deux par deux »
+Octal | Base 8 (0 à 7). | latin <i>octo</i>, « huit »
+Hexadécimal | Base 16 (0 à 9 puis A à F). | grec <i>hex</i>, « six », et latin <i>decem</i>, « dix »
+Poids | Puissance de la base associée à un rang (a^{i}). |
+Poids fort / poids faible | Chiffre de gauche / de droite d'un nombre. |
+Divisions successives | Conversion base 10 → base X en divisant par X et en lisant les restes de bas en haut. |
+Soustractions successives | Conversion en retirant les puissances de X de la plus grande à la plus petite. |
+Bit | Chiffre binaire (0 ou 1), plus petite unité d'information. | <i>binary digit</i>
+Quartet | Groupe de 4 bits = un chiffre hexadécimal. |
+Octet | Groupe de 8 bits ; 256 valeurs. | anglais <i>byte</i>
+LSB / MSB | Bit de poids faible (à droite) / de poids fort (à gauche). | Least / Most Significant Bit
+Kio, Mio, Gio | Préfixes binaires : 2^{10}, 2^{20}, 2^{30} octets. |
+Code-barres EAN 13 | Code 1D à 13 chiffres : pays, fabricant, produit, clé de contrôle. |
+QR code | Code bidimensionnel lu par photographie. | <i>Quick Response</i>
+Synthèse additive | Mélange de lumières : RVB → blanc (écrans). |
+Synthèse soustractive | Superposition de pigments : CMJ → noir (impression). |
+RVB (RGB) | Codage d'une couleur par ses quantités de rouge, vert et bleu (0 à 255 chacune). |
+Pixel | Plus petit élément d'une image numérique 2D. | <i>picture element</i>
+Voxel | Plus petit élément de volume d'une image 3D. | <i>volume element</i>
+Niveau de gris | Valeur d'un pixel en noir et blanc (0 = noir, 255 = blanc sur 8 bits). |
+Résolution | Nombre de pixels par unité de longueur (dpi, ppp). |
+dpi / ppp | Points par pouce ; 1 pouce = 2,54 cm. | <i>dots per inch</i>
+Matrice | Tableau de nombres (lignes × colonnes) qui forme l'image. | latin <i>matrix</i>
+Tesla (T) | Unité de champ magnétique ; IRM cliniques à 1,5 ou 3 T. | du physicien Nikola Tesla
+:::
+== resume | L'essentiel | Ce qu'il faut savoir le jour du contrôle
+:::recap
+- Base X : X symboles, de 0 à X − 1. Binaire (0, 1), octal (0-7), décimal, hexadécimal (0-9, A-F ; A = 10… F = 15).
+- **N = Σ b_{i} a^{i}** : chaque chiffre a un poids ; gauche = poids fort, droite = poids faible.
+- Base X → 10 : on **développe** (ex. (745)_{8} = 485 ; (10110)_{2} = 22 ; (5AF)_{16} = 1455).
+- Base 10 → X : **divisions successives**, restes lus **de bas en haut** (125 = 1111101_{2}) ; ou **soustractions successives** (235 = 353_{8}).
+- Binaire ↔ hexa : **groupes de 4 bits** ; binaire ↔ octal : **groupes de 3**, à partir de la virgule.
+- Opérations : comme en base 10, avec une retenue dès qu'on atteint la base.
+- Codes-barres EAN 13 (pays, fabricant, produit, clé), codes 2D empilés (PDF417) ou bidimensionnels (QR code, lu par photo).
+- **Additive** (lumières, écrans) : R + V + B = blanc ; **soustractive** (encres) : C + M + J = noir. Couleur = 3 octets #RRVVBB (#008000 = vert).
+- **Bit** (0/1), **quartet** (4), **octet** (8 bits, 256 valeurs), mot (16). LSB = 0 → pair. ko = 10³, Kio = 2^{10} = 1 024.
+- Image = **matrice de pixels** ; niveaux de gris 0-255 ; couleur = 3 matrices. **Résolution** en dpi/ppp (1 pouce = 2,54 cm) : plus de pixels = plus fin mais plus lourd.
+- Imagerie médicale : corps continu → **voxels** → numérisation → image discrète ; meilleure avec une matrice plus grande (256 × 256 &gt; 64 × 64) et un champ plus fort (3 T → 7 T → 11,7 T).
+:::

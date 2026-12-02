@@ -1,0 +1,361 @@
+---
+fichier: chimie3.html
+titre: Chimie 3 · Oxydoréduction
+description: Fiche de révision du chapitre 3 de chimie (UE3 RA1) : nombre d'oxydation, oxydant et réducteur, demi-équations, équilibrer une réaction rédox, règle du gamma, dosages et rédox en biologie, avec exercices corrigés.
+matiere: chimie
+eyebrow: Chapitre 3 sur 6 · Chimie générale · Équilibre oxydo-réduction (rédox) · Dr Marine Lacritick · 14 diapos
+h1: L'oxydoréduction
+precedent: chimie2.html | ← Ch. 2 · Équilibres, acides et bases
+suivant: chimie4.html | Ch. 4 · Bases de chimie organique →
+---
+!lead Une réaction acide-base échange des protons ; une réaction d'**oxydoréduction** (rédox) échange des **électrons**. C'est la chimie de la respiration de tes cellules, du fer de ton hémoglobine, de la rouille, des piles et de l'alcootest. Ce chapitre t'apprend à repérer qui donne et qui reçoit les électrons, à écrire et équilibrer les équations, et à prévoir si une réaction a lieu.
+:::objectifs Le plan du chapitre
+1. Généralités : nombre d'oxydation, oxydation et réduction, oxydant et réducteur, demi-équations
+2. Prévision des réactions (potentiels standard, règle du gamma)
+3. Applications quantitatives (dosages rédox)
+4. Exemples de réactions rédox en biologie
+:::
+
+== partie1 | Partie I · diapos 2 à 3 | Le nombre d'oxydation | I · Le nombre d'oxydation
+
+=== c3-no | 1.1 | Le nombre d'oxydation (degré d'oxydation) | diapos 2-3 | Le nombre d'oxydation
+Pour suivre les électrons dans une réaction, on donne à chaque atome un **nombre d'oxydation** (NO), aussi appelé **degré d'oxydation**. C'est une sorte de « charge fictive » : on fait comme si toutes les liaisons étaient ioniques.
+:::def | Définition [[diapo 3]]
+<p>Le <dfn>nombre d'oxydation</dfn> d'un atome est la **charge formelle** que porte cet atome lorsque, dans chaque liaison où il intervient, on attribue une charge **négative à l'atome le plus électronégatif** et une charge **positive au moins électronégatif**. On l'écrit souvent en chiffres romains (Na^{+} : +I ; S^{2−} : −II).</p>
+:::
+:::table Les règles pratiques [[diapo 2]]
+Cas | NO
+**Corps simple** (un seul élément) | **0** : Na, Mg, ~O2~, ~H2~, ~N2~
+**Oxygène** O | **−2** (sauf peroxydes : −1, et ~O2~ : 0)
+**Hydrogène** H | **+1** (sauf hydrures métalliques : −1, et ~H2~ : 0)
+**Cations métalliques** | +1 : Li, Na, K, Ag · +2 : Be, Mg, Ca, Ba, Zn · +3 : B, Al
+**Molécule neutre** | la **somme** des NO de tous ses atomes = **0**
+**Ion** | la somme des NO = la **charge de l'ion** (Na^{+} : +I ; S^{2−} : −II)
+:::
+:::ex | Exemple concret · les composés azotés de la diapo 2
+- ~NH3~ : 3 H à +1 → N + 3 = 0 → **N = −3**.
+- ~N2H4~ (hydrazine) : 4 H à +1 → 2 N + 4 = 0 → **N = −2**.
+- ~N2~ : corps simple → **N = 0**.
+- ~N2O3~ : 3 O à −2 → 2 N − 6 = 0 → **N = +3**.
+Le même élément peut donc avoir des NO très différents selon la molécule.
+:::
+:::ex | Exemple concret · les deux carbones de l'acide acétique CH₃–COOH
+On regarde chaque liaison : le C le plus électronégatif « prend » l'électron. Le carbone du **CH_{3}** est lié à 3 H (moins électronégatifs, il gagne 3 × −1) et à un C (égalité, 0) : **NO = −3**. Le carbone du **COOH** est lié à 2 O (plus électronégatifs : il perd 3 électrons, double liaison = 2 + simple = 1) et à un C : **NO = +3**.
+:::
+:::piege
+Dans ~H2O2~ (eau oxygénée, un **peroxyde**), O vaut **−1** et non −2. Et dans NaH (un **hydrure**), H vaut **−1**. Ce sont les exceptions classiques.
+:::
+
+== partie2 | Partie I · diapos 4 à 11 | Oxydation, réduction, oxydant, réducteur | II · Oxydation et réduction
+
+=== c3-definitions | 2.1 | Oxydation, réduction : une histoire d'électrons | diapos 4 à 7 | Oxydation et réduction
+**Historiquement**, l'oxydation était la **fixation d'oxygène** (le fer qui rouille donne un oxyde) et la réduction le processus inverse, la **perte d'oxygène**. Aujourd'hui, la définition est plus générale :
+:::def | Définitions
+<p><dfn>Oxydation</dfn> : **perte d'électrons** par un corps.</p>
+<p><dfn>Réduction</dfn> : **gain (fixation) d'électrons**.</p>
+<p><dfn>Réaction d'oxydoréduction</dfn> : réaction de **transfert d'électrons** entre deux espèces.</p>
+<p><dfn>Réducteur</dfn> : espèce qui **donne** des électrons (donneur). <dfn>Oxydant</dfn> : espèce qui **accepte** des électrons (accepteur).</p>
+:::
+:::mnemo
+« **OIL RIG** » (anglais) : **O**xidation **I**s **L**oss, **R**eduction **I**s **G**ain. En français : « **le Réducteur Rend** des électrons, **l'Oxydant les Obtient** ».
+:::
+:::table Qui fait quoi dans X + Y → X⁺ + Y⁻ [[diapo 6]]
+X (perd un électron) | Y (gagne un électron)
+X perd des électrons | Y gagne des électrons
+X est **oxydé** | Y est **réduit**
+X est l'**agent réducteur** | Y est l'**agent oxydant**
+X **augmente** son NO | Y **diminue** son NO
+:::
+:::piege
+Le vocabulaire croise : **l'oxydant est réduit** et **le réducteur est oxydé**. C'est logique : l'oxydant oxyde l'autre en lui prenant ses électrons, donc lui-même gagne des électrons (il est réduit).
+:::
+
+=== c3-demi | 2.2 | Les demi-équations et les couples Ox/Red | diapos 5 à 11 | Demi-équations et couples
+Toute réaction de transfert d'électrons peut être **séparée en deux demi-réactions** : une oxydation et une réduction.
+:::ex | Exemple concret · le zinc dans une solution de cuivre [[diapo 5]]
+Zn(s) + Cu^{2+}(aq) → Zn^{2+} + Cu(s). On coupe en deux :
+- Zn(s) → Zn^{2+} + 2 e⁻ : le zinc **perd** 2 électrons, c'est l'**oxydation** (Zn est le réducteur).
+- Cu^{2+} + 2 e⁻ → Cu(s) : l'ion cuivre **gagne** 2 électrons, c'est la **réduction** (Cu^{2+} est l'oxydant).
+On voit le cuivre rouge se déposer sur la lame de zinc.
+:::
+:::def | Couple oxydant/réducteur
+<p>Chaque demi-équation s'écrit : **Oxydant + n e⁻ ⇌ Réducteur**. L'oxydant et le réducteur d'une même demi-équation sont des **espèces conjuguées** et forment un **couple Ox/Red** (Cu^{2+}/Cu, Zn^{2+}/Zn).</p>
+:::
+:::ex | Exemple concret · le magnésium qui brûle [[diapo 8]]
+Mg(s) + ½ ~O2~(g) → MgO.
+- Oxydation : Mg → Mg^{2+} + 2 e⁻ (perte d'e⁻).
+- Réduction : ½ ~O2~ + 2 e⁻ → O^{2−} (gain d'e⁻).
+**~O2~ oxyde Mg** : ~O2~ est l'agent oxydant (il est réduit). **Mg réduit ~O2~** : Mg est l'agent réducteur (il est oxydé).
+:::
+:::duo
+:::def | Métal = réducteur, cation = oxydant [[diapo 9]]
+Un métal et son cation forment un couple : on passe du métal au cation en **arrachant** des électrons (oxydation), et du cation au métal en en **fixant** (réduction).
+M ⇌ M^{n+} + n e⁻ ; par exemple Fe ⇌ Fe^{2+} + 2 e⁻.
+:::
+:::def | Non-métal = oxydant, anion = réducteur [[diapo 10]]
+Un non-métal et son anion forment un couple : on passe du non-métal à l'anion en **fixant** des électrons (réduction), et inversement par arrachement (oxydation).
+X + n e⁻ ⇌ X^{n−} ; par exemple O + 2 e⁻ → O^{2−}.
+:::
+:::
+:::retenir
+Oxydation = perte d'e⁻ = **NO qui augmente**. Réduction = gain d'e⁻ = **NO qui diminue**. Un réducteur donne des électrons, un oxydant les capte. Toute réaction rédox = 2 demi-équations.
+:::
+
+=== c3-equilibrer | 2.3 | Équilibrer une réaction rédox : la méthode en 9 étapes | diapos 11-12 | Équilibrer en 9 étapes
+:::steps
+- Écrire le système rédox (le couple) en **ionisant les sels** ; les contre-ions seront remis à la fin.
+- Identifier et **pondérer l'atome qui change de NO** (même nombre de chaque côté).
+- Calculer le **nombre d'oxydation** de cet atome avant et après la réaction.
+- En déduire le **nombre d'électrons échangés** (en tenant compte du coefficient stœchiométrique de l'atome).
+- Calculer la **charge globale** du côté des réactifs et du côté des produits.
+- Ajouter des **H^{+}** (en milieu acide) ou des **~OH^-~** (en milieu basique) pour que les charges soient égales des deux côtés.
+- Pondérer le système avec de l'**eau ~H2O~** (équilibre des H et des O).
+- Multiplier une ou les deux demi-équations pour que le **nombre d'électrons perdus** par le réducteur soit égal au **nombre d'électrons gagnés** par l'oxydant ; additionner pour obtenir l'équation ionique.
+- **Simplifier** ce qu'on retrouve à gauche et à droite.
+:::
+:::ex | Exemple concret · l'éthanol oxydé en carbonate, en milieu basique (diapo 12)
+**1-2.** ~CH3CH2OH~ → 2 ~CO3^2-~ (2 C de chaque côté).
+**3.** NO du carbone : dans l'éthanol ~C2H6O~, 2x + 6 − 2 = 0 → x = **−2** (moyenne) ; dans ~CO3^2-~ : x − 6 = −2 → x = **+4**.
+**4.** Chaque C perd 6 e⁻, et il y a 2 C → **12 e⁻** : ~CH3CH2OH~ → 2 ~CO3^2-~ + 12 e⁻.
+**5-6.** Charges : 0 à gauche, −4 − 12 = −16 à droite → on ajoute **16 ~OH^-~** à gauche.
+**7.** On équilibre H et O avec **11 ~H2O~** à droite.
+**Résultat : ~CH3CH2OH~ + 16 ~OH^-~ → 2 ~CO3^2-~ + 11 ~H2O~ + 12 e⁻**. Vérification : O : 1 + 16 = 6 + 11 = 17 ; H : 6 + 16 = 22 = 22. ✓
+:::
+:::ex | Exemple concret · l'hydrazine oxydée en hydroxylamine, en milieu basique (diapo 12)
+NO de N : dans ~N2H4~, **−2** ; dans ~NH2OH~ : x + 2 − 2 + 1 = 0 → **−1**. Chaque N perd 1 e⁻, 2 N → 2 e⁻.
+~N2H4~ → 2 ~NH2OH~ + 2 e⁻ ; charges 0 et −2 → on ajoute 2 ~OH^-~ à gauche.
+**Résultat : ~N2H4~ + 2 ~OH^-~ → 2 ~NH2OH~ + 2 e⁻**. Vérification : O : 2 = 2 ; H : 4 + 2 = 6 = 6. ✓
+:::
+:::piege
+En **milieu basique**, on équilibre avec des **~OH^-~**, jamais avec des H^{+} (ils n'existent pas en quantité dans une solution basique). En milieu acide, c'est l'inverse.
+:::
+
+== partie3 | Partie II · diapo 13 | Prévoir une réaction rédox | III · Prévoir une réaction
+
+=== c3-gamma | 3.1 | Les potentiels standard et la règle du gamma | diapo 13 | La règle du gamma
+Chaque couple Ox/Red a un **potentiel standard d'oxydoréduction E°** (en volts). Plus E° est **élevé**, plus l'oxydant du couple est **fort** (il « aime » capter des électrons) ; plus E° est **bas**, plus le réducteur du couple est fort.
+:::def | Pour prévoir la réaction entre deux couples
+<p>Comparer leurs **potentiels standard E°** :</p>
+- le couple qui a le **E° le plus élevé** agit comme **oxydant** (son oxydant va **se réduire**) ;
+- le couple qui a le **E° le plus bas** agit comme **réducteur** (son réducteur va **s'oxyder**).
+:::
+:::schema <b>Schéma 1</b> La règle du gamma (γ) : on relie l'oxydant du haut au réducteur du bas ; le tracé dessine la lettre grecque γ.
+<svg class="w-md" viewBox="0 0 560 300" role="img" aria-labelledby="ch3-s1-t">
+<title id="ch3-s1-t">Échelle de potentiels : l'oxydant du couple haut réagit avec le réducteur du couple bas</title>
+<defs><marker id="ch3-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker>
+<marker id="ch3-fl2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrow"/></marker></defs>
+<line x1="280" y1="252" x2="280" y2="20" class="sv-l" style="stroke-width:2.5" marker-end="url(#ch3-fl2)"/>
+<text x="292" y="24" class="sv-tb">E° (V)</text>
+<text x="180" y="40" text-anchor="end" class="sv-tb">Oxydants</text>
+<text x="380" y="40" class="sv-tb">Réducteurs</text>
+<line x1="265" y1="90" x2="295" y2="90" class="sv-l" style="stroke-width:2.5"/>
+<text x="180" y="96" text-anchor="end" class="sv-tb" style="fill:var(--eosine)">Ox₁ : Cr₂O₇²⁻</text>
+<text x="380" y="96" class="sv-t">Red₁ : Cr³⁺</text>
+<text x="300" y="80" class="sv-ts">+1,33</text>
+<line x1="265" y1="220" x2="295" y2="220" class="sv-l" style="stroke-width:2.5"/>
+<text x="180" y="226" text-anchor="end" class="sv-t">Ox₂ : CH₃COOH</text>
+<text x="380" y="226" class="sv-tb" style="fill:var(--eosine)">Red₂ : éthanol</text>
+<text x="300" y="210" class="sv-ts">+0,05</text>
+<path d="M190 100 C 260 150, 320 170, 375 215" class="sv-le" marker-end="url(#ch3-fl)"/>
+<path d="M375 232 C 330 260, 230 260, 190 232" class="sv-le" marker-end="url(#ch3-fl)" style="stroke-dasharray:5 4"/>
+<text x="110" y="278" class="sv-ts">Ox₁ + Red₂ → Red₁ + Ox₂ : l'oxydant le plus fort (haut gauche)</text>
+<text x="110" y="295" class="sv-ts">réagit avec le réducteur le plus fort (bas droite).</text>
+</svg>
+:::
+:::table Quelques potentiels standard du cours [[diapo 13]]
+Oxydant | Réducteur | E° (V)
+~F2~ (g) | F^{−} | +2,87
+~H2O2~ | ~H2O~ | +1,77
+~MnO4^-~ | Mn^{2+} | +1,51
+~Cr2O7^2-~ | Cr^{3+} | +1,33
+~O2~ (g) | ~H2O~ | +1,23
+~CH3COOH~ | ~CH3CH2OH~ | +0,05
+H^{+} (aq) | ~H2~ (g) | 0,00 (référence)
+Pb^{2+} | Pb (s) | −0,13
+Ni^{2+} | Ni (s) | −0,26
+Fe^{2+} | Fe (s) | −0,44
+Al^{3+} | Al (s) | −1,68
+Mg^{2+} | Mg (s) | −2,36
+Li^{+} | Li (s) | −3,04
+:::
+- En montant dans le tableau, l'**oxydant devient plus fort** (~F2~ est le plus fort) ; en descendant, le **réducteur devient plus fort** (Li est le plus fort).
+- La **constante d'équilibre K°** de la réaction est **liée à la différence ΔE°** entre les deux couples : plus l'écart est grand, plus la réaction est totale.
+:::ex | Exemple concret · l'alcootest
+Les deux couples entourés sur la diapo : ~Cr2O7^2-~/Cr^{3+} (E° = 1,33 V) en haut et ~CH3COOH~/~CH3CH2OH~ (0,05 V) en bas. L'oxydant du haut (le **dichromate**, orange) oxyde le réducteur du bas (l'**éthanol**) en acide acétique, et devient Cr^{3+} (vert). C'est le principe des anciens alcootests : le changement de couleur révèle l'alcool dans l'haleine.
+:::
+:::plus | Complément hors cours · la formule qui relie K et ΔE°
+À 25 °C : log K° = n × ΔE° / 0,059 (n = nombre d'électrons échangés). Avec ΔE° = 0,3 V et n = 2, K° ≈ 10^{10} : la réaction est quasi totale.
+:::
+:::mnemo
+« **Le gamma, c'est le grand en haut qui mange le petit en bas** » : l'oxydant en haut à gauche réagit avec le réducteur en bas à droite. Si l'oxydant est **en dessous** du réducteur, rien ne se passe (pas de réaction spontanée).
+:::
+
+== partie4 | Parties III et IV · diapos 13-14 | Les dosages rédox et la rédox dans le vivant | IV · Dosages et biologie
+
+=== c3-dosages | 4.1 | Les dosages rédox | diapo 13 | Les dosages rédox
+Les méthodes de dosage en oxydoréduction se classent selon deux critères : **la nature du réactif titrant**, et le principe **direct ou indirect** du dosage.
+:::duo
+:::def | Solutions étalons réductrices
+- solution de **Fe(II)** (ions Fe^{2+}) ;
+- **thiosulfate de sodium**.
+:::
+:::def | Solutions étalons oxydantes
+- **permanganate de potassium** → **manganimétrie** ;
+- **cérium(IV)** → **cérimétrie** ;
+- **dichromate de potassium** → **chromimétrie** ;
+- **iode** → **iodométrie**.
+:::
+:::
+:::nuance | Nuance · la formule du thiosulfate
+La diapo écrit « thiosulfate de sodium ~Na2SO3~ ». ~Na2SO3~ est en réalité le **sulfite** de sodium ; le **thiosulfate** de sodium s'écrit **~Na2S2O3~**. C'est lui qu'on utilise en iodométrie (il réduit le diiode ~I2~ en ions I^{−}).
+:::
+:::ex | Exemple concret · le permanganate, son propre indicateur (hors cours)
+L'ion permanganate ~MnO4^-~ est **violet** ; réduit en Mn^{2+}, il devient **presque incolore**. Pendant le dosage, la solution se décolore tant qu'il reste du réducteur à doser ; dès l'équivalence dépassée, une goutte en trop laisse une teinte rose persistante. Pas besoin d'indicateur.
+:::
+
+=== c3-biologie | 4.2 | La rédox dans le vivant | diapo 14 | Rédox et biologie
+:::steps
+- **Photosynthèse** : les plantes utilisent l'énergie de la lumière pour réduire le ~CO2~ en sucres et oxydent l'eau en ~O2~ (couple ~O2~/~H2O~ ; la diapo écrit ~O2~/~H2O2~).
+- **Respiration** cellulaire : le glucose est oxydé, l'~O2~ est réduit en eau ; l'énergie libérée est stockée dans l'ATP.
+- **Métallo-enzymes** : des protéines qui contiennent un métal (souvent le fer) et **transfèrent des électrons**.
+:::
+:::table Le fer dans l'organisme [[diapo 14]]
+Molécule | Forme du fer | Rôle
+**Hémoglobine** | Fe(II) | **transport de l'~O2~** dans le sang
+**Ferritine** | Fe(III) | forme de **stockage** du fer
+**Transferrine** | Fe(III) | **transport** du fer dans le sang
+**Cytochromes** | Fe(II) ⇌ Fe(III) | **transport des électrons** dans les mitochondries (respiration)
+:::
+:::plus | Complément hors cours · la méthémoglobine
+Si le fer de l'hémoglobine est oxydé de Fe(II) en Fe(III), on obtient la **méthémoglobine**, incapable de transporter l'oxygène. Certains toxiques et médicaments provoquent cette oxydation : le sang devient brun et le patient manque d'oxygène.
+:::
+:::lien
+Le NAD^{+} qui oxyde l'éthanol dans le foie (alcool déshydrogénase) est un autre exemple de rédox biologique : voir <a href="chimie4.html#c4-reactions">chapitre 4</a>.
+:::
+
+== exos | Exercices | Pour t'entraîner à manipuler les électrons | Exercices
+:::serie serie-exos | Série A · Exercices corrigés | Écris tout au brouillon avant d'ouvrir la solution.
+:::qc E1
+Calcule le nombre d'oxydation du soufre dans ~H2S~, ~SO2~, ~H2SO4~ et ~SO4^2-~.
+- ~H2S~ : 2 × (+1) + x = 0 → **S = −2**.
+- ~SO2~ : x + 2 × (−2) = 0 → **S = +4**.
+- ~H2SO4~ : 2 + x − 8 = 0 → **S = +6**.
+- ~SO4^2-~ : x − 8 = −2 → **S = +6**.
+Le soufre va de −2 (le plus réduit) à +6 (le plus oxydé).
+:::
+:::qc E2
+Dans Fe + Cu^{2+} → Fe^{2+} + Cu, identifie l'oxydant, le réducteur et écris les demi-équations.
+Fe → Fe^{2+} + 2 e⁻ : **oxydation**, Fe est le **réducteur** (son NO passe de 0 à +2).
+Cu^{2+} + 2 e⁻ → Cu : **réduction**, Cu^{2+} est l'**oxydant** (son NO passe de +2 à 0).
+Couples : Fe^{2+}/Fe et Cu^{2+}/Cu.
+:::
+:::qc E3
+Équilibre la demi-équation du couple ~MnO4^-~/Mn^{2+} en milieu acide.
+**NO de Mn** : dans ~MnO4^-~, x − 8 = −1 → +7 ; dans Mn^{2+} : +2 → **5 e⁻ gagnés** (réduction).
+~MnO4^-~ + 5 e⁻ → Mn^{2+}. Charges : −1 − 5 = −6 à gauche, +2 à droite → on ajoute **8 H^{+}** à gauche (−6 + 8 = +2).
+On équilibre avec **4 ~H2O~** à droite.
+**~MnO4^-~ + 8 H^{+} + 5 e⁻ → Mn^{2+} + 4 ~H2O~**.
+:::
+:::qc E4
+Avec le tableau des E°, le fer métallique peut-il réagir avec une solution d'ions Pb^{2+} ? Et le plomb avec des ions Fe^{2+} ?
+E°(Pb^{2+}/Pb) = −0,13 V &gt; E°(Fe^{2+}/Fe) = −0,44 V. Par la règle du gamma, l'oxydant du haut (**Pb^{2+}**) réagit avec le réducteur du bas (**Fe**) : **Fe + Pb^{2+} → Fe^{2+} + Pb**, oui.
+Le plomb métallique (réducteur du couple du haut) et Fe^{2+} (oxydant du couple du bas) : **pas de réaction spontanée**.
+:::
+:::
+== entrainement | Entraînement | QCM pour vérifier que tu maîtrises le chapitre
+:::serie serie-n1 | Niveau 1 · Les bases | Définitions à connaître.
+:::qcm A,D | N1
+Une oxydation :
+A) est une perte d'électrons || Définition du cours.
+B) est un gain d'électrons || C'est la réduction.
+C) fait diminuer le nombre d'oxydation || Elle le fait **augmenter**.
+D) était historiquement une fixation d'oxygène || D'où son nom.
+:::
+:::qcm B,C | N1
+Dans une réaction rédox, l'oxydant :
+A) donne des électrons || C'est le réducteur.
+B) capte des électrons || Il est accepteur.
+C) est réduit au cours de la réaction || Puisqu'il gagne des électrons.
+D) voit son NO augmenter || Il diminue.
+:::
+:::qcm A,C,D | N1
+Quels nombres d'oxydation sont justes ?
+A) O dans ~H2O~ : −2 || Règle générale.
+B) O dans ~H2O2~ : −2 || Peroxyde : −1.
+C) H dans ~H2~ : 0 || Corps simple.
+D) N dans ~NH3~ : −3 || 3 H à +1.
+:::
+:::
+:::serie serie-n2 | Niveau 2 · Comprendre | Appliquer les règles.
+:::qcm B,C | N2
+Dans Zn + Cu^{2+} → Zn^{2+} + Cu :
+A) Cu^{2+} est le réducteur || Il gagne des électrons : c'est l'oxydant.
+B) le zinc est oxydé || Il perd 2 e⁻.
+C) 2 électrons sont échangés || Zn → Zn^{2+} + 2 e⁻.
+D) le NO du cuivre augmente || Il passe de +2 à 0 : il diminue.
+:::
+:::qcm C | N2
+Le nombre d'oxydation du chrome dans ~Cr2O7^2-~ vaut :
+A) +3 || C'est dans Cr^{3+}.
+B) +7 || 2x − 14 = −2 donne x = +6.
+C) +6 || 2x + 7 × (−2) = −2 → x = +6.
+D) −2 || C'est la charge de l'ion, pas le NO du chrome.
+:::
+:::qcm A,D | N2
+En équilibrant une demi-équation en milieu basique :
+A) on équilibre les charges avec des ~OH^-~ || Étape 6 de la méthode.
+B) on équilibre les charges avec des H^{+} || C'est en milieu acide.
+C) on n'utilise jamais d'eau || Étape 7 : on équilibre H et O avec ~H2O~.
+D) le nombre d'électrons dépend de la variation du NO et du nombre d'atomes concernés || Étape 4.
+:::
+:::
+:::serie serie-n3 | Niveau 3 · Type examen et pièges | Utilise le tableau des E°.
+:::qcm A,C | N3
+D'après les potentiels du cours :
+A) ~F2~ est l'oxydant le plus fort du tableau || E° = +2,87 V, le plus haut.
+B) Li^{+} est un oxydant très fort || Li^{+} est un oxydant très **faible** ; c'est **Li** qui est un réducteur très fort.
+C) le dichromate peut oxyder l'éthanol || 1,33 &gt; 0,05 : règle du gamma.
+D) les ions Mg^{2+} oxydent le fer métallique || −2,36 &lt; −0,44 : l'oxydant est sous le réducteur, pas de réaction.
+:::
+:::qcm B,D | N3
+À propos du fer dans l'organisme :
+A) l'hémoglobine transporte l'~O2~ grâce à du Fe(III) || C'est du **Fe(II)**.
+B) la ferritine stocke le fer sous forme Fe(III) || Diapo 14.
+C) les cytochromes transportent l'~O2~ || Ils transportent des **électrons** dans les mitochondries.
+D) la transferrine transporte le fer || Diapo 14.
+:::
+:::
+== lexique | Lexique | Tous les mots techniques du chapitre
+:::lexique
+Nombre d'oxydation | Charge formelle d'un atome quand on donne les électrons de chaque liaison au plus électronégatif. Aussi appelé degré d'oxydation. |
+Oxydation | Perte d'électrons ; le NO augmente. | du grec <i>oxus</i>, « acide », d'où « oxygène »
+Réduction | Gain d'électrons ; le NO diminue. | latin <i>reducere</i>, « ramener »
+Oxydant | Espèce qui capte des électrons ; elle est réduite. |
+Réducteur | Espèce qui cède des électrons ; elle est oxydée. |
+Couple Ox/Red | Oxydant et réducteur conjugués d'une même demi-équation : Ox + n e⁻ ⇌ Red. |
+Demi-équation | Écriture d'une oxydation ou d'une réduction seule, avec les électrons. |
+Réaction rédox | Réaction de transfert d'électrons entre deux couples. |
+Peroxyde | Composé avec une liaison O–O, où O vaut −1 (~H2O2~). | latin <i>per</i>, « au plus haut point »
+Hydrure | Composé où H est lié à un métal et vaut −1 (NaH). |
+Potentiel standard (E°) | Grandeur (en volts) qui classe les couples : plus E° est grand, plus l'oxydant est fort. |
+Règle du gamma | L'oxydant du couple de E° le plus haut réagit avec le réducteur du couple de E° le plus bas. | lettre grecque γ
+Manganimétrie | Dosage rédox par le permanganate de potassium. |
+Cérimétrie | Dosage rédox par le cérium(IV). |
+Chromimétrie | Dosage rédox par le dichromate de potassium. |
+Iodométrie | Dosage rédox faisant intervenir l'iode (avec le thiosulfate ~Na2S2O3~). |
+Métallo-enzyme | Enzyme qui contient un ion métallique, souvent impliquée dans des transferts d'électrons. |
+Ferritine | Protéine de stockage du fer, sous forme Fe(III). | latin <i>ferrum</i>, « fer »
+Transferrine | Protéine qui transporte le fer (Fe(III)) dans le sang. |
+Cytochrome | Protéine à fer qui transporte les électrons dans les mitochondries. | grec <i>kutos</i>, « cellule », et <i>khrôma</i>, « couleur »
+:::
+== resume | L'essentiel | Ce qu'il faut savoir le jour du contrôle
+:::recap
+- **NO** = charge formelle en donnant les électrons au plus électronégatif. Corps simple 0 ; O −2 (peroxyde −1) ; H +1 (hydrure −1) ; somme = 0 (molécule) ou = charge (ion).
+- **Oxydation = perte d'e⁻ (NO ↑)** ; **réduction = gain d'e⁻ (NO ↓)** ; rédox = transfert d'électrons.
+- **Réducteur** = donneur, il est oxydé ; **oxydant** = accepteur, il est réduit.
+- Couple **Ox + n e⁻ ⇌ Red** ; toute réaction = 2 demi-équations. Métal = réducteur / cation = oxydant ; non-métal = oxydant / anion = réducteur.
+- Équilibrer : atome qui change, NO, électrons, charges (H^{+} en acide, ~OH^-~ en basique), ~H2O~, égaliser les électrons, additionner, simplifier.
+- **Règle du gamma** : le couple de E° le plus **haut** fournit l'**oxydant**, le plus **bas** le **réducteur** ; K° dépend de ΔE°. ~F2~ oxydant le plus fort, Li réducteur le plus fort.
+- Dosages : réducteurs étalons Fe(II), thiosulfate ; oxydants étalons permanganate (manganimétrie), Ce(IV) (cérimétrie), dichromate (chromimétrie), iode (iodométrie).
+- Biologie : photosynthèse, respiration ; fer : hémoglobine Fe(II) (~O2~), ferritine Fe(III) (stockage), transferrine Fe(III) (transport), cytochromes (électrons).
+:::

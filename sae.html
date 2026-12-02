@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alerte à l&#x27;ypérite · l&#x27;enquête des 47</title>
+<meta name="description" content="Cours facile à apprendre sur la SAé UE3 S1 « Analyse de résultats biologiques suite à un accident industriel » : l&#x27;ypérite, son mécanisme, les symptômes, la prise de sang J0/J4, le pH, le test t apparié, le rapport, avec réponses aux TD et QCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="sae.html"><span class="brand__mark">SAé</span><span class="brand__sub">Alerte à l&#x27;ypérite</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="sae.html" aria-current="page">Alerte à l&#x27;ypérite</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#histoire">1 · L'histoire</a>
+          <ol>
+            <li><a href="#sae-scenario">1.1 Le scénario</a></li>
+          </ol>
+        </li>
+        <li><a href="#chimie">2 · La chimie de l'ypérite</a>
+          <ol>
+            <li><a href="#sae-molecule">2.1 La molécule</a></li>
+            <li><a href="#sae-mecanisme">2.2 Le mécanisme</a></li>
+            <li><a href="#sae-symptomes">2.3 Chimie → symptômes</a></li>
+          </ol>
+        </li>
+        <li><a href="#resultats">3 · Les résultats</a>
+          <ol>
+            <li><a href="#sae-cliniques">3.1 Les symptômes</a></li>
+            <li><a href="#sae-nfs">3.2 La prise de sang</a></li>
+            <li><a href="#sae-ph">3.3 Le pH sanguin</a></li>
+          </ol>
+        </li>
+        <li><a href="#stats">4 · Les statistiques</a>
+          <ol>
+            <li><a href="#sae-stats">4.1 Le test t apparié</a></li>
+            <li><a href="#sae-hematies">4.2 Le TD2 hématies</a></li>
+          </ol>
+        </li>
+        <li><a href="#rapport">5 · Le rapport</a>
+          <ol>
+            <li><a href="#sae-rapport">5.1 Le rapport</a></li>
+          </ol>
+        </li>
+        <li><a href="#exos">Exercices du TD</a></li>
+        <li><a href="#entrainement">QCM pour vérifier que tu as l'essentiel</a></li>
+        <li><a href="#lexique">Les mots de la SAé</a></li>
+        <li><a href="#resume">La fiche à relire avant l'épreuve</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">SAé · UE3 S1 · Analyse de résultats biologiques suite à un accident industriel · tout l'essentiel, sans le superflu</p>
+      <h1>Alerte à l'ypérite : l'enquête des 47</h1>
+<p class="lead">Ce cours ne reprend pas les documents mot à mot : il garde <b>ce qu'il faut comprendre et retenir</b> pour les TD, le rapport de groupe et l'épreuve finale. Tout tient en une histoire : un gaz toxique s'échappe, 47 personnes sont touchées plus ou moins fort, et tu dois montrer avec la chimie, la biologie et les statistiques <b>pourquoi elles ne vont pas toutes aussi mal</b>.</p>
+<div class="note retenir">
+<p class="tag">Si tu ne retiens que 5 choses</p>
+<ol><li>L'<b>ypérite</b> (gaz moutarde) est un <b>agent alkylant bifonctionnel</b> : elle s'accroche à l'<b>ADN</b> (sur la guanine) et peut le « ponter ».</li><li>Plus on était <b>près</b> de la fuite, plus les signes sont <b>fréquents, forts et rapides</b> (yeux, peau, respiration).</li><li>La prise de sang est <b>normale à J0</b> et <b>anormale à J4</b> dans le <b>groupe 1</b> : les cellules de la <b>moelle osseuse</b>, qui se divisent vite, sont touchées, mais l'effet n'apparaît qu'avec un <b>retard</b>.</li><li>Le groupe 1 a aussi un <b>pH sanguin bas</b> (acidose).</li><li>On compare J0 et J4 <b>chez la même personne</b> avec un <b>test t apparié</b> : un effet est dit <b>significatif</b> si |t<sub>obs</sub>| dépasse la valeur de la table de Student (risque de 5 %).</li></ol>
+</div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="histoire">
+      <header>
+        <p class="eyebrow">Partie 1</p>
+        <h2>L'histoire et la mission</h2>
+      </header>
+
+      <article class="notion" id="sae-scenario">
+        <h3><span class="num">1.1</span> Le scénario en 6 étapes <span class="src">scénario</span></h3>
+<ol class="steps"><li><span>Des <b>obus anciens</b> (XXᵉ siècle) sont découverts dans le sol ; certains contiennent de l'<b>ypérite</b>, le « <b>gaz moutarde</b> » de la Première Guerre mondiale.</span></li><li><span>Ils sont emmenés dans un <b>site industriel</b> spécialisé, pour être découpés et neutralisés <b>dans une enceinte confinée</b>.</span></li><li><span>Pendant une découpe, le <b>confinement lâche</b> : des <b>vapeurs d'ypérite</b> se répandent dans plusieurs zones.</span></li><li><span>Alarme, évacuation… mais des opérateurs et des membres de l'équipe d'intervention ont été <b>exposés</b>, plus ou moins selon leur <b>distance</b>, la <b>ventilation</b> et le <b>temps passé</b> dans la zone.</span></li><li><span>Dans les heures qui suivent, des <b>symptômes</b> apparaissent, très <b>variables</b> d'une personne à l'autre.</span></li><li><span>On fait des <b>prélèvements</b> : sang (pH, numération à J0 et J4), et prélèvements dans les locaux (environnement).</span></li></ol>
+<div class="table-wrap"><table><caption>Les 4 groupes : à connaître par cœur</caption><thead><tr><th>Groupe</th><th>Où ?</th><th>Effectif</th><th>Exposition</th></tr></thead><tbody><tr><td><b>G1</b></td><td><b>périmètre proche</b> de la fuite</td><td><b>7</b></td><td><b>forte</b> (la plus élevée)</td></tr><tr><td><b>G2</b></td><td>zone <b>intermédiaire</b></td><td><b>10</b></td><td><b>modérée</b></td></tr><tr><td><b>G3</b></td><td>zone <b>éloignée</b> ou traversée brièvement</td><td><b>10</b></td><td><b>faible ou brève</b></td></tr><tr><td><b>G4</b></td><td>hors de la zone touchée</td><td><b>20</b></td><td><b>aucune</b> : c'est le <b>groupe témoin</b></td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>7-10-10-20 = 47</b> » : du plus exposé au témoin. Et retiens que <b>le témoin est le plus gros groupe</b> (20).</p>
+</div>
+<div class="note def">
+<p class="tag">Ta mission (la problématique)</p>
+<p>Tu fais partie de la <b>cellule d'analyse scientifique</b>. Tu dois <b>exploiter, analyser et décrire</b> les données cliniques et biologiques pour <b>expliquer les différences entre les personnes</b> : les groupes ont-ils des profils différents, et ces différences suivent-elles le <b>niveau d'exposition</b> ?</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="chimie">
+      <header>
+        <p class="eyebrow">Partie 2</p>
+        <h2>L'ypérite : pourquoi une si petite molécule fait autant de dégâts</h2>
+      </header>
+
+      <article class="notion" id="sae-molecule">
+        <h3><span class="num">2.1</span> La molécule et ses 4 propriétés <span class="src">TD chimie, partie B</span></h3>
+<p>L'ypérite a pour formule brute <b>C<sub>4</sub>H<sub>8</sub>Cl<sub>2</sub>S</b> : <b>Cl–CH<sub>2</sub>–CH<sub>2</sub>–S–CH<sub>2</sub>–CH<sub>2</sub>–Cl</b>. Un soufre au milieu, deux « bras » de deux carbones, un chlore au bout de chaque bras.</p>
+<div class="table-wrap"><table><caption>Ses deux types de sites réactifs (formule de Lewis)</caption><thead><tr><th>Site</th><th>Pourquoi</th><th>Rôle</th></tr></thead><tbody><tr><td>le <b>soufre S</b></td><td>il porte <b>2 doublets non liants</b></td><td>site <b>donneur</b> = <b>nucléophile</b></td></tr><tr><td>les <b>carbones liés au chlore</b></td><td>la liaison C–Cl est <b>polarisée</b> (Cl plus électronégatif) : C est <b>δ+</b>, pauvre en électrons</td><td>sites <b>accepteurs</b> = <b>électrophiles</b></td></tr></tbody></table></div>
+<div class="table-wrap"><table><caption>Ses 4 propriétés physiques et leurs conséquences sur le terrain</caption><thead><tr><th>Propriété</th><th>Conséquence</th></tr></thead><tbody><tr><td><b>liquide huileux</b></td><td>il se dépose et colle aux surfaces, aux vêtements, aux sols</td></tr><tr><td><b>peu volatil, mais forme des vapeurs</b></td><td>les vapeurs se répandent dans les locaux, surtout près de la source ; la contamination <b>dure</b> (environ une semaine)</td></tr><tr><td><b>très liposoluble</b> (aime les graisses)</td><td>il <b>traverse la peau</b> et les muqueuses, pénètre dans les cellules</td></tr><tr><td><b>lentement hydrolysé</b> par l'eau</td><td>il n'est <b>pas détruit tout de suite</b> au contact de l'eau ou de l'humidité : il <b>persiste</b> dans l'environnement</td></tr></tbody></table></div>
+<p>Autres caractéristiques du TD : <b>odeur d'ail ou de moutarde</b>, couleur jaune à brune quand il n'est pas pur, peu soluble dans l'eau. Toxicité : <b>cytotoxique</b> (tue les cellules), <b>mutagène</b> (abîme l'ADN), <b>cancérogène</b>. C'est un <b>vésicant</b> : il provoque des <b>cloques</b> (vésicules).</p>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>Polarité de la liaison C–Cl, doublets non liants, liposolubilité : tout vient des chapitres <a href="chimie1.html#c1-types-liaisons">1</a> et <a href="chimie4.html#c4-polarite">4</a> de chimie.</p>
+</div>
+      </article>
+      <article class="notion" id="sae-mecanisme">
+        <h3><span class="num">2.2</span> Le mécanisme en 3 étapes : comment l'ypérite abîme l'ADN <span class="src">TD chimie, B3</span></h3>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 640 230" role="img" aria-labelledby="sae-s1-t">
+<title id="sae-s1-t">Étape 1 cyclisation en ion sulfonium, étape 2 alkylation de la guanine N7, étape 3 second bras et pontage</title>
+<defs><marker id="sae-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<rect x="10" y="30" width="190" height="150" rx="12" class="sv-boxh"/>
+<text x="105" y="56" text-anchor="middle" class="sv-th">1 · Cyclisation</text>
+<text x="105" y="84" text-anchor="middle" class="sv-t">S attaque le C de son</text>
+<text x="105" y="102" text-anchor="middle" class="sv-t">propre bras, Cl⁻ part</text>
+<text x="105" y="130" text-anchor="middle" class="sv-tb">→ cycle à 3 atomes</text>
+<text x="105" y="148" text-anchor="middle" class="sv-ts">(ion sulfonium, très</text>
+<text x="105" y="164" text-anchor="middle" class="sv-ts">électrophile)</text>
+<line x1="202" y1="105" x2="228" y2="105" class="sv-le" marker-end="url(#sae-fl)"/>
+<rect x="230" y="30" width="190" height="150" rx="12" class="sv-boxe"/>
+<text x="325" y="56" text-anchor="middle" class="sv-th">2 · Alkylation</text>
+<text x="325" y="84" text-anchor="middle" class="sv-t">le N7 de la guanine</text>
+<text x="325" y="102" text-anchor="middle" class="sv-t">(nucléophile) ouvre</text>
+<text x="325" y="120" text-anchor="middle" class="sv-t">le cycle</text>
+<text x="325" y="148" text-anchor="middle" class="sv-tb">→ l'ypérite est</text>
+<text x="325" y="166" text-anchor="middle" class="sv-tb">collée à l'ADN</text>
+<line x1="422" y1="105" x2="448" y2="105" class="sv-le" marker-end="url(#sae-fl)"/>
+<rect x="450" y="30" width="180" height="150" rx="12" class="sv-box2"/>
+<text x="540" y="56" text-anchor="middle" class="sv-th">3 · Pontage</text>
+<text x="540" y="84" text-anchor="middle" class="sv-t">le 2ᵉ bras refait</text>
+<text x="540" y="102" text-anchor="middle" class="sv-t">1 puis 2 sur une</text>
+<text x="540" y="120" text-anchor="middle" class="sv-t">autre guanine</text>
+<text x="540" y="148" text-anchor="middle" class="sv-tb">→ les 2 brins</text>
+<text x="540" y="166" text-anchor="middle" class="sv-tb">sont « agrafés »</text>
+<text x="320" y="214" text-anchor="middle" class="sv-ts">ADN ponté → la cellule ne peut plus copier son ADN ni se diviser → elle meurt</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> Le mécanisme simplifié : un bras se referme en cycle très réactif, puis s'accroche à l'ADN ; le deuxième bras recommence.</figcaption>
+</figure>
+<div class="note def">
+<p class="tag">Les 4 mots à savoir définir</p>
+<p><dfn>Nucléophile</dfn> : atome riche en électrons qui <b>donne un doublet</b> pour former une liaison (le N7 de la guanine, le S de l'ypérite, l'eau).</p>
+<p><dfn>Électrophile</dfn> : atome pauvre en électrons (δ+) qui <b>accepte un doublet</b> (le C lié au Cl).</p>
+<p><dfn>Agent alkylant</dfn> : molécule qui <b>fixe une chaîne carbonée</b> (un groupe « alkyle ») sur une autre molécule, ici l'ADN.</p>
+<p><dfn>Bifonctionnel</dfn> : qui a <b>deux</b> bras réactifs, donc peut s'accrocher <b>deux fois</b> et relier (ponter) deux points de l'ADN.</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p><b>Étape 1 = réaction intramoléculaire</b> : le soufre attaque un carbone <b>de la même molécule</b>. Comme S et C sont tout proches (3 atomes plus loin), cette réaction est <b>très rapide même à faible concentration</b> : pas besoin qu'une autre molécule vienne à la rencontre.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · se décontaminer</p>
+<p>L'<b>eau</b> est aussi un nucléophile : elle finit par détruire l'ypérite (<b>hydrolyse</b>) : Cl–CH<sub>2</sub>CH<sub>2</sub>–S–CH<sub>2</sub>CH<sub>2</sub>–Cl + 2 H<sub>2</sub>O → HO–CH<sub>2</sub>CH<sub>2</sub>–S–CH<sub>2</sub>CH<sub>2</sub>–OH (le <b>thiodiglycol</b>, peu toxique) + 2 HCl. Comme elle est lente, on <b>lave abondamment</b> la peau à l'eau savonneuse (le savon aide à enlever une molécule grasse) et on rince les surfaces ; les surfaces peuvent aussi être traitées avec un oxydant comme l'eau de Javel diluée (complément hors cours).</p>
+</div>
+      </article>
+      <article class="notion" id="sae-symptomes">
+        <h3><span class="num">2.3</span> De la chimie aux symptômes <span class="src">TD chimie, partie C</span></h3>
+<div class="table-wrap"><table><caption>Relier chaque observation à un événement chimique (question C1 du TD)</caption><thead><tr><th>Observation</th><th>Explication en une phrase</th></tr></thead><tbody><tr><td><b>Larmoiement, irritation des yeux, photophobie</b> (les plus précoces)</td><td>l'œil est une muqueuse <b>humide et nue</b> : la vapeur s'y dissout tout de suite et alkyle les cellules de la cornée et de la conjonctive, tissu très sensible</td></tr><tr><td><b>Érythème puis vésicules et phlyctènes, brûlure</b></td><td>la molécule liposoluble <b>traverse la peau</b> ; les cellules de la base de l'épiderme meurent, la couche superficielle se décolle : <b>cloques</b> (d'où « vésicant »)</td></tr><tr><td><b>Toux, voix rauque, gêne respiratoire</b></td><td>les vapeurs <b>inhalées</b> alkylent la muqueuse des voies respiratoires, qui s'enflamme et se détruit</td></tr><tr><td><b>Prise de sang anormale à J4, normale à J0</b></td><td>l'ADN des <b>cellules souches de la moelle osseuse</b> est ponté : elles ne se divisent plus ; mais les cellules <b>déjà dans le sang</b> vivent encore quelques jours, d'où le <b>retard</b></td></tr><tr><td><b>Délai variable, personnes sans symptômes</b></td><td>la <b>dose</b> dépend de la distance, du temps passé, de la ventilation, de la protection ; il faut un <b>temps de latence</b> (absorption, cyclisation, mort des cellules) avant les signes</td></tr></tbody></table></div>
+<div class="note def">
+<p class="tag">Pourquoi la moelle osseuse est la plus touchée (question C2)</p>
+<p>Un agent qui ponte l'ADN empêche la cellule de <b>copier son ADN</b> et donc de <b>se diviser</b>. Les <b>cellules souches de la moelle</b> se divisent <b>très vite</b> (elles fabriquent sans arrêt les cellules du sang) : ce sont elles qui souffrent le plus, comme dans une chimiothérapie.</p>
+</div>
+<div class="note plus">
+<p class="tag">Complément hors cours · pourquoi J4 et pas J0</p>
+<p>Les cellules du sang ont des <b>durées de vie</b> différentes : <b>neutrophiles</b> environ <b>1 jour</b> dans le sang, <b>plaquettes</b> 7 à 10 jours, <b>globules rouges</b> <b>120 jours</b>. Si la moelle s'arrête, les neutrophiles manquent très vite, les plaquettes baissent un peu, et l'hémoglobine bouge à peine. C'est exactement ce que montrent les données du groupe 1 (voir partie 3). Les <b>lymphocytes</b>, eux, sont directement tués par l'ypérite (ils sont très sensibles aux lésions de l'ADN).</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="resultats">
+      <header>
+        <p class="eyebrow">Partie 3</p>
+        <h2>Ce que montrent les données</h2>
+      </header>
+
+      <article class="notion" id="sae-cliniques">
+        <h3><span class="num">3.1</span> Les symptômes : un gradient très net <span class="src">fichier « Symptômes J0 »</span></h3>
+<div class="table-wrap"><table><caption>Les signes par groupe (résumé du fichier des 47 patients)</caption><thead><tr><th>Groupe</th><th>Personnes avec au moins 1 signe</th><th>Délai moyen des premiers signes</th><th>Signes typiques</th></tr></thead><tbody><tr><td><b>G1 · proche</b></td><td><b>7 / 7</b></td><td><b>≈ 3 h</b> (1,3 à 4,9 h)</td><td>yeux (tous), peau rouge (tous), toux (tous), cloques (4 / 7), voix rauque, parfois dyspnée</td></tr><tr><td><b>G2 · intermédiaire</b></td><td><b>10 / 10</b></td><td><b>≈ 7 h</b></td><td>yeux, démangeaisons ou brûlure, toux ; atteinte modérée</td></tr><tr><td><b>G3 · éloigné</b></td><td><b>10 / 10</b></td><td><b>≈ 15 h</b> (jusqu'à 22 h)</td><td>signes légers et tardifs : un peu de rougeur des yeux, d'érythème, de toux</td></tr><tr><td><b>G4 · témoin</b></td><td><b>2 / 20</b> (signes isolés, non spécifiques)</td><td>—</td><td>rien d'attribuable à l'ypérite</td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p><b>Plus l'exposition est forte, plus les signes sont fréquents, nombreux, intenses et précoces.</b> C'est une relation <b>dose-effet</b>. Les <b>yeux</b> sont touchés en premier et même à faible dose.</p>
+</div>
+      </article>
+      <article class="notion" id="sae-nfs">
+        <h3><span class="num">3.2</span> La prise de sang à J0 et J4 <span class="src">fichier « NFS J0 et J4 »</span></h3>
+<p><b>NFS</b> = <b>numération-formule sanguine</b> : on compte les cellules du sang.</p>
+<div class="table-wrap"><table><caption>Moyennes par groupe à J0 → J4 (valeurs usuelles de l'adulte entre parenthèses)</caption><thead><tr><th>Paramètre</th><th>G1 · proche</th><th>G2 · intermédiaire</th><th>G3 · éloigné</th><th>G4 · témoin</th></tr></thead><tbody><tr><td><b>Leucocytes</b> (4 à 10 × 10⁹/L)</td><td><b>8,05 → 2,75</b></td><td>7,56 → 7,58</td><td>7,34 → 7,20</td><td>7,58 → 7,21</td></tr><tr><td><b>Neutrophiles</b> (1,5 à 7 × 10⁹/L)</td><td><b>4,78 → 1,05</b></td><td>4,45 → 4,43</td><td>4,50 → 4,57</td><td>4,61 → 4,38</td></tr><tr><td><b>Lymphocytes</b> (1 à 4 × 10⁹/L)</td><td><b>2,43 → 0,70</b></td><td>2,05 → 2,03</td><td>2,00 → 2,08</td><td>2,12 → 2,05</td></tr><tr><td><b>Plaquettes</b> (150 à 400 × 10⁹/L)</td><td><b>237 → 177</b></td><td>252 → 240</td><td>272 → 256</td><td>262 → 255</td></tr><tr><td><b>Hémoglobine</b> (12 à 17 g/dL)</td><td>14,2 → 13,9</td><td>14,1 → 14,0</td><td>14,4 → 14,4</td><td>14,4 → 14,3</td></tr></tbody></table></div>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 600 300" role="img" aria-labelledby="sae-s2-t">
+<title id="sae-s2-t">Lymphocytes moyens à J0 et J4 par groupe : seul le groupe 1 chute, de 2,43 à 0,70 milliard par litre</title>
+<line x1="56" y1="232.0" x2="585" y2="232.0" class="sv-l"/>
+<text x="48" y="236.0" text-anchor="end" class="sv-tm">0</text>
+<line x1="56" y1="165.3" x2="585" y2="165.3" class="sv-lt"/>
+<text x="48" y="169.3" text-anchor="end" class="sv-tm">1</text>
+<line x1="56" y1="98.7" x2="585" y2="98.7" class="sv-lt"/>
+<text x="48" y="102.7" text-anchor="end" class="sv-tm">2</text>
+<line x1="56" y1="32.0" x2="585" y2="32.0" class="sv-lt"/>
+<text x="48" y="36.0" text-anchor="end" class="sv-tm">3</text>
+<line x1="56" y1="165.3" x2="585" y2="165.3" style="stroke:var(--bad);stroke-width:1.5;stroke-dasharray:6 4"/>
+
+<text x="14" y="140" transform="rotate(-90 14 140)" text-anchor="middle" class="sv-ts">lymphocytes (10⁹/L)</text>
+<path d="M90,232 V74.0 Q90,70.0 94,70.0 H120 Q124,70.0 124,74.0 V232 Z" fill="#5a4fb0"><title>G1 · proche, J0 : 2,43 × 10⁹/L</title></path>
+<text x="107.0" y="64.0" text-anchor="middle" class="sv-tb" style="font-size:13px">2,43</text>
+<path d="M126,232 V189.3 Q126,185.3 130,185.3 H156 Q160,185.3 160,189.3 V232 Z" fill="#d55e00"><title>G1 · proche, J4 : 0,7 × 10⁹/L</title></path>
+<text x="143.0" y="179.3" text-anchor="middle" class="sv-tb" style="font-size:13px">0,7</text>
+<text x="125" y="252" text-anchor="middle" class="sv-ts">G1 · proche</text>
+<path d="M220,232 V99.3 Q220,95.3 224,95.3 H250 Q254,95.3 254,99.3 V232 Z" fill="#5a4fb0"><title>G2 · intermédiaire, J0 : 2,05 × 10⁹/L</title></path>
+<path d="M256,232 V100.7 Q256,96.7 260,96.7 H286 Q290,96.7 290,100.7 V232 Z" fill="#d55e00"><title>G2 · intermédiaire, J4 : 2,03 × 10⁹/L</title></path>
+<text x="255" y="252" text-anchor="middle" class="sv-ts">G2 · intermédiaire</text>
+<path d="M350,232 V102.7 Q350,98.7 354,98.7 H380 Q384,98.7 384,102.7 V232 Z" fill="#5a4fb0"><title>G3 · éloigné, J0 : 2,0 × 10⁹/L</title></path>
+<path d="M386,232 V97.3 Q386,93.3 390,93.3 H416 Q420,93.3 420,97.3 V232 Z" fill="#d55e00"><title>G3 · éloigné, J4 : 2,08 × 10⁹/L</title></path>
+<text x="385" y="252" text-anchor="middle" class="sv-ts">G3 · éloigné</text>
+<path d="M480,232 V94.7 Q480,90.7 484,90.7 H510 Q514,90.7 514,94.7 V232 Z" fill="#5a4fb0"><title>G4 · témoin, J0 : 2,12 × 10⁹/L</title></path>
+<path d="M516,232 V99.3 Q516,95.3 520,95.3 H546 Q550,95.3 550,99.3 V232 Z" fill="#d55e00"><title>G4 · témoin, J4 : 2,05 × 10⁹/L</title></path>
+<text x="515" y="252" text-anchor="middle" class="sv-ts">G4 · témoin</text>
+<rect x="370" y="18" width="12" height="12" rx="2" fill="#5a4fb0"/><text x="388" y="29" class="sv-ts">J0 (jour de l'accident)</text>
+<rect x="370" y="38" width="12" height="12" rx="2" fill="#d55e00"/><text x="388" y="49" class="sv-ts">J4 (4 jours après)</text>
+<line x1="368" y1="64" x2="384" y2="64" style="stroke:var(--bad);stroke-width:1.5;stroke-dasharray:4 3"/><text x="388" y="68" class="sv-ts">limite basse usuelle ≈ 1,0</text>
+<text x="300" y="292" text-anchor="middle" class="sv-ts">moyennes des groupes (n = 7, 10, 10, 20) ; survoler une barre affiche sa valeur</text>
+</svg>
+</div>
+<figcaption><b>Schéma 2</b> Les lymphocytes moyens à J0 et J4 : seul le groupe 1 s'effondre, sous la limite basse.</figcaption>
+</figure>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<ul><li>À <b>J0</b>, tout le monde est <b>normal</b> : les dégâts ne se voient pas encore.</li><li>À <b>J4</b>, seul le <b>groupe 1</b> est <b>anormal</b> : <b>leucopénie</b> (leucocytes bas), <b>neutropénie</b> (neutrophiles bas), <b>lymphopénie</b> (lymphocytes bas). Les plaquettes baissent d'environ 25 % mais restent dans les normes ; l'hémoglobine bouge à peine (les globules rouges vivent 120 jours).</li><li><b>G2 et G3</b> ont des symptômes, mais <b>pas</b> d'atteinte de la moelle : la dose n'a pas suffi.</li></ul>
+</div>
+<div class="note def">
+<p class="tag">Les mots en « -pénie »</p>
+<p><b>-pénie</b> = « manque » (grec <i>penia</i>, « pauvreté ») : <b>leucopénie</b>, <b>neutropénie</b>, <b>lymphopénie</b>, <b>thrombopénie</b> (plaquettes). Le danger d'une neutropénie : les <b>infections</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="sae-ph">
+        <h3><span class="num">3.3</span> Le pH sanguin : l'acidose du groupe 1 <span class="src">fichier « pH » et TD3</span></h3>
+<div class="table-wrap"><table><caption>pH sanguin moyen par groupe (normale 7,38 à 7,42)</caption><thead><tr><th>Groupe</th><th>pH moyen</th><th>Valeurs</th></tr></thead><tbody><tr><td><b>G1 · proche</b></td><td><b>7,27</b></td><td>7,22 à 7,31 : tous en <b>acidose</b></td></tr><tr><td>G2 · intermédiaire</td><td>7,42</td><td>7,36 à 7,49</td></tr><tr><td>G3 · éloigné</td><td>7,41</td><td>7,35 à 7,46</td></tr><tr><td>G4 · témoin</td><td>7,40</td><td>7,37 à 7,43</td></tr></tbody></table></div>
+<ul><li><b>Acidose respiratoire</b> : les poumons abîmés éliminent mal le CO<sub>2</sub> (<b>hypoventilation</b>) → le CO<sub>2</sub> s'accumule → plus d'acide → <b>pH ↓</b>.</li><li><b>Acidose métabolique</b> : le <b>bicarbonate</b> (HCO<sub>3</sub><sup>−</sup>) chute → pH ↓ ; le corps <b>compense</b> en respirant plus vite (<b>hyperventilation</b>) pour rejeter du CO<sub>2</sub>.</li><li>Tampon du sang : <b>CO<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>2</sub>CO<sub>3</sub> ⇌ HCO<sub>3</sub><sup>−</sup> + H<sup>+</sup></b> ; traitement d'une acidose métabolique : <b>bicarbonate de sodium</b>.</li></ul>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>Tout le détail (normes, cas du patient à pH 7,25, traitement) est dans le <a href="chimie2.html#c2-sang">chapitre 2 de chimie</a>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="stats">
+      <header>
+        <p class="eyebrow">Partie 4</p>
+        <h2>Les outils pour prouver une différence</h2>
+      </header>
+
+      <article class="notion" id="sae-stats">
+        <h3><span class="num">4.1</span> Moyenne, écart-type et test t apparié <span class="src">mail de TD2 et TP Excel</span></h3>
+<p>Pour décrire un groupe, on donne sa <b>moyenne</b> (la valeur « au centre ») et son <b>écart-type</b> (la <b>dispersion</b> : est-ce que les valeurs sont serrées ou étalées ?). Pour savoir si J4 est <b>vraiment</b> différent de J0, on fait un <b>test statistique</b>.</p>
+<div class="note def">
+<p class="tag">Pourquoi un test « apparié »</p>
+<p>Chaque personne est mesurée <b>deux fois</b> (J0 et J4). On compare donc <b>chaque personne à elle-même</b> : elle est <b>son propre témoin</b>. On élimine ainsi les différences entre individus (âge, sexe : une femme a en moyenne moins de globules rouges qu'un homme…) et on voit mieux l'effet de l'exposition.</p>
+</div>
+<ol class="steps"><li><span>Pour chaque personne : <b>d<sub>i</sub> = x<sub>i</sub> − y<sub>i</sub></b> (valeur J0 moins valeur J4).</span></li><li><span><b>Moyenne des différences</b> : z = (d<sub>1</sub> + … + d<sub>n</sub>) / n.</span></li><li><span><b>Écart-type des différences</b> : s = √( Σ(d<sub>i</sub> − z)² / (n − 1) ).</span></li><li><span><b>t<sub>obs</sub> = z / (s / √n)</b>.</span></li><li><span>On lit dans la <b>table de Student</b>, à la ligne <b>ddl = n − 1</b> et pour <b>α = 5 %</b>, la valeur seuil <b>t<sub>c</sub></b>.</span></li><li><span><b>Si |t<sub>obs</sub>| &gt; t<sub>c</sub></b> : on <b>rejette H0</b> (H0 : « pas de différence entre J0 et J4 ») → différence <b>significative</b> au risque de 5 %. Sinon : différence <b>non significative</b>.</span></li></ol>
+<div class="table-wrap"><table><caption>Les seuils dont tu as besoin (test bilatéral, α = 5 %)</caption><thead><tr><th>Groupe</th><th>n</th><th>ddl = n − 1</th><th>t<sub>c</sub></th></tr></thead><tbody><tr><td>G1</td><td>7</td><td>6</td><td><b>2,447</b></td></tr><tr><td>G2 et G3</td><td>10</td><td>9</td><td><b>2,262</b></td></tr><tr><td>G4</td><td>20</td><td>19</td><td><b>2,093</b></td></tr></tbody></table></div>
+<div class="duo">
+<div class="note def">
+<p class="tag">Test bilatéral</p>
+<p>H1 : « J0 ≠ J4 » (une différence dans un sens ou dans l'autre). C'est le test de base.</p>
+</div>
+<div class="note def">
+<p class="tag">Test unilatéral</p>
+<p>H1 : « J0 &gt; J4 » (une <b>diminution</b>) si t<sub>obs</sub> &gt; 0, ou « J0 &lt; J4 » (une <b>augmentation</b>) si t<sub>obs</sub> &lt; 0. On utilise alors la colonne <b>α = 10 %</b> de la table pour un risque de 5 % d'un seul côté.</p>
+</div>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · les lymphocytes avec Excel (TP)</p>
+<ul><li><b>=MOYENNE(plage)</b> et <b>=ECARTYPE.STANDARD(plage)</b> pour chaque groupe à J0 et à J4.</li><li><b>=T.TEST(plage J0 ; plage J4 ; 2 ; 1)</b> donne la <b>p-value</b> (2 = bilatéral, 1 = apparié). Si <b>p &lt; 0,05</b> : différence <b>significative</b>.</li><li>Résultat : <b>G1 : p ≈ 0,00001</b> → chute significative (−71 %) ; G2 (p = 0,90), G3 (p = 0,40), G4 (p = 0,20) : <b>non significatif</b>.</li><li>On présente le tout en <b>histogramme</b> (barres J0 et J4 côte à côte pour chaque groupe, avec moyenne ± écart-type), titre et axes nommés, puis export en PDF.</li></ul>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p><b>« Significatif » ne veut pas dire « grave ».</b> Dans le groupe <b>témoin</b>, les leucocytes passent de 7,58 à 7,21 : avec 20 personnes, le test donne t<sub>obs</sub> ≈ 2,9 &gt; 2,093, donc <b>significatif</b>… alors que tout reste parfaitement normal. Inversement, <b>non significatif</b> ne prouve pas l'absence d'effet (les groupes sont petits). Il faut toujours <b>interpréter biologiquement</b> : la valeur reste-t-elle dans les normes ?</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>t plus grand que la table, H0 est jetable</b> » : |t<sub>obs</sub>| &gt; t<sub>c</sub> → on rejette H0 → c'est significatif.</p>
+</div>
+      </article>
+      <article class="notion" id="sae-hematies">
+        <h3><span class="num">4.2</span> Le TD2 : compter les globules rouges <span class="src">TD2 et rendu</span></h3>
+<p>On compte les hématies au microscope sur une <b>lame</b> (hématimètre), puis :</p>
+<div class="note def">
+<p class="tag">Les deux formules du TD2</p>
+<p><b>GR (10¹²/L) = N × 0,05</b> (N : nombre d'hématies comptées)</p>
+<p><b>TCMH (pg) = Hb (g/dL) × 10 / GR (10¹²/L)</b> : la <b>teneur corpusculaire moyenne en hémoglobine</b>, c'est-à-dire la quantité d'hémoglobine dans <b>un</b> globule rouge. Valeurs usuelles : <b>27 à 32 pg</b>.</p>
+</div>
+<div class="table-wrap"><table><caption>Les 4 questions du TD2 et ce qu'il faut répondre</caption><thead><tr><th>Question</th><th>Réponse attendue</th></tr></thead><tbody><tr><td>Le nombre d'hématies diminue-t-il entre J0 et J4 ? Quel test ?</td><td>Pas forcément dans tous les groupes (il peut même augmenter un peu) ; on utilise le <b>test t apparié</b> (deux mesures sur les mêmes personnes)</td></tr><tr><td>Pourquoi comparer chaque individu à lui-même ?</td><td>Chaque personne a ses propres valeurs (homme/femme, âge…) : la comparer à elle-même isole l'effet de l'exposition</td></tr><tr><td>Principale source d'imprécision d'un comptage à l'hématimètre ?</td><td>l'<b>erreur humaine</b> du comptage manuel : hématies oubliées ou comptées deux fois, surtout si elles sont nombreuses ou mal réparties (et une petite surface comptée)</td></tr><tr><td>Les résultats sont-ils cohérents avec l'hémoglobine (TCMH) ?</td><td>oui si la TCMH reste entre 27 et 32 pg à J0 et à J4 : globules rouges et hémoglobine évoluent ensemble ; l'hémoglobine change peu en 4 jours (durée de vie des GR : 120 jours)</td></tr></tbody></table></div>
+      </article>
+    </section>
+
+    <section class="chap" id="rapport">
+      <header>
+        <p class="eyebrow">Partie 5</p>
+        <h2>Le rapport et le calendrier</h2>
+      </header>
+
+      <article class="notion" id="sae-rapport">
+        <h3><span class="num">5.1</span> Le plan du rapport scientifique et les séances <span class="src">consignes</span></h3>
+<ol class="steps"><li><span><b>Contexte et problématique</b> : l'accident, les 47 personnes, la question posée.</span></li><li><span><b>Hypothèses</b> : par exemple « plus l'exposition est forte, plus les signes et les anomalies sanguines sont importants ».</span></li><li><span><b>Démarche d'analyse</b> : quelles données, comparées comment (aux valeurs de référence, entre J0 et J4, entre groupes).</span></li><li><span><b>Traitement statistique</b> : moyennes, écarts-types, tests t appariés, graphiques.</span></li><li><span><b>Résultats</b> : tableaux et histogrammes clairs (titre, axes, unités).</span></li><li><span><b>Interprétation biologique et toxicologique</b> : relier aux mécanismes (alkylation de l'ADN, moelle, poumons, pH).</span></li><li><span><b>Limites</b> : petits effectifs inégaux (7, 10, 10, 20), dose réelle inconnue, comptage manuel, test qui ne prouve pas la causalité.</span></li><li><span><b>Conclusion</b> : les conséquences de l'accident et les différences entre groupes.</span></li></ol>
+<div class="table-wrap"><table><caption>Les séances de la SAé (fiche descriptive)</caption><thead><tr><th>Séance</th><th>Thème</th><th>Ce que tu y gagnes</th></tr></thead><tbody><tr><td>CM1-CM2</td><td>présentation, scénario, données initiales</td><td>le contexte</td></tr><tr><td>TD1 (Dr Sélambarom)</td><td>mécanismes moléculaires de toxicité</td><td>la partie 2 de ce cours</td></tr><tr><td>TD2 (N. Diotel)</td><td>lames histologiques et numération</td><td>le comptage des hématies, la TCMH</td></tr><tr><td>CM3</td><td>point d'étape, méthode du rapport</td><td>le lien entre chimie, cellules et sang</td></tr><tr><td>TD3 (Dr Lacritick)</td><td>toxicité secondaire : pH, CO<sub>2</sub>, bicarbonate</td><td>l'acidose</td></tr><tr><td>TD4 (Dr Sélambarom)</td><td>organisation et traitement des données</td><td>croiser exposition et résultats</td></tr><tr><td>TD5 (O. Chau)</td><td>analyse et représentation des données</td><td>statistiques et graphiques</td></tr><tr><td>TD6 (N. Diotel)</td><td>imagerie, respiration, biologie</td><td>l'analyse croisée</td></tr><tr><td>CM4 + évaluation</td><td>consignes du rapport ; rendu + épreuve finale</td><td>la note</td></tr></tbody></table></div>
+      </article>
+    </section>
+
+    <section class="chap" id="exos">
+      <header>
+        <p class="eyebrow">Exercices</p>
+        <h2>Les questions du TD de chimie de la SAé, avec une réponse modèle</h2>
+      </header>
+<div class="serie" id="serie-td">
+<header><h3>Série A · TD « Mécanismes moléculaires de toxicité de l'ypérite »</h3></header>
+<p class="consigne">Réponds en 2 ou 3 phrases avant d'ouvrir la réponse modèle.</p>
+<div class="qc">
+<p class="q"><span class="qn">A1</span><span class="q-body">Comment une molécule aussi simple (4 C, 2 Cl, 1 S) peut-elle toucher à la fois les yeux, la peau, les poumons et, 4 jours plus tard, le sang ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Parce qu'elle attaque une cible <b>commune à toutes les cellules</b> : l'<b>ADN</b> (et d'autres macromolécules). Elle est <b>liposoluble</b>, donc pénètre partout où elle est en contact (yeux, peau, voies respiratoires). Et elle touche surtout les cellules qui <b>se divisent vite</b> (moelle osseuse), avec un <b>retard</b> lié à leur renouvellement.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">A2</span><span class="q-body">Pourquoi les signes apparaissent-ils vite chez certains, tard chez d'autres, et pas du tout chez d'autres ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Côté <b>circonstances</b> : distance à la source, temps passé dans la zone, ventilation, protection, voie d'exposition. Côté <b>chimie</b> : il faut que la molécule pénètre, se cyclise puis alkyle, et que les cellules meurent : il y a un <b>temps de latence</b> d'autant plus long que la <b>dose</b> est faible.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">B3c</span><span class="q-body">Pourquoi l'ypérite est-elle un agent alkylant bifonctionnel, capable de ponter l'ADN ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Elle a <b>deux bras</b> Cl–CH<sub>2</sub>CH<sub>2</sub>– identiques autour du soufre. Chacun peut se cycliser puis réagir avec un nucléophile de l'ADN (N7 d'une guanine) : la même molécule s'accroche donc <b>deux fois</b>, reliant deux guanines (sur le même brin ou sur les deux brins) : c'est un <b>pontage</b>.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">B4</span><span class="q-body">Quel est le produit d'hydrolyse complet de l'ypérite ? Comment décontaminer ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>L'eau remplace les deux Cl par des OH : on obtient le <b>thiodiglycol</b> HO–CH<sub>2</sub>CH<sub>2</sub>–S–CH<sub>2</sub>CH<sub>2</sub>–OH et <b>2 HCl</b>. Décontamination : retirer les vêtements, <b>laver abondamment</b> la peau et les yeux à l'eau (savonneuse pour la peau) le plus tôt possible, rincer les surfaces des locaux.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">C3</span><span class="q-body">Pourquoi les yeux sont-ils touchés les premiers, même à faible exposition ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>L'œil est une <b>muqueuse humide</b> (larmes) directement <b>exposée à l'air</b>, sans couche cornée protectrice comme la peau ; la vapeur s'y dissout immédiatement ; la cornée et la conjonctive sont des tissus <b>très sensibles</b> et très innervés.</p>
+</div></details>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>QCM pour vérifier que tu as l'essentiel</h2>
+      </header>
+<div class="serie" id="serie-n1">
+<header><h3>Niveau 1 · Le scénario et la chimie</h3></header>
+<p class="consigne">Les bases.</p>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">1</span><span class="q-body">Les groupes de la SAé :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">le groupe témoin est le plus exposé</li><li data-k="B">le groupe 1 compte 7 personnes, au plus près de la fuite</li><li data-k="C">il y a 50 personnes au total</li><li data-k="D">le groupe 4 compte 20 personnes non exposées</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il n'est <b>pas</b> exposé.</li><li class="ok"><b>B — Vrai.</b> Exposition la plus forte.</li><li class="ko"><b>C — Faux.</b> 7 + 10 + 10 + 20 = <b>47</b>.</li><li class="ok"><b>D — Vrai.</b> C'est le témoin.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">2</span><span class="q-body">L'ypérite :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">a pour formule brute C<sub>4</sub>H<sub>8</sub>Cl<sub>2</sub>S</li><li data-k="B">est très soluble dans l'eau et vite détruite</li><li data-k="C">est liposoluble et traverse la peau</li><li data-k="D">agit sur les protéines seulement</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Cl–CH<sub>2</sub>CH<sub>2</sub>–S–CH<sub>2</sub>CH<sub>2</sub>–Cl.</li><li class="ko"><b>B — Faux.</b> Peu soluble et <b>lentement</b> hydrolysée.</li><li class="ok"><b>C — Vrai.</b> D'où les atteintes cutanées.</li><li class="ko"><b>D — Faux.</b> Sa cible principale est l'<b>ADN</b>.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">3</span><span class="q-body">Dans le mécanisme de l'ypérite :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">le chlore est le site nucléophile</li><li data-k="B">la première étape est une cyclisation intramoléculaire</li><li data-k="C">le N7 de la guanine joue le rôle de nucléophile</li><li data-k="D">l'ypérite ne peut s'accrocher qu'une seule fois</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Le <b>soufre</b> (doublets non liants) est nucléophile ; les C liés à Cl sont électrophiles.</li><li class="ok"><b>B — Vrai.</b> S attaque le C de son propre bras.</li><li class="ok"><b>C — Vrai.</b> Il donne un doublet au carbone électrophile.</li><li class="ko"><b>D — Faux.</b> Elle est <b>bifonctionnelle</b> : deux fois.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n2">
+<header><h3>Niveau 2 · Les résultats</h3></header>
+<p class="consigne">Lire les données.</p>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">1</span><span class="q-body">À J4, dans le groupe 1 :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">les neutrophiles ont chuté sous les valeurs normales</li><li data-k="B">l'hémoglobine s'est effondrée</li><li data-k="C">les résultats étaient déjà anormaux à J0</li><li data-k="D">les lymphocytes ont baissé d'environ 70 %</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> 4,78 → 1,05 × 10⁹/L : neutropénie.</li><li class="ko"><b>B — Faux.</b> 14,2 → 13,9 g/dL : quasi stable (GR vivent 120 jours).</li><li class="ko"><b>C — Faux.</b> J0 est normal : l'effet est <b>retardé</b>.</li><li class="ok"><b>D — Vrai.</b> 2,43 → 0,70.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">2</span><span class="q-body">Le pH sanguin :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">est normal dans le groupe 1</li><li data-k="B">est normal dans les groupes 2, 3 et 4</li><li data-k="C">peut baisser par accumulation de CO<sub>2</sub> si les poumons sont atteints</li><li data-k="D">monte en cas d'acidose</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> 7,27 en moyenne : acidose.</li><li class="ok"><b>B — Vrai.</b> Autour de 7,40.</li><li class="ok"><b>C — Vrai.</b> Acidose respiratoire.</li><li class="ko"><b>D — Faux.</b> Acidose = pH <b>bas</b>.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">3</span><span class="q-body">Les symptômes du groupe 3 :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">sont absents chez tout le monde</li><li data-k="B">apparaissent plus tôt que dans le groupe 1</li><li data-k="C">sont légers et tardifs</li><li data-k="D">comprennent des anomalies sanguines à J4</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> 10 / 10 ont au moins un signe, léger.</li><li class="ko"><b>B — Faux.</b> Plus tard : ≈ 15 h contre ≈ 3 h.</li><li class="ok"><b>C — Vrai.</b> Faible exposition = petite dose.</li><li class="ko"><b>D — Faux.</b> La NFS du groupe 3 reste normale.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Niveau 3 · Statistiques et pièges</h3></header>
+<p class="consigne">Raisonner comme dans le rapport.</p>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">1</span><span class="q-body">Pour comparer les lymphocytes à J0 et à J4 dans un groupe :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">on utilise un test t apparié</li><li data-k="B">le nombre de degrés de liberté vaut n − 1</li><li data-k="C">on compare la moyenne du groupe 1 à J0 avec celle du groupe 4 à J4</li><li data-k="D">si |t<sub>obs</sub>| &lt; t<sub>c</sub>, la différence est significative</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Les mêmes personnes sont mesurées deux fois.</li><li class="ok"><b>B — Vrai.</b> 6 pour le groupe 1.</li><li class="ko"><b>C — Faux.</b> On compare J0 et J4 <b>dans le même groupe</b>.</li><li class="ko"><b>D — Faux.</b> C'est l'inverse : |t<sub>obs</sub>| &gt; t<sub>c</sub>.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Dans le groupe témoin, les leucocytes passent de 7,58 à 7,21 × 10⁹/L avec t<sub>obs</sub> ≈ 2,9 (t<sub>c</sub> = 2,093) :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">les témoins ont donc été intoxiqués</li><li data-k="B">la différence est statistiquement significative</li><li data-k="C">la différence est cliniquement grave</li><li data-k="D">il faut distinguer significativité statistique et importance biologique</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Ils n'ont aucun signe et restent dans les normes.</li><li class="ok"><b>B — Vrai.</b> 2,9 &gt; 2,093.</li><li class="ko"><b>C — Faux.</b> 7,21 est parfaitement normal (4 à 10).</li><li class="ok"><b>D — Vrai.</b> Le grand effectif (20) détecte de petites variations sans gravité.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">3</span><span class="q-body">Une bonne partie « limites » du rapport mentionne :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">les petits effectifs inégaux (7, 10, 10, 20)</li><li data-k="B">que le test t prouve que l'ypérite est la cause</li><li data-k="C">l'imprécision du comptage manuel des hématies</li><li data-k="D">que la dose reçue est connue exactement</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Ils limitent la puissance des tests.</li><li class="ko"><b>B — Faux.</b> Un test montre une différence, pas une causalité.</li><li class="ok"><b>C — Vrai.</b> Erreur humaine.</li><li class="ko"><b>D — Faux.</b> Elle est seulement <b>présumée</b> d'après la localisation.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Les mots de la SAé</h2>
+      </header>
+<dl class="lexique"><div><dt>Acidose</dt><dd>pH sanguin trop bas ; respiratoire (CO<sub>2</sub> ↑) ou métabolique (HCO<sub>3</sub><sup>−</sup> ↓).</dd></div><div><dt>Agent alkylant</dt><dd>Molécule qui fixe une chaîne carbonée sur une autre (ici l'ADN).</dd></div><div><dt>Bifonctionnel</dt><dd>Qui possède deux sites réactifs et peut faire deux liaisons.</dd></div><div><dt>Degrés de liberté (ddl)</dt><dd>n − 1 pour un test apparié sur n personnes.</dd></div><div><dt>Écart-type</dt><dd>Mesure de la dispersion des valeurs autour de la moyenne.</dd></div><div><dt>Électrophile</dt><dd>Atome pauvre en électrons (δ+) qui accepte un doublet.</dd><dd class="etym">« qui aime les électrons »</dd></div><div><dt>Érythème</dt><dd>Rougeur de la peau.</dd><dd class="etym">grec <i>eruthros</i>, « rouge »</dd></div><div><dt>Groupe témoin</dt><dd>Groupe non exposé qui sert de comparaison.</dd></div><div><dt>Hydrolyse</dt><dd>Destruction par l'eau ; l'ypérite donne du thiodiglycol + HCl.</dd></div><div><dt>Hypothèse H0</dt><dd>« Pas de différence » ; on la rejette si la valeur absolue de t<sub>obs</sub> dépasse t<sub>c</sub>.</dd></div><div><dt>Leucopénie / neutropénie / lymphopénie</dt><dd>Manque de leucocytes / de neutrophiles / de lymphocytes.</dd><dd class="etym">grec <i>penia</i>, « pauvreté »</dd></div><div><dt>NFS</dt><dd>Numération-formule sanguine : comptage des cellules du sang.</dd></div><div><dt>Nucléophile</dt><dd>Atome riche en électrons qui donne un doublet.</dd><dd class="etym">« qui aime les noyaux » (charges +)</dd></div><div><dt>p-value</dt><dd>Probabilité d'observer une telle différence si H0 est vraie ; significatif si p &lt; 0,05.</dd></div><div><dt>Phlyctène</dt><dd>Grosse cloque remplie de liquide.</dd><dd class="etym">grec <i>phluktaina</i></dd></div><div><dt>Photophobie</dt><dd>Gêne douloureuse à la lumière.</dd><dd class="etym">grec <i>phôs</i>, « lumière », et <i>phobos</i>, « peur »</dd></div><div><dt>Pontage de l'ADN</dt><dd>Liaison qui relie deux bases (souvent deux guanines) et bloque la copie de l'ADN.</dd></div><div><dt>Significatif</dt><dd>Différence qu'on ne peut pas attribuer au hasard (risque 5 %) ; ce n'est pas forcément grave.</dd></div><div><dt>TCMH</dt><dd>Teneur corpusculaire moyenne en hémoglobine (27-32 pg) = Hb × 10 / GR.</dd></div><div><dt>Test t apparié</dt><dd>Test qui compare deux mesures sur les mêmes individus (J0 / J4).</dd></div><div><dt>Thrombopénie</dt><dd>Manque de plaquettes.</dd></div><div><dt>Vésicant</dt><dd>Qui provoque des vésicules (cloques) sur la peau.</dd><dd class="etym">latin <i>vesica</i>, « vessie, ampoule »</dd></div><div><dt>Ypérite</dt><dd>Gaz moutarde, C<sub>4</sub>H<sub>8</sub>Cl<sub>2</sub>S ; agent vésicant et alkylant de la Première Guerre mondiale.</dd><dd class="etym">de la ville belge d'Ypres</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>La fiche à relire avant l'épreuve</h2>
+      </header>
+<ol class="recap"><li><span>Fuite d'<b>ypérite</b> lors du démantèlement d'obus ; <b>47</b> personnes : <b>G1</b> proche (7), <b>G2</b> intermédiaire (10), <b>G3</b> éloigné (10), <b>G4</b> témoin (20).</span></li><li><span>Ypérite = <b>C<sub>4</sub>H<sub>8</sub>Cl<sub>2</sub>S</b>, liquide huileux à vapeurs, <b>liposoluble</b>, <b>lentement hydrolysée</b> (persiste), <b>vésicante</b>, cytotoxique, mutagène, cancérogène.</span></li><li><span>Mécanisme : <b>cyclisation intramoléculaire</b> (S attaque C, Cl<sup>−</sup> part) → <b>alkylation</b> du <b>N7 de la guanine</b> → second bras → <b>pontage de l'ADN</b>. <b>Agent alkylant bifonctionnel</b>. Nucléophile = donne un doublet ; électrophile = l'accepte.</span></li><li><span>Décontamination : <b>eau</b> (hydrolyse → thiodiglycol + HCl) et savon, au plus vite.</span></li><li><span>Symptômes (yeux en premier, peau, respiration) : <b>dose-effet</b> : G1 tous, ≈ 3 h ; G2 ≈ 7 h ; G3 léger, ≈ 15 h ; G4 rien.</span></li><li><span><b>NFS normale à J0</b>, <b>G1 anormal à J4</b> : leucocytes 8,0 → 2,7, neutrophiles 4,8 → 1,0, lymphocytes 2,4 → 0,7 ; plaquettes −25 % ; Hb stable. Cause : <b>moelle osseuse</b> (cellules qui se divisent vite) + durée de vie des cellules sanguines.</span></li><li><span><b>pH du G1 ≈ 7,27</b> : acidose (respiratoire : CO<sub>2</sub> ↑ ; métabolique : HCO<sub>3</sub><sup>−</sup> ↓, compensée par hyperventilation).</span></li><li><span><b>Test t apparié</b> : d<sub>i</sub> = J0 − J4, t<sub>obs</sub> = z / (s/√n), ddl = n − 1 ; <b>|t<sub>obs</sub>| &gt; t<sub>c</sub></b> (2,447 ; 2,262 ; 2,093) → significatif ; Excel : =T.TEST(J0;J4;2;1), p &lt; 0,05.</span></li><li><span><b>Significatif ≠ grave</b> ; non significatif ≠ absence d'effet ; un test ne prouve pas la cause.</span></li><li><span>TD2 : <b>GR = N × 0,05</b> (10¹²/L) ; <b>TCMH = Hb × 10 / GR</b>, normale <b>27-32 pg</b>.</span></li><li><span>Rapport : contexte, hypothèses, démarche, statistiques, résultats, interprétation, <b>limites</b>, conclusion.</span></li></ol>
+    </section>
+
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après le scénario, les TD et les données de la SAé (diffusion interdite) · seulement l&#x27;essentiel, reformulé pour apprendre</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

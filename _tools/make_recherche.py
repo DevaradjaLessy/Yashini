@@ -20,6 +20,18 @@ PAGES = [
     ("cours2.html", "Cours 2 · Système nerveux"),
     ("cours3.html", "Cours 3 · Locomotion"),
     ("synthese.html", "Synthèse · Les liens"),
+    ("chimie.html", "Chimie"),
+    ("chimie1.html", "Chimie 1 · Atomes et liaisons"),
+    ("chimie2.html", "Chimie 2 · Acides et bases"),
+    ("chimie3.html", "Chimie 3 · Oxydoréduction"),
+    ("chimie4.html", "Chimie 4 · Chimie organique"),
+    ("chimie5.html", "Chimie 5 · Isomérie"),
+    ("chimie6.html", "Chimie 6 · Biomolécules"),
+    ("mesure.html", "Mesures et modélisation"),
+    ("mesure1.html", "Mesures 1 · La lumière"),
+    ("mesure2.html", "Mesures 2 · Lentilles et œil"),
+    ("mesure3.html", "Mesures 3 · Numérisation"),
+    ("sae.html", "SAé · Alerte à l'ypérite"),
 ]
 
 VIDES = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}

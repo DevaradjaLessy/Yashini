@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chimie 5 · Isomérie et stéréoisomérie</title>
+<meta name="description" content="Fiche de révision de l&#x27;isomérie (UE3 RA1, Dr Sélambarom) : isomères de constitution, tautomères, conformations (Newman, cyclohexane), carbone asymétrique, R/S, D/L, d/l, énantiomères, diastéréoisomères, forme méso, cis/trans et Z/E, avec QCM corrigés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="chimie.html"><span class="brand__mark">UE3</span><span class="brand__sub">Chimie pour le vivant</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="chimie.html">Chimie</a>
+      <a href="chimie1.html">1 · Atomes</a>
+      <a href="chimie2.html">2 · Acides-bases</a>
+      <a href="chimie3.html">3 · Rédox</a>
+      <a href="chimie4.html">4 · Organique</a>
+      <a href="chimie5.html" aria-current="page">5 · Isomérie</a>
+      <a href="chimie6.html">6 · Biomolécules</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">I · Isomères de constitution</a>
+          <ol>
+            <li><a href="#c5-constitution">1.1 Squelette, position, fonction</a></li>
+            <li><a href="#c5-tautomeres">1.2 Les tautomères</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">II · Les conformations</a>
+          <ol>
+            <li><a href="#c5-ethane">2.1 L'éthane en Newman</a></li>
+            <li><a href="#c5-cyclohexane">2.2 Le cyclohexane chaise</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie3">III · Carbone asymétrique</a>
+          <ol>
+            <li><a href="#c5-asymetrique">3.1 C*, R et S</a></li>
+            <li><a href="#c5-diastereo">3.2 Diastéréoisomères et méso</a></li>
+            <li><a href="#c5-fischer">3.3 Fischer et D/L</a></li>
+            <li><a href="#c5-optique">3.4 Dextrogyre et lévogyre</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie4">IV · Cis/trans et Z/E</a>
+          <ol>
+            <li><a href="#c5-cis-trans-cycles">4.1 Cis/trans sur un cycle</a></li>
+            <li><a href="#c5-ze">4.2 Z/E des doubles liaisons</a></li>
+          </ol>
+        </li>
+        <li><a href="#exos">Exercices TD et CC</a></li>
+        <li><a href="#entrainement">QCM pour vérifier que tu maîtrises le chapitre</a></li>
+        <li><a href="#lexique">Tous les mots techniques du chapitre</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Chapitre 5 sur 6 · Chimie organique · Isomérie et stéréoisomérie · Dr Jimmy Sélambarom · polycopié de 17 pages</p>
+      <h1>Isomérie et stéréoisomérie</h1>
+<p class="lead">Deux molécules peuvent avoir exactement les mêmes atomes (la même formule brute) et pourtant être différentes : ce sont des <b>isomères</b>. Parfois la différence est dans l'ordre des liaisons (la formule plane), parfois seulement dans la façon dont les atomes sont placés dans l'espace. En santé, c'est capital : l'un des deux « jumeaux en miroir » d'un médicament peut soigner et l'autre être inactif, voire toxique.</p>
+<div class="objectifs">
+<h2>Les objectifs du polycopié</h2>
+<ol><li>Se familiariser avec les représentations conventionnelles (formules planes et formules spatiales).</li><li>Caractériser les isomères de constitution d'une molécule.</li><li>Reconnaître ou prédire l'existence de différentes conformations.</li><li>Reconnaître une molécule dans une configuration donnée et décrire ses relations avec toutes les autres configurations possibles.</li></ol>
+</div>
+<div class="table-wrap"><table><caption>La carte de l'isomérie (à garder en tête)</caption><thead><tr><th>Même formule brute, mais…</th><th>Nom</th><th>Exemples</th></tr></thead><tbody><tr><td><b>formules planes différentes</b></td><td><b>isomères de constitution</b> : de squelette, de position, de fonction (et tautomères)</td><td>butane / méthylpropane ; butan-1-ol / butan-2-ol ; acide / ester</td></tr><tr><td><b>même formule plane</b>, dispositions dans l'espace différentes obtenues <b>par rotation</b> autour de liaisons simples</td><td><b>isomères de conformation</b> (conformères)</td><td>éthane décalé / éclipsé ; cyclohexane chaise</td></tr><tr><td><b>même formule plane</b>, dispositions <b>impossibles à atteindre par rotation</b></td><td><b>isomères de configuration</b> : énantiomères, diastéréoisomères (dont cis/trans, Z/E)</td><td>(R)- et (S)-glycéraldéhyde ; acides maléique et fumarique</td></tr></tbody></table></div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Partie I · page 4</p>
+        <h2>Formules planes : les isomères de constitution</h2>
+      </header>
+
+      <article class="notion" id="c5-constitution">
+        <h3><span class="num">1.1</span> Squelette, position, fonction <span class="src">page 4</span></h3>
+<div class="note def">
+<p class="tag">Définition</p>
+<p>Des molécules qui ont la <b>même formule brute</b> mais des <b>constitutions moléculaires différentes</b> (des formules planes différentes) sont des <dfn>isomères de constitution</dfn>. Leurs propriétés physiques, chimiques ou biologiques diffèrent plus ou moins.</p>
+</div>
+<div class="table-wrap"><table><caption>Les 3 sortes d'isomères de constitution <span class="src">page 4</span></caption><thead><tr><th>Sorte</th><th>Ce qui change</th><th>Exemple</th><th>Propriétés</th></tr></thead><tbody><tr><td><b>de squelette</b></td><td>l'<b>enchaînement carboné</b></td><td>C<sub>4</sub>H<sub>10</sub> : butane CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> et méthylpropane CH<sub>3</sub>CH(CH<sub>3</sub>)CH<sub>3</sub></td><td>similaires</td></tr><tr><td><b>de position</b></td><td>la <b>position</b> d'une insaturation ou d'un même groupe caractéristique</td><td>C<sub>4</sub>H<sub>8</sub> : but-1-ène et but-2-ène ; C<sub>4</sub>H<sub>10</sub>O : butan-1-ol et butan-2-ol ; C<sub>6</sub>H<sub>5</sub>OCl : ortho-, méta- et para-chlorophénol</td><td>similaires</td></tr><tr><td><b>de fonction</b></td><td>la <b>nature</b> des fonctions chimiques</td><td>C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> : acide butanoïque (acide carboxylique) et un ester comme le propanoate de méthyle</td><td><b>très différentes</b></td></tr></tbody></table></div>
+<div class="note ex">
+<p class="tag">Exemple concret · ortho, méta, para</p>
+<p>Sur un cycle benzène qui porte deux groupes, on note leur position relative : <b>ortho</b> (o-) = voisins (1,2), <b>méta</b> (m-) = séparés d'un carbone (1,3), <b>para</b> (p-) = face à face (1,4). Le 4-chlorophénol s'appelle donc aussi p-chlorophénol.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>O</b>rtho = <b>O</b>n se touche ; <b>M</b>éta = <b>M</b>ilieu (un carbone entre) ; <b>P</b>ara = <b>P</b>arfaitement en face ».</p>
+</div>
+      </article>
+      <article class="notion" id="c5-tautomeres">
+        <h3><span class="num">1.2</span> Le cas particulier des tautomères <span class="src">page 4</span></h3>
+<div class="note def">
+<p class="tag">Formes tautomères</p>
+<p>Deux isomères de constitution qui <b>coexistent au sein d'un équilibre chimique</b> (l'<b>équilibre tautomérique</b>) : on passe de l'un à l'autre par le déplacement d'un H et d'une double liaison.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · la propanone et son énol (C<sub>3</sub>H<sub>6</sub>O)</p>
+<p>CH<sub>3</sub>–CO–CH<sub>3</sub> (forme <b>cétone</b>) ⇌ CH<sub>3</sub>–C(OH)=CH<sub>2</sub> (forme <b>énol</b> : un OH sur une double liaison C=C). K = 10<sup>−6</sup> : à l'équilibre, il y a <b>un million de fois plus de cétone</b> que d'énol. Leurs propriétés sont très différentes (fonctions différentes).</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Des tautomères ne sont <b>pas</b> des formes de résonance : ce sont deux molécules réelles différentes (un atome H a vraiment changé de place), en équilibre l'une avec l'autre.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Partie II · pages 5-6</p>
+        <h2>Les isomères de conformation</h2>
+      </header>
+
+      <article class="notion" id="c5-ethane">
+        <h3><span class="num">2.1</span> Les conformations de l'éthane : projection de Newman <span class="src">page 5</span></h3>
+<p>Pour une même formule plane, il peut exister plusieurs <b>formules spatiales</b> : ce sont des <b>stéréoisomères</b>. Les premiers sont les <b>conformations</b> : elles viennent de la <b>libre rotation autour des liaisons simples</b>.</p>
+<div class="note def">
+<p class="tag">Conformations</p>
+<p>Différentes dispositions des atomes d'une molécule dans l'espace, obtenues par <b>rotation autour de liaisons simples</b>. Elles coexistent au sein d'un <b>équilibre conformationnel</b> ; certaines sont <b>privilégiées</b> (plus stables).</p>
+</div>
+<p>On regarde la molécule d'éthane CH<sub>3</sub>–CH<sub>3</sub> <b>dans l'axe de la liaison C–C</b> : c'est la <b>projection de Newman</b>. Le carbone de devant est un point (ses 3 liaisons partent du centre), celui de derrière est un cercle (ses liaisons partent du bord). L'angle entre une liaison C–H de devant et une de derrière s'appelle l'<b>angle dièdre φ</b> (défini par un enchaînement de 4 atomes successifs H–C–C–H).</p>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 560 250" role="img" aria-labelledby="ch5-s1-t">
+<title id="ch5-s1-t">Éthane décalé, angle dièdre 60 degrés, plus stable ; éthane éclipsé, angle 0 degré, moins stable</title>
+<g transform="translate(140 105)">
+<circle r="45" class="sv-box2" style="stroke-width:2"/>
+<g class="sv-l" style="stroke-width:2.5"><path d="M0 0 L0 -70"/><path d="M0 0 L61 35"/><path d="M0 0 L-61 35"/></g>
+<g class="sv-le" style="stroke-width:2.5"><path d="M0 45 L0 70"/><path d="M-39 -22 L-61 -35"/><path d="M39 -22 L61 -35"/></g>
+<circle r="4" class="f-ink"/>
+<text x="0" y="-76" text-anchor="middle" class="sv-tb">H</text><text x="70" y="44" class="sv-tb">H</text><text x="-80" y="44" class="sv-tb">H</text>
+<text x="0" y="86" text-anchor="middle" class="sv-te">H</text><text x="-76" y="-36" class="sv-te">H</text><text x="66" y="-36" class="sv-te">H</text>
+<text x="0" y="118" text-anchor="middle" class="sv-tb">Décalée : φ = 60°</text>
+<text x="0" y="136" text-anchor="middle" class="sv-te">plus stable : H éloignés</text>
+</g>
+<g transform="translate(420 105)">
+<circle r="45" class="sv-box2" style="stroke-width:2"/>
+<g class="sv-le" style="stroke-width:2.5"><path d="M8 -44 L12 -68"/><path d="M34 29 L56 44"/><path d="M-42 15 L-66 24"/></g>
+<g class="sv-l" style="stroke-width:2.5"><path d="M0 0 L0 -70"/><path d="M0 0 L61 35"/><path d="M0 0 L-61 35"/></g>
+<circle r="4" class="f-ink"/>
+<text x="-12" y="-76" text-anchor="middle" class="sv-tb">H</text><text x="20" y="-74" class="sv-te">H</text>
+<text x="66" y="44" class="sv-tb">H</text><text x="58" y="60" class="sv-te">H</text>
+<text x="-80" y="44" class="sv-tb">H</text><text x="-84" y="24" class="sv-te">H</text>
+<text x="0" y="118" text-anchor="middle" class="sv-tb">Éclipsée : φ = 0°</text>
+<text x="0" y="136" text-anchor="middle" class="sv-ts">moins stable : les H se gênent</text>
+</g>
+<text x="280" y="40" text-anchor="middle" class="sv-ts">noir : carbone de devant</text>
+<text x="280" y="58" text-anchor="middle" class="sv-ts" style="fill:var(--eosine)">rose : carbone de derrière</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> Les deux conformations limites de l'éthane en projection de Newman.</figcaption>
+</figure>
+<ul><li><b>Conformation décalée</b> (φ = 60°) : les H de devant sont <b>entre</b> ceux de derrière, le plus loin possible → <b>plus stable</b>.</li><li><b>Conformation éclipsée</b> (φ = 0°) : les H de devant <b>cachent</b> ceux de derrière → <b>moins stable</b>.</li><li>Entre les deux, la rotation donne une <b>multitude</b> de conformations (φ de 0 à 180°).</li></ul>
+<div class="note def">
+<p class="tag">Gêne stérique</p>
+<p>La stabilité relative des conformations s'explique par l'amplitude des <b>interactions répulsives</b> entre atomes <b>non directement liés</b> (ici les H) : c'est la <b>gêne stérique</b> (ou <b>encombrement stérique</b>), un <b>effet stérique</b>.</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Les conformations traduisent la <b>flexibilité</b> d'une molécule ; elles s'interconvertissent sans casser de liaison et coexistent en équilibre. On <b>ne peut pas les séparer</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="c5-cyclohexane">
+        <h3><span class="num">2.2</span> Le cyclohexane et le méthylcyclohexane <span class="src">page 6</span></h3>
+<p>En formule plane, le cyclohexane est un <b>hexagone</b>. Dans l'espace, il n'est pas plat : il adopte une <b>conformation chaise</b>, où chaque carbone garde sa géométrie <b>tétraédrique</b>. Les liaisons C–H sont soit <b>axiales</b> (perpendiculaires au plan moyen du cycle, vers le haut ou le bas), soit <b>équatoriales</b> (proches du plan moyen, vers l'extérieur).</p>
+<ul><li>Le cycle peut <b>basculer</b> d'une chaise à l'autre (ses sommets se retournent) : les liaisons <b>axiales deviennent équatoriales</b> et inversement.</li><li>Pour le cyclohexane seul, les deux chaises ont <b>exactement la même énergie</b>.</li></ul>
+<div class="note ex">
+<p class="tag">Exemple concret · le méthylcyclohexane <span class="src">figure 3</span></p>
+<p>Avec un groupe CH<sub>3</sub>, les deux chaises ne se valent plus. Quand le CH<sub>3</sub> (volumineux) est <b>axial</b>, il est gêné par les H axiaux du même côté du cycle ; quand il est <b>équatorial</b>, il pointe vers l'extérieur, peu gêné. L'équilibre est donc déplacé vers la chaise où <b>le CH<sub>3</sub> est équatorial</b> : c'est la <b>plus stable</b>.</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Règle générale : <b>un substituant volumineux préfère la position équatoriale</b>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie3">
+      <header>
+        <p class="eyebrow">Partie II · pages 7 à 10</p>
+        <h2>Les isomères de configuration : le carbone asymétrique</h2>
+      </header>
+
+      <article class="notion" id="c5-asymetrique">
+        <h3><span class="num">3.1</span> Carbone asymétrique, énantiomères et règles R/S <span class="src">pages 7 et 15</span></h3>
+<p>Les <b>configurations</b> sont des formes d'une molécule qui ne sont <b>pas</b> des conformations : on ne passe <b>pas</b> de l'une à l'autre par rotation autour de liaisons simples (il faudrait casser des liaisons). On peut donc les <b>séparer</b>.</p>
+<div class="note def">
+<p class="tag">Carbone asymétrique</p>
+<p>Un <dfn>carbone asymétrique</dfn> (noté <b>C</b>*) porte <b>4 substituants différents</b>. Il peut exister dans <b>deux configurations absolues</b>, notées <b>R</b> ou <b>S</b>.</p>
+</div>
+<div class="note def">
+<p class="tag">Énantiomères</p>
+<p>Deux molécules <b>images l'une de l'autre dans un miroir</b> et <b>non superposables</b> (comme ta main gauche et ta main droite). Elles ont les mêmes propriétés physiques et chimiques (sauf vis-à-vis de la lumière polarisée et des molécules elles-mêmes chirales, comme les enzymes) et sont <b>séparables</b>.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · le 2,3-dihydroxypropanal (glycéraldéhyde) <span class="src">figure 4</span></p>
+<p>HOCH<sub>2</sub>–C*H(OH)–CHO : le carbone 2 porte H, OH, CHO et CH<sub>2</sub>OH → 4 groupes différents → <b>C</b>*. Il existe en deux configurations, (2R) et (2S) : ce sont deux <b>énantiomères</b>.</p>
+</div>
+<h4>Attribuer R ou S : les règles CIP (Cahn, Ingold et Prelog) <span class="src">annexe</span></h4>
+<ol class="steps"><li><span><b>Classer</b> les 4 substituants du C* par priorité : le plus grand <b>numéro atomique Z</b> de l'atome directement lié au C* gagne (I &gt; Br &gt; Cl &gt; S &gt; O &gt; N &gt; C &gt; H). En cas d'égalité, on compare les atomes suivants.</span></li><li><span><b>Placer</b> le substituant de priorité 4 (le plus faible, souvent H) <b>derrière</b>, loin de l'œil.</span></li><li><span><b>Tourner</b> de 1 → 2 → 3 : si on tourne dans le <b>sens des aiguilles d'une montre</b>, c'est <b>R</b> (rectus, « droit ») ; dans le sens <b>inverse</b>, c'est <b>S</b> (sinister, « gauche »).</span></li></ol>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>R</b>ecto = <b>R</b>oule à droite comme l'horloge » : sens horaire = R, sens anti-horaire = S. Et si le H (n° 4) est <b>devant</b> toi, tu lis le sens puis tu <b>inverses</b> la réponse.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · classer les groupes du glycéraldéhyde</p>
+<p>Atomes liés au C* : O (de OH), C (de CHO), C (de CH<sub>2</sub>OH), H. <b>OH</b> est n° 1 (Z = 8). Entre les deux C : le C de CHO porte (O, O, H) car la double liaison compte double ; le C de CH<sub>2</sub>OH porte (O, H, H) → <b>CHO</b> n° 2, <b>CH<sub>2</sub>OH</b> n° 3. <b>H</b> est n° 4.</p>
+</div>
+      </article>
+      <article class="notion" id="c5-diastereo">
+        <h3><span class="num">3.2</span> Deux carbones asymétriques : énantiomères et diastéréoisomères <span class="src">pages 7 et 10</span></h3>
+<div class="note ex">
+<p class="tag">Exemple concret · l'acide 2-amino-3-hydroxybutanoïque (thréonine) <span class="src">figure 5</span></p>
+<p>CH<sub>3</sub>–C*H(OH)–C*H(NH<sub>2</sub>)–COOH a <b>deux C</b>* (C2 et C3). On compte <b>4 stéréoisomères</b> : (2S,3R), (2R,3S), (2S,3S), (2R,3R).</p>
+<ul><li>(2S,3R) et (2R,3S) : toutes les configurations sont inversées → <b>énantiomères</b>.</li><li>(2S,3S) et (2R,3R) : <b>énantiomères</b> aussi.</li><li>Toutes les autres paires (par exemple (2S,3R) et (2S,3S), qui ne diffèrent que d'<b>un</b> centre) : <b>diastéréoisomères</b>.</li></ul>
+</div>
+<div class="note def">
+<p class="tag">Diastéréoisomères</p>
+<p>Stéréoisomères de configuration qui <b>ne sont pas énantiomères</b> (pas images l'un de l'autre dans un miroir). Contrairement aux énantiomères, ils ont des <b>propriétés physiques et chimiques différentes</b>.</p>
+</div>
+<div class="note def">
+<p class="tag">Chirale ou achirale</p>
+<p>Une molécule est <dfn>chirale</dfn> si elle ne présente <b>aucun élément de symétrie</b> (centre, axe ou plan de symétrie) : elle n'est pas superposable à son image dans un miroir. Sinon elle est <dfn>achirale</dfn>.</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Avec <b>n carbones asymétriques</b>, il existe <b>au plus 2<sup>n</sup> isomères de configuration</b>. Il peut y en avoir <b>moins</b> si une forme est <b>achirale</b> grâce à un <b>plan de symétrie interne</b> (forme <b>méso</b>).</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · l'acide tartrique <span class="src">figure 9</span></p>
+<p>L'acide 2,3-dihydroxybutanedioïque HOOC–CH(OH)–CH(OH)–COOH a 2 C* qui portent les <b>mêmes substituants</b>. On attend 2² = 4 stéréoisomères, mais il n'y en a que <b>3</b> : un couple d'<b>énantiomères</b> et une forme <b>méso</b>. La forme méso a un <b>plan de symétrie interne</b> (on le voit bien en projection de Fischer) : elle est <b>achirale</b> (superposable à son image).</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Une molécule avec des C* n'est <b>pas forcément chirale</b> : la forme méso de l'acide tartrique en a deux et elle est achirale. On peut prévoir ce cas dès la formule plane : <b>deux C* voisins avec les mêmes substituants</b>.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Énantiomères = Ennemis en miroir</b> » (tout est inversé) ; « <b>Dia = Différents</b> » (au moins un centre identique, un autre inversé).</p>
+</div>
+      </article>
+      <article class="notion" id="c5-fischer">
+        <h3><span class="num">3.3</span> La projection de Fischer et la nomenclature D/L <span class="src">pages 8-9 et 16</span></h3>
+<p>La <b>projection de Fischer</b> est une représentation <b>plane</b> d'une formule spatiale bien précise. On l'utilise surtout pour les <b>glucides</b> et les <b>acides aminés</b>.</p>
+<ol class="steps"><li><span>La chaîne carbonée la plus longue est <b>verticale</b>, la fonction la <b>plus oxydée en haut</b> (CHO, COOH).</span></li><li><span>Les liaisons <b>horizontales</b> pointent <b>vers l'observateur</b> ; les liaisons <b>verticales</b> partent <b>vers l'arrière</b>.</span></li><li><span>Chaque croisement de traits est un carbone (souvent un C*).</span></li></ol>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 520 236" role="img" aria-labelledby="ch5-s2-t">
+<title id="ch5-s2-t">D-glycéraldéhyde avec OH à droite et L-glycéraldéhyde avec OH à gauche</title>
+<g transform="translate(140 30)">
+<text x="0" y="0" text-anchor="middle" class="sv-tb">CHO</text>
+<line x1="0" y1="8" x2="0" y2="112" class="sv-l" style="stroke-width:2.5"/>
+<line x1="-50" y1="60" x2="50" y2="60" class="sv-l" style="stroke-width:2.5"/>
+<text x="-70" y="65" text-anchor="middle" class="sv-tb">H</text>
+<text x="76" y="65" text-anchor="middle" class="sv-te">OH</text>
+<text x="0" y="132" text-anchor="middle" class="sv-tb">CH₂OH</text>
+<text x="0" y="172" text-anchor="middle" class="sv-th">D-glycéraldéhyde</text>
+<text x="0" y="190" text-anchor="middle" class="sv-ts">OH à droite</text>
+</g>
+<line x1="260" y1="20" x2="260" y2="200" class="sv-lt"/>
+<text x="260" y="214" text-anchor="middle" class="sv-ts">miroir</text>
+<g transform="translate(380 30)">
+<text x="0" y="0" text-anchor="middle" class="sv-tb">CHO</text>
+<line x1="0" y1="8" x2="0" y2="112" class="sv-l" style="stroke-width:2.5"/>
+<line x1="-50" y1="60" x2="50" y2="60" class="sv-l" style="stroke-width:2.5"/>
+<text x="-76" y="65" text-anchor="middle" class="sv-te">HO</text>
+<text x="70" y="65" text-anchor="middle" class="sv-tb">H</text>
+<text x="0" y="132" text-anchor="middle" class="sv-tb">CH₂OH</text>
+<text x="0" y="172" text-anchor="middle" class="sv-th">L-glycéraldéhyde</text>
+<text x="0" y="190" text-anchor="middle" class="sv-ts">OH à gauche</text>
+</g>
+</svg>
+</div>
+<figcaption><b>Schéma 2</b> Le D- et le L-glycéraldéhyde en projection de Fischer : seul le côté du OH sur le carbone 2 change.</figcaption>
+</figure>
+<div class="note def">
+<p class="tag">Nomenclature D/L</p>
+<p>Utilisée <b>à la place de R/S</b> pour les glucides et les acides aminés : elle indique l'appartenance à une <b>série stéréochimique</b>, qui caractérise leur état <b>naturel</b>.</p>
+<ul><li><b>Glucides</b> : série <b>D</b> si l'<b>avant-dernier OH</b> (porté par l'avant-dernier carbone, le dernier C*) est <b>à droite</b> en Fischer ; <b>L</b> s'il est à gauche.</li><li><b>Acides aminés</b> : série <b>D</b> si le <b>NH<sub>2</sub> du carbone 2</b> (carbone α) est <b>à droite</b> ; <b>L</b> s'il est à gauche.</li></ul>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Les <b>oses naturels</b> sont de la série <b>D</b> (D-glucose) ; les <b>acides aminés des protéines</b> sont de la série <b>L</b>. Le stéréoisomère (2S,3R) de la thréonine est l'acide aminé naturel, la <b>L-thréonine</b> ; son énantiomère est la D-thréonine ; les deux autres sont les <b>L- et D-allo-thréonines</b> (diastéréoisomères).</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>D</b>roite = <b>D</b> » : en Fischer, le groupe qui compte (OH de l'avant-dernier C pour un sucre, NH<sub>2</sub> pour un acide aminé) à <b>D</b>roite → série <b>D</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="c5-optique">
+        <h3><span class="num">3.4</span> L'activité optique : dextrogyre et lévogyre <span class="src">pages 9 et 14</span></h3>
+<p>Une substance <b>chirale</b> a une <b>activité optique</b> : elle <b>fait tourner le plan de la lumière polarisée</b>. On mesure cette déviation avec un <b>polarimètre</b> : c'est le <b>pouvoir rotatoire spécifique</b>.</p>
+<ul><li><b>Dextrogyre</b> (notée <b>d</b> ou <b>+</b>) : elle fait tourner le plan vers la <b>droite</b>.</li><li><b>Lévogyre</b> (notée <b>l</b> ou <b>−</b>) : vers la <b>gauche</b>.</li><li>Deux énantiomères font tourner la lumière du <b>même angle</b> en valeur absolue, mais en <b>sens opposés</b>.</li><li>Un <b>mélange racémique</b> (quantités égales des deux énantiomères) a un pouvoir rotatoire <b>nul</b> par compensation.</li><li>Le pouvoir rotatoire spécifique est un <b>critère de pureté</b> d'une substance.</li></ul>
+<div class="note ex">
+<p class="tag">Exemple concret · trois noms pour une même molécule <span class="src">figure 8</span></p>
+<p>Le même glycéraldéhyde peut s'appeler <b>d(+)-glycéraldéhyde</b> (activité optique), <b>(R)-glycéraldéhyde</b> (configuration absolue) ou <b>D-glycéraldéhyde</b> (série).</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Il n'y a <b>aucune relation directe</b> entre R/S (une convention, les règles CIP), d/l ou +/− (une <b>mesure</b> physique) et D/L (une convention de la projection de Fischer). Un composé <b>D</b> peut être <b>lévogyre</b> (le D-fructose est lévogyre). Ne mélange pas <b>D</b> majuscule (série) et <b>d</b> minuscule (dextrogyre).</p>
+</div>
+<div class="note plus">
+<p class="tag">Complément hors cours · la thalidomide</p>
+<p>Ce médicament des années 1950 était vendu en mélange racémique. Un énantiomère calmait les nausées de la grossesse, l'autre provoquait de graves malformations chez le bébé. C'est depuis ce drame qu'on étudie séparément chaque énantiomère d'un médicament.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie4">
+      <header>
+        <p class="eyebrow">Partie II · pages 10 à 13</p>
+        <h2>Cis et trans : cycles et doubles liaisons</h2>
+      </header>
+
+      <article class="notion" id="c5-cis-trans-cycles">
+        <h3><span class="num">4.1</span> La configuration cis ou trans des cycles <span class="src">pages 10 à 12</span></h3>
+<p>Sur un <b>cycle saturé</b>, deux substituants peuvent être du <b>même côté</b> du plan moyen du cycle (<b>cis</b>) ou de <b>part et d'autre</b> (<b>trans</b>). On ne passe pas de l'un à l'autre sans casser de liaison : ce sont des <b>isomères de configuration</b>, et plus précisément des <b>diastéréoisomères</b>.</p>
+<div class="note ex">
+<p class="tag">Exemple concret · le 1,2-diméthylcyclohexane <span class="src">figures 10-11</span></p>
+<ul><li><b>Cis</b> : les deux CH<sub>3</sub> sont du <b>même côté</b> du plan moyen ; dans une chaise, l'un est <b>axial</b> et l'autre <b>équatorial</b>. La molécule cis a un <b>plan de symétrie interne</b> : elle est <b>achirale</b>.</li><li><b>Trans</b> : les deux CH<sub>3</sub> sont de <b>part et d'autre</b> ; dans la chaise la plus stable, les deux sont <b>équatoriaux</b>.</li></ul>
+<p>La configuration relative (cis ou trans) se retrouve dans <b>chacune des conformations</b> du cycle et dans l'écriture topologique.</p>
+</div>
+<div class="note nuance">
+<p class="tag">Nuance · une inversion dans le polycopié</p>
+<p>Le texte de la page 10 dit l'inverse (« cis : de part et d'autre », « trans : du même côté »), mais ses précisions axial/équatorial correspondent bien aux définitions habituelles. Retiens la convention universelle : <b>cis = même côté, trans = côtés opposés</b> (comme cis-/trans- en latin : « en deçà » / « au-delà »).</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · la décaline et le cholestérol <span class="src">figures 12-13</span></p>
+<p>La <b>décaline</b> a deux cycles <b>condensés</b> (accolés par deux sommets) ; la <b>jonction</b> entre eux peut être <b>cis</b> ou <b>trans</b> selon la position des deux H de jonction. Le <b>cholestérol</b> a plusieurs jonctions de cycles de configuration <b>trans</b>, ce qui lui donne une forme plate et rigide (utile dans les membranes).</p>
+</div>
+      </article>
+      <article class="notion" id="c5-ze">
+        <h3><span class="num">4.2</span> Cis/trans (Z/E) des doubles liaisons <span class="src">pages 12-13 et 15</span></h3>
+<p>Contrairement à une liaison simple, <b>il n'y a pas de rotation autour d'une double liaison</b> (la liaison π l'empêche). Les substituants des deux carbones de la double liaison peuvent donc être fixés <b>du même côté</b> ou <b>de part et d'autre</b> de l'axe de la double liaison.</p>
+<div class="note def">
+<p class="tag">Z ou E</p>
+<p>Avec les règles CIP, on repère sur <b>chaque</b> carbone de la double liaison le substituant <b>classé premier</b>.</p>
+<ul><li><b>Z</b> (de l'allemand <i>zusammen</i>, « ensemble ») : les deux substituants prioritaires sont <b>du même côté</b> de l'axe → souvent appelé <b>cis</b>.</li><li><b>E</b> (de l'allemand <i>entgegen</i>, « opposé ») : ils sont <b>de part et d'autre</b> → souvent appelé <b>trans</b>.</li></ul>
+<p>Les descripteurs Z/E sont utilisés quand cis/trans ne suffit pas (quand les substituants ne sont pas simplement H d'un côté).</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · l'acide butène-1,4-dioïque <span class="src">figure 14</span></p>
+<p>HOOC–CH=CH–COOH : forme <b>cis</b> = <b>acide maléique</b> (les deux COOH du même côté) ; forme <b>trans</b> = <b>acide fumarique</b> (côtés opposés). Ce sont des <b>diastéréoisomères</b> : propriétés différentes. Le <b>fumarate</b> est un intermédiaire du cycle de Krebs.</p>
+</div>
+<div class="note nuance">
+<p class="tag">Nuance · une coquille sur E</p>
+<p>L'annexe du polycopié traduit <i>entgegen</i> par « du même côté » : c'est une coquille, <i>entgegen</i> veut dire « <b>à l'opposé</b> ».</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Z = Zut, ils sont du même côté</b> » ; « <b>E = Écartés</b> ».</p>
+</div>
+<div class="note plus">
+<p class="tag">Complément hors cours · les faces re et si</p>
+<p>Les règles CIP s'appliquent aussi à un carbone <b>plan</b> (sp², comme le C d'un carbonyle) : on parle de <b>faces prochirales re ou si</b>, selon le sens de rotation des trois substituants vus depuis une face. Utile pour comprendre comment une enzyme attaque toujours le même côté d'une molécule plane.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="exos">
+      <header>
+        <p class="eyebrow">Exercices du TD et du CC</p>
+        <h2>Les questions sur l'isomérie, corrigées</h2>
+      </header>
+<div class="serie" id="serie-cc">
+<header><h3>Série A · Contrôle continu (questions 13 à 15) et TD 1 (questions 11-12)</h3></header>
+<p class="consigne">Coche les affirmations exactes parmi A à D, sinon E.</p>
+<div class="qcm" data-answer="A,B,C,D">
+<p class="q"><span class="qn">1</span><span class="q-body">Des isomères de constitution :</span></p>
+
+<ol class="opts"><li data-k="A">décrivent des molécules ayant la même formule brute.</li><li data-k="B">peuvent différer par la position d'une fonction chimique.</li><li data-k="C">peuvent différer par la nature de leurs fonctions chimiques respectives.</li><li data-k="D">peuvent coexister au sein d'un équilibre chimique.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Définition.</li><li class="ok"><b>B — Vrai.</b> Isomères de position.</li><li class="ok"><b>C — Vrai.</b> Isomères de fonction.</li><li class="ok"><b>D — Vrai.</b> Les tautomères (cétone ⇌ énol).</li><li class="ko"><b>E — Faux.</b> Tout est exact.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Les conformations d'une molécule :</span></p>
+
+<ol class="opts"><li data-k="A">décrivent ses différentes formules planes.</li><li data-k="B">décrivent différentes dispositions spatiales de ses atomes ou groupes d'atomes.</li><li data-k="C">coexistent au sein d'un équilibre.</li><li data-k="D">peuvent exister dans des proportions différentes.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elles ont toutes la <b>même</b> formule plane.</li><li class="ok"><b>B — Vrai.</b> Par rotation autour des liaisons simples.</li><li class="ok"><b>C — Vrai.</b> L'équilibre conformationnel.</li><li class="ok"><b>D — Vrai.</b> La plus stable est majoritaire (méthylcyclohexane équatorial).</li><li class="ko"><b>E — Faux.</b> B, C et D sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Les configurations d'une molécule :</span></p>
+
+<ol class="opts"><li data-k="A">décrivent ses différentes formules planes.</li><li data-k="B">décrivent différentes dispositions spatiales de ses atomes ou groupes d'atomes.</li><li data-k="C">peuvent être dues à la présence d'un ou plusieurs atomes de carbone asymétrique.</li><li data-k="D">peuvent être dues à la présence d'une double liaison carbone-carbone.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Même formule plane, dispositions spatiales différentes.</li><li class="ok"><b>B — Vrai.</b> Mais non accessibles par simple rotation.</li><li class="ok"><b>C — Vrai.</b> R/S, énantiomères, diastéréoisomères.</li><li class="ok"><b>D — Vrai.</b> Z/E (cis/trans).</li><li class="ko"><b>E — Faux.</b> B, C et D sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C,D">
+<p class="q"><span class="qn">4</span><span class="q-body">On considère trois couples (TD 1, questions 11-12) : (1) butan-1-ol et butan-2-ol ; (2) acide butanoïque et propanoate de méthyle ; (3) propanone et propèn-2-ol.</span></p>
+
+<ol class="opts"><li data-k="A">Le couple 1 décrit des isomères de squelette.</li><li data-k="B">Le couple 1 est formé de deux alcools primaires.</li><li data-k="C">Le couple 2 décrit des isomères de fonction (un acide carboxylique et un ester).</li><li data-k="D">Le couple 3 décrit deux formes tautomères : une cétone et un énol.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Même chaîne de 4 C : le OH change de <b>position</b> → isomères de position.</li><li class="ko"><b>B — Faux.</b> Butan-1-ol primaire, butan-2-ol <b>secondaire</b>.</li><li class="ok"><b>C — Vrai.</b> Même formule C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>, fonctions différentes.</li><li class="ok"><b>D — Vrai.</b> Équilibre céto-énolique.</li><li class="ko"><b>E — Faux.</b> C et D sont exactes.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>QCM pour vérifier que tu maîtrises le chapitre</h2>
+      </header>
+<div class="serie" id="serie-n1">
+<header><h3>Niveau 1 · Les bases</h3></header>
+<p class="consigne">Vocabulaire.</p>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">1</span><span class="q-body">Un carbone asymétrique :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">porte 4 substituants différents</li><li data-k="B">porte toujours un atome d'hydrogène</li><li data-k="C">est forcément dans une molécule chirale</li><li data-k="D">peut avoir une configuration R ou S</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Définition.</li><li class="ko"><b>B — Faux.</b> Pas forcément (ex. un C portant 4 groupes carbonés différents).</li><li class="ko"><b>C — Faux.</b> La forme méso est un contre-exemple.</li><li class="ok"><b>D — Vrai.</b> Règles CIP.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">2</span><span class="q-body">Deux énantiomères :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">ont des formules planes différentes</li><li data-k="B">sont images l'un de l'autre dans un miroir</li><li data-k="C">dévient la lumière polarisée du même angle en sens opposés</li><li data-k="D">sont superposables</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Même formule plane.</li><li class="ok"><b>B — Vrai.</b> Définition.</li><li class="ok"><b>C — Vrai.</b> Annexe du cours.</li><li class="ko"><b>D — Faux.</b> Ils ne le sont pas.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">3</span><span class="q-body">Dans la conformation décalée de l'éthane :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">l'angle dièdre vaut 0°</li><li data-k="B">les H de devant cachent ceux de derrière</li><li data-k="C">la gêne stérique est minimale</li><li data-k="D">la molécule est moins stable qu'en éclipsée</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est l'éclipsée.</li><li class="ko"><b>B — Faux.</b> C'est l'éclipsée.</li><li class="ok"><b>C — Vrai.</b> Les H sont le plus loin possible.</li><li class="ko"><b>D — Faux.</b> C'est l'inverse.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n2">
+<header><h3>Niveau 2 · Comprendre</h3></header>
+<p class="consigne">Appliquer les règles.</p>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">1</span><span class="q-body">Combien de stéréoisomères de configuration au maximum pour une molécule à 3 carbones asymétriques ?</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">3</li><li data-k="B">8</li><li data-k="C">6</li><li data-k="D">9</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Ce n'est pas proportionnel.</li><li class="ok"><b>B — Vrai.</b> 2³ = 8.</li><li class="ko"><b>C — Faux.</b> Ce serait 2 × 3.</li><li class="ko"><b>D — Faux.</b> Ce serait 3².</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">2</span><span class="q-body">En projection de Fischer :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">la fonction la plus oxydée est en haut</li><li data-k="B">les liaisons verticales pointent vers l'observateur</li><li data-k="C">un ose est D si son avant-dernier OH est à droite</li><li data-k="D">un acide aminé naturel est de série D</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Convention.</li><li class="ko"><b>B — Faux.</b> Ce sont les <b>horizontales</b>.</li><li class="ok"><b>C — Vrai.</b> D-glucose.</li><li class="ko"><b>D — Faux.</b> Ils sont de série <b>L</b>.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">3</span><span class="q-body">L'acide maléique et l'acide fumarique :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">ont la même formule plane</li><li data-k="B">sont des diastéréoisomères</li><li data-k="C">sont des énantiomères</li><li data-k="D">se transforment l'un en l'autre par simple rotation</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> HOOC–CH=CH–COOH.</li><li class="ok"><b>B — Vrai.</b> Configuration cis et trans d'une double liaison.</li><li class="ko"><b>C — Faux.</b> Ils ne sont pas images en miroir (ils sont plans et achiraux).</li><li class="ko"><b>D — Faux.</b> Pas de rotation autour d'une double liaison.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Niveau 3 · Type examen et pièges</h3></header>
+<p class="consigne">Relier les notions.</p>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">1</span><span class="q-body">L'acide tartrique HOOC–CH(OH)–CH(OH)–COOH :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">possède 4 stéréoisomères</li><li data-k="B">possède une forme méso achirale</li><li data-k="C">a ses 3 stéréoisomères tous chiraux</li><li data-k="D">possède un couple d'énantiomères</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Seulement 3, à cause de la forme méso.</li><li class="ok"><b>B — Vrai.</b> Plan de symétrie interne.</li><li class="ko"><b>C — Faux.</b> La forme méso est achirale.</li><li class="ok"><b>D — Vrai.</b> Les formes (R,R) et (S,S).</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">2</span><span class="q-body">Le (R)-glycéraldéhyde est aussi le D-glycéraldéhyde et il est dextrogyre. On peut en conclure :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">que son énantiomère est (S), série L et lévogyre</li><li data-k="B">que tous les composés R sont dextrogyres</li><li data-k="C">que son mélange racémique a un pouvoir rotatoire nul</li><li data-k="D">que tous les sucres D sont dextrogyres</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Tout s'inverse pour l'énantiomère.</li><li class="ko"><b>B — Faux.</b> Aucune relation générale entre R/S et d/l.</li><li class="ok"><b>C — Vrai.</b> Les deux déviations s'annulent.</li><li class="ko"><b>D — Faux.</b> Le D-fructose est lévogyre.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Pour le méthylcyclohexane :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">la conformation avec le CH<sub>3</sub> équatorial est la plus stable</li><li data-k="B">les deux conformations chaises ont la même énergie</li><li data-k="C">les deux chaises sont des isomères de configuration</li><li data-k="D">le basculement de la chaise échange positions axiales et équatoriales</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Moins de gêne stérique.</li><li class="ko"><b>B — Faux.</b> C'est vrai pour le cyclohexane seul, pas avec le CH<sub>3</sub>.</li><li class="ko"><b>C — Faux.</b> Ce sont des <b>conformations</b> (on passe de l'une à l'autre sans casser de liaison).</li><li class="ok"><b>D — Vrai.</b> Page 6.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Tous les mots techniques du chapitre</h2>
+      </header>
+<dl class="lexique"><div><dt>Angle dièdre</dt><dd>Angle entre deux liaisons de deux atomes voisins vu en Newman (φ).</dd></div><div><dt>Axiale / équatoriale</dt><dd>Liaison perpendiculaire au plan moyen du cycle / proche de ce plan.</dd></div><div><dt>Carbone asymétrique (C*)</dt><dd>Carbone portant 4 substituants différents.</dd></div><div><dt>Chiral</dt><dd>Sans élément de symétrie, non superposable à son image.</dd><dd class="etym">grec <i>kheir</i>, « main »</dd></div><div><dt>Cis / trans</dt><dd>Deux substituants du même côté / de part et d'autre (cycle ou double liaison).</dd><dd class="etym">latin <i>cis</i>, « en deçà », <i>trans</i>, « au-delà »</dd></div><div><dt>Configuration R / S</dt><dd>Sens horaire (R, rectus) ou anti-horaire (S, sinister) des priorités 1 → 2 → 3, le n° 4 derrière.</dd><dd class="etym">latin <i>rectus</i>, « droit », <i>sinister</i>, « gauche »</dd></div><div><dt>Configurations</dt><dd>Formes non interconvertibles par rotation ; séparables.</dd></div><div><dt>Conformation chaise</dt><dd>Forme stable du cyclohexane, carbones tétraédriques.</dd></div><div><dt>Conformations</dt><dd>Dispositions spatiales obtenues par rotation autour de liaisons simples ; en équilibre, non séparables.</dd></div><div><dt>Décalée / éclipsée</dt><dd>Conformation à φ = 60° (stable) / φ = 0° (moins stable).</dd></div><div><dt>Décaline</dt><dd>Deux cyclohexanes accolés ; jonction cis ou trans.</dd></div><div><dt>Dextrogyre / lévogyre</dt><dd>Fait tourner la lumière polarisée vers la droite (d, +) / la gauche (l, −).</dd><dd class="etym">latin <i>gyrare</i>, « tourner »</dd></div><div><dt>Diastéréoisomères</dt><dd>Stéréoisomères de configuration qui ne sont pas énantiomères.</dd><dd class="etym">grec <i>dia</i>, « à travers, séparément »</dd></div><div><dt>Énantiomères</dt><dd>Stéréoisomères images en miroir non superposables.</dd><dd class="etym">grec <i>enantios</i>, « opposé »</dd></div><div><dt>Énol</dt><dd>Fonction OH portée par un carbone d'une double liaison C=C.</dd><dd class="etym">« ène » + « ol »</dd></div><div><dt>Forme méso</dt><dd>Stéréoisomère achiral malgré des C*, grâce à un plan de symétrie interne.</dd><dd class="etym">grec <i>mesos</i>, « milieu »</dd></div><div><dt>Gêne stérique</dt><dd>Répulsion entre atomes non liés trop proches (encombrement stérique).</dd><dd class="etym">grec <i>stereos</i></dd></div><div><dt>Isomères</dt><dd>Molécules de même formule brute mais différentes.</dd><dd class="etym">grec <i>isos</i>, « égal », et <i>meros</i>, « partie »</dd></div><div><dt>Isomères de constitution</dt><dd>Même formule brute, formules planes différentes (squelette, position, fonction).</dd></div><div><dt>Mélange racémique</dt><dd>Mélange équimolaire de deux énantiomères, sans activité optique.</dd><dd class="etym">latin <i>racemus</i>, « grappe de raisin » (acide racémique du vin)</dd></div><div><dt>Ortho, méta, para</dt><dd>Positions 1,2 / 1,3 / 1,4 de deux substituants sur un cycle benzène.</dd></div><div><dt>Pouvoir rotatoire spécifique</dt><dd>Angle de rotation de la lumière polarisée, mesuré au polarimètre ; critère de pureté.</dd></div><div><dt>Projection de Fischer</dt><dd>Représentation plane : chaîne verticale, fonction la plus oxydée en haut, horizontales vers l'avant.</dd></div><div><dt>Projection de Newman</dt><dd>Vue d'une molécule dans l'axe d'une liaison C–C (point devant, cercle derrière).</dd></div><div><dt>Règles CIP</dt><dd>Règles de Cahn-Ingold-Prelog pour classer les substituants (numéro atomique).</dd></div><div><dt>Série D / L</dt><dd>Convention de Fischer : groupe clé à droite (D) ou à gauche (L).</dd><dd class="etym">latin <i>dexter</i> / <i>laevus</i></dd></div><div><dt>Stéréoisomères</dt><dd>Même formule plane, dispositions spatiales différentes.</dd><dd class="etym">grec <i>stereos</i>, « solide, en volume »</dd></div><div><dt>Tautomères</dt><dd>Isomères de constitution en équilibre chimique (cétone ⇌ énol).</dd><dd class="etym">grec <i>tauto</i>, « le même »</dd></div><div><dt>Z / E</dt><dd>Substituants prioritaires du même côté (zusammen) / opposés (entgegen) d'une double liaison.</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span><b>Isomères</b> = même formule brute. <b>Constitution</b> différente : de <b>squelette</b>, de <b>position</b> (dont ortho/méta/para), de <b>fonction</b> (propriétés très différentes). <b>Tautomères</b> = isomères en équilibre (cétone ⇌ énol, K = 10<sup>−6</sup>).</span></li><li><span><b>Stéréoisomères</b> = même formule plane. <b>Conformations</b> : rotation autour de liaisons simples, en équilibre, non séparables. <b>Configurations</b> : non accessibles par rotation, séparables.</span></li><li><span>Éthane en <b>Newman</b> : <b>décalée</b> (φ = 60°, stable) / <b>éclipsée</b> (φ = 0°) ; la différence vient de la <b>gêne stérique</b>.</span></li><li><span>Cyclohexane : <b>chaise</b>, liaisons <b>axiales</b> et <b>équatoriales</b> échangées par basculement ; un substituant volumineux est plus stable en <b>équatorial</b>.</span></li><li><span><b>C</b>* = 4 substituants différents → <b>R</b> ou <b>S</b> (CIP : priorité par Z, n° 4 derrière, horaire = R).</span></li><li><span><b>Énantiomères</b> = images en miroir non superposables ; <b>diastéréoisomères</b> = stéréoisomères non énantiomères. <b>n C* → au plus 2<sup>n</sup></b> ; moins s'il existe une forme <b>méso</b> achirale (acide tartrique : 3).</span></li><li><span><b>Chirale</b> = sans élément de symétrie (centre, axe, plan).</span></li><li><span><b>Fischer</b> : chaîne verticale, fonction oxydée en haut, horizontales vers l'avant. <b>D/L</b> : avant-dernier OH (oses) ou NH<sub>2</sub> en C2 (acides aminés) à droite = D. Oses naturels <b>D</b>, acides aminés naturels <b>L</b> (L-thréonine = 2S,3R).</span></li><li><span><b>Dextrogyre (d, +) / lévogyre (l, −)</b> : mesure au polarimètre ; racémique = 0 ; <b>aucun lien direct</b> entre R/S, D/L et d/l.</span></li><li><span><b>Cis</b> = même côté, <b>trans</b> = côtés opposés (cycles : 1,2-diméthylcyclohexane, décaline, cholestérol trans). Double liaison : pas de rotation → <b>Z</b> (ensemble) / <b>E</b> (opposé) ; acide <b>maléique</b> (cis) et <b>fumarique</b> (trans) sont diastéréoisomères.</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="chimie4.html">← Ch. 4 · Bases de chimie organique</a>
+      <a href="chimie6.html">Ch. 6 · Les biomolécules →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mesure 3 · Numérisation et imagerie médicale</title>
+<meta name="description" content="Fiche de révision du CM6 de Mesure et modélisation : bases de numération (binaire, octal, hexadécimal), conversions, opérations, codes-barres et QR codes, synthèse des couleurs, bits et octets, résolution d&#x27;une image, imagerie médicale, avec le TD 04 entièrement corrigé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="mesure.html"><span class="brand__mark">RA2</span><span class="brand__sub">Mesures et modélisation</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="mesure.html">Mesure &amp; modélisation</a>
+      <a href="mesure1.html">1 · Optique</a>
+      <a href="mesure2.html">2 · Lentilles</a>
+      <a href="mesure3.html" aria-current="page">3 · Imagerie</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">I · Les bases</a>
+          <ol>
+            <li><a href="#m3-base">1.1 Qu'est-ce qu'une base ?</a></li>
+            <li><a href="#m3-principe">1.2 Le poids des chiffres</a></li>
+            <li><a href="#m3-divisions">1.3 Divisions successives</a></li>
+            <li><a href="#m3-hexa">1.4 Binaire et hexadécimal</a></li>
+            <li><a href="#m3-operations">1.5 Opérations</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">II · Codes et couleurs</a>
+          <ol>
+            <li><a href="#m3-codes">2.1 Codes-barres et QR codes</a></li>
+            <li><a href="#m3-couleurs">2.2 Les couleurs</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie3">III · Bits et octets</a>
+          <ol>
+            <li><a href="#m3-bits">3.1 Bit, octet, mot</a></li>
+            <li><a href="#m3-stockage">3.2 Le stockage</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie4">IV · Résolution et imagerie</a>
+          <ol>
+            <li><a href="#m3-pixels">4.1 Pixels et résolution</a></li>
+            <li><a href="#m3-imagerie">4.2 L'imagerie médicale</a></li>
+          </ol>
+        </li>
+        <li><a href="#exos">TD 04 corrigé</a></li>
+        <li><a href="#entrainement">QCM pour vérifier que tu maîtrises le cours</a></li>
+        <li><a href="#lexique">Tous les mots techniques du cours</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Cours 3 sur 3 · Mesures et modélisation · CM6 Imagerie médicale : numérisation · Ouadi Beya · 72 diapos</p>
+      <h1>Numérisation et imagerie médicale</h1>
+<p class="lead">Une radiographie, une IRM ou un scanner ne sont plus des films : ce sont des <b>images numériques</b>, c'est-à-dire des tableaux de <b>nombres</b> stockés en <b>binaire</b> (des 0 et des 1). Pour comprendre comment un ordinateur « voit » une image, il faut savoir compter dans d'autres bases que la base 10, puis comprendre ce que sont un pixel, un octet et la résolution.</p>
+<div class="objectifs">
+<h2>Les objectifs du cours <span class="src">diapo 2</span></h2>
+<ul><li>Comprendre le <b>principe de la numérisation</b>.</li><li>Savoir <b>analyser</b> différents systèmes de numération, <b>utiliser</b> différentes bases et <b>calculer</b> dans ces bases.</li><li>Avoir une <b>introduction à l'imagerie médicale</b> (codes, couleurs, quantité d'information, résolution).</li></ul>
+</div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Partie I · diapos 4 à 16</p>
+        <h2>Les bases de numération</h2>
+      </header>
+
+      <article class="notion" id="m3-base">
+        <h3><span class="num">1.1</span> Qu'est-ce qu'une base ? <span class="src">diapos 4 à 7</span></h3>
+<div class="note def">
+<p class="tag">Base de numération</p>
+<p>Dans un système en <b>base X</b>, il faut <b>X symboles différents</b> pour écrire les chiffres, <b>de 0 à X − 1</b>.</p>
+</div>
+<div class="table-wrap"><table><caption>Les bases du cours</caption><thead><tr><th>Système</th><th>Base</th><th>Symboles</th></tr></thead><tbody><tr><td><b>Binaire</b></td><td>2</td><td>0, 1</td></tr><tr><td>(base 5)</td><td>5</td><td>0, 1, 2, 3, 4</td></tr><tr><td><b>Octal</b></td><td>8</td><td>0 à 7</td></tr><tr><td><b>Décimal</b></td><td>10</td><td>0 à 9</td></tr><tr><td><b>Hexadécimal</b></td><td>16</td><td>0 à 9, puis <b>A</b> (10), <b>B</b> (11), <b>C</b> (12), <b>D</b> (13), <b>E</b> (14), <b>F</b> (15)</td></tr></tbody></table></div>
+<div class="table-wrap"><table><caption>Compter de 0 à 12 dans les 4 bases <span class="src">diapo 6</span></caption><thead><tr><th>Décimal</th><th>Binaire</th><th>Octal</th><th>Hexadécimal</th></tr></thead><tbody><tr><td>0</td><td>0000</td><td>0</td><td>0</td></tr><tr><td>1</td><td>0001</td><td>1</td><td>1</td></tr><tr><td>2</td><td>0010</td><td>2</td><td>2</td></tr><tr><td>3</td><td>0011</td><td>3</td><td>3</td></tr><tr><td>4</td><td>0100</td><td>4</td><td>4</td></tr><tr><td>5</td><td>0101</td><td>5</td><td>5</td></tr><tr><td>6</td><td>0110</td><td>6</td><td>6</td></tr><tr><td>7</td><td>0111</td><td>7</td><td>7</td></tr><tr><td>8</td><td>1000</td><td>10</td><td>8</td></tr><tr><td>9</td><td>1001</td><td>11</td><td>9</td></tr><tr><td>10</td><td>1010</td><td>12</td><td>A</td></tr><tr><td>11</td><td>1011</td><td>13</td><td>B</td></tr><tr><td>12</td><td>1100</td><td>14</td><td>C</td></tr></tbody></table></div>
+<div class="note def">
+<p class="tag">Conversion</p>
+<p>Changer la <b>représentation</b> d'un même nombre N d'une base vers une autre. Le nombre (la quantité) ne change pas, seule son écriture change. Exemple du cours : <b>25<sub>10</sub> = 11001<sub>2</sub> = 31<sub>8</sub> = 19<sub>16</sub></b>.</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>On note toujours la base en indice : « 101 » peut valoir cinq (en base 2), dix (en base 3) ou cent un (en base 10). Sans la base, le nombre ne veut rien dire.</p>
+</div>
+      </article>
+      <article class="notion" id="m3-principe">
+        <h3><span class="num">1.2</span> Le principe : chaque chiffre a un poids <span class="src">diapos 8 à 13</span></h3>
+<p>Dans notre base 10, <b>3732</b> veut dire 3 groupes de 1 000 + 7 groupes de 100 + 3 groupes de 10 + 2 unités :</p>
+<p>3732 = 3 × 10<sup>3</sup> + 7 × 10<sup>2</sup> + 3 × 10<sup>1</sup> + 2 × 10<sup>0</sup>.</p>
+<div class="note def">
+<p class="tag">Représentation d'un nombre N en base a</p>
+<p><b>N = Σ b<sub>i</sub> × a<sup>i</sup></b> : b<sub>i</sub> est le chiffre de <b>rang i</b> (en comptant à partir de 0, à droite), a<sup>i</sup> est la puissance de la base, appelée <b>poids</b> du chiffre.</p>
+<p>Le chiffre de gauche est le chiffre de <b>poids fort</b>, celui de droite le chiffre de <b>poids faible</b>.</p>
+</div>
+<h4>Convertir une base X vers la base 10 : on développe <span class="src">diapos 13 à 15</span></h4>
+<div class="note ex">
+<p class="tag">Exemple concret · trois conversions du cours</p>
+<ul><li><b>(745)<sub>8</sub></b> = 7 × 8² + 4 × 8¹ + 5 × 8⁰ = 7 × 64 + 4 × 8 + 5 = 448 + 32 + 5 = <b>(485)<sub>10</sub></b>.</li><li><b>(10110)<sub>2</sub></b> = 1 × 2⁴ + 0 × 2³ + 1 × 2² + 1 × 2¹ + 0 × 2⁰ = 16 + 4 + 2 = <b>(22)<sub>10</sub></b>.</li><li><b>(5AF)<sub>16</sub></b> = 5 × 16² + 10 × 16¹ + 15 × 16⁰ = 1 280 + 160 + 15 = <b>(1455)<sub>10</sub></b>.</li></ul>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Les puissances de 2 à connaître par cœur : <b>1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024</b>. Pour lire un binaire, on écrit ces poids au-dessus des chiffres (de droite à gauche) et on additionne ceux qui sont sous un 1.</p>
+</div>
+      </article>
+      <article class="notion" id="m3-divisions">
+        <h3><span class="num">1.3</span> De la base 10 vers une base X : divisions et soustractions <span class="src">diapos 16 à 32</span></h3>
+<p>Deux méthodes pour passer de la base 10 à une base X :</p>
+<div class="note def">
+<p class="tag">Méthode des divisions successives</p>
+<ul><li>On <b>divise</b> N par la base X, puis le quotient par X, et ainsi de suite <b>jusqu'à obtenir un quotient égal à 0</b>.</li><li>On écrit les <b>restes</b> de chaque division <b>de la dernière à la première</b> (de bas en haut).</li></ul>
+</div>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-sm" viewBox="0 0 420 270" role="img" aria-labelledby="m3-s1-t">
+<title id="m3-s1-t">125 divisé par 2 successivement jusqu'à 0, restes 1 0 1 1 1 1 1 lus de bas en haut : 1111101</title>
+<defs><marker id="m3-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<g class="sv-t" style="font-size:15px">
+<text x="20" y="30">125 ÷ 2 = 62</text><text x="20" y="62">62 ÷ 2 = 31</text><text x="20" y="94">31 ÷ 2 = 15</text><text x="20" y="126">15 ÷ 2 = 7</text><text x="20" y="158">7 ÷ 2 = 3</text><text x="20" y="190">3 ÷ 2 = 1</text><text x="20" y="222">1 ÷ 2 = 0</text>
+</g>
+<g class="sv-te" style="font-size:15px">
+<text x="150" y="30">reste 1</text><text x="150" y="62">reste 0</text><text x="150" y="94">reste 1</text><text x="150" y="126">reste 1</text><text x="150" y="158">reste 1</text><text x="150" y="190">reste 1</text><text x="150" y="222">reste 1</text>
+</g>
+<line x1="235" y1="222" x2="235" y2="26" class="sv-le" marker-end="url(#m3-fl)"/>
+<text x="250" y="120" class="sv-ts">on lit</text><text x="250" y="136" class="sv-ts">de bas en haut</text>
+<rect x="20" y="238" width="380" height="28" rx="8" class="sv-boxh"/>
+<text x="210" y="258" text-anchor="middle" class="sv-tb">125 (base 10) = 1111101 (base 2)</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> 125 en binaire par divisions successives : on lit les restes de bas en haut.</figcaption>
+</figure>
+<div class="note ex">
+<p class="tag">Exemple concret · les conversions du cours <span class="src">diapos 18 à 27</span></p>
+<ul><li><b>38<sub>10</sub></b> = 100110<sub>2</sub> ; <b>58<sub>10</sub></b> = <b>111010<sub>2</sub></b> = <b>2011<sub>3</sub></b> (même méthode en divisant par 3).</li><li>En base 16, un reste de 10 à 15 s'écrit avec une lettre : <b>2652<sub>10</sub></b> = (10)(5)(12) = <b>A5C<sub>16</sub></b> ; <b>2015<sub>10</sub></b> = (7)(13)(15) = <b>7DF<sub>16</sub></b> ; <b>2301<sub>10</sub></b> = (8)(15)(13) = <b>8FD<sub>16</sub></b>.</li></ul>
+</div>
+<div class="note def">
+<p class="tag">Méthode des soustractions successives <span class="src">diapos 31-32</span></p>
+<ul><li>On <b>retire</b> à N la <b>plus grande puissance de X</b> inférieure ou égale à N, autant de fois que possible, puis on passe à la puissance suivante ; on répète jusqu'à 0.</li><li>Le chiffre de chaque rang = le <b>nombre de fois</b> où sa puissance a été retirée.</li></ul>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · 235 en base 8</p>
+<p>Puissances de 8 : 1, 8, 64, 512 (trop grand). 235 − 64 − 64 − 64 = 43 (<b>3</b> × 64) ; 43 − 8 × 5 = 3 (<b>5</b> × 8) ; 3 − 1 × 3 = 0 (<b>3</b> × 1). Donc <b>235<sub>10</sub> = 353<sub>8</sub></b> (3 × 64 + 5 × 8 + 3 = 235 ✓).</p>
+</div>
+      </article>
+      <article class="notion" id="m3-hexa">
+        <h3><span class="num">1.4</span> Binaire ↔ octal ↔ hexadécimal : la méthode rapide <span class="src">diapos 28-29</span></h3>
+<p>Comme 8 = 2³ et 16 = 2⁴, on peut passer du binaire à l'octal ou à l'hexadécimal <b>sans passer par la base 10</b> :</p>
+<ul><li><b>binaire → hexadécimal</b> : on coupe le nombre en <b>groupes de 4 bits</b> en partant de la <b>droite</b>, et on remplace chaque groupe par son chiffre hexadécimal ;</li><li><b>binaire → octal</b> : même chose avec des <b>groupes de 3 bits</b> ;</li><li>dans l'autre sens, chaque chiffre devient 4 (ou 3) bits.</li></ul>
+<div class="note ex">
+<p class="tag">Exemple concret · deux conversions du cours</p>
+<ul><li><b>1101 0000 1100<sub>2</sub></b> = D | 0 | C = <b>D0C<sub>16</sub></b>.</li><li><b>1AF3<sub>16</sub></b> = 0001 | 1010 | 1111 | 0011 = <b>0001101011110011<sub>2</sub></b>.</li><li><b>11101010<sub>2</sub></b> = 011 | 101 | 010 = <b>352<sub>8</sub></b> ; = 1110 | 1010 = <b>EA<sub>16</sub></b>.</li></ul>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Pour la <b>partie après la virgule</b>, on fait des groupes <b>à partir de la virgule vers la droite</b>, en complétant par des 0 à la fin. Exemple : 0,11001010<sub>2</sub> = 0,1100 1010 = <b>0,CA<sub>16</sub></b>.</p>
+</div>
+<div class="table-wrap"><table><caption>Les 16 groupes de 4 bits à connaître</caption><thead><tr><th>Binaire</th><th>Hexa</th><th>Binaire</th><th>Hexa</th><th>Binaire</th><th>Hexa</th><th>Binaire</th><th>Hexa</th></tr></thead><tbody><tr><td>0000</td><td>0</td><td>0100</td><td>4</td><td>1000</td><td>8</td><td>1100</td><td>C</td></tr><tr><td>0001</td><td>1</td><td>0101</td><td>5</td><td>1001</td><td>9</td><td>1101</td><td>D</td></tr><tr><td>0010</td><td>2</td><td>0110</td><td>6</td><td>1010</td><td>A</td><td>1110</td><td>E</td></tr><tr><td>0011</td><td>3</td><td>0111</td><td>7</td><td>1011</td><td>B</td><td>1111</td><td>F</td></tr></tbody></table></div>
+      </article>
+      <article class="notion" id="m3-operations">
+        <h3><span class="num">1.5</span> Calculer dans une autre base <span class="src">TD 04</span></h3>
+<p>On pose les opérations <b>comme en base 10</b>, mais on fait une <b>retenue dès qu'on atteint la base</b> (2 en binaire, 5 en base 5…).</p>
+<div class="note ex">
+<p class="tag">Exemple concret · une addition en binaire</p>
+<p>1010 + 0101 = <b>1111</b> (pas de retenue). Et 1 + 1 = <b>10</b> en binaire (on écrit 0 et on retient 1), car « deux » s'écrit 10.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · une addition en base 5</p>
+<p>(423)<sub>5</sub> + (434)<sub>5</sub> : 3 + 4 = 7 = 1 × 5 + 2 → on écrit <b>2</b>, retenue 1 ; 2 + 3 + 1 = 6 = 5 + 1 → <b>1</b>, retenue 1 ; 4 + 4 + 1 = 9 = 5 + 4 → <b>4</b>, retenue 1. Résultat : <b>(1412)<sub>5</sub></b>. Vérification en base 10 : 113 + 119 = 232 = 1 × 125 + 4 × 25 + 1 × 5 + 2 ✓.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Partie II · diapos 33 à 46</p>
+        <h2>Le numérique dans la vie de tous les jours</h2>
+      </header>
+
+      <article class="notion" id="m3-codes">
+        <h3><span class="num">2.1</span> Codes-barres et QR codes <span class="src">diapos 33 à 40</span></h3>
+<ul><li>Une <b>séquence binaire</b> (ex. 111011) peut s'écrire avec des barres hautes (1) et basses (0) : c'est un signal numérique.</li><li><b>Code-barres EAN 13</b> (le code des produits) : 13 chiffres qui codent le <b>pays d'origine</b>, le <b>code du fabricant</b>, le <b>code du produit</b> et une <b>clé de contrôle</b> (qui vérifie la lecture), entre des <b>barres de garde</b>. Chaque chiffre est codé par une suite de 7 modules noirs ou blancs (éléments A, B ou C).</li><li><b>Le lecteur (scanner)</b> : des <b>diodes laser</b> envoient un faisceau qu'un <b>miroir rotatif</b> fait balayer sur le code ; un <b>phototransistor</b> capte la lumière renvoyée (forte sur le blanc, faible sur le noir) et la transforme en 0 et 1.</li><li><b>Image en pixels</b> : une image peut être un tableau (hauteur en <b>lignes</b> × largeur en <b>colonnes</b>) de cases noires (1) ou blanches (0), comme le smiley de la diapo 37.</li></ul>
+<div class="table-wrap"><table><caption>Les codes bidimensionnels (2D) <span class="src">diapo 38</span></caption><thead><tr><th>Famille</th><th>Principe</th><th>Lecture</th></tr></thead><tbody><tr><td><b>Codes empilés</b></td><td>des codes 1D empilés les uns sur les autres (Code 16k, <b>PDF417</b>)</td><td>lisibles par un lecteur 1D qui balaie le code</td></tr><tr><td><b>Codes bidimensionnels</b></td><td>motifs formant un carré ou un rectangle (<b>QR code</b>) ; la forme matricielle enregistre beaucoup plus d'informations</td><td>seulement par une <b>prise de photo</b> (téléphone, tablette)</td></tr></tbody></table></div>
+<div class="note ex">
+<p class="tag">Exemple concret · en santé</p>
+<p>Les boîtes de médicaments portent un <b>code Datamatrix</b> (un code 2D) avec le numéro de lot et la date de péremption ; les bracelets des patients hospitalisés portent un code-barres pour éviter les erreurs d'identité.</p>
+</div>
+      </article>
+      <article class="notion" id="m3-couleurs">
+        <h3><span class="num">2.2</span> Les couleurs : synthèse additive et soustractive <span class="src">diapos 41 à 46</span></h3>
+<p>La couleur se comprend avec trois regards : la <b>physique</b> (la lumière blanche est un mélange de longueurs d'onde), la <b>physiologie</b> (l'œil possède trois sortes de cônes, sensibles au rouge, au vert et au bleu, et le cerveau fait la synthèse) et la <b>chimie</b> (les pigments absorbent certaines couleurs).</p>
+<div class="duo">
+<div class="note def">
+<p class="tag">Synthèse additive (la lumière, les écrans)</p>
+<p>On <b>ajoute des lumières</b> : <b>rouge + vert + bleu = blanc</b> (RVB, en anglais RGB).</p>
+<p>Rouge + vert = <b>jaune</b> ; vert + bleu = <b>cyan</b> ; bleu + rouge = <b>magenta</b>.</p>
+<p>C'est le principe des <b>écrans</b> (et de l'œil).</p>
+</div>
+<div class="note def">
+<p class="tag">Synthèse soustractive (la matière, les encres)</p>
+<p>On <b>superpose des pigments</b> qui <b>absorbent</b> chacun une partie de la lumière : <b>cyan + magenta + jaune = noir</b>.</p>
+<p>C'est le principe des <b>imprimantes</b> (cartouches CMJ + noir) et des billets.</p>
+</div>
+</div>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-sm" viewBox="0 0 320 280" role="img" aria-labelledby="m3-s2-t">
+<title id="m3-s2-t">Trois disques rouge, vert et bleu superposés ; jaune, cyan, magenta aux intersections, blanc au centre</title>
+<rect width="320" height="280" rx="12" fill="#111"/>
+<g style="mix-blend-mode:screen">
+<circle cx="160" cy="105" r="72" fill="#ff0000" style="mix-blend-mode:screen"/>
+<circle cx="118" cy="178" r="72" fill="#00ff00" style="mix-blend-mode:screen"/>
+<circle cx="202" cy="178" r="72" fill="#0000ff" style="mix-blend-mode:screen"/>
+</g>
+<text x="160" y="64" text-anchor="middle" fill="#fff" style="font: 700 14px var(--f-body)">rouge</text>
+<text x="84" y="214" text-anchor="middle" fill="#111" style="font: 700 14px var(--f-body)">vert</text>
+<text x="238" y="214" text-anchor="middle" fill="#fff" style="font: 700 14px var(--f-body)">bleu</text>
+<text x="160" y="160" text-anchor="middle" fill="#111" style="font: 700 13px var(--f-body)">blanc</text>
+<text x="110" y="128" text-anchor="middle" fill="#111" style="font: 700 12px var(--f-body)">jaune</text>
+<text x="212" y="128" text-anchor="middle" fill="#fff" style="font: 700 12px var(--f-body)">magenta</text>
+<text x="160" y="222" text-anchor="middle" fill="#111" style="font: 700 12px var(--f-body)">cyan</text>
+</svg>
+</div>
+<figcaption><b>Schéma 2</b> La synthèse additive : trois lumières colorées qui se superposent donnent du blanc au centre.</figcaption>
+</figure>
+<div class="note def">
+<p class="tag">Coder une couleur en nombres <span class="src">diapos 44 à 46</span></p>
+<p>Sur un écran, chaque couleur = 3 nombres de <b>0 à 255</b> (un octet chacun) pour le <b>R</b>ouge, le <b>V</b>ert et le <b>B</b>leu. On les écrit souvent en <b>hexadécimal</b> : <b>#RRVVBB</b>.</p>
+<ul><li><b>#008000</b> = (0, 128, 0) : un <b>vert</b> (00 de rouge, 80<sub>16</sub> = 128 de vert, 00 de bleu).</li><li><b>#EE82EE</b> = (238, 130, 238) : un <b>violet</b> clair.</li><li><b>#FFFFFF</b> = (255, 255, 255) : <b>blanc</b> ; #000000 : noir.</li><li>Il existe aussi le code <b>HSL</b> (teinte, saturation, luminosité) : le vert #008000 s'écrit HSL(120°, 100 %, 25 %).</li></ul>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · combien de couleurs ?</p>
+<p>3 octets = 24 bits par pixel : 2<sup>24</sup> ≈ <b>16,7 millions</b> de couleurs différentes.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Écran = Éclairer = Additif</b> (RVB → blanc) ; <b>Encre = Enlever = Soustractif</b> (CMJ → noir) ».</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie3">
+      <header>
+        <p class="eyebrow">Partie III · diapos 47 à 52</p>
+        <h2>La quantité d'information</h2>
+      </header>
+
+      <article class="notion" id="m3-bits">
+        <h3><span class="num">3.1</span> Bit, quartet, octet, mot <span class="src">diapos 47 à 50</span></h3>
+<div class="table-wrap"><table><caption>Les unités de base de l'information <span class="src">diapos 47-48</span></caption><thead><tr><th>Unité</th><th>Taille</th><th>Remarque</th></tr></thead><tbody><tr><td><b>Bit</b></td><td>1 chiffre binaire, vaut 0 ou 1</td><td>de l'anglais <i>binary digit</i></td></tr><tr><td><b>Quartet</b></td><td>4 bits</td><td>= 1 chiffre hexadécimal</td></tr><tr><td><b>Octet</b> (byte)</td><td><b>8 bits</b></td><td>peut prendre <b>2<sup>8</sup> = 256</b> valeurs (0 à 255)</td></tr><tr><td><b>Mot</b></td><td>2 octets (16 bits) dans l'exemple du cours</td><td></td></tr></tbody></table></div>
+<div class="note def">
+<p class="tag">Bit de poids faible (LSB)</p>
+<p>Le <b>LSB</b> (Least Significant Bit) est le bit le plus à droite. <b>LSB = 0 → nombre pair</b> (ex. 1101 1110) ; <b>LSB = 1 → nombre impair</b> (ex. 1101 1111). Le bit le plus à gauche est le <b>MSB</b> (bit de poids fort).</p>
+</div>
+<div class="table-wrap"><table><caption>Les multiples de l'octet <span class="src">diapos 49-50</span></caption><thead><tr><th>Unité</th><th>S'écrit</th><th>Valeur (préfixes décimaux)</th><th>Préfixes binaires</th><th>Ordre de grandeur</th></tr></thead><tbody><tr><td>octet</td><td>o</td><td>8 bits</td><td>—</td><td>un caractère</td></tr><tr><td>kilooctet</td><td>ko</td><td>1 000 octets (10³)</td><td>kibioctet Kio = 1 024 (2<sup>10</sup>)</td><td>un fichier texte</td></tr><tr><td>mégaoctet</td><td>Mo</td><td>1 000 ko (10<sup>6</sup>)</td><td>Mio = 2<sup>20</sup></td><td>une image</td></tr><tr><td>gigaoctet</td><td>Go</td><td>1 000 Mo (10<sup>9</sup>)</td><td>Gio = 2<sup>30</sup></td><td>une vidéo</td></tr><tr><td>téraoctet</td><td>To</td><td>1 000 Go (10<sup>12</sup>)</td><td>Tio = 2<sup>40</sup></td><td>un disque dur</td></tr></tbody></table></div>
+<p>Les préfixes continuent : <b>péta</b> (10<sup>15</sup>), <b>exa</b> (10<sup>18</sup>), <b>zetta</b> (10<sup>21</sup>), <b>yotta</b> (10<sup>24</sup>).</p>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>« 1 ko = 1 000 octets » (préfixe décimal) mais « 1 Kio = 1 024 octets » (préfixe binaire). Les deux sont utilisés ; dans un calcul, précise lequel. Et attention : <b>1 octet = 8 bits</b> : un débit de 8 Mbit/s = 1 Mo/s.</p>
+</div>
+      </article>
+      <article class="notion" id="m3-stockage">
+        <h3><span class="num">3.2</span> Stocker l'information <span class="src">diapo 51</span></h3>
+<div class="table-wrap"><table><caption>Ordres de grandeur et stockage <span class="src">diapo 51</span></caption><thead><tr><th>Support</th><th>Capacité</th></tr></thead><tbody><tr><td>Disquette</td><td>1,4 Mo</td></tr><tr><td>CD</td><td>640 à 700 Mo (≈ 457 disquettes)</td></tr><tr><td>DVD (simple couche)</td><td>4,7 Go (≈ 7 CD)</td></tr><tr><td>Disque dur (en 2006)</td><td>200 Go</td></tr><tr><td>Une chanson MP3 de 5 minutes</td><td>≈ 4 Mo</td></tr><tr><td>Une photo pour le web</td><td>≈ 60 ko (1,4 Mo ≈ 23 photos)</td></tr></tbody></table></div>
+<div class="note ex">
+<p class="tag">Exemple concret · la taille d'une image médicale</p>
+<p>Une image de scanner de <b>512 × 512 pixels</b>, chaque pixel codé sur <b>2 octets</b> (16 bits, pour 65 536 niveaux de gris) : 512 × 512 × 2 = 524 288 octets ≈ <b>512 Kio</b> par coupe. Un examen de 300 coupes pèse donc environ <b>150 Mo</b>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie4">
+      <header>
+        <p class="eyebrow">Partie IV · diapos 53 à 71</p>
+        <h2>La résolution d'une image et l'imagerie médicale</h2>
+      </header>
+
+      <article class="notion" id="m3-pixels">
+        <h3><span class="num">4.1</span> Pixels, niveaux de gris et résolution <span class="src">diapos 53 à 62</span></h3>
+<div class="note def">
+<p class="tag">Image numérique</p>
+<p>Une image numérique est un <b>tableau (une matrice) de pixels</b>. Chaque <b>pixel</b> (« picture element ») est un petit carré qui porte un <b>nombre</b> : en noir et blanc, son <b>niveau de gris</b> (de 0 = noir à 255 = blanc sur un octet) ; en couleur, <b>trois</b> nombres (une matrice pour le rouge, une pour le vert, une pour le bleu).</p>
+</div>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-sm" viewBox="0 0 440 200" role="img" aria-labelledby="m3-s3-t">
+<title id="m3-s3-t">Grille de 4 sur 4 pixels gris et la même grille en nombres</title>
+<g transform="translate(20 20)">
+<rect x="0" y="0" width="40" height="40" fill="#aaaaaa"/><rect x="40" y="0" width="40" height="40" fill="#eeeeee"/><rect x="80" y="0" width="40" height="40" fill="#555555"/><rect x="120" y="0" width="40" height="40" fill="#ffffff" stroke="#ddd"/>
+<rect x="0" y="40" width="40" height="40" fill="#444444"/><rect x="40" y="40" width="40" height="40" fill="#888888"/><rect x="80" y="40" width="40" height="40" fill="#111111"/><rect x="120" y="40" width="40" height="40" fill="#aaaaaa"/>
+<rect x="0" y="80" width="40" height="40" fill="#dddddd"/><rect x="40" y="80" width="40" height="40" fill="#000000"/><rect x="80" y="80" width="40" height="40" fill="#eeeeee"/><rect x="120" y="80" width="40" height="40" fill="#888888"/>
+<rect x="0" y="120" width="40" height="40" fill="#777777"/><rect x="40" y="120" width="40" height="40" fill="#ffffff" stroke="#ddd"/><rect x="80" y="120" width="40" height="40" fill="#555555"/><rect x="120" y="120" width="40" height="40" fill="#dddddd"/>
+</g>
+<text x="205" y="105" class="sv-tb">→</text>
+<g transform="translate(240 20)" class="sv-t" style="font-size:14px">
+<rect x="0" y="0" width="180" height="160" class="sv-box2"/>
+<text x="10" y="26">170</text><text x="55" y="26">238</text><text x="100" y="26">85</text><text x="140" y="26">255</text>
+<text x="10" y="66">68</text><text x="55" y="66">136</text><text x="100" y="66">17</text><text x="140" y="66">170</text>
+<text x="10" y="106">221</text><text x="55" y="106">0</text><text x="100" y="106">238</text><text x="140" y="106">136</text>
+<text x="10" y="146">119</text><text x="55" y="146">255</text><text x="100" y="146">85</text><text x="140" y="146">221</text>
+</g>
+<text x="100" y="196" text-anchor="middle" class="sv-ts">ce que tu vois</text>
+<text x="330" y="196" text-anchor="middle" class="sv-ts">ce que l'ordinateur stocke</text>
+</svg>
+</div>
+<figcaption><b>Schéma 3</b> Une image vue de près : chaque pixel est un nombre (niveau de gris de 0 = noir à 255 = blanc).</figcaption>
+</figure>
+<div class="note def">
+<p class="tag">Résolution</p>
+<p>La <b>résolution</b> dit combien de pixels on met dans une longueur donnée. On la mesure en <b>dpi</b> (dots per inch) = <b>ppp</b> (points par pouce), avec <b>1 pouce = 2,54 cm</b>.</p>
+</div>
+<ul><li>3 dpi = 3 points par pouce ; 8 dpi ; 16 dpi : plus il y a de points par pouce, plus les carrés sont <b>petits</b> et plus l'image est <b>fine</b> (moins « pixelisée »).</li><li>À taille de pixel égale, une image de 2 pouces contient 2 × 2 = 4 fois plus de pixels qu'une image de 1 pouce.</li><li>Agrandir une image sans ajouter de pixels donne une image <b>pixelisée</b> (la voiture rouge de la diapo 60).</li><li>Les logiciels d'image indiquent la taille (par exemple 600 × 400 pixels) et la résolution : environ <b>72 ppp pour le web</b>, <b>300 ppp pour l'impression</b>.</li></ul>
+<div class="note ex">
+<p class="tag">Exemple concret · calculer une taille en pixels</p>
+<p>Une photo imprimée de 10 cm × 15 cm à 300 ppp : 10/2,54 × 300 ≈ 1 181 pixels et 15/2,54 × 300 ≈ 1 772 pixels, soit environ <b>2,1 millions de pixels</b> (2 mégapixels). En couleur (3 octets par pixel), environ <b>6,3 Mo</b> non compressés.</p>
+</div>
+      </article>
+      <article class="notion" id="m3-imagerie">
+        <h3><span class="num">4.2</span> L'imagerie médicale numérique <span class="src">diapos 63 à 71</span></h3>
+<p>L'imagerie médicale numérique (IRM, scanner, échographie, médecine nucléaire) transforme le corps en <b>nombres</b>.</p>
+<ol class="steps"><li><span>L'<b>objet physique</b> (le corps) est <b>continu</b> ; on le découpe en petits volumes, les <b>voxels</b> (pixels en 3D, « volume elements »).</span></li><li><span>La <b>numérisation</b> mesure une grandeur dans chaque voxel (densité, signal IRM…) et la transforme en <b>nombre</b>.</span></li><li><span>L'<b>image</b> est une <b>représentation discrète</b> (découpée en cases) faite de <b>pixels</b> (en 2D) ou de voxels (en 3D), chacun avec sa valeur.</span></li></ol>
+<div class="table-wrap"><table><caption>Ce qui rend une image médicale plus nette <span class="src">diapos 66 à 70</span></caption><thead><tr><th>Paramètre</th><th>Effet</th></tr></thead><tbody><tr><td><b>Taille de la matrice</b></td><td>une IRM en <b>256 × 256</b> est bien plus fine qu'en <b>64 × 64</b> (16 fois plus de pixels)</td></tr><tr><td><b>Champ magnétique</b> de l'IRM</td><td>à <b>3 T</b>, <b>7 T</b> puis <b>11,7 T</b> (teslas), les détails du cerveau sont de plus en plus fins</td></tr><tr><td><b>Temps d'acquisition</b></td><td>les séquences accélérées (2 min 30 au lieu de 3 min 50) gardent une bonne qualité grâce au traitement informatique</td></tr><tr><td><b>Fausses couleurs</b></td><td>on peut colorer les niveaux de gris (cartes de couleurs) pour mieux voir une zone active</td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Plus de pixels = plus de détails, mais aussi <b>plus de données</b> à stocker et souvent un <b>examen plus long</b>. L'imagerie est toujours un compromis entre résolution, temps et quantité d'information.</p>
+</div>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>Les rayons utilisés en imagerie (rayons X pour la radio et le scanner, ondes radio pour l'IRM, rayons γ en médecine nucléaire) sont des ondes électromagnétiques : voir le spectre au <a href="mesure1.html#m1-spectre">cours 1</a>. Et l'œil, le premier capteur d'images, au <a href="mesure2.html#m2-oeil">cours 2</a>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="exos">
+      <header>
+        <p class="eyebrow">Exercices du TD 04</p>
+        <h2>Numérisation : toutes les réponses, avec la méthode</h2>
+      </header>
+<div class="serie" id="serie-td04">
+<header><h3>Série A · TD 04 · Numérisation et imagerie médicale</h3></header>
+<p class="consigne">Fais chaque conversion au brouillon, puis vérifie.</p>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 1a</span><span class="q-body">Trouve l'équivalent décimal de : (111)<sub>2</sub>, (10110)<sub>2</sub>, (100101011)<sub>2</sub>, (11100100)<sub>2</sub>.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Méthode : on additionne les poids (1, 2, 4, 8, 16, 32, 64, 128, 256) sous les 1.</p>
+<ul><li>(111)<sub>2</sub> = 4 + 2 + 1 = <b>7</b></li><li>(10110)<sub>2</sub> = 16 + 4 + 2 = <b>22</b></li><li>(100101011)<sub>2</sub> = 256 + 32 + 8 + 2 + 1 = <b>299</b></li><li>(11100100)<sub>2</sub> = 128 + 64 + 32 + 4 = <b>228</b></li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 1b</span><span class="q-body">Équivalent décimal de : (333)<sub>8</sub>, (175)<sub>8</sub>, (627)<sub>8</sub>, (4721)<sub>8</sub>.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Poids : 1, 8, 64, 512.</p>
+<ul><li>(333)<sub>8</sub> = 3 × 64 + 3 × 8 + 3 = <b>219</b></li><li>(175)<sub>8</sub> = 64 + 56 + 5 = <b>125</b></li><li>(627)<sub>8</sub> = 384 + 16 + 7 = <b>407</b></li><li>(4721)<sub>8</sub> = 4 × 512 + 7 × 64 + 2 × 8 + 1 = 2 048 + 448 + 16 + 1 = <b>2513</b></li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 1c</span><span class="q-body">Équivalent décimal de : (A4B)<sub>16</sub>, (5AC)<sub>16</sub>, (EF1)<sub>16</sub>, (59D)<sub>16</sub>.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Poids : 1, 16, 256 ; A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.</p>
+<ul><li>(A4B)<sub>16</sub> = 10 × 256 + 4 × 16 + 11 = <b>2635</b></li><li>(5AC)<sub>16</sub> = 1 280 + 160 + 12 = <b>1452</b></li><li>(EF1)<sub>16</sub> = 14 × 256 + 15 × 16 + 1 = 3 584 + 240 + 1 = <b>3825</b></li><li>(59D)<sub>16</sub> = 1 280 + 144 + 13 = <b>1437</b></li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 1d</span><span class="q-body">Équivalent décimal de : (123)<sub>4</sub>, (103)<sub>4</sub>, (001)<sub>4</sub>, (200)<sub>4</sub>.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Poids : 1, 4, 16.</p>
+<ul><li>(123)<sub>4</sub> = 16 + 8 + 3 = <b>27</b></li><li>(103)<sub>4</sub> = 16 + 0 + 3 = <b>19</b></li><li>(001)<sub>4</sub> = <b>1</b></li><li>(200)<sub>4</sub> = 2 × 16 = <b>32</b></li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 1e</span><span class="q-body">Trouve la base de chaque nombre et son équivalent binaire : (101), (102), (19), (33), (627), (932), (532), (1202).</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>Règle</b> : un chiffre doit être <b>strictement plus petit que la base</b>. La base <b>minimale</b> = plus grand chiffre + 1.</p>
+<ul><li>(101) : base ≥ 2 → en base 2, c'est déjà du binaire : <b>101<sub>2</sub></b> (= 5).</li><li>(102) : base ≥ 3 → 102<sub>3</sub> = 11 → <b>1011<sub>2</sub></b>.</li><li>(19) : base ≥ 10 → 19 → <b>10011<sub>2</sub></b>.</li><li>(33) : base ≥ 4 → 33<sub>4</sub> = 15 → <b>1111<sub>2</sub></b>.</li><li>(627) : base ≥ 8 → 627<sub>8</sub> = 407 → <b>110010111<sub>2</sub></b>.</li><li>(932) : base ≥ 10 → 932 → <b>1110100100<sub>2</sub></b>.</li><li>(532) : base ≥ 6 → 532<sub>6</sub> = 200 → <b>11001000<sub>2</sub></b>.</li><li>(1202) : base ≥ 3 → 1202<sub>3</sub> = 47 → <b>101111<sub>2</sub></b>.</li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 1f</span><span class="q-body">Convertis vers l'octal et l'hexadécimal : 150, 210, 1500, 2018 et 2230 (base 10).</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Par divisions successives (par 8, puis par 16) :</p>
+<ul><li>150 = <b>226<sub>8</sub></b> = <b>96<sub>16</sub></b></li><li>210 = <b>322<sub>8</sub></b> = <b>D2<sub>16</sub></b></li><li>1500 = <b>2734<sub>8</sub></b> = <b>5DC<sub>16</sub></b></li><li>2018 = <b>3742<sub>8</sub></b> = <b>7E2<sub>16</sub></b></li><li>2230 = <b>4266<sub>8</sub></b> = <b>8B6<sub>16</sub></b></li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 1g</span><span class="q-body">Convertis vers l'octal et l'hexadécimal : (11101010)<sub>2</sub>, (1100110010)<sub>2</sub>, (101010011010)<sub>2</sub>.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Groupes de 3 (octal) ou de 4 (hexa) <b>à partir de la droite</b> :</p>
+<ul><li>11101010 → 011 101 010 = <b>352<sub>8</sub></b> ; 1110 1010 = <b>EA<sub>16</sub></b></li><li>1100110010 → 001 100 110 010 = <b>1462<sub>8</sub></b> ; 0011 0011 0010 = <b>332<sub>16</sub></b></li><li>101010011010 → 101 010 011 010 = <b>5232<sub>8</sub></b> ; 1010 1001 1010 = <b>A9A<sub>16</sub></b></li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 2</span><span class="q-body">Équivalent binaire de (4432)<sub>5</sub> et (56243)<sub>7</sub>, par la méthode indirecte (via la base 10).</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<ul><li>(4432)<sub>5</sub> = 4 × 125 + 4 × 25 + 3 × 5 + 2 = 500 + 100 + 15 + 2 = <b>617</b> → divisions par 2 → <b>1001101001<sub>2</sub></b>.</li><li>(56243)<sub>7</sub> = 5 × 2 401 + 6 × 343 + 2 × 49 + 4 × 7 + 3 = 12 005 + 2 058 + 98 + 28 + 3 = <b>14 192</b> → <b>11011101110000<sub>2</sub></b>.</li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 3</span><span class="q-body">a) Sachant que (25)<sub>10</sub> = (100)<sub>b</sub>, trouve b. b) Même question pour (545)<sub>10</sub> = (1406)<sub>b</sub>.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>a)</b> (100)<sub>b</sub> = 1 × b² → b² = 25 → <b>b = 5</b>.</p>
+<p><b>b)</b> (1406)<sub>b</sub> = b³ + 4b² + 0 × b + 6 = 545 → b³ + 4b² = 539. On essaie : b = 7 → 343 + 196 = 539 ✓ → <b>b = 7</b> (et le chiffre 6 impose b ≥ 7).</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 4</span><span class="q-body">Convertis en base 4, 8 et 16 : 1111001010110,11001010 ; 101010101011,001010111 ; 11111111,000111 (binaires).</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Groupes de 2 (base 4), 3 (base 8) ou 4 (base 16) <b>à partir de la virgule</b> : vers la gauche pour la partie entière, vers la droite pour la partie décimale (on complète avec des 0).</p>
+<ul><li>1111001010110,11001010 → <b>1321112,3022<sub>4</sub></b> ; <b>17126,624<sub>8</sub></b> ; <b>1E56,CA<sub>16</sub></b></li><li>101010101011,001010111 → <b>222223,02232<sub>4</sub></b> ; <b>5253,127<sub>8</sub></b> ; <b>AAB,2B8<sub>16</sub></b></li><li>11111111,000111 → <b>3333,013<sub>4</sub></b> ; <b>377,07<sub>8</sub></b> ; <b>FF,1C<sub>16</sub></b></li></ul>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Ex. 5</span><span class="q-body">Calcule : 1010 + 0101 ; 10110 − 1100 ; 1011 × 11 (binaire) ; (423)<sub>5</sub> + (434)<sub>5</sub> ; (506)<sub>7</sub> − (433)<sub>7</sub> ; (542)<sub>7</sub> × (64)<sub>7</sub>.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<ul><li>1010 + 0101 = <b>1111<sub>2</sub></b> (10 + 5 = 15)</li><li>10110 − 1100 = <b>1010<sub>2</sub></b> (22 − 12 = 10)</li><li>1011 × 11 = <b>100001<sub>2</sub></b> (11 × 3 = 33)</li><li>(423)<sub>5</sub> + (434)<sub>5</sub> = <b>(1412)<sub>5</sub></b> (113 + 119 = 232)</li><li>(506)<sub>7</sub> − (433)<sub>7</sub> = <b>(43)<sub>7</sub></b> (251 − 220 = 31 = 4 × 7 + 3)</li><li>(542)<sub>7</sub> × (64)<sub>7</sub> = <b>(51611)<sub>7</sub></b> (275 × 46 = 12 650)</li></ul>
+<p><b>Astuce</b> : en cas de doute, convertis en base 10, calcule, puis reconvertis.</p>
+</div></details>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>QCM pour vérifier que tu maîtrises le cours</h2>
+      </header>
+<div class="serie" id="serie-n1">
+<header><h3>Niveau 1 · Les bases</h3></header>
+<p class="consigne">Vocabulaire et conversions simples.</p>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">1</span><span class="q-body">En base 16 :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">on utilise les chiffres de 0 à 16</li><li data-k="B">la lettre A vaut 10</li><li data-k="C">un chiffre correspond à 4 bits</li><li data-k="D">10<sub>16</sub> vaut 10</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> De 0 à 15 (F).</li><li class="ok"><b>B — Vrai.</b> A = 10, B = 11… F = 15.</li><li class="ok"><b>C — Vrai.</b> 16 = 2⁴.</li><li class="ko"><b>D — Faux.</b> 10<sub>16</sub> = 16.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">2</span><span class="q-body">(1101)<sub>2</sub> vaut en base 10 :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">11</li><li data-k="B">1101</li><li data-k="C">13</li><li data-k="D">15</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> 8 + 2 + 1 = 11 serait 1011.</li><li class="ko"><b>B — Faux.</b> C'est l'écriture binaire.</li><li class="ok"><b>C — Vrai.</b> 8 + 4 + 1.</li><li class="ko"><b>D — Faux.</b> Ce serait 1111.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Un octet :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">contient 8 bits</li><li data-k="B">peut prendre 128 valeurs</li><li data-k="C">vaut 1 024 bits</li><li data-k="D">peut coder un niveau de gris de 0 à 255</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Définition.</li><li class="ko"><b>B — Faux.</b> 2<sup>8</sup> = 256 valeurs.</li><li class="ko"><b>C — Faux.</b> Non : 8 bits.</li><li class="ok"><b>D — Vrai.</b> 256 valeurs.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n2">
+<header><h3>Niveau 2 · Comprendre</h3></header>
+<p class="consigne">Méthodes de conversion.</p>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">1</span><span class="q-body">100<sub>10</sub> en binaire vaut :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">0010011</li><li data-k="B">1100100</li><li data-k="C">1010101</li><li data-k="D">1000000</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Ce sont les restes lus de haut en bas : il faut les lire de bas en haut.</li><li class="ok"><b>B — Vrai.</b> 64 + 32 + 4 = 100.</li><li class="ko"><b>C — Faux.</b> = 85.</li><li class="ko"><b>D — Faux.</b> = 64.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">2</span><span class="q-body">Synthèse des couleurs :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">rouge + vert + bleu (lumières) donnent du blanc</li><li data-k="B">cyan + magenta + jaune (encres) donnent du blanc</li><li data-k="C">un écran utilise la synthèse additive</li><li data-k="D">#FF0000 est du bleu</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Synthèse additive.</li><li class="ko"><b>B — Faux.</b> Ils donnent du <b>noir</b> (synthèse soustractive).</li><li class="ok"><b>C — Vrai.</b> Pixels RVB.</li><li class="ko"><b>D — Faux.</b> C'est du rouge (FF = 255 de rouge).</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Le binaire 10110111 :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">est un nombre pair</li><li data-k="B">vaut B7 en hexadécimal</li><li data-k="C">vaut 267 en octal</li><li data-k="D">vaut 183 en décimal</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Son LSB vaut 1 : il est impair.</li><li class="ok"><b>B — Vrai.</b> 1011 = B, 0111 = 7.</li><li class="ok"><b>C — Vrai.</b> Groupes de 3 depuis la droite : 010 110 111 = 2, 6, 7 (vérification : 2 × 64 + 6 × 8 + 7 = 183).</li><li class="ok"><b>D — Vrai.</b> 128 + 32 + 16 + 4 + 2 + 1 = 183.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Niveau 3 · Type examen et pièges</h3></header>
+<p class="consigne">Calculs d'images.</p>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">1</span><span class="q-body">Une image en niveaux de gris de 256 × 256 pixels, codée sur 1 octet par pixel, pèse :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">256 octets</li><li data-k="B">512 octets</li><li data-k="C">65 536 octets, soit 64 Kio</li><li data-k="D">8 Mo</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il faut multiplier les deux dimensions.</li><li class="ko"><b>B — Faux.</b> 256 + 256 n'est pas le nombre de pixels.</li><li class="ok"><b>C — Vrai.</b> 256 × 256 = 65 536.</li><li class="ko"><b>D — Faux.</b> Bien trop.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">2</span><span class="q-body">Passer d'une matrice IRM 64 × 64 à 256 × 256 :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">multiplie le nombre de pixels par 16</li><li data-k="B">donne une image plus détaillée</li><li data-k="C">divise la taille du fichier par 4</li><li data-k="D">ne change rien à la résolution</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> (256/64)² = 4² = 16.</li><li class="ok"><b>B — Vrai.</b> Pixels plus petits.</li><li class="ko"><b>C — Faux.</b> Elle est multipliée.</li><li class="ko"><b>D — Faux.</b> C'est justement la résolution qui augmente.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Tous les mots techniques du cours</h2>
+      </header>
+<dl class="lexique"><div><dt>Base de numération</dt><dd>Nombre de symboles utilisés pour écrire les nombres (2, 8, 10, 16…).</dd></div><div><dt>Binaire</dt><dd>Base 2 (chiffres 0 et 1).</dd><dd class="etym">latin <i>bini</i>, « deux par deux »</dd></div><div><dt>Bit</dt><dd>Chiffre binaire (0 ou 1), plus petite unité d'information.</dd><dd class="etym"><i>binary digit</i></dd></div><div><dt>Code-barres EAN 13</dt><dd>Code 1D à 13 chiffres : pays, fabricant, produit, clé de contrôle.</dd></div><div><dt>Divisions successives</dt><dd>Conversion base 10 → base X en divisant par X et en lisant les restes de bas en haut.</dd></div><div><dt>dpi / ppp</dt><dd>Points par pouce ; 1 pouce = 2,54 cm.</dd><dd class="etym"><i>dots per inch</i></dd></div><div><dt>Hexadécimal</dt><dd>Base 16 (0 à 9 puis A à F).</dd><dd class="etym">grec <i>hex</i>, « six », et latin <i>decem</i>, « dix »</dd></div><div><dt>Kio, Mio, Gio</dt><dd>Préfixes binaires : 2<sup>10</sup>, 2<sup>20</sup>, 2<sup>30</sup> octets.</dd></div><div><dt>LSB / MSB</dt><dd>Bit de poids faible (à droite) / de poids fort (à gauche).</dd><dd class="etym">Least / Most Significant Bit</dd></div><div><dt>Matrice</dt><dd>Tableau de nombres (lignes × colonnes) qui forme l'image.</dd><dd class="etym">latin <i>matrix</i></dd></div><div><dt>Niveau de gris</dt><dd>Valeur d'un pixel en noir et blanc (0 = noir, 255 = blanc sur 8 bits).</dd></div><div><dt>Numérisation</dt><dd>Transformation d'une grandeur continue (image, son) en nombres.</dd></div><div><dt>Octal</dt><dd>Base 8 (0 à 7).</dd><dd class="etym">latin <i>octo</i>, « huit »</dd></div><div><dt>Octet</dt><dd>Groupe de 8 bits ; 256 valeurs.</dd><dd class="etym">anglais <i>byte</i></dd></div><div><dt>Pixel</dt><dd>Plus petit élément d'une image numérique 2D.</dd><dd class="etym"><i>picture element</i></dd></div><div><dt>Poids</dt><dd>Puissance de la base associée à un rang (a<sup>i</sup>).</dd></div><div><dt>Poids fort / poids faible</dt><dd>Chiffre de gauche / de droite d'un nombre.</dd></div><div><dt>QR code</dt><dd>Code bidimensionnel lu par photographie.</dd><dd class="etym"><i>Quick Response</i></dd></div><div><dt>Quartet</dt><dd>Groupe de 4 bits = un chiffre hexadécimal.</dd></div><div><dt>Résolution</dt><dd>Nombre de pixels par unité de longueur (dpi, ppp).</dd></div><div><dt>RVB (RGB)</dt><dd>Codage d'une couleur par ses quantités de rouge, vert et bleu (0 à 255 chacune).</dd></div><div><dt>Soustractions successives</dt><dd>Conversion en retirant les puissances de X de la plus grande à la plus petite.</dd></div><div><dt>Synthèse additive</dt><dd>Mélange de lumières : RVB → blanc (écrans).</dd></div><div><dt>Synthèse soustractive</dt><dd>Superposition de pigments : CMJ → noir (impression).</dd></div><div><dt>Tesla (T)</dt><dd>Unité de champ magnétique ; IRM cliniques à 1,5 ou 3 T.</dd><dd class="etym">du physicien Nikola Tesla</dd></div><div><dt>Voxel</dt><dd>Plus petit élément de volume d'une image 3D.</dd><dd class="etym"><i>volume element</i></dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span>Base X : X symboles, de 0 à X − 1. Binaire (0, 1), octal (0-7), décimal, hexadécimal (0-9, A-F ; A = 10… F = 15).</span></li><li><span><b>N = Σ b<sub>i</sub> a<sup>i</sup></b> : chaque chiffre a un poids ; gauche = poids fort, droite = poids faible.</span></li><li><span>Base X → 10 : on <b>développe</b> (ex. (745)<sub>8</sub> = 485 ; (10110)<sub>2</sub> = 22 ; (5AF)<sub>16</sub> = 1455).</span></li><li><span>Base 10 → X : <b>divisions successives</b>, restes lus <b>de bas en haut</b> (125 = 1111101<sub>2</sub>) ; ou <b>soustractions successives</b> (235 = 353<sub>8</sub>).</span></li><li><span>Binaire ↔ hexa : <b>groupes de 4 bits</b> ; binaire ↔ octal : <b>groupes de 3</b>, à partir de la virgule.</span></li><li><span>Opérations : comme en base 10, avec une retenue dès qu'on atteint la base.</span></li><li><span>Codes-barres EAN 13 (pays, fabricant, produit, clé), codes 2D empilés (PDF417) ou bidimensionnels (QR code, lu par photo).</span></li><li><span><b>Additive</b> (lumières, écrans) : R + V + B = blanc ; <b>soustractive</b> (encres) : C + M + J = noir. Couleur = 3 octets #RRVVBB (#008000 = vert).</span></li><li><span><b>Bit</b> (0/1), <b>quartet</b> (4), <b>octet</b> (8 bits, 256 valeurs), mot (16). LSB = 0 → pair. ko = 10³, Kio = 2<sup>10</sup> = 1 024.</span></li><li><span>Image = <b>matrice de pixels</b> ; niveaux de gris 0-255 ; couleur = 3 matrices. <b>Résolution</b> en dpi/ppp (1 pouce = 2,54 cm) : plus de pixels = plus fin mais plus lourd.</span></li><li><span>Imagerie médicale : corps continu → <b>voxels</b> → numérisation → image discrète ; meilleure avec une matrice plus grande (256 × 256 &gt; 64 × 64) et un champ plus fort (3 T → 7 T → 11,7 T).</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="mesure2.html">← Cours 2 · Lentilles et œil</a>
+      <a href="mesure.html">Retour à Mesure et modélisation →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

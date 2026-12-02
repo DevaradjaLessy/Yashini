@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mesure 1 · La lumière et l&#x27;optique géométrique</title>
+<meta name="description" content="Fiche de révision du CM1 de Mesure et modélisation : nature de la lumière, ondes, fréquence et longueur d&#x27;onde, énergie, indice de réfraction, lois de Snell-Descartes, réflexion totale, fibre optique, objets et images, avec la série A du TD corrigée.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="mesure.html"><span class="brand__mark">RA2</span><span class="brand__sub">Mesures et modélisation</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="mesure.html">Mesure &amp; modélisation</a>
+      <a href="mesure1.html" aria-current="page">1 · Optique</a>
+      <a href="mesure2.html">2 · Lentilles</a>
+      <a href="mesure3.html">3 · Imagerie</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">I · Histoire</a>
+          <ol>
+            <li><a href="#m1-histoire">1.1 Quatre savants</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">II · Nature de la lumière</a>
+          <ol>
+            <li><a href="#m1-deux-optiques">2.1 Rayon ou onde</a></li>
+            <li><a href="#m1-onde">2.2 Période, fréquence, longueur d'onde</a></li>
+            <li><a href="#m1-spectre">2.3 Spectre et énergie</a></li>
+            <li><a href="#m1-indice">2.4 L'indice de réfraction</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie3">III · Propagation</a>
+          <ol>
+            <li><a href="#m1-principes">3.1 Les principes de propagation</a></li>
+            <li><a href="#m1-reflexion">3.2 La réflexion</a></li>
+            <li><a href="#m1-refraction">3.3 La réfraction</a></li>
+            <li><a href="#m1-reflexion-totale">3.4 La réflexion totale</a></li>
+            <li><a href="#m1-fibre">3.5 La fibre optique</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie4">IV · Objets et images</a>
+          <ol>
+            <li><a href="#m1-capteurs">4.1 Les capteurs</a></li>
+            <li><a href="#m1-objets-images">4.2 Objets et images</a></li>
+            <li><a href="#m1-limites">4.3 Les limites</a></li>
+          </ol>
+        </li>
+        <li><a href="#exos">Exercices série A</a></li>
+        <li><a href="#entrainement">QCM pour vérifier que tu maîtrises le cours</a></li>
+        <li><a href="#lexique">Tous les mots techniques du cours</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Cours 1 sur 3 · Mesures et modélisation · CM1 Optique géométrique · Ouadi Beya · 69 diapos</p>
+      <h1>La lumière et l'optique géométrique</h1>
+<p class="lead">Le fil rouge de ce cours, c'est la <b>fibre optique</b> en médecine : un fil de verre fin comme un cheveu qui transporte la lumière dans un endoscope ou un « scalpel laser ». Pour comprendre comment elle marche, il faut savoir ce qu'est la lumière, à quelle vitesse elle va, et comment elle se comporte quand elle change de milieu (réflexion, réfraction, réflexion totale). C'est l'<b>optique géométrique</b>.</p>
+<div class="objectifs">
+<h2>Le plan du cours <span class="src">diapo 3</span></h2>
+<ol><li>Un peu d'histoire et de « philoscience »</li><li>Quelle est la nature de la lumière ?</li><li>Comment se déplace-t-elle ? (lois de Snell-Descartes, réflexion totale, fibre optique)</li><li>Qu'en pense la science moderne ? (objets et images, limites de l'optique géométrique)</li></ol>
+</div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Partie I · diapos 4 à 13</p>
+        <h2>Un peu d'histoire</h2>
+      </header>
+
+      <article class="notion" id="m1-histoire">
+        <h3><span class="num">1.1</span> Quatre savants qui ont changé notre vision du monde <span class="src">diapos 4 à 13</span></h3>
+<p>Le cours commence par une question simple, qui a occupé les savants depuis l'Antiquité : <b>qu'est-ce que la lumière ?</b> Est-ce de la <b>matière</b> (et alors liquide, gazeuse, solide ?) ou autre chose ? Comment se déplace-t-elle ?</p>
+<div class="table-wrap"><table><caption>Les savants cités <span class="src">diapos 6 à 13</span></caption><thead><tr><th>Savant</th><th>Dates</th><th>Ce qu'on retient</th></tr></thead><tbody><tr><td><b>Galilée</b> (italien)</td><td>1564 – 1642</td><td>mathématicien, physicien, astronome ; perfectionne et exploite la <b>lunette astronomique</b> ; défend l'<b>héliocentrisme</b> de Copernic (la Terre tourne autour du Soleil) contre le <b>géocentrisme</b> d'Aristote et Ptolémée ; jugé par l'<b>Inquisition</b> en 1633</td></tr><tr><td><b>Isaac Newton</b> (anglais)</td><td>1642 – 1727</td><td>lois du mouvement, <b>gravitation</b>, calcul infinitésimal : la <b>physique classique</b> (mécanique classique)</td></tr><tr><td><b>Albert Einstein</b></td><td>1879 – 1955</td><td>l'<b>espace-temps</b> : espace et temps sont <b>indissociables</b>, deux versions d'une même entité qui s'influencent l'une l'autre</td></tr><tr><td><b>Nikola Tesla</b> (serbo-américain)</td><td>1856 – 1943</td><td>inventeur et ingénieur, développe le <b>courant alternatif</b> pour transporter l'électricité ; mots clés : <b>énergie, fréquence, vibration, information</b></td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Un savant, une idée : <b>Galilée → la lunette</b>, <b>Newton → la gravitation</b>, <b>Einstein → l'espace-temps</b>, <b>Tesla → le courant alternatif</b>. Ordre de naissance : Galilée (1564), Newton (1642), Tesla (1856), Einstein (1879).</p>
+</div>
+<div class="note plus">
+<p class="tag">Complément hors cours</p>
+<p>Newton est né l'année de la mort de Galilée (1642). Pour l'examen, l'important est la suite des idées : la lunette (Galilée) → les lois du mouvement (Newton) → l'espace-temps (Einstein).</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Partie II · diapos 14 à 34</p>
+        <h2>La nature de la lumière</h2>
+      </header>
+
+      <article class="notion" id="m1-deux-optiques">
+        <h3><span class="num">2.1</span> Rayon ou onde : deux façons de voir la lumière <span class="src">diapos 14 à 16</span></h3>
+<div class="duo">
+<div class="note def">
+<p class="tag">Optique géométrique</p>
+<p>On décrit la lumière comme un ensemble de <b>rayons lumineux</b> indépendants, des droites caractérisées par une <b>direction</b> et une <b>vitesse de propagation</b>. Un faisceau lumineux = un ensemble de rayons.</p>
+<p>C'est le modèle de ce cours.</p>
+</div>
+<div class="note def">
+<p class="tag">Optique ondulatoire</p>
+<p>On décrit la lumière comme une <b>onde électromagnétique</b> : une oscillation. Ce modèle explique des phénomènes que les rayons ne peuvent pas expliquer : les <b>interférences</b> et la <b>diffraction</b>.</p>
+</div>
+</div>
+<ul><li><b>Dans le vide</b>, toute lumière se propage <b>en ligne droite</b> à la vitesse <b>c = 3 × 10<sup>8</sup> m/s</b> : on appelle cette vitesse la <b>célérité</b>.</li><li><b>Dans un milieu homogène</b>, elle se propage aussi en ligne droite, mais à une vitesse qui <b>dépend du milieu</b>. Cette dépendance est caractérisée par l'<b>indice n</b> du milieu.</li></ul>
+      </article>
+      <article class="notion" id="m1-onde">
+        <h3><span class="num">2.2</span> Une onde : période, fréquence, longueur d'onde <span class="src">diapos 17 à 28</span></h3>
+<p>Une onde est une <b>oscillation</b> avec une <b>double périodicité</b> :</p>
+<ul><li><b>temporelle</b> : elle se répète dans le <b>temps</b> avec une <b>période T</b> (en secondes, s). Le nombre de répétitions par seconde est la <b>fréquence f</b> (ou ν, « nu »), en <b>hertz</b> (Hz) ;</li><li><b>spatiale</b> : elle se répète dans l'<b>espace</b> avec une <b>longueur d'onde λ</b> (« lambda », en mètres), la distance parcourue par l'onde pendant une période.</li></ul>
+<div class="note def">
+<p class="tag">Les relations à connaître</p>
+<p><b>f = ν = 1 / T</b> (la fréquence est l'inverse de la période)</p>
+<p><b>vitesse = distance / temps</b> (en m/s) ; pour la lumière : <b>c = λ / T = λ × ν</b></p>
+<p>avec c : célérité (m/s) · λ : longueur d'onde (m) · ν : fréquence (Hz)</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p><b>Plus la fréquence est élevée, plus la longueur d'onde est petite</b> (λ = c / ν : si ν double, λ est divisée par 2).</p>
+</div>
+<div class="table-wrap"><table><caption>Des fréquences de tous les jours <span class="src">diapo 18</span></caption><thead><tr><th>Phénomène</th><th>Fréquence</th></tr></thead><tbody><tr><td>Réseau électrique</td><td>50 Hz</td></tr><tr><td>Œil (fréquence donnée par le cours)</td><td>40 Hz</td></tr><tr><td>Cinéma</td><td>25 images/s</td></tr><tr><td>Réseau 5G</td><td>3 800 MHz</td></tr><tr><td>Cœur</td><td>55 à 85 battements par minute</td></tr><tr><td>Audition humaine</td><td>20 Hz à 20 000 Hz</td></tr><tr><td>Audition du chien</td><td>67 Hz à 47 000 Hz</td></tr><tr><td>Audition du chat</td><td>55 Hz à 79 000 Hz</td></tr></tbody></table></div>
+<div class="note ex">
+<p class="tag">Exemple concret · la lumière et les grandes distances <span class="src">diapos 20 à 22</span></p>
+<ul><li>La lumière du Soleil met environ <b>8 minutes</b> pour atteindre la Terre.</li><li>L'<b>année-lumière</b> (AL) est une <b>distance</b> : celle que parcourt la lumière en une année, environ <b>10 000 milliards de km (10<sup>13</sup> km)</b>.</li><li>Il faut <b>90 000 AL</b> pour traverser notre Galaxie (environ 9 × 10<sup>17</sup> km).</li><li>La Terre tourne autour du Soleil à <b>30 km/s</b> (108 000 km/h). La distance Terre-Lune est d'environ <b>384 000 km</b> : la lumière la parcourt en un peu plus d'<b>une seconde</b>.</li></ul>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>L'<b>année-lumière</b> n'est <b>pas une durée</b> mais une <b>distance</b> (malgré le mot « année »).</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · calculer une longueur d'onde</p>
+<p>Une lumière verte a une fréquence ν = 6 × 10<sup>14</sup> Hz. λ = c / ν = 3 × 10<sup>8</sup> / 6 × 10<sup>14</sup> = 5 × 10<sup>−7</sup> m = <b>500 nm</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="m1-spectre">
+        <h3><span class="num">2.3</span> Le spectre électromagnétique et l'énergie de la lumière <span class="src">diapos 29 à 32</span></h3>
+<p>Le <b>spectre électromagnétique</b> regroupe toutes les ondes électromagnétiques, des ondes radio aux rayons gamma. Il est <b>presque entièrement invisible</b> pour l'œil humain : seule une petite portion, le <b>spectre visible</b>, s'étend du <b>rouge</b> au <b>violet</b> en passant par les couleurs de l'arc-en-ciel (rouge, orange, jaune, vert, bleu, indigo, violet).</p>
+<div class="table-wrap"><table><caption>Le spectre, des grandes aux petites longueurs d'onde (valeurs hors cours)</caption><thead><tr><th>Domaine</th><th>Longueur d'onde</th><th>Exemple en santé</th></tr></thead><tbody><tr><td>Ondes radio</td><td>&gt; 1 m</td><td>IRM (ondes radio dans un champ magnétique)</td></tr><tr><td>Micro-ondes</td><td>1 mm à 1 m</td><td>four, 5G</td></tr><tr><td>Infrarouge</td><td>800 nm à 1 mm</td><td>thermomètre sans contact, caméra thermique</td></tr><tr><td><b>Visible</b></td><td><b>≈ 400 nm (violet) à 800 nm (rouge)</b></td><td>la vision</td></tr><tr><td>Ultraviolet</td><td>10 à 400 nm</td><td>coup de soleil, stérilisation</td></tr><tr><td>Rayons X</td><td>0,01 à 10 nm</td><td>radiographie, scanner</td></tr><tr><td>Rayons γ</td><td>&lt; 0,01 nm</td><td>médecine nucléaire, radiothérapie</td></tr></tbody></table></div>
+<div class="note def">
+<p class="tag">Énergie d'une onde électromagnétique</p>
+<p><b>E = h × ν = h × c / λ</b></p>
+<p>E : énergie en joules (J) · h : <b>constante de Planck</b>, h = 6,62 × 10<sup>−34</sup> J·s · c = 3 × 10<sup>8</sup> m/s · λ en mètres.</p>
+<p>On l'exprime souvent en <b>électronvolts</b> : 1 eV ≈ 1,6 × 10<sup>−19</sup> J, ou en <b>MeV</b> (méga-électronvolt, 10<sup>6</sup> eV).</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p><b>Plus la longueur d'onde est faible, plus la fréquence est élevée, plus l'onde est énergétique</b> et donc <b>nocive pour la santé</b> (UV, rayons X, γ). C'est pour cela qu'on se protège des rayons X mais pas de la lumière visible.</p>
+</div>
+<div class="note nuance">
+<p class="tag">Nuance · la valeur de l'électronvolt</p>
+<p>La diapo 32 écrit 1 eV = 1,62 × 10<sup>−19</sup> J. La valeur exacte est <b>1,602 × 10<sup>−19</sup> J</b> (c'est la charge de l'électron). Utilise 1,6 × 10<sup>−19</sup> J dans tes calculs.</p>
+</div>
+      </article>
+      <article class="notion" id="m1-indice">
+        <h3><span class="num">2.4</span> L'indice de réfraction <span class="src">diapos 33-34 et 46</span></h3>
+<p>Dans un milieu matériel (eau, verre…), la lumière va <b>moins vite</b> que dans le vide. On mesure ce ralentissement par l'<b>indice de réfraction</b> n.</p>
+<div class="note def">
+<p class="tag">Indice de réfraction</p>
+<p><b>n = c / v</b>, avec c la célérité dans le vide (3 × 10<sup>8</sup> m/s) et v la vitesse de la lumière dans le milieu (m/s). n est <b>sans unité</b> et toujours <b>n ≥ 1</b> (n = 1 dans le vide).</p>
+</div>
+<div class="table-wrap"><table><caption>Quelques indices <span class="src">diapo 34</span></caption><thead><tr><th>Milieu</th><th>Indice n</th><th>Vitesse de la lumière</th></tr></thead><tbody><tr><td>Vide (et air, presque)</td><td>1</td><td>3 × 10<sup>8</sup> m/s</td></tr><tr><td>Eau</td><td>1,33 (le cours arrondit à 1,3)</td><td>2,25 × 10<sup>8</sup> m/s</td></tr><tr><td>Verre</td><td>1,5</td><td>2 × 10<sup>8</sup> m/s</td></tr><tr><td>Diamant</td><td>2,42</td><td>1,24 × 10<sup>8</sup> m/s</td></tr></tbody></table></div>
+<p>Les milieux étudiés en optique géométrique sont :</p>
+<ul><li><b>transparents</b> : toute onde qui arrive est au moins en partie transmise ;</li><li><b>homogènes</b> : les propriétés optiques sont les mêmes en tout point ;</li><li><b>isotropes</b> : la lumière se propage de la même façon dans toutes les directions.</li></ul>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>n = c sur v</b> » : plus le milieu est « épais » optiquement (n grand), plus la lumière y est <b>lente</b>. On dit qu'il est plus <b>réfringent</b>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie3">
+      <header>
+        <p class="eyebrow">Partie III · diapos 35 à 55</p>
+        <h2>Comment la lumière se déplace</h2>
+      </header>
+
+      <article class="notion" id="m1-principes">
+        <h3><span class="num">3.1</span> Les trois principes de propagation <span class="src">diapos 35 à 40</span></h3>
+<ol class="steps"><li><span><b>Propagation rectiligne</b> : une source S émet dans toutes les directions ; dans un milieu <b>homogène et isotrope</b>, les rayons sont des <b>droites</b> tant qu'ils ne rencontrent pas d'obstacle.</span></li><li><span><b>Retour inverse de la lumière</b> : que la lumière aille de A vers B ou de B vers A, elle suit <b>la même trajectoire</b>.</span></li><li><span><b>Indépendance des rayons</b> : deux rayons n'interagissent pas ; un rayon ne peut pas en dévier un autre.</span></li></ol>
+<p>Quand un rayon rencontre un obstacle, plusieurs phénomènes peuvent se produire : la <b>diffusion</b> (la lumière repart dans toutes les directions), l'<b>absorption</b> (elle est « mangée » et transformée en chaleur), la <b>réflexion</b> et la <b>réfraction</b>.</p>
+      </article>
+      <article class="notion" id="m1-reflexion">
+        <h3><span class="num">3.2</span> La réflexion <span class="src">diapos 41 à 45</span></h3>
+<div class="note def">
+<p class="tag">Réflexion</p>
+<p>La lumière <b>change brutalement de direction</b> mais <b>reste dans le même milieu</b> de propagation (elle « rebondit »).</p>
+</div>
+<div class="duo">
+<div class="note def">
+<p class="tag">Réflexion métallique</p>
+<p>Sur un <b>miroir plan</b> : une couche de métal déposée sur un support et recouverte de verre. Presque toute la lumière est réfléchie.</p>
+</div>
+<div class="note def">
+<p class="tag">Réflexion vitreuse</p>
+<p>Sur un <b>dioptre</b> (surface de séparation entre deux milieux transparents). Une partie seulement est réfléchie, le reste est <b>transmis</b> (réfracté) : le facteur de réflexion est plus faible.</p>
+</div>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · la vitrine du magasin</p>
+<p>Depuis la rue, devant une vitrine, la réflexion et la réfraction se produisent <b>en même temps</b> : tu vois par <b>réflexion</b> ce qui se passe <b>derrière toi</b>, et par <b>transmission</b> ce qu'il y a <b>dans le magasin</b>.</p>
+</div>
+<div class="note def">
+<p class="tag">Lois de la réflexion (Snell-Descartes)</p>
+<ul><li><b>1ʳᵉ loi</b> : le rayon réfléchi est dans le <b>plan d'incidence</b>, défini par le rayon incident et la <b>normale</b> au dioptre (la droite perpendiculaire à la surface au point d'incidence).</li><li><b>2ᵉ loi</b> : l'angle de réflexion est égal à l'angle d'incidence : <b>i'<sub>1</sub> = −i<sub>1</sub></b> en angles orientés (même valeur, de l'autre côté de la normale).</li></ul>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Les angles se mesurent <b>toujours à partir de la normale</b>, jamais à partir de la surface. Ce sont des grandeurs <b>algébriques</b> : on choisit un sens positif (arbitraire) et on s'y tient.</p>
+</div>
+      </article>
+      <article class="notion" id="m1-refraction">
+        <h3><span class="num">3.3</span> La réfraction et la loi de Snell-Descartes <span class="src">diapos 46 à 51</span></h3>
+<div class="note def">
+<p class="tag">Réfraction</p>
+<p>Changement de <b>direction</b> de la lumière quand elle <b>traverse un dioptre</b>, c'est-à-dire quand elle <b>change de milieu</b> transparent.</p>
+</div>
+<div class="note def">
+<p class="tag">Loi de la réfraction (Snell-Descartes)</p>
+<ul><li>Le rayon réfracté appartient au <b>plan d'incidence</b>.</li><li>Les angles d'incidence i et de réfraction r vérifient : <b>n<sub>1</sub> × sin i = n<sub>2</sub> × sin r</b> (n<sub>1</sub> : indice du milieu 1, n<sub>2</sub> : indice du milieu 2).</li></ul>
+</div>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 520 300" role="img" aria-labelledby="m1-s1-t">
+<title id="m1-s1-t">Rayon incident dans l'air, rayon réfléchi et rayon réfracté dans l'eau, plus proche de la normale</title>
+<defs><marker id="m1-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<rect x="20" y="150" width="480" height="140" class="f-veine-l"/>
+<line x1="20" y1="150" x2="500" y2="150" class="sv-l" style="stroke-width:2"/>
+<line x1="260" y1="20" x2="260" y2="285" class="sv-lt"/>
+<text x="266" y="34" class="sv-ts">normale</text>
+<text x="30" y="40" class="sv-tb">Air · n₁ = 1</text>
+<text x="30" y="278" class="sv-tb">Eau · n₂ = 1,33</text>
+<line x1="140" y1="30" x2="258" y2="148" class="sv-le" marker-end="url(#m1-fl)"/>
+<text x="120" y="80" class="sv-te">rayon incident</text>
+<line x1="262" y1="148" x2="380" y2="30" class="sv-lt" style="stroke:var(--eosine)" marker-end="url(#m1-fl)"/>
+<text x="352" y="80" class="sv-ts">réfléchi (en partie)</text>
+<line x1="260" y1="150" x2="330" y2="280" class="sv-le" marker-end="url(#m1-fl)"/>
+<text x="338" y="250" class="sv-te">rayon réfracté</text>
+<path d="M260 95 A55 55 0 0 0 221 111" class="sv-lh"/>
+<text x="222" y="92" class="sv-th" style="font-size:15px">i</text>
+<path d="M260 205 A55 55 0 0 0 286 199" class="sv-lh"/>
+<text x="266" y="226" class="sv-th" style="font-size:15px">r</text>
+<text x="300" y="185" class="sv-ts">r &lt; i : le rayon se rapproche</text>
+<text x="300" y="201" class="sv-ts">de la normale (n₂ &gt; n₁)</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> La réfraction de l'air vers l'eau : le rayon se rapproche de la normale.</figcaption>
+</figure>
+<div class="table-wrap"><table><caption>Dans quel sens le rayon est-il dévié ? <span class="src">diapos 49-50</span></caption><thead><tr><th>Cas</th><th>Passage</th><th>Effet</th></tr></thead><tbody><tr><td><b>n<sub>1</sub> &lt; n<sub>2</sub></b> (ex. air → eau)</td><td>d'un milieu <b>moins</b> réfringent à un milieu <b>plus</b> réfringent</td><td>le rayon <b>se rapproche de la normale</b> : r &lt; i</td></tr><tr><td><b>n<sub>1</sub> &gt; n<sub>2</sub></b> (ex. eau → air)</td><td>d'un milieu <b>plus</b> réfringent à un milieu <b>moins</b> réfringent</td><td>le rayon <b>s'éloigne de la normale</b> : r &gt; i</td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Plus lent, plus près</b> » : quand la lumière entre dans un milieu où elle va plus lentement (n plus grand), elle se rapproche de la normale.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · la paille et le poisson <span class="src">diapo 47</span></p>
+<p>Une <b>paille</b> plongée dans un verre d'eau paraît <b>brisée</b> à la surface : les rayons venant de la partie immergée sont déviés en sortant de l'eau, et ton cerveau prolonge les rayons en ligne droite. De même, à cause de la réfraction, <b>l'oiseau voit le poisson à un endroit différent</b> de sa position réelle (le poisson paraît moins profond).</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · un calcul de réfraction</p>
+<p>Un rayon passe de l'air (n<sub>1</sub> = 1) dans le verre (n<sub>2</sub> = 1,5) avec i = 30°. sin r = n<sub>1</sub> sin i / n<sub>2</sub> = 1 × 0,5 / 1,5 = 0,333 → <b>r ≈ 19,5°</b>. Le rayon s'est rapproché de la normale.</p>
+</div>
+      </article>
+      <article class="notion" id="m1-reflexion-totale">
+        <h3><span class="num">3.4</span> La réflexion totale <span class="src">diapos 52-53</span></h3>
+<p>Quand la lumière passe d'un milieu <b>plus réfringent</b> à un milieu <b>moins réfringent</b> (n<sub>1</sub> &gt; n<sub>2</sub>), elle s'éloigne de la normale. Si on augmente l'angle d'incidence, l'angle de réfraction atteint <b>90°</b> (le rayon rase la surface) : au-delà, <b>il n'y a plus de rayon réfracté</b>, toute la lumière est réfléchie. C'est la <b>réflexion totale</b>.</p>
+<div class="note def">
+<p class="tag">Angle limite de réflexion totale</p>
+<p>À l'angle limite i<sub>l</sub>, r = 90° (π/2), donc n<sub>1</sub> sin i<sub>l</sub> = n<sub>2</sub> × 1 :</p>
+<p><b>sin i<sub>l</sub> = n<sub>2</sub> / n<sub>1</sub></b> (possible seulement si n<sub>1</sub> &gt; n<sub>2</sub>)</p>
+<p>Si <b>i &gt; i<sub>l</sub></b> : réflexion totale.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · du verre vers l'air</p>
+<p>n<sub>1</sub> = 1,5, n<sub>2</sub> = 1 → sin i<sub>l</sub> = 1/1,5 = 0,667 → <b>i<sub>l</sub> ≈ 41,8°</b>. Un rayon qui arrive dans le verre sur la surface avec un angle de 45° est totalement réfléchi : c'est le principe des <b>prismes à réflexion totale</b> des jumelles.</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>La réflexion totale est <b>impossible</b> quand on passe de l'air vers l'eau ou le verre (n<sub>1</sub> &lt; n<sub>2</sub>) : le rayon réfracté existe toujours. Il faut aller du milieu <b>le plus réfringent</b> vers le <b>moins réfringent</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="m1-fibre">
+        <h3><span class="num">3.5</span> La fibre optique : la réflexion totale au service de la médecine <span class="src">diapos 54 à 60</span></h3>
+<div class="note def">
+<p class="tag">Fibre optique</p>
+<p>Un <b>guide d'onde optique</b> : un cylindre de verre (ou de plastique) qui a la faculté de <b>guider la lumière dans son cœur</b>. Diamètre : environ <b>250 à 400 µm</b>, la grosseur d'un <b>cheveu</b>.</p>
+</div>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 600 190" role="img" aria-labelledby="m1-s2-t">
+<title id="m1-s2-t">Coupe d'une fibre optique : gaine autour du cœur, rayon en zigzag par réflexions totales</title>
+<defs><marker id="m1-fl2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<rect x="20" y="30" width="560" height="130" rx="10" class="sv-box2"/>
+<rect x="20" y="62" width="560" height="66" class="f-veine-l"/>
+<text x="30" y="52" class="sv-ts">gaine : indice n(gaine), plus petit</text>
+<text x="30" y="152" class="sv-ts">gaine</text>
+<text x="455" y="100" class="sv-tb">cœur : n(cœur)</text><text x="455" y="118" class="sv-ts">&gt; n(gaine)</text>
+<polyline points="20,110 90,64 160,126 230,64 300,126 370,64 420,108" class="sv-le" style="fill:none" marker-end="url(#m1-fl2)"/>
+<text x="300" y="182" text-anchor="middle" class="sv-ts">à chaque contact cœur/gaine, i &gt; angle limite → réflexion totale, pas de perte de lumière</text>
+</svg>
+</div>
+<figcaption><b>Schéma 2</b> Dans une fibre optique, le cœur (n<sub>c</sub>) est plus réfringent que la gaine (n<sub>g</sub>) : la lumière avance par réflexions totales successives.</figcaption>
+</figure>
+<ul><li><b>Profil d'indice</b> : on représente l'indice n en fonction de la distance r à l'axe de la fibre, n(r). Pour que la propagation soit possible dans la fibre, il faut <b>n<sub>cœur</sub> &gt; n<sub>gaine</sub></b>.</li><li>Principe : des <b>réflexions totales successives</b> au sein du cœur <b>canalisent</b> le flux lumineux (comme dans la « fontaine laser », où la lumière suit un jet d'eau).</li></ul>
+<div class="table-wrap"><table><caption>À quoi servent les fibres optiques <span class="src">diapos 56 à 58</span></caption><thead><tr><th>Domaine</th><th>Application</th></tr></thead><tbody><tr><td><b>Éclairage</b></td><td>lampes, décoration</td></tr><tr><td><b>Télécommunications</b></td><td>Internet à très haut débit</td></tr><tr><td><b>Mesures</b></td><td>capteurs : on mesure ce qui modifie l'onde dans la fibre (température, pression, déplacement) ; exemple : le <b>thermomètre réparti à fibre optique à effet Raman</b></td></tr><tr><td><b>Médecine</b></td><td><b>endoscopie</b> (voir dans le corps) ; <b>scalpel optique</b> : une fibre transporte les impulsions d'un <b>laser</b>, l'extrémité de l'endoscope devient un outil chirurgical pour <b>pulvériser les calculs rénaux</b>, <b>découper une tumeur</b>, <b>réparer une rétine</b></td></tr></tbody></table></div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie4">
+      <header>
+        <p class="eyebrow">Partie IV · diapos 61 à 69</p>
+        <h2>Capteurs, objets et images</h2>
+      </header>
+
+      <article class="notion" id="m1-capteurs">
+        <h3><span class="num">4.1</span> Les capteurs de la lumière <span class="src">diapos 61-62</span></h3>
+<ul><li><b>Capteur naturel</b> : l'<b>œil</b>. Les rayons lumineux sont absorbés par des récepteurs (la rétine) qui mesurent l'intensité et les informations apportées (fréquence, longueur d'onde, énergie). L'information passe par le <b>nerf optique</b> jusqu'au <b>cerveau</b>, qui identifie la source.</li><li><b>Capteurs artificiels</b> : le <b>capteur CCD</b> des caméras, téléphones, appareils photo et télescopes ; les écrans (TV, cinéma). Le signal est traité par informatique : c'est le <b>traitement du signal et de l'image</b> (voir le <a href="mesure3.html">cours 3</a>).</li></ul>
+      </article>
+      <article class="notion" id="m1-objets-images">
+        <h3><span class="num">4.2</span> Système optique, stigmatisme, objets et images réels ou virtuels <span class="src">diapos 63 à 67</span></h3>
+<p>Une source de lumière peut se décomposer en une <b>infinité de sources ponctuelles</b> qui émettent des rayons dans toutes les directions.</p>
+<div class="note def">
+<p class="tag">Système optique centré</p>
+<p>Système fait d'éléments <b>transparents</b> (dioptres, lentilles) ou <b>réfléchissants</b> (miroirs), qui possède un <b>axe de symétrie de révolution</b> : l'<b>axe optique</b>. Il transforme un rayon incident en un rayon <b>émergent</b> dans une autre direction.</p>
+</div>
+<div class="note def">
+<p class="tag">Stigmatisme</p>
+<p>Un système est <dfn>stigmatique</dfn> pour un point A si tous les rayons issus de A ressortent en passant (eux ou leurs prolongements) par <b>un même point A'</b> : A' est l'<b>image</b> de A.</p>
+</div>
+<div class="table-wrap"><table><caption>Réel ou virtuel ? <span class="src">diapos 65 à 67</span></caption><thead><tr><th>Cas</th><th>Ce qui se passe</th><th>Comment le reconnaître</th></tr></thead><tbody><tr><td><b>Objet réel</b></td><td>les rayons partent vraiment de A, <b>avant</b> le système</td><td>on peut le toucher</td></tr><tr><td><b>Image réelle</b></td><td>les rayons émergents <b>convergent vraiment</b> en A'</td><td>on peut la <b>recueillir sur un écran</b> (ou une plaque photosensible) sans autre système</td></tr><tr><td><b>Image virtuelle</b></td><td>les rayons émergents <b>semblent provenir</b> de A' : ce sont leurs <b>prolongements</b> qui s'y coupent</td><td>on ne peut <b>pas</b> la capter sur un écran, mais on la <b>voit à l'œil</b> (image dans un miroir, dans une loupe)</td></tr><tr><td><b>Objet virtuel</b></td><td>les rayons arrivent en convergeant vers un point A situé <b>dans ou derrière</b> le système</td><td>cas des systèmes à plusieurs lentilles</td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Réel = Recueilli sur un écran</b> ; <b>Virtuel = Vu seulement</b> ». Sur un schéma, les prolongements (trajets que la lumière ne suit pas vraiment) se dessinent en <b>pointillés</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="m1-limites">
+        <h3><span class="num">4.3</span> Les limites de l'optique géométrique <span class="src">diapos 68-69</span></h3>
+<p>L'optique géométrique ne peut pas tout expliquer : quand la lumière passe par une ouverture très petite, elle « s'étale » au lieu d'aller en ligne droite : c'est la <b>diffraction</b>. Pour l'expliquer, il faut l'<b>optique ondulatoire</b>, qui considère la lumière comme une <b>onde électromagnétique</b> et étudie les <b>interférences</b> et la <b>diffraction</b>.</p>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>L'optique géométrique ne <b>s'oppose</b> pas à l'optique ondulatoire : c'est une <b>approximation</b> valable quand les objets sont grands devant la longueur d'onde. La lumière est à la fois décrite comme un rayon (optique géométrique) et comme une onde (optique ondulatoire).</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="exos">
+      <header>
+        <p class="eyebrow">Exercices du TD · série A</p>
+        <h2>Réflexion, réfraction, réflexion totale : corrigés</h2>
+      </header>
+<div class="serie" id="serie-td-a">
+<header><h3>Série A · Concepts de l'optique géométrique (TD 1)</h3></header>
+<p class="consigne">Fais le schéma et le calcul avant d'ouvrir la solution.</p>
+<div class="qc">
+<p class="q"><span class="qn">A.1.1</span><span class="q-body">Énergie de dissociation. L'énergie de dissociation de la molécule CO est de 11 eV. Quelle est la fréquence minimale f<sub>min</sub> et la longueur d'onde maximale λ<sub>max</sub> du rayonnement capable de casser cette molécule ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>Étape 1 — Convertir</b> : E = 11 × 1,6 × 10<sup>−19</sup> = 1,76 × 10<sup>−18</sup> J.</p>
+<p><b>Étape 2 — Fréquence</b> : E = h × f → f<sub>min</sub> = E / h = 1,76 × 10<sup>−18</sup> / 6,62 × 10<sup>−34</sup> ≈ <b>2,7 × 10<sup>15</sup> Hz</b>.</p>
+<p><b>Étape 3 — Longueur d'onde</b> : λ<sub>max</sub> = c / f<sub>min</sub> = 3 × 10<sup>8</sup> / 2,7 × 10<sup>15</sup> ≈ <b>1,1 × 10<sup>−7</sup> m = 110 nm</b> (ultraviolet).</p>
+<p><b>Pourquoi « minimale » et « maximale » ?</b> Il faut <b>au moins</b> 11 eV : une fréquence plus grande (λ plus petite) apporte encore plus d'énergie.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">A.1.2</span><span class="q-body">Réfraction. À quel angle au-dessus de l'horizon se trouve le Soleil si ses rayons font, sous l'eau, un angle de 40° avec la verticale ? (n<sub>eau</sub> = 1,33)</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Sous l'eau, l'angle de réfraction est r = 40° (mesuré depuis la verticale = la normale).</p>
+<p>Snell-Descartes : 1 × sin i = 1,33 × sin 40° = 1,33 × 0,643 = 0,855 → <b>i ≈ 58,7°</b> par rapport à la verticale.</p>
+<p>Hauteur du Soleil au-dessus de l'horizon : 90° − 58,7° ≈ <b>31,3°</b>.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">A.1.3</span><span class="q-body">Réflexion totale avec un prisme à 45°. Quel doit être l'indice minimal d'un prisme à 45° pour être utilisé en réflexion totale ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Le rayon arrive sur la face arrière (l'hypoténuse) avec un angle d'incidence de <b>45°</b>. Pour une réflexion totale, il faut i ≥ i<sub>l</sub>, donc sin 45° ≥ 1 / n.</p>
+<p>n ≥ 1 / sin 45° = <b>√2 ≈ 1,41</b>. Le verre ordinaire (n = 1,5) convient.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">A.2</span><span class="q-body">Le filtre chromatique. Un rayon contient du rouge et du violet et se propage dans un verre (n<sub>r</sub> = 1,595 ; n<sub>v</sub> = 1,625) vers l'air. 1) Calcule les angles de réflexion totale α<sub>r</sub> et α<sub>v</sub>. 2) Quelles couleurs sortent dans l'air pour i = 35° ? 3) Pour i = 38,5° ? 4) Intérêt ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>1)</b> sin α = 1/n : α<sub>r</sub> = arcsin(1/1,595) ≈ <b>38,8°</b> ; α<sub>v</sub> = arcsin(1/1,625) ≈ <b>38,0°</b>.</p>
+<p><b>2)</b> i = 35° est inférieur aux deux angles limites : les deux couleurs sont réfractées → on voit <b>rouge et violet</b> dans l'air.</p>
+<p><b>3)</b> i = 38,5° : plus grand que α<sub>v</sub> (38,0°) → le violet est <b>totalement réfléchi</b> ; plus petit que α<sub>r</sub> (38,8°) → le rouge sort. On ne voit <b>que du rouge</b>.</p>
+<p><b>4)</b> Ce montage <b>sépare les couleurs</b> : c'est un <b>filtre</b>. L'indice dépend de la couleur (le violet est plus dévié que le rouge) : c'est la <b>dispersion</b>.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">A.4</span><span class="q-body">Indice de Brewster. Un dioptre sépare deux milieux n<sub>1</sub> et n<sub>2</sub>. Le rayon réfracté est perpendiculaire au rayon réfléchi. Montre que i + r = 90° puis que tan i<sub>B</sub> = n<sub>2</sub>/n<sub>1</sub>.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>i + r = 90°</b> : le rayon réfléchi fait l'angle i avec la normale, le réfracté l'angle r de l'autre côté ; s'ils sont perpendiculaires, i + 90° + r = 180° le long de la surface, donc i + r = 90°.</p>
+<p><b>Snell-Descartes</b> : n<sub>1</sub> sin i = n<sub>2</sub> sin r = n<sub>2</sub> sin(90° − i) = n<sub>2</sub> cos i → <b>tan i<sub>B</sub> = n<sub>2</sub> / n<sub>1</sub></b>.</p>
+<p>Exemple : air → verre (1,5) : i<sub>B</sub> = arctan 1,5 ≈ 56,3°. (Complément : à cette incidence, la lumière réfléchie est polarisée ; c'est le principe des lunettes polarisantes.)</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">A.5</span><span class="q-body">Le mirage chaud. Au-dessus d'une route très chaude, un rayon qui arrive avec un angle d'incidence supérieur à 89° est totalement réfléchi. 1) L'indice de l'air surchauffé est-il plus petit ou plus grand ? 2) Calcule-le (n<sub>air</sub> = 1,000293). 3) À quelle distance D doit se tenir une personne de 1,65 m pour voir le mirage ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>1)</b> La réflexion totale n'existe que vers un milieu <b>moins réfringent</b> : l'air chaud a un indice <b>plus petit</b>.</p>
+<p><b>2)</b> L'angle limite vaut 89° : sin 89° = n<sub>chaud</sub> / n<sub>air</sub> → n<sub>chaud</sub> = 1,000293 × sin 89° ≈ <b>1,000141</b>.</p>
+<p><b>3)</b> Le rayon qui arrive dans l'œil fait 89° avec la verticale : D = h × tan 89° = 1,65 × 57,3 ≈ <b>95 m</b>. Le mirage (le ciel « reflété » comme une flaque d'eau) se voit loin devant.</p>
+</div></details>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>QCM pour vérifier que tu maîtrises le cours</h2>
+      </header>
+<div class="serie" id="serie-n1">
+<header><h3>Niveau 1 · Les bases</h3></header>
+<p class="consigne">Définitions et formules.</p>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">1</span><span class="q-body">L'indice de réfraction d'un milieu :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">est toujours inférieur à 1</li><li data-k="B">vaut n = c / v</li><li data-k="C">est sans unité</li><li data-k="D">vaut 1,5 pour l'eau</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> n ≥ 1 : la lumière ne va jamais plus vite que dans le vide.</li><li class="ok"><b>B — Vrai.</b> Définition.</li><li class="ok"><b>C — Vrai.</b> Rapport de deux vitesses.</li><li class="ko"><b>D — Faux.</b> Eau : 1,33 ; verre : 1,5.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Pour une onde :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">la fréquence est l'inverse de la période</li><li data-k="B">la longueur d'onde s'exprime en hertz</li><li data-k="C">plus la fréquence est élevée, plus la longueur d'onde est grande</li><li data-k="D">c = λ × ν pour la lumière</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> f = 1/T.</li><li class="ko"><b>B — Faux.</b> Elle s'exprime en mètres.</li><li class="ko"><b>C — Faux.</b> C'est l'inverse : λ = c/ν.</li><li class="ok"><b>D — Vrai.</b> Relation du cours.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">3</span><span class="q-body">L'année-lumière est :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">une durée d'un an</li><li data-k="B">la vitesse de la lumière</li><li data-k="C">la distance parcourue par la lumière en un an, environ 10<sup>13</sup> km</li><li data-k="D">le temps que met la lumière du Soleil pour arriver sur Terre</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est une distance.</li><li class="ko"><b>B — Faux.</b> Non.</li><li class="ok"><b>C — Vrai.</b> Définition.</li><li class="ko"><b>D — Faux.</b> C'est environ 8 minutes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">4</span><span class="q-body">Une image réelle :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">peut être recueillie sur un écran</li><li data-k="B">est le point où les rayons émergents convergent vraiment</li><li data-k="C">est formée par les prolongements des rayons</li><li data-k="D">ne peut être vue que dans un miroir plan</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Définition pratique du cours.</li><li class="ok"><b>B — Vrai.</b> Pas seulement leurs prolongements.</li><li class="ko"><b>C — Faux.</b> C'est l'image virtuelle.</li><li class="ko"><b>D — Faux.</b> Le miroir plan donne une image virtuelle.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n2">
+<header><h3>Niveau 2 · Comprendre</h3></header>
+<p class="consigne">Appliquer Snell-Descartes.</p>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">1</span><span class="q-body">Un rayon passe du verre (n = 1,5) à l'air (n = 1) :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">il se rapproche de la normale</li><li data-k="B">il peut subir une réflexion totale</li><li data-k="C">l'angle limite vaut 30°</li><li data-k="D">pour i = 50°, il n'y a pas de rayon réfracté</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Vers un milieu moins réfringent, il s'en éloigne.</li><li class="ok"><b>B — Vrai.</b> n<sub>1</sub> &gt; n<sub>2</sub>.</li><li class="ko"><b>C — Faux.</b> sin i<sub>l</sub> = 1/1,5 → 41,8°.</li><li class="ok"><b>D — Vrai.</b> 50° &gt; 41,8°.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">2</span><span class="q-body">Une lumière de longueur d'onde 300 nm par rapport à une lumière de 600 nm :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">a une fréquence 2 fois plus petite</li><li data-k="B">est moins énergétique</li><li data-k="C">transporte des photons 2 fois plus énergétiques</li><li data-k="D">est visible</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> 2 fois plus <b>grande</b>.</li><li class="ko"><b>B — Faux.</b> E = hc/λ : λ plus petite → plus d'énergie.</li><li class="ok"><b>C — Vrai.</b> E est inversement proportionnelle à λ.</li><li class="ko"><b>D — Faux.</b> 300 nm est dans l'ultraviolet.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Dans une fibre optique :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">l'indice du cœur est supérieur à celui de la gaine</li><li data-k="B">la lumière est guidée par réfractions successives</li><li data-k="C">le diamètre est proche de celui d'un cheveu</li><li data-k="D">on peut transporter un laser pour pulvériser un calcul rénal</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Condition pour la réflexion totale.</li><li class="ko"><b>B — Faux.</b> Par <b>réflexions totales</b> successives.</li><li class="ok"><b>C — Vrai.</b> 250 à 400 µm.</li><li class="ok"><b>D — Vrai.</b> Le scalpel optique.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Niveau 3 · Type examen et pièges</h3></header>
+<p class="consigne">Calculs complets.</p>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">1</span><span class="q-body">Dans l'eau (n = 1,33), la vitesse de la lumière vaut environ :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">4 × 10<sup>8</sup> m/s</li><li data-k="B">2,25 × 10<sup>8</sup> m/s</li><li data-k="C">3 × 10<sup>8</sup> m/s</li><li data-k="D">1,33 × 10<sup>8</sup> m/s</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elle serait plus rapide que dans le vide.</li><li class="ok"><b>B — Vrai.</b> v = c/n = 3 × 10<sup>8</sup>/1,33.</li><li class="ko"><b>C — Faux.</b> C'est la vitesse dans le vide.</li><li class="ko"><b>D — Faux.</b> Il faut diviser c par n, pas remplacer.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Un rayon passe de l'air dans l'eau (n = 1,33) avec un angle d'incidence de 60° :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">sin r = sin 60° / 1,33 ≈ 0,65</li><li data-k="B">r ≈ 60°</li><li data-k="C">il y a réflexion totale</li><li data-k="D">r ≈ 40,6°, le rayon se rapproche de la normale</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> n<sub>1</sub> sin i = n<sub>2</sub> sin r.</li><li class="ko"><b>B — Faux.</b> Le rayon est dévié.</li><li class="ko"><b>C — Faux.</b> Impossible de l'air vers l'eau.</li><li class="ok"><b>D — Vrai.</b> arcsin 0,65 ≈ 40,6°.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C,D">
+<p class="q"><span class="qn">3</span><span class="q-body">On regarde un poisson depuis le bord d'un bassin :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">on le voit exactement là où il est</li><li data-k="B">son image est réelle</li><li data-k="C">il paraît moins profond qu'il ne l'est</li><li data-k="D">le phénomène en cause est la réfraction</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> La réfraction déplace l'image.</li><li class="ko"><b>B — Faux.</b> Les rayons qui arrivent à l'œil semblent venir d'un point : image virtuelle.</li><li class="ok"><b>C — Vrai.</b> Les rayons s'éloignent de la normale en sortant de l'eau.</li><li class="ok"><b>D — Vrai.</b> Changement de milieu eau → air.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Tous les mots techniques du cours</h2>
+      </header>
+<dl class="lexique"><div><dt>Absorption</dt><dd>Lumière captée par la matière et transformée (en chaleur).</dd></div><div><dt>Angle limite</dt><dd>sin i<sub>l</sub> = n<sub>2</sub>/n<sub>1</sub>.</dd></div><div><dt>Année-lumière</dt><dd>Distance parcourue par la lumière en un an (≈ 10<sup>13</sup> km).</dd></div><div><dt>Capteur CCD</dt><dd>Capteur électronique d'image des caméras et appareils photo.</dd></div><div><dt>Célérité (c)</dt><dd>Vitesse de la lumière dans le vide : 3 × 10<sup>8</sup> m/s.</dd><dd class="etym">latin <i>celer</i>, « rapide »</dd></div><div><dt>Constante de Planck (h)</dt><dd>6,62 × 10<sup>−34</sup> J·s ; relie énergie et fréquence : E = hν.</dd></div><div><dt>Diffraction</dt><dd>Étalement de la lumière à travers une petite ouverture ; limite de l'optique géométrique.</dd><dd class="etym">latin <i>diffringere</i>, « briser en morceaux »</dd></div><div><dt>Diffusion</dt><dd>Lumière renvoyée dans toutes les directions par un obstacle.</dd></div><div><dt>Dioptre</dt><dd>Surface de séparation entre deux milieux transparents.</dd><dd class="etym">grec <i>dioptron</i>, « ce qui permet de voir à travers »</dd></div><div><dt>Électronvolt (eV)</dt><dd>Unité d'énergie : 1 eV ≈ 1,6 × 10<sup>−19</sup> J.</dd></div><div><dt>Fibre optique</dt><dd>Guide d'onde en verre : cœur plus réfringent que la gaine, lumière guidée par réflexions totales.</dd></div><div><dt>Fréquence (f, ν)</dt><dd>Nombre d'oscillations par seconde, en hertz : f = 1/T.</dd><dd class="etym">du physicien Heinrich Hertz</dd></div><div><dt>Image réelle / virtuelle</dt><dd>Captable sur un écran / formée par les prolongements des rayons, visible seulement à l'œil.</dd></div><div><dt>Indice de réfraction (n)</dt><dd>n = c/v, sans unité, ≥ 1.</dd></div><div><dt>Lois de Snell-Descartes</dt><dd>Lois de la réflexion et de la réfraction.</dd></div><div><dt>Longueur d'onde (λ)</dt><dd>Distance parcourue par l'onde pendant une période, en mètres : λ = c/ν.</dd></div><div><dt>Milieu homogène / isotrope</dt><dd>Mêmes propriétés en tout point / dans toutes les directions.</dd></div><div><dt>Normale</dt><dd>Droite perpendiculaire au dioptre au point d'incidence ; les angles se mesurent à partir d'elle.</dd></div><div><dt>Onde électromagnétique</dt><dd>Oscillation qui se propage, même dans le vide ; la lumière en est une.</dd></div><div><dt>Optique géométrique</dt><dd>Étude de la lumière décrite par des rayons rectilignes.</dd><dd class="etym">grec <i>optikos</i>, « relatif à la vue »</dd></div><div><dt>Optique ondulatoire</dt><dd>Étude de la lumière décrite comme une onde (interférences, diffraction).</dd></div><div><dt>Période (T)</dt><dd>Durée d'une oscillation, en secondes.</dd></div><div><dt>Plan d'incidence</dt><dd>Plan contenant le rayon incident et la normale.</dd></div><div><dt>Rayon lumineux</dt><dd>Droite qui représente le trajet de la lumière, avec une direction et une vitesse.</dd></div><div><dt>Réflexion</dt><dd>La lumière change de direction en restant dans le même milieu.</dd></div><div><dt>Réflexion totale</dt><dd>Absence de rayon réfracté quand i dépasse l'angle limite (n<sub>1</sub> &gt; n<sub>2</sub>).</dd></div><div><dt>Réfraction</dt><dd>Déviation de la lumière quand elle change de milieu : n<sub>1</sub> sin i = n<sub>2</sub> sin r.</dd></div><div><dt>Réfringent</dt><dd>Se dit d'un milieu qui ralentit et dévie la lumière ; plus n est grand, plus il est réfringent.</dd><dd class="etym">latin <i>refringere</i>, « briser »</dd></div><div><dt>Spectre visible</dt><dd>Petite partie du spectre électromagnétique visible par l'œil, du rouge au violet (≈ 400-800 nm).</dd><dd class="etym">latin <i>spectrum</i>, « image »</dd></div><div><dt>Stigmatisme</dt><dd>Tous les rayons issus d'un point A passent par un même point image A'.</dd><dd class="etym">grec <i>stigma</i>, « point »</dd></div><div><dt>Système optique centré</dt><dd>Système de dioptres ou miroirs avec un axe de symétrie (axe optique).</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span>Lumière = <b>rayons</b> (optique géométrique) ou <b>onde électromagnétique</b> (optique ondulatoire : interférences, diffraction).</span></li><li><span>Dans le vide : ligne droite à <b>c = 3 × 10<sup>8</sup> m/s</b> (célérité). Dans un milieu : plus lentement, <b>n = c / v ≥ 1</b> (eau 1,33 ; verre 1,5 ; diamant 2,42).</span></li><li><span>Onde : <b>T</b> (s), <b>f = 1/T</b> (Hz), <b>λ</b> (m), <b>c = λν</b> ; fréquence ↑ ⇔ λ ↓.</span></li><li><span><b>E = hν = hc/λ</b> (h = 6,62 × 10<sup>−34</sup> J·s ; 1 eV ≈ 1,6 × 10<sup>−19</sup> J) : λ petite = onde énergétique = dangereuse.</span></li><li><span>Visible : du rouge au violet, petite partie du spectre. Année-lumière = <b>distance</b> (≈ 10<sup>13</sup> km).</span></li><li><span>Principes : propagation <b>rectiligne</b> (milieu homogène et isotrope), <b>retour inverse</b>, <b>indépendance</b> des rayons. Obstacle : diffusion, absorption, réflexion, réfraction.</span></li><li><span><b>Réflexion</b> : même milieu ; métallique (miroir) ou vitreuse (dioptre) ; rayon réfléchi dans le plan d'incidence, <b>i' = −i</b>, angles mesurés depuis la <b>normale</b>.</span></li><li><span><b>Réfraction</b> : <b>n<sub>1</sub> sin i = n<sub>2</sub> sin r</b> ; vers plus réfringent → se rapproche de la normale ; vers moins réfringent → s'en éloigne.</span></li><li><span><b>Réflexion totale</b> si n<sub>1</sub> &gt; n<sub>2</sub> et i &gt; i<sub>l</sub>, avec <b>sin i<sub>l</sub> = n<sub>2</sub>/n<sub>1</sub></b>.</span></li><li><span><b>Fibre optique</b> : cœur (n<sub>c</sub>) &gt; gaine (n<sub>g</sub>), réflexions totales successives ; 250-400 µm ; endoscopie, scalpel laser (calculs rénaux, tumeur, rétine), télécoms, capteurs (thermomètre Raman).</span></li><li><span>Système <b>stigmatique</b> : tous les rayons de A passent par A'. Image <b>réelle</b> = sur un écran ; <b>virtuelle</b> = prolongements, vue à l'œil.</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="mesure.html">← Mesure et modélisation</a>
+      <a href="mesure2.html">Cours 2 · Lentilles, œil et instruments →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

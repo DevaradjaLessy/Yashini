@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#F3E6FA"/>
+  <circle cx="160" cy="95" r="84" fill="#FAF3FD"/>
+  <!-- Le cycle benzène -->
+  <polygon points="160,30 216,62 216,126 160,158 104,126 104,62" fill="#fff" stroke="#7A4FB5" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="160" cy="94" r="36" fill="none" stroke="#7A4FB5" stroke-width="5"/>
+  <path d="M216 62l40-22M104 62l-40-22M160 158v24" stroke="#7A4FB5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="264" cy="36" r="12" fill="#F0655A"/><circle cx="56" cy="36" r="12" fill="#3FA7C9"/>
+</svg>

@@ -1,0 +1,449 @@
+---
+fichier: mesure1.html
+titre: Mesure 1 · La lumière et l'optique géométrique
+description: Fiche de révision du CM1 de Mesure et modélisation : nature de la lumière, ondes, fréquence et longueur d'onde, énergie, indice de réfraction, lois de Snell-Descartes, réflexion totale, fibre optique, objets et images, avec la série A du TD corrigée.
+matiere: mesure
+eyebrow: Cours 1 sur 3 · Mesures et modélisation · CM1 Optique géométrique · Ouadi Beya · 69 diapos
+h1: La lumière et l'optique géométrique
+precedent: mesure.html | ← Mesure et modélisation
+suivant: mesure2.html | Cours 2 · Lentilles, œil et instruments →
+---
+!lead Le fil rouge de ce cours, c'est la **fibre optique** en médecine : un fil de verre fin comme un cheveu qui transporte la lumière dans un endoscope ou un « scalpel laser ». Pour comprendre comment elle marche, il faut savoir ce qu'est la lumière, à quelle vitesse elle va, et comment elle se comporte quand elle change de milieu (réflexion, réfraction, réflexion totale). C'est l'**optique géométrique**.
+:::objectifs Le plan du cours [[diapo 3]]
+1. Un peu d'histoire et de « philoscience »
+2. Quelle est la nature de la lumière ?
+3. Comment se déplace-t-elle ? (lois de Snell-Descartes, réflexion totale, fibre optique)
+4. Qu'en pense la science moderne ? (objets et images, limites de l'optique géométrique)
+:::
+
+== partie1 | Partie I · diapos 4 à 13 | Un peu d'histoire | I · Histoire
+
+=== m1-histoire | 1.1 | Quatre savants qui ont changé notre vision du monde | diapos 4 à 13 | Quatre savants
+Le cours commence par une question simple, qui a occupé les savants depuis l'Antiquité : **qu'est-ce que la lumière ?** Est-ce de la **matière** (et alors liquide, gazeuse, solide ?) ou autre chose ? Comment se déplace-t-elle ?
+:::table Les savants cités [[diapos 6 à 13]]
+Savant | Dates | Ce qu'on retient
+**Galilée** (italien) | 1564 – 1642 | mathématicien, physicien, astronome ; perfectionne et exploite la **lunette astronomique** ; défend l'**héliocentrisme** de Copernic (la Terre tourne autour du Soleil) contre le **géocentrisme** d'Aristote et Ptolémée ; jugé par l'**Inquisition** en 1633
+**Isaac Newton** (anglais) | 1642 – 1727 | lois du mouvement, **gravitation**, calcul infinitésimal : la **physique classique** (mécanique classique)
+**Albert Einstein** | 1879 – 1955 | l'**espace-temps** : espace et temps sont **indissociables**, deux versions d'une même entité qui s'influencent l'une l'autre
+**Nikola Tesla** (serbo-américain) | 1856 – 1943 | inventeur et ingénieur, développe le **courant alternatif** pour transporter l'électricité ; mots clés : **énergie, fréquence, vibration, information**
+:::
+:::mnemo
+Un savant, une idée : **Galilée → la lunette**, **Newton → la gravitation**, **Einstein → l'espace-temps**, **Tesla → le courant alternatif**. Ordre de naissance : Galilée (1564), Newton (1642), Tesla (1856), Einstein (1879).
+:::
+:::plus | Complément hors cours
+Newton est né l'année de la mort de Galilée (1642). Pour l'examen, l'important est la suite des idées : la lunette (Galilée) → les lois du mouvement (Newton) → l'espace-temps (Einstein).
+:::
+
+== partie2 | Partie II · diapos 14 à 34 | La nature de la lumière | II · Nature de la lumière
+
+=== m1-deux-optiques | 2.1 | Rayon ou onde : deux façons de voir la lumière | diapos 14 à 16 | Rayon ou onde
+:::duo
+:::def | Optique géométrique
+On décrit la lumière comme un ensemble de **rayons lumineux** indépendants, des droites caractérisées par une **direction** et une **vitesse de propagation**. Un faisceau lumineux = un ensemble de rayons.
+C'est le modèle de ce cours.
+:::
+:::def | Optique ondulatoire
+On décrit la lumière comme une **onde électromagnétique** : une oscillation. Ce modèle explique des phénomènes que les rayons ne peuvent pas expliquer : les **interférences** et la **diffraction**.
+:::
+:::
+- **Dans le vide**, toute lumière se propage **en ligne droite** à la vitesse **c = 3 × 10^{8} m/s** : on appelle cette vitesse la **célérité**.
+- **Dans un milieu homogène**, elle se propage aussi en ligne droite, mais à une vitesse qui **dépend du milieu**. Cette dépendance est caractérisée par l'**indice n** du milieu.
+
+=== m1-onde | 2.2 | Une onde : période, fréquence, longueur d'onde | diapos 17 à 28 | Période, fréquence, longueur d'onde
+Une onde est une **oscillation** avec une **double périodicité** :
+- **temporelle** : elle se répète dans le **temps** avec une **période T** (en secondes, s). Le nombre de répétitions par seconde est la **fréquence f** (ou ν, « nu »), en **hertz** (Hz) ;
+- **spatiale** : elle se répète dans l'**espace** avec une **longueur d'onde λ** (« lambda », en mètres), la distance parcourue par l'onde pendant une période.
+:::def | Les relations à connaître
+<p>**f = ν = 1 / T** (la fréquence est l'inverse de la période)</p>
+<p>**vitesse = distance / temps** (en m/s) ; pour la lumière : **c = λ / T = λ × ν**</p>
+<p>avec c : célérité (m/s) · λ : longueur d'onde (m) · ν : fréquence (Hz)</p>
+:::
+:::retenir
+**Plus la fréquence est élevée, plus la longueur d'onde est petite** (λ = c / ν : si ν double, λ est divisée par 2).
+:::
+:::table Des fréquences de tous les jours [[diapo 18]]
+Phénomène | Fréquence
+Réseau électrique | 50 Hz
+Œil (fréquence donnée par le cours) | 40 Hz
+Cinéma | 25 images/s
+Réseau 5G | 3 800 MHz
+Cœur | 55 à 85 battements par minute
+Audition humaine | 20 Hz à 20 000 Hz
+Audition du chien | 67 Hz à 47 000 Hz
+Audition du chat | 55 Hz à 79 000 Hz
+:::
+:::ex | Exemple concret · la lumière et les grandes distances [[diapos 20 à 22]]
+- La lumière du Soleil met environ **8 minutes** pour atteindre la Terre.
+- L'**année-lumière** (AL) est une **distance** : celle que parcourt la lumière en une année, environ **10 000 milliards de km (10^{13} km)**.
+- Il faut **90 000 AL** pour traverser notre Galaxie (environ 9 × 10^{17} km).
+- La Terre tourne autour du Soleil à **30 km/s** (108 000 km/h). La distance Terre-Lune est d'environ **384 000 km** : la lumière la parcourt en un peu plus d'**une seconde**.
+:::
+:::piege
+L'**année-lumière** n'est **pas une durée** mais une **distance** (malgré le mot « année »).
+:::
+:::ex | Exemple concret · calculer une longueur d'onde
+Une lumière verte a une fréquence ν = 6 × 10^{14} Hz. λ = c / ν = 3 × 10^{8} / 6 × 10^{14} = 5 × 10^{−7} m = **500 nm**.
+:::
+
+=== m1-spectre | 2.3 | Le spectre électromagnétique et l'énergie de la lumière | diapos 29 à 32 | Spectre et énergie
+Le **spectre électromagnétique** regroupe toutes les ondes électromagnétiques, des ondes radio aux rayons gamma. Il est **presque entièrement invisible** pour l'œil humain : seule une petite portion, le **spectre visible**, s'étend du **rouge** au **violet** en passant par les couleurs de l'arc-en-ciel (rouge, orange, jaune, vert, bleu, indigo, violet).
+:::table Le spectre, des grandes aux petites longueurs d'onde (valeurs hors cours)
+Domaine | Longueur d'onde | Exemple en santé
+Ondes radio | &gt; 1 m | IRM (ondes radio dans un champ magnétique)
+Micro-ondes | 1 mm à 1 m | four, 5G
+Infrarouge | 800 nm à 1 mm | thermomètre sans contact, caméra thermique
+**Visible** | **≈ 400 nm (violet) à 800 nm (rouge)** | la vision
+Ultraviolet | 10 à 400 nm | coup de soleil, stérilisation
+Rayons X | 0,01 à 10 nm | radiographie, scanner
+Rayons γ | &lt; 0,01 nm | médecine nucléaire, radiothérapie
+:::
+:::def | Énergie d'une onde électromagnétique
+<p>**E = h × ν = h × c / λ**</p>
+<p>E : énergie en joules (J) · h : **constante de Planck**, h = 6,62 × 10^{−34} J·s · c = 3 × 10^{8} m/s · λ en mètres.</p>
+<p>On l'exprime souvent en **électronvolts** : 1 eV ≈ 1,6 × 10^{−19} J, ou en **MeV** (méga-électronvolt, 10^{6} eV).</p>
+:::
+:::retenir
+**Plus la longueur d'onde est faible, plus la fréquence est élevée, plus l'onde est énergétique** et donc **nocive pour la santé** (UV, rayons X, γ). C'est pour cela qu'on se protège des rayons X mais pas de la lumière visible.
+:::
+:::nuance | Nuance · la valeur de l'électronvolt
+La diapo 32 écrit 1 eV = 1,62 × 10^{−19} J. La valeur exacte est **1,602 × 10^{−19} J** (c'est la charge de l'électron). Utilise 1,6 × 10^{−19} J dans tes calculs.
+:::
+
+=== m1-indice | 2.4 | L'indice de réfraction | diapos 33-34 et 46 | L'indice de réfraction
+Dans un milieu matériel (eau, verre…), la lumière va **moins vite** que dans le vide. On mesure ce ralentissement par l'**indice de réfraction** n.
+:::def | Indice de réfraction
+<p>**n = c / v**, avec c la célérité dans le vide (3 × 10^{8} m/s) et v la vitesse de la lumière dans le milieu (m/s). n est **sans unité** et toujours **n ≥ 1** (n = 1 dans le vide).</p>
+:::
+:::table Quelques indices [[diapo 34]]
+Milieu | Indice n | Vitesse de la lumière
+Vide (et air, presque) | 1 | 3 × 10^{8} m/s
+Eau | 1,33 (le cours arrondit à 1,3) | 2,25 × 10^{8} m/s
+Verre | 1,5 | 2 × 10^{8} m/s
+Diamant | 2,42 | 1,24 × 10^{8} m/s
+:::
+Les milieux étudiés en optique géométrique sont :
+- **transparents** : toute onde qui arrive est au moins en partie transmise ;
+- **homogènes** : les propriétés optiques sont les mêmes en tout point ;
+- **isotropes** : la lumière se propage de la même façon dans toutes les directions.
+:::mnemo
+« **n = c sur v** » : plus le milieu est « épais » optiquement (n grand), plus la lumière y est **lente**. On dit qu'il est plus **réfringent**.
+:::
+
+== partie3 | Partie III · diapos 35 à 55 | Comment la lumière se déplace | III · Propagation
+
+=== m1-principes | 3.1 | Les trois principes de propagation | diapos 35 à 40 | Les principes de propagation
+:::steps
+- **Propagation rectiligne** : une source S émet dans toutes les directions ; dans un milieu **homogène et isotrope**, les rayons sont des **droites** tant qu'ils ne rencontrent pas d'obstacle.
+- **Retour inverse de la lumière** : que la lumière aille de A vers B ou de B vers A, elle suit **la même trajectoire**.
+- **Indépendance des rayons** : deux rayons n'interagissent pas ; un rayon ne peut pas en dévier un autre.
+:::
+Quand un rayon rencontre un obstacle, plusieurs phénomènes peuvent se produire : la **diffusion** (la lumière repart dans toutes les directions), l'**absorption** (elle est « mangée » et transformée en chaleur), la **réflexion** et la **réfraction**.
+
+=== m1-reflexion | 3.2 | La réflexion | diapos 41 à 45 | La réflexion
+:::def | Réflexion
+<p>La lumière **change brutalement de direction** mais **reste dans le même milieu** de propagation (elle « rebondit »).</p>
+:::
+:::duo
+:::def | Réflexion métallique
+Sur un **miroir plan** : une couche de métal déposée sur un support et recouverte de verre. Presque toute la lumière est réfléchie.
+:::
+:::def | Réflexion vitreuse
+Sur un **dioptre** (surface de séparation entre deux milieux transparents). Une partie seulement est réfléchie, le reste est **transmis** (réfracté) : le facteur de réflexion est plus faible.
+:::
+:::
+:::ex | Exemple concret · la vitrine du magasin
+Depuis la rue, devant une vitrine, la réflexion et la réfraction se produisent **en même temps** : tu vois par **réflexion** ce qui se passe **derrière toi**, et par **transmission** ce qu'il y a **dans le magasin**.
+:::
+:::def | Lois de la réflexion (Snell-Descartes)
+- **1ʳᵉ loi** : le rayon réfléchi est dans le **plan d'incidence**, défini par le rayon incident et la **normale** au dioptre (la droite perpendiculaire à la surface au point d'incidence).
+- **2ᵉ loi** : l'angle de réflexion est égal à l'angle d'incidence : **i'_{1} = −i_{1}** en angles orientés (même valeur, de l'autre côté de la normale).
+:::
+:::piege
+Les angles se mesurent **toujours à partir de la normale**, jamais à partir de la surface. Ce sont des grandeurs **algébriques** : on choisit un sens positif (arbitraire) et on s'y tient.
+:::
+
+=== m1-refraction | 3.3 | La réfraction et la loi de Snell-Descartes | diapos 46 à 51 | La réfraction
+:::def | Réfraction
+<p>Changement de **direction** de la lumière quand elle **traverse un dioptre**, c'est-à-dire quand elle **change de milieu** transparent.</p>
+:::
+:::def | Loi de la réfraction (Snell-Descartes)
+- Le rayon réfracté appartient au **plan d'incidence**.
+- Les angles d'incidence i et de réfraction r vérifient : **n_{1} × sin i = n_{2} × sin r** (n_{1} : indice du milieu 1, n_{2} : indice du milieu 2).
+:::
+:::schema <b>Schéma 1</b> La réfraction de l'air vers l'eau : le rayon se rapproche de la normale.
+<svg class="w-md" viewBox="0 0 520 300" role="img" aria-labelledby="m1-s1-t">
+<title id="m1-s1-t">Rayon incident dans l'air, rayon réfléchi et rayon réfracté dans l'eau, plus proche de la normale</title>
+<defs><marker id="m1-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<rect x="20" y="150" width="480" height="140" class="f-veine-l"/>
+<line x1="20" y1="150" x2="500" y2="150" class="sv-l" style="stroke-width:2"/>
+<line x1="260" y1="20" x2="260" y2="285" class="sv-lt"/>
+<text x="266" y="34" class="sv-ts">normale</text>
+<text x="30" y="40" class="sv-tb">Air · n₁ = 1</text>
+<text x="30" y="278" class="sv-tb">Eau · n₂ = 1,33</text>
+<line x1="140" y1="30" x2="258" y2="148" class="sv-le" marker-end="url(#m1-fl)"/>
+<text x="120" y="80" class="sv-te">rayon incident</text>
+<line x1="262" y1="148" x2="380" y2="30" class="sv-lt" style="stroke:var(--eosine)" marker-end="url(#m1-fl)"/>
+<text x="352" y="80" class="sv-ts">réfléchi (en partie)</text>
+<line x1="260" y1="150" x2="330" y2="280" class="sv-le" marker-end="url(#m1-fl)"/>
+<text x="338" y="250" class="sv-te">rayon réfracté</text>
+<path d="M260 95 A55 55 0 0 0 221 111" class="sv-lh"/>
+<text x="222" y="92" class="sv-th" style="font-size:15px">i</text>
+<path d="M260 205 A55 55 0 0 0 286 199" class="sv-lh"/>
+<text x="266" y="226" class="sv-th" style="font-size:15px">r</text>
+<text x="300" y="185" class="sv-ts">r &lt; i : le rayon se rapproche</text>
+<text x="300" y="201" class="sv-ts">de la normale (n₂ &gt; n₁)</text>
+</svg>
+:::
+:::table Dans quel sens le rayon est-il dévié ? [[diapos 49-50]]
+Cas | Passage | Effet
+**n_{1} &lt; n_{2}** (ex. air → eau) | d'un milieu **moins** réfringent à un milieu **plus** réfringent | le rayon **se rapproche de la normale** : r &lt; i
+**n_{1} &gt; n_{2}** (ex. eau → air) | d'un milieu **plus** réfringent à un milieu **moins** réfringent | le rayon **s'éloigne de la normale** : r &gt; i
+:::
+:::mnemo
+« **Plus lent, plus près** » : quand la lumière entre dans un milieu où elle va plus lentement (n plus grand), elle se rapproche de la normale.
+:::
+:::ex | Exemple concret · la paille et le poisson [[diapo 47]]
+Une **paille** plongée dans un verre d'eau paraît **brisée** à la surface : les rayons venant de la partie immergée sont déviés en sortant de l'eau, et ton cerveau prolonge les rayons en ligne droite. De même, à cause de la réfraction, **l'oiseau voit le poisson à un endroit différent** de sa position réelle (le poisson paraît moins profond).
+:::
+:::ex | Exemple concret · un calcul de réfraction
+Un rayon passe de l'air (n_{1} = 1) dans le verre (n_{2} = 1,5) avec i = 30°. sin r = n_{1} sin i / n_{2} = 1 × 0,5 / 1,5 = 0,333 → **r ≈ 19,5°**. Le rayon s'est rapproché de la normale.
+:::
+
+=== m1-reflexion-totale | 3.4 | La réflexion totale | diapos 52-53 | La réflexion totale
+Quand la lumière passe d'un milieu **plus réfringent** à un milieu **moins réfringent** (n_{1} &gt; n_{2}), elle s'éloigne de la normale. Si on augmente l'angle d'incidence, l'angle de réfraction atteint **90°** (le rayon rase la surface) : au-delà, **il n'y a plus de rayon réfracté**, toute la lumière est réfléchie. C'est la **réflexion totale**.
+:::def | Angle limite de réflexion totale
+<p>À l'angle limite i_{l}, r = 90° (π/2), donc n_{1} sin i_{l} = n_{2} × 1 :</p>
+<p>**sin i_{l} = n_{2} / n_{1}** (possible seulement si n_{1} &gt; n_{2})</p>
+<p>Si **i &gt; i_{l}** : réflexion totale.</p>
+:::
+:::ex | Exemple concret · du verre vers l'air
+n_{1} = 1,5, n_{2} = 1 → sin i_{l} = 1/1,5 = 0,667 → **i_{l} ≈ 41,8°**. Un rayon qui arrive dans le verre sur la surface avec un angle de 45° est totalement réfléchi : c'est le principe des **prismes à réflexion totale** des jumelles.
+:::
+:::piege
+La réflexion totale est **impossible** quand on passe de l'air vers l'eau ou le verre (n_{1} &lt; n_{2}) : le rayon réfracté existe toujours. Il faut aller du milieu **le plus réfringent** vers le **moins réfringent**.
+:::
+
+=== m1-fibre | 3.5 | La fibre optique : la réflexion totale au service de la médecine | diapos 54 à 60 | La fibre optique
+:::def | Fibre optique
+<p>Un **guide d'onde optique** : un cylindre de verre (ou de plastique) qui a la faculté de **guider la lumière dans son cœur**. Diamètre : environ **250 à 400 µm**, la grosseur d'un **cheveu**.</p>
+:::
+:::schema <b>Schéma 2</b> Dans une fibre optique, le cœur (n_{c}) est plus réfringent que la gaine (n_{g}) : la lumière avance par réflexions totales successives.
+<svg class="w-md" viewBox="0 0 600 190" role="img" aria-labelledby="m1-s2-t">
+<title id="m1-s2-t">Coupe d'une fibre optique : gaine autour du cœur, rayon en zigzag par réflexions totales</title>
+<defs><marker id="m1-fl2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<rect x="20" y="30" width="560" height="130" rx="10" class="sv-box2"/>
+<rect x="20" y="62" width="560" height="66" class="f-veine-l"/>
+<text x="30" y="52" class="sv-ts">gaine : indice n(gaine), plus petit</text>
+<text x="30" y="152" class="sv-ts">gaine</text>
+<text x="455" y="100" class="sv-tb">cœur : n(cœur)</text><text x="455" y="118" class="sv-ts">&gt; n(gaine)</text>
+<polyline points="20,110 90,64 160,126 230,64 300,126 370,64 420,108" class="sv-le" style="fill:none" marker-end="url(#m1-fl2)"/>
+<text x="300" y="182" text-anchor="middle" class="sv-ts">à chaque contact cœur/gaine, i &gt; angle limite → réflexion totale, pas de perte de lumière</text>
+</svg>
+:::
+- **Profil d'indice** : on représente l'indice n en fonction de la distance r à l'axe de la fibre, n(r). Pour que la propagation soit possible dans la fibre, il faut **n_{cœur} &gt; n_{gaine}**.
+- Principe : des **réflexions totales successives** au sein du cœur **canalisent** le flux lumineux (comme dans la « fontaine laser », où la lumière suit un jet d'eau).
+:::table À quoi servent les fibres optiques [[diapos 56 à 58]]
+Domaine | Application
+**Éclairage** | lampes, décoration
+**Télécommunications** | Internet à très haut débit
+**Mesures** | capteurs : on mesure ce qui modifie l'onde dans la fibre (température, pression, déplacement) ; exemple : le **thermomètre réparti à fibre optique à effet Raman**
+**Médecine** | **endoscopie** (voir dans le corps) ; **scalpel optique** : une fibre transporte les impulsions d'un **laser**, l'extrémité de l'endoscope devient un outil chirurgical pour **pulvériser les calculs rénaux**, **découper une tumeur**, **réparer une rétine**
+:::
+
+== partie4 | Partie IV · diapos 61 à 69 | Capteurs, objets et images | IV · Objets et images
+
+=== m1-capteurs | 4.1 | Les capteurs de la lumière | diapos 61-62 | Les capteurs
+- **Capteur naturel** : l'**œil**. Les rayons lumineux sont absorbés par des récepteurs (la rétine) qui mesurent l'intensité et les informations apportées (fréquence, longueur d'onde, énergie). L'information passe par le **nerf optique** jusqu'au **cerveau**, qui identifie la source.
+- **Capteurs artificiels** : le **capteur CCD** des caméras, téléphones, appareils photo et télescopes ; les écrans (TV, cinéma). Le signal est traité par informatique : c'est le **traitement du signal et de l'image** (voir le <a href="mesure3.html">cours 3</a>).
+
+=== m1-objets-images | 4.2 | Système optique, stigmatisme, objets et images réels ou virtuels | diapos 63 à 67 | Objets et images
+Une source de lumière peut se décomposer en une **infinité de sources ponctuelles** qui émettent des rayons dans toutes les directions.
+:::def | Système optique centré
+<p>Système fait d'éléments **transparents** (dioptres, lentilles) ou **réfléchissants** (miroirs), qui possède un **axe de symétrie de révolution** : l'**axe optique**. Il transforme un rayon incident en un rayon **émergent** dans une autre direction.</p>
+:::
+:::def | Stigmatisme
+<p>Un système est <dfn>stigmatique</dfn> pour un point A si tous les rayons issus de A ressortent en passant (eux ou leurs prolongements) par **un même point A'** : A' est l'**image** de A.</p>
+:::
+:::table Réel ou virtuel ? [[diapos 65 à 67]]
+Cas | Ce qui se passe | Comment le reconnaître
+**Objet réel** | les rayons partent vraiment de A, **avant** le système | on peut le toucher
+**Image réelle** | les rayons émergents **convergent vraiment** en A' | on peut la **recueillir sur un écran** (ou une plaque photosensible) sans autre système
+**Image virtuelle** | les rayons émergents **semblent provenir** de A' : ce sont leurs **prolongements** qui s'y coupent | on ne peut **pas** la capter sur un écran, mais on la **voit à l'œil** (image dans un miroir, dans une loupe)
+**Objet virtuel** | les rayons arrivent en convergeant vers un point A situé **dans ou derrière** le système | cas des systèmes à plusieurs lentilles
+:::
+:::mnemo
+« **Réel = Recueilli sur un écran** ; **Virtuel = Vu seulement** ». Sur un schéma, les prolongements (trajets que la lumière ne suit pas vraiment) se dessinent en **pointillés**.
+:::
+
+=== m1-limites | 4.3 | Les limites de l'optique géométrique | diapos 68-69 | Les limites
+L'optique géométrique ne peut pas tout expliquer : quand la lumière passe par une ouverture très petite, elle « s'étale » au lieu d'aller en ligne droite : c'est la **diffraction**. Pour l'expliquer, il faut l'**optique ondulatoire**, qui considère la lumière comme une **onde électromagnétique** et étudie les **interférences** et la **diffraction**.
+:::retenir
+L'optique géométrique ne **s'oppose** pas à l'optique ondulatoire : c'est une **approximation** valable quand les objets sont grands devant la longueur d'onde. La lumière est à la fois décrite comme un rayon (optique géométrique) et comme une onde (optique ondulatoire).
+:::
+
+== exos | Exercices du TD · série A | Réflexion, réfraction, réflexion totale : corrigés | Exercices série A
+:::serie serie-td-a | Série A · Concepts de l'optique géométrique (TD 1) | Fais le schéma et le calcul avant d'ouvrir la solution.
+:::qc A.1.1
+Énergie de dissociation. L'énergie de dissociation de la molécule CO est de 11 eV. Quelle est la fréquence minimale f_{min} et la longueur d'onde maximale λ_{max} du rayonnement capable de casser cette molécule ?
+**Étape 1 — Convertir** : E = 11 × 1,6 × 10^{−19} = 1,76 × 10^{−18} J.
+**Étape 2 — Fréquence** : E = h × f → f_{min} = E / h = 1,76 × 10^{−18} / 6,62 × 10^{−34} ≈ **2,7 × 10^{15} Hz**.
+**Étape 3 — Longueur d'onde** : λ_{max} = c / f_{min} = 3 × 10^{8} / 2,7 × 10^{15} ≈ **1,1 × 10^{−7} m = 110 nm** (ultraviolet).
+**Pourquoi « minimale » et « maximale » ?** Il faut **au moins** 11 eV : une fréquence plus grande (λ plus petite) apporte encore plus d'énergie.
+:::
+:::qc A.1.2
+Réfraction. À quel angle au-dessus de l'horizon se trouve le Soleil si ses rayons font, sous l'eau, un angle de 40° avec la verticale ? (n_{eau} = 1,33)
+Sous l'eau, l'angle de réfraction est r = 40° (mesuré depuis la verticale = la normale).
+Snell-Descartes : 1 × sin i = 1,33 × sin 40° = 1,33 × 0,643 = 0,855 → **i ≈ 58,7°** par rapport à la verticale.
+Hauteur du Soleil au-dessus de l'horizon : 90° − 58,7° ≈ **31,3°**.
+:::
+:::qc A.1.3
+Réflexion totale avec un prisme à 45°. Quel doit être l'indice minimal d'un prisme à 45° pour être utilisé en réflexion totale ?
+Le rayon arrive sur la face arrière (l'hypoténuse) avec un angle d'incidence de **45°**. Pour une réflexion totale, il faut i ≥ i_{l}, donc sin 45° ≥ 1 / n.
+n ≥ 1 / sin 45° = **√2 ≈ 1,41**. Le verre ordinaire (n = 1,5) convient.
+:::
+:::qc A.2
+Le filtre chromatique. Un rayon contient du rouge et du violet et se propage dans un verre (n_{r} = 1,595 ; n_{v} = 1,625) vers l'air. 1) Calcule les angles de réflexion totale α_{r} et α_{v}. 2) Quelles couleurs sortent dans l'air pour i = 35° ? 3) Pour i = 38,5° ? 4) Intérêt ?
+**1)** sin α = 1/n : α_{r} = arcsin(1/1,595) ≈ **38,8°** ; α_{v} = arcsin(1/1,625) ≈ **38,0°**.
+**2)** i = 35° est inférieur aux deux angles limites : les deux couleurs sont réfractées → on voit **rouge et violet** dans l'air.
+**3)** i = 38,5° : plus grand que α_{v} (38,0°) → le violet est **totalement réfléchi** ; plus petit que α_{r} (38,8°) → le rouge sort. On ne voit **que du rouge**.
+**4)** Ce montage **sépare les couleurs** : c'est un **filtre**. L'indice dépend de la couleur (le violet est plus dévié que le rouge) : c'est la **dispersion**.
+:::
+:::qc A.4
+Indice de Brewster. Un dioptre sépare deux milieux n_{1} et n_{2}. Le rayon réfracté est perpendiculaire au rayon réfléchi. Montre que i + r = 90° puis que tan i_{B} = n_{2}/n_{1}.
+**i + r = 90°** : le rayon réfléchi fait l'angle i avec la normale, le réfracté l'angle r de l'autre côté ; s'ils sont perpendiculaires, i + 90° + r = 180° le long de la surface, donc i + r = 90°.
+**Snell-Descartes** : n_{1} sin i = n_{2} sin r = n_{2} sin(90° − i) = n_{2} cos i → **tan i_{B} = n_{2} / n_{1}**.
+Exemple : air → verre (1,5) : i_{B} = arctan 1,5 ≈ 56,3°. (Complément : à cette incidence, la lumière réfléchie est polarisée ; c'est le principe des lunettes polarisantes.)
+:::
+:::qc A.5
+Le mirage chaud. Au-dessus d'une route très chaude, un rayon qui arrive avec un angle d'incidence supérieur à 89° est totalement réfléchi. 1) L'indice de l'air surchauffé est-il plus petit ou plus grand ? 2) Calcule-le (n_{air} = 1,000293). 3) À quelle distance D doit se tenir une personne de 1,65 m pour voir le mirage ?
+**1)** La réflexion totale n'existe que vers un milieu **moins réfringent** : l'air chaud a un indice **plus petit**.
+**2)** L'angle limite vaut 89° : sin 89° = n_{chaud} / n_{air} → n_{chaud} = 1,000293 × sin 89° ≈ **1,000141**.
+**3)** Le rayon qui arrive dans l'œil fait 89° avec la verticale : D = h × tan 89° = 1,65 × 57,3 ≈ **95 m**. Le mirage (le ciel « reflété » comme une flaque d'eau) se voit loin devant.
+:::
+:::
+
+== entrainement | Entraînement | QCM pour vérifier que tu maîtrises le cours
+:::serie serie-n1 | Niveau 1 · Les bases | Définitions et formules.
+:::qcm B,C | N1
+L'indice de réfraction d'un milieu :
+A) est toujours inférieur à 1 || n ≥ 1 : la lumière ne va jamais plus vite que dans le vide.
+B) vaut n = c / v || Définition.
+C) est sans unité || Rapport de deux vitesses.
+D) vaut 1,5 pour l'eau || Eau : 1,33 ; verre : 1,5.
+:::
+:::qcm A,D | N1
+Pour une onde :
+A) la fréquence est l'inverse de la période || f = 1/T.
+B) la longueur d'onde s'exprime en hertz || Elle s'exprime en mètres.
+C) plus la fréquence est élevée, plus la longueur d'onde est grande || C'est l'inverse : λ = c/ν.
+D) c = λ × ν pour la lumière || Relation du cours.
+:::
+:::qcm C | N1
+L'année-lumière est :
+A) une durée d'un an || C'est une distance.
+B) la vitesse de la lumière || Non.
+C) la distance parcourue par la lumière en un an, environ 10^{13} km || Définition.
+D) le temps que met la lumière du Soleil pour arriver sur Terre || C'est environ 8 minutes.
+:::
+:::qcm A,B | N1
+Une image réelle :
+A) peut être recueillie sur un écran || Définition pratique du cours.
+B) est le point où les rayons émergents convergent vraiment || Pas seulement leurs prolongements.
+C) est formée par les prolongements des rayons || C'est l'image virtuelle.
+D) ne peut être vue que dans un miroir plan || Le miroir plan donne une image virtuelle.
+:::
+:::
+:::serie serie-n2 | Niveau 2 · Comprendre | Appliquer Snell-Descartes.
+:::qcm B,D | N2
+Un rayon passe du verre (n = 1,5) à l'air (n = 1) :
+A) il se rapproche de la normale || Vers un milieu moins réfringent, il s'en éloigne.
+B) il peut subir une réflexion totale || n_{1} &gt; n_{2}.
+C) l'angle limite vaut 30° || sin i_{l} = 1/1,5 → 41,8°.
+D) pour i = 50°, il n'y a pas de rayon réfracté || 50° &gt; 41,8°.
+:::
+:::qcm C | N2
+Une lumière de longueur d'onde 300 nm par rapport à une lumière de 600 nm :
+A) a une fréquence 2 fois plus petite || 2 fois plus **grande**.
+B) est moins énergétique || E = hc/λ : λ plus petite → plus d'énergie.
+C) transporte des photons 2 fois plus énergétiques || E est inversement proportionnelle à λ.
+D) est visible || 300 nm est dans l'ultraviolet.
+:::
+:::qcm A,C,D | N2
+Dans une fibre optique :
+A) l'indice du cœur est supérieur à celui de la gaine || Condition pour la réflexion totale.
+B) la lumière est guidée par réfractions successives || Par **réflexions totales** successives.
+C) le diamètre est proche de celui d'un cheveu || 250 à 400 µm.
+D) on peut transporter un laser pour pulvériser un calcul rénal || Le scalpel optique.
+:::
+:::
+:::serie serie-n3 | Niveau 3 · Type examen et pièges | Calculs complets.
+:::qcm B | N3
+Dans l'eau (n = 1,33), la vitesse de la lumière vaut environ :
+A) 4 × 10^{8} m/s || Elle serait plus rapide que dans le vide.
+B) 2,25 × 10^{8} m/s || v = c/n = 3 × 10^{8}/1,33.
+C) 3 × 10^{8} m/s || C'est la vitesse dans le vide.
+D) 1,33 × 10^{8} m/s || Il faut diviser c par n, pas remplacer.
+:::
+:::qcm A,D | N3
+Un rayon passe de l'air dans l'eau (n = 1,33) avec un angle d'incidence de 60° :
+A) sin r = sin 60° / 1,33 ≈ 0,65 || n_{1} sin i = n_{2} sin r.
+B) r ≈ 60° || Le rayon est dévié.
+C) il y a réflexion totale || Impossible de l'air vers l'eau.
+D) r ≈ 40,6°, le rayon se rapproche de la normale || arcsin 0,65 ≈ 40,6°.
+:::
+:::qcm C,D | N3
+On regarde un poisson depuis le bord d'un bassin :
+A) on le voit exactement là où il est || La réfraction déplace l'image.
+B) son image est réelle || Les rayons qui arrivent à l'œil semblent venir d'un point : image virtuelle.
+C) il paraît moins profond qu'il ne l'est || Les rayons s'éloignent de la normale en sortant de l'eau.
+D) le phénomène en cause est la réfraction || Changement de milieu eau → air.
+:::
+:::
+== lexique | Lexique | Tous les mots techniques du cours
+:::lexique
+Optique géométrique | Étude de la lumière décrite par des rayons rectilignes. | grec <i>optikos</i>, « relatif à la vue »
+Optique ondulatoire | Étude de la lumière décrite comme une onde (interférences, diffraction). |
+Rayon lumineux | Droite qui représente le trajet de la lumière, avec une direction et une vitesse. |
+Célérité (c) | Vitesse de la lumière dans le vide : 3 × 10^{8} m/s. | latin <i>celer</i>, « rapide »
+Onde électromagnétique | Oscillation qui se propage, même dans le vide ; la lumière en est une. |
+Période (T) | Durée d'une oscillation, en secondes. |
+Fréquence (f, ν) | Nombre d'oscillations par seconde, en hertz : f = 1/T. | du physicien Heinrich Hertz
+Longueur d'onde (λ) | Distance parcourue par l'onde pendant une période, en mètres : λ = c/ν. |
+Spectre visible | Petite partie du spectre électromagnétique visible par l'œil, du rouge au violet (≈ 400-800 nm). | latin <i>spectrum</i>, « image »
+Constante de Planck (h) | 6,62 × 10^{−34} J·s ; relie énergie et fréquence : E = hν. |
+Électronvolt (eV) | Unité d'énergie : 1 eV ≈ 1,6 × 10^{−19} J. |
+Année-lumière | Distance parcourue par la lumière en un an (≈ 10^{13} km). |
+Indice de réfraction (n) | n = c/v, sans unité, ≥ 1. |
+Réfringent | Se dit d'un milieu qui ralentit et dévie la lumière ; plus n est grand, plus il est réfringent. | latin <i>refringere</i>, « briser »
+Milieu homogène / isotrope | Mêmes propriétés en tout point / dans toutes les directions. |
+Dioptre | Surface de séparation entre deux milieux transparents. | grec <i>dioptron</i>, « ce qui permet de voir à travers »
+Normale | Droite perpendiculaire au dioptre au point d'incidence ; les angles se mesurent à partir d'elle. |
+Plan d'incidence | Plan contenant le rayon incident et la normale. |
+Réflexion | La lumière change de direction en restant dans le même milieu. |
+Réfraction | Déviation de la lumière quand elle change de milieu : n_{1} sin i = n_{2} sin r. |
+Lois de Snell-Descartes | Lois de la réflexion et de la réfraction. |
+Réflexion totale | Absence de rayon réfracté quand i dépasse l'angle limite (n_{1} &gt; n_{2}). |
+Angle limite | sin i_{l} = n_{2}/n_{1}. |
+Fibre optique | Guide d'onde en verre : cœur plus réfringent que la gaine, lumière guidée par réflexions totales. |
+Diffusion | Lumière renvoyée dans toutes les directions par un obstacle. |
+Absorption | Lumière captée par la matière et transformée (en chaleur). |
+Capteur CCD | Capteur électronique d'image des caméras et appareils photo. |
+Système optique centré | Système de dioptres ou miroirs avec un axe de symétrie (axe optique). |
+Stigmatisme | Tous les rayons issus d'un point A passent par un même point image A'. | grec <i>stigma</i>, « point »
+Image réelle / virtuelle | Captable sur un écran / formée par les prolongements des rayons, visible seulement à l'œil. |
+Diffraction | Étalement de la lumière à travers une petite ouverture ; limite de l'optique géométrique. | latin <i>diffringere</i>, « briser en morceaux »
+:::
+== resume | L'essentiel | Ce qu'il faut savoir le jour du contrôle
+:::recap
+- Lumière = **rayons** (optique géométrique) ou **onde électromagnétique** (optique ondulatoire : interférences, diffraction).
+- Dans le vide : ligne droite à **c = 3 × 10^{8} m/s** (célérité). Dans un milieu : plus lentement, **n = c / v ≥ 1** (eau 1,33 ; verre 1,5 ; diamant 2,42).
+- Onde : **T** (s), **f = 1/T** (Hz), **λ** (m), **c = λν** ; fréquence ↑ ⇔ λ ↓.
+- **E = hν = hc/λ** (h = 6,62 × 10^{−34} J·s ; 1 eV ≈ 1,6 × 10^{−19} J) : λ petite = onde énergétique = dangereuse.
+- Visible : du rouge au violet, petite partie du spectre. Année-lumière = **distance** (≈ 10^{13} km).
+- Principes : propagation **rectiligne** (milieu homogène et isotrope), **retour inverse**, **indépendance** des rayons. Obstacle : diffusion, absorption, réflexion, réfraction.
+- **Réflexion** : même milieu ; métallique (miroir) ou vitreuse (dioptre) ; rayon réfléchi dans le plan d'incidence, **i' = −i**, angles mesurés depuis la **normale**.
+- **Réfraction** : **n_{1} sin i = n_{2} sin r** ; vers plus réfringent → se rapproche de la normale ; vers moins réfringent → s'en éloigne.
+- **Réflexion totale** si n_{1} &gt; n_{2} et i &gt; i_{l}, avec **sin i_{l} = n_{2}/n_{1}**.
+- **Fibre optique** : cœur (n_{c}) &gt; gaine (n_{g}), réflexions totales successives ; 250-400 µm ; endoscopie, scalpel laser (calculs rénaux, tumeur, rétine), télécoms, capteurs (thermomètre Raman).
+- Système **stigmatique** : tous les rayons de A passent par A'. Image **réelle** = sur un écran ; **virtuelle** = prolongements, vue à l'œil.
+:::

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#E7E4FA"/>
+  <circle cx="160" cy="95" r="84" fill="#F3F1FD"/>
+  <!-- Une image en pixels et du binaire -->
+  <g>
+    <rect x="72" y="40" width="22" height="22" fill="#27384F"/><rect x="96" y="40" width="22" height="22" fill="#8A93A6"/><rect x="120" y="40" width="22" height="22" fill="#C9D3DB"/><rect x="144" y="40" width="22" height="22" fill="#27384F"/>
+    <rect x="72" y="64" width="22" height="22" fill="#C9D3DB"/><rect x="96" y="64" width="22" height="22" fill="#F0655A"/><rect x="120" y="64" width="22" height="22" fill="#F0655A"/><rect x="144" y="64" width="22" height="22" fill="#8A93A6"/>
+    <rect x="72" y="88" width="22" height="22" fill="#8A93A6"/><rect x="96" y="88" width="22" height="22" fill="#F0655A"/><rect x="120" y="88" width="22" height="22" fill="#F0655A"/><rect x="144" y="88" width="22" height="22" fill="#C9D3DB"/>
+    <rect x="72" y="112" width="22" height="22" fill="#27384F"/><rect x="96" y="112" width="22" height="22" fill="#C9D3DB"/><rect x="120" y="112" width="22" height="22" fill="#8A93A6"/><rect x="144" y="112" width="22" height="22" fill="#27384F"/>
+  </g>
+  <g font-family="'Courier New',monospace" font-size="20" font-weight="700" fill="#5A4FB0">
+    <text x="186" y="60">1011</text><text x="186" y="88">0110</text><text x="186" y="116">1001</text><text x="186" y="144">0101</text>
+  </g>
+</svg>

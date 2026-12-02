@@ -53,6 +53,9 @@
   <!-- Un onglet par matière. Le nouvel onglet se place avant « Prochain cours ». -->
   <nav class="onglets" aria-label="Mes matières">
     <a class="onglet" href="#physiologie" aria-current="true">Physiologie</a>
+    <a class="onglet" href="#chimie">Chimie</a>
+    <a class="onglet" href="#mesure">Mesures et modélisation</a>
+    <a class="onglet" href="#sae">SAé ypérite</a>
     <a class="onglet onglet--vide" href="nouveau-cours.html"><span aria-hidden="true">+</span> Prochain cours</a>
   </nav>
 
@@ -120,6 +123,158 @@
         <a href="synthese.html#examen-blanc">Examen blanc</a>
         <a href="physio.html#imprimer">PDF à imprimer</a>
         <a class="raccourcis__tout" href="physio.html">Toute la physiologie <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- Les pages de chimie, de mesures et de la SAé sont fabriquées par _tools/make_cours.py à partir de _sources/ -->
+    <section class="matiere" id="chimie" aria-labelledby="h-chimie">
+      <header class="matiere__tete">
+        <div>
+          <p class="surtitre">UE3 · RA1 · Chimie pour le vivant</p>
+          <h2 id="h-chimie">Chimie</h2>
+          <p class="matiere__resume">Des atomes aux molécules du vivant : liaisons, acides et bases, oxydoréduction, chimie organique et biomolécules.</p>
+        </div>
+        <a class="suivi" href="chimie.html#entrainer">
+          <span class="suivi__titre">Exercices corrigés</span>
+          <span class="suivi__chiffre"><b>92</b> QCM · <b>18</b> exercices pas à pas</span>
+        </a>
+      </header>
+
+      <div class="chapitres">
+        <a class="chapitre" href="chimie1.html">
+          <img src="dessins/chimie1.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Chapitre 1</span>
+            <span class="chapitre__titre">Atomes et liaisons</span>
+            <span class="chapitre__texte">Orbitales, Lewis, VSEPR, polarité, liaisons faibles.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="chimie2.html">
+          <img src="dessins/chimie2.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Chapitre 2</span>
+            <span class="chapitre__titre">Acides et bases</span>
+            <span class="chapitre__texte">Équilibres, pKa, pH, tampons et le pH du sang.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="chimie3.html">
+          <img src="dessins/chimie3.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Chapitre 3</span>
+            <span class="chapitre__titre">Oxydoréduction</span>
+            <span class="chapitre__texte">Oxydants, réducteurs, demi-équations, règle du gamma.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="chimie4.html">
+          <img src="dessins/chimie4.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Chapitre 4</span>
+            <span class="chapitre__titre">Chimie organique</span>
+            <span class="chapitre__texte">Formules, fonctions, nomenclature, réactions.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="chimie5.html">
+          <img src="dessins/chimie5.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Chapitre 5</span>
+            <span class="chapitre__titre">Isomérie</span>
+            <span class="chapitre__texte">Conformations, carbone asymétrique, R/S, D/L, Z/E.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="chimie6.html">
+          <img src="dessins/chimie6.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Chapitre 6</span>
+            <span class="chapitre__titre">Biomolécules</span>
+            <span class="chapitre__texte">Protéines, sucres, lipides, ADN et ARN.</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="raccourcis">
+        <a href="chimie2.html#c2-formules">Les formules de pH</a>
+        <a href="chimie.html#entrainer">TD et CC corrigés</a>
+        <a href="chimie.html#memoriser">Lexiques et résumés</a>
+        <a class="raccourcis__tout" href="chimie.html">Toute la chimie <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="matiere" id="mesure" aria-labelledby="h-mesure">
+      <header class="matiere__tete">
+        <div>
+          <p class="surtitre">UE3 · RA2 · Mesures et modélisation</p>
+          <h2 id="h-mesure">Mesures et modélisation</h2>
+          <p class="matiere__resume">La lumière et les lentilles, l'œil et les instruments, puis le numérique : bases, pixels et imagerie médicale.</p>
+        </div>
+        <a class="suivi" href="mesure.html#entrainer">
+          <span class="suivi__titre">TD corrigés</span>
+          <span class="suivi__chiffre"><b>32</b> exercices pas à pas · <b>26</b> QCM</span>
+        </a>
+      </header>
+
+      <div class="chapitres">
+        <a class="chapitre" href="mesure1.html">
+          <img src="dessins/mesure1.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Cours 1</span>
+            <span class="chapitre__titre">La lumière</span>
+            <span class="chapitre__texte">Ondes, indices, Snell-Descartes, fibre optique.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="mesure2.html">
+          <img src="dessins/mesure2.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Cours 2</span>
+            <span class="chapitre__titre">Lentilles et œil</span>
+            <span class="chapitre__texte">Construire une image, conjugaison, myopie, loupe.</span>
+          </span>
+        </a>
+        <a class="chapitre" href="mesure3.html">
+          <img src="dessins/mesure3.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">Cours 3</span>
+            <span class="chapitre__titre">Numérisation</span>
+            <span class="chapitre__texte">Binaire, hexadécimal, octets, pixels, imagerie.</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="raccourcis">
+        <a href="mesure.html#formules">Toutes les formules</a>
+        <a href="mesure.html#entrainer">TD corrigés</a>
+        <a class="raccourcis__tout" href="mesure.html">Toutes les mesures <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="matiere" id="sae" aria-labelledby="h-sae">
+      <header class="matiere__tete">
+        <div>
+          <p class="surtitre">SAé · UE3 S1 · Analyse de résultats biologiques</p>
+          <h2 id="h-sae">Alerte à l'ypérite</h2>
+          <p class="matiere__resume">L'enquête des 47 : le gaz moutarde, ses effets sur le corps et le sang, et les statistiques pour le prouver. Seulement l'essentiel.</p>
+        </div>
+        <a class="suivi" href="sae.html#resume">
+          <span class="suivi__titre">L'essentiel</span>
+          <span class="suivi__chiffre"><b>5</b> choses à retenir · <b>9</b> QCM</span>
+        </a>
+      </header>
+
+      <div class="chapitres chapitres--seul">
+        <a class="chapitre" href="sae.html">
+          <img src="dessins/sae.svg" width="320" height="190" alt="">
+          <span class="chapitre__corps">
+            <span class="chapitre__num">SAé</span>
+            <span class="chapitre__titre">L'enquête des 47</span>
+            <span class="chapitre__texte">Scénario, mécanisme, symptômes, prise de sang J0/J4, pH, test t, rapport.</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="raccourcis">
+        <a href="sae.html#sae-nfs">Résultats J0 / J4</a>
+        <a href="sae.html#sae-stats">Le test t apparié</a>
+        <a href="sae.html#sae-rapport">Le plan du rapport</a>
+        <a class="raccourcis__tout" href="sae.html">Tout le cours de la SAé <span aria-hidden="true">→</span></a>
       </div>
     </section>
   </div>

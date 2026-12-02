@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#DDEEFB"/>
+  <circle cx="160" cy="95" r="84" fill="#EEF6FD"/>
+  <!-- Une lentille qui fait converger les rayons -->
+  <line x1="20" y1="95" x2="300" y2="95" stroke="#27384F" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M150 24c22 30 22 112 0 142c-22-30-22-112 0-142z" fill="#BFE3F2" stroke="#3B82C4" stroke-width="4"/>
+  <g stroke="#F0655A" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M24 50h126l90 45"/><path d="M24 140h126l90-45"/><path d="M24 95h216"/>
+  </g>
+  <circle cx="240" cy="95" r="8" fill="#F6B93B"/>
+  <text x="246" y="124" font-family="'Trebuchet MS','Segoe UI',sans-serif" font-size="20" font-weight="700" fill="#27384F">F'</text>
+</svg>

@@ -1,0 +1,92 @@
+/* Accueil d'une matière (chimie.html, mesure.html, sae.html) : mêmes blocs que physio.html */
+/* Accueil : une colonne large, sans sommaire latéral */
+.home { max-width: 62rem; margin-inline: auto; padding-inline: 16px; padding-block: 2rem 4rem; display: grid; gap: 3rem; }
+.home > section { display: grid; gap: 1.1rem; min-width: 0; }
+.hero { gap: 1rem; padding-bottom: 2rem; border-bottom: 1px solid var(--rule); }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.1rem); max-width: 18ch; }
+.hero .lead { font-size: 1.2rem; }
+/* Bande « étiquette de lame » : les couleurs des schémas, comme une lame colorée */
+.lame { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); height: .55rem; border-radius: 999px; overflow: hidden; max-width: 30rem; }
+.lame span:nth-child(1) { background: var(--hema); }
+.lame span:nth-child(2) { background: var(--eosine); }
+.lame span:nth-child(3) { background: var(--a-nerf); }
+.lame span:nth-child(4) { background: var(--a-artere); }
+.lame span:nth-child(5) { background: var(--a-veine); }
+.lame span:nth-child(6) { background: var(--a-os-d); }
+.lame span:nth-child(7) { background: var(--a-muscle); }
+.lame span:nth-child(8) { background: var(--a-actine); }
+.start { display: flex; flex-wrap: wrap; gap: .6rem; }
+.home .cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.home td.tab { white-space: nowrap; }
+.hub { display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.hub.two { grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); }
+.block { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 1rem 1.1rem; display: grid; gap: .45rem; align-content: start; text-decoration: none; color: var(--ink); min-width: 0; }
+.block:hover { border-color: var(--hema); }
+.block.wide { grid-column: 1 / -1; }
+.block h3 { font-size: 1.12rem; }
+.block .desc { font-size: var(--fs-sm); color: var(--ink-2); }
+.block .meta { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .03em; }
+.block .meta b { color: var(--ink); }
+.block .go { font-weight: 700; color: var(--hema); font-size: var(--fs-sm); margin-top: .2rem; }
+.kind { justify-self: start; font-family: var(--f-mono); font-size: var(--fs-xs); font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: .15rem .55rem; border-radius: 999px; border: 1px solid var(--rule); }
+.kind.apprendre { color: var(--hema); background: var(--hema-soft); border-color: var(--def-bd); }
+.kind.entrainer { color: var(--eosine); background: var(--eosine-soft); border-color: var(--eosine); }
+.kind.memoriser { color: var(--mn-ink); background: var(--mn-bg); border-color: var(--mn-bd); }
+.kind.imprimer { color: var(--ink-2); background: var(--surface-2); }
+.start a.btn { text-decoration: none; }
+.card .meta { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .04em; }
+.card ul { font-size: var(--fs-sm); color: var(--ink-2); display: grid; gap: .15rem; }
+.card .go { font-weight: 700; color: var(--hema); font-size: var(--fs-sm); margin-top: .3rem; }
+.sec-head { display: grid; gap: .3rem; padding-top: 1rem; border-top: 2px solid var(--ink); }
+.sec-head .eyebrow { color: var(--eosine); }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5rem), 1fr)); gap: .5rem; list-style: none; padding: 0; margin: 0; }
+.swatches li { margin: 0; display: flex; align-items: center; gap: .6rem; font-size: var(--fs-sm); background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: .45rem .6rem; }
+.swatches svg { flex: none; width: 1.6rem; height: 1rem; }
+.findings { display: grid; gap: .6rem; max-width: 50rem; }
+.finding { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .8rem; align-items: start; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: .7rem .9rem; }
+.finding .where { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .04em; padding-top: .2rem; }
+.finding p + p { margin-top: .3rem; }
+@media (max-width: 520px) { .finding { grid-template-columns: minmax(0, 1fr); gap: .2rem; } }
+/* Programme 7 jours */
+.prog { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+.prog > li.day { margin: 0; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: .9rem 1rem; }
+.prog > li.day.is-done { border-color: var(--good); background: var(--good-bg); }
+.day__head { display: grid; align-content: start; gap: .25rem; }
+.day__n { font-family: var(--f-display); font-weight: 800; font-size: 1.7rem; line-height: 1; color: var(--eosine); }
+.day.is-done .day__n { color: var(--good); }
+.day__t, .day__count { font-family: var(--f-mono); font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .03em; }
+.day__body { min-width: 0; }
+.day__body h3 { font-size: 1.05rem; margin-bottom: .45rem; }
+.tasks { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
+.tasks li { margin: 0; display: grid; grid-template-columns: 1.3rem minmax(0, 1fr); gap: .55rem; align-items: start; font-size: var(--fs-sm); }
+.tasks input { width: 1.1rem; height: 1.1rem; margin: .18rem 0 0; accent-color: var(--good); cursor: pointer; }
+.tasks label { cursor: pointer; }
+.tasks input:checked + label { color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--ink-3); }
+.prog-status { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; font-size: var(--fs-sm); color: var(--ink-2); }
+.prog-bar { flex: 1 1 12rem; max-width: 22rem; height: .55rem; background: var(--surface-2); border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
+.prog-bar__fill { height: 100%; width: 0; background: var(--good); }
+.linkbtn { font: inherit; background: none; border: 0; padding: 0; color: var(--hema); text-decoration: underline; cursor: pointer; }
+.prog-rules { max-width: none; }
+@media (max-width: 520px) {
+  .prog > li.day { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  .day__head { grid-auto-flow: column; justify-content: start; align-items: baseline; gap: .7rem; }
+}
+/* La bande de couleurs propre à chaque matière */
+.lame--chimie span:nth-child(1) { background: #0072b2; }
+.lame--chimie span:nth-child(2) { background: #56b4e9; }
+.lame--chimie span:nth-child(3) { background: #009e73; }
+.lame--chimie span:nth-child(4) { background: #e69f00; }
+.lame--chimie span:nth-child(5) { background: #d55e00; }
+.lame--chimie span:nth-child(6) { background: #cc79a7; }
+.lame--chimie span:nth-child(7) { background: var(--hema); }
+.lame--chimie span:nth-child(8) { background: var(--eosine); }
+.lame--mesure span:nth-child(1) { background: #8e5bc2; }
+.lame--mesure span:nth-child(2) { background: #2f6db5; }
+.lame--mesure span:nth-child(3) { background: #009e73; }
+.lame--mesure span:nth-child(4) { background: #e2b100; }
+.lame--mesure span:nth-child(5) { background: #e69f00; }
+.lame--mesure span:nth-child(6) { background: #d55e00; }
+.lame--mesure span:nth-child(7) { background: #c8323c; }
+.lame--mesure span:nth-child(8) { background: var(--hema); }
+.lame--sae span:nth-child(odd) { background: #c8323c; }
+.lame--sae span:nth-child(even) { background: #e2b100; }

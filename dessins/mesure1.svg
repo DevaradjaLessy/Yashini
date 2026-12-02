@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#FFF0C4"/>
+  <circle cx="160" cy="95" r="84" fill="#FFF8E0"/>
+  <!-- Un prisme qui sépare la lumière -->
+  <line x1="20" y1="104" x2="132" y2="92" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="20" y1="104" x2="132" y2="92" stroke="#F6B93B" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="160,30 222,146 98,146" fill="#BFE3F2" stroke="#3FA7C9" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke-width="6" stroke-linecap="round">
+    <path d="M190 98l110-26" stroke="#E5484D"/><path d="M190 102l110-8" stroke="#F6B93B"/><path d="M190 106l110 10" stroke="#3FB27F"/><path d="M190 110l110 28" stroke="#4C6FD0"/><path d="M190 114l106 44" stroke="#7A4FB5"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#E0F2F4"/>
+  <circle cx="160" cy="95" r="84" fill="#F0F9FA"/>
+  <!-- La double hélice de l'ADN -->
+  <path d="M96 20c64 30 64 60 0 90s-64 60 0 70" fill="none" stroke="#F0655A" stroke-width="7" stroke-linecap="round" transform="translate(64 0)"/>
+  <path d="M224 20c-64 30-64 60 0 90s64 60 0 70" fill="none" stroke="#27384F" stroke-width="7" stroke-linecap="round" transform="translate(-64 0)"/>
+  <g stroke-width="6" stroke-linecap="round">
+    <path d="M136 40h48" stroke="#F6B93B"/><path d="M150 64h20" stroke="#3FA7C9"/><path d="M136 132h48" stroke="#3FA7C9"/><path d="M150 156h20" stroke="#F6B93B"/>
+  </g>
+</svg>

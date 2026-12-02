@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#FDE7E3"/>
+  <circle cx="160" cy="95" r="84" fill="#FEF3F1"/>
+  <!-- Alerte : un panneau et une goutte de sang -->
+  <path d="M112 30l62 108H50z" fill="#F6B93B" stroke="#27384F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M112 66v36" stroke="#27384F" stroke-width="9" stroke-linecap="round"/><circle cx="112" cy="120" r="6" fill="#27384F"/>
+  <path d="M220 52c-22 30-34 46-34 62a34 34 0 0 0 68 0c0-16-12-32-34-62z" fill="#E5484D"/>
+  <path d="M206 116a14 14 0 0 0 12 14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#C9D3DB"><circle cx="64" cy="164" r="8"/><circle cx="88" cy="168" r="6"/><circle cx="268" cy="40" r="7"/></g>
+</svg>

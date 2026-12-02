@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chimie 4 · Bases de chimie organique</title>
+<meta name="description" content="Fiche de révision des bases de chimie organique (UE3 RA1, Dr Sélambarom) : liaison covalente, formules et écriture topologique, familles et fonctions, hétérocycles, nomenclature, polarité, fonctions ionisables et réductrices, types de réactions, avec TD et CC corrigés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="chimie.html"><span class="brand__mark">UE3</span><span class="brand__sub">Chimie pour le vivant</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="chimie.html">Chimie</a>
+      <a href="chimie1.html">1 · Atomes</a>
+      <a href="chimie2.html">2 · Acides-bases</a>
+      <a href="chimie3.html">3 · Rédox</a>
+      <a href="chimie4.html" aria-current="page">4 · Organique</a>
+      <a href="chimie5.html">5 · Isomérie</a>
+      <a href="chimie6.html">6 · Biomolécules</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">I · Les atomes</a>
+          <ol>
+            <li><a href="#c4-atomes">1.1 Atomes et isotopes</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">II · La liaison covalente</a>
+          <ol>
+            <li><a href="#c4-lewis">2.1 Lewis et valence</a></li>
+            <li><a href="#c4-rayon">2.2 Le rayon de covalence</a></li>
+            <li><a href="#c4-polarite">2.3 Polarité de la liaison</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie3">III · Représentations</a>
+          <ol>
+            <li><a href="#c4-formules">3.1 Brute, plane, spatiale</a></li>
+            <li><a href="#c4-topologique">3.2 L'écriture topologique</a></li>
+            <li><a href="#c4-familles">3.3 Hydrocarbures et squelettes</a></li>
+            <li><a href="#c4-fonctions">3.4 Les fonctions chimiques</a></li>
+            <li><a href="#c4-heterocycles">3.5 Les hétérocycles</a></li>
+            <li><a href="#c4-nomenclature">3.6 La nomenclature</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie4">IV · Propriétés physico-chimiques</a>
+          <ol>
+            <li><a href="#c4-polarite-molecule">4.1 Polarité et amphiphilie</a></li>
+            <li><a href="#c4-reductrices">4.2 Fonctions réductrices</a></li>
+            <li><a href="#c4-ionisables">4.3 Fonctions ionisables</a></li>
+            <li><a href="#c4-associations">4.4 Liaisons faibles</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie5">V · Les réactions</a>
+          <ol>
+            <li><a href="#c4-reactions">5.1 Types de réactions</a></li>
+          </ol>
+        </li>
+        <li><a href="#exos">Exercices TD et CC</a></li>
+        <li><a href="#entrainement">QCM pour vérifier que tu maîtrises le chapitre</a></li>
+        <li><a href="#lexique">Tous les mots techniques du chapitre</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Chapitre 4 sur 6 · Chimie organique · Bases de chimie organique · Dr Jimmy Sélambarom · polycopié de 27 pages</p>
+      <h1>Les bases de la chimie organique</h1>
+<p class="lead">La <b>chimie organique</b> étudie les composés à base de <b>carbone</b>, appelés <b>molécules organiques</b>. Elles peuvent être petites (l'éthanol) ou géantes (les <b>macromolécules</b> comme l'ADN). Les molécules qui composent les êtres vivants s'appellent les <b>biomolécules</b> : on les étudie en biochimie (lien structure-fonction) et en biologie. Et la plupart des <b>médicaments</b> (principes actifs naturels ou de synthèse) sont des composés organiques.</p>
+<div class="objectifs">
+<h2>Les objectifs du polycopié</h2>
+<ol><li>Caractériser une molécule organique.</li><li>Se familiariser avec les représentations et la dénomination (le nom) d'une molécule organique.</li><li>Connaître des propriétés physicochimiques particulières aux molécules organiques.</li><li>Caractériser la transformation d'une molécule organique.</li></ol>
+</div>
+<div class="note def">
+<p class="tag">Définition</p>
+<p>Une <dfn>molécule organique</dfn> comporte <b>au moins une liaison carbone-hydrogène</b>, et ses atomes sont reliés par des <b>liaisons covalentes</b>. Ses formules et représentations renseignent sur sa <b>constitution</b> (qui est lié à qui) et sur la <b>disposition de ses atomes dans l'espace</b>.</p>
+</div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Partie I · pages 4-5</p>
+        <h2>Les atomes</h2>
+      </header>
+
+      <article class="notion" id="c4-atomes">
+        <h3><span class="num">1.1</span> Constitution d'un atome et isotopes <span class="src">pages 4-5</span></h3>
+<p>Ce passage reprend le <a href="chimie1.html#c1-noyau">chapitre 1</a> avec le vocabulaire de la chimie organique :</p>
+<ul><li>Le <b>noyau</b>, formé de <b>protons</b> et de <b>neutrons</b> (les <b>nucléons</b>), est chargé positivement et concentre <b>toute la masse</b> de l'atome. Les <b>électrons</b>, chargés négativement, gravitent autour dans un espace surtout <b>vide</b> (<b>modèle planétaire</b>).</li><li>Un atome isolé est <b>électriquement neutre</b> : pour un atome neutre, le nombre de protons = le nombre d'électrons = <b>numéro atomique Z</b>.</li><li>On le représente par un <b>symbole chimique</b> X (une ou deux lettres : H hydrogène, Ca calcium, K potassium) avec les nombres A et Z.</li></ul>
+<div class="note ex">
+<p class="tag">Exemple concret · les isotopes du carbone</p>
+<p>Tout carbone naturel est un mélange de <b>carbone-12</b>, <b>carbone-13</b> et <b>carbone-14</b> : même Z = 6, mais A = 12, 13 ou 14 (6, 7 ou 8 neutrons). Des isotopes <b>artificiels</b> sont fabriqués par des réactions nucléaires pour la santé : les <b>radiopharmaceutiques</b>, comme le <b>fluor-18</b> (<sup>18</sup>F) ou l'<b>iode-123</b> (<sup>123</sup>I).</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Les éléments sont classés dans le <b>tableau périodique</b> par Z croissant, ligne par ligne (les <b>périodes</b>, de numéro n). Les éléments les plus représentatifs des molécules organiques : <b>C, H, O, N</b>, et quelques autres : <b>P, S, F, Cl, Br, I</b>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Partie II · pages 6 à 9</p>
+        <h2>La liaison covalente</h2>
+      </header>
+
+      <article class="notion" id="c4-lewis">
+        <h3><span class="num">2.1</span> Le schéma de Lewis et la valence <span class="src">pages 6-7</span></h3>
+<p>La <b>liaison covalente</b> est la liaison caractéristique des molécules organiques. Elle s'interprète par la <b>mise en commun d'un doublet d'électrons</b>, appelé <b>doublet de liaison</b>.</p>
+<ul><li>Le <b>schéma de Lewis</b> d'un atome ne montre pas ses Z électrons, seulement ceux qui peuvent faire des liaisons, placés autour du symbole : d'abord en <b>électrons célibataires</b>, puis éventuellement en <b>doublets</b>.</li><li>La <b>valence normale</b> = le nombre de liaisons covalentes qu'un atome forme avec ses électrons célibataires : <b>H : 1</b> (monovalent), <b>O : 2</b>, <b>N : 3</b>, <b>C : 4</b>.</li><li>Les doublets qui ne participent pas à la valence normale sont les <b>doublets libres</b> (ou <b>doublets non liants</b>), notés « : » ou « − ».</li><li>En formant des liaisons, les atomes deviennent plus stables qu'isolés en s'entourant de <b>2 électrons pour H</b> (<b>règle du duet</b>) et de <b>8 pour C, N, O</b> (<b>règle de l'octet</b>, valable pour Z ≤ 18).</li><li>Liaisons <b>simples, doubles ou triples</b> selon le nombre de doublets partagés.</li></ul>
+<div class="note def">
+<p class="tag">Formule développée = schéma de Lewis de la molécule</p>
+<p>Le schéma de Lewis d'une molécule (comme la <b>glycine</b>, l'acide aminé le plus simple : H<sub>2</sub>N–CH<sub>2</sub>–COOH) montre <b>tous les atomes, toutes les liaisons et tous les doublets libres</b> : c'est sa <b>formule développée</b>.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · quand un doublet libre fait une liaison de plus</p>
+<p>Un doublet libre peut être engagé dans une <b>liaison supplémentaire</b>. L'azote et le phosphore ont une valence normale de 3, mais :</p>
+<ul><li>dans l'<b>ion ammonium</b> NH<sub>4</sub><sup>+</sup>, l'azote a <b>4 liaisons</b> et porte une <b>charge +</b> (azote tétravalent) ;</li><li>dans le <b>groupement phosphate</b>, le phosphore a <b>5 liaisons</b>, sans charge (phosphore pentavalent).</li></ul>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Valences de base : « <b>H</b>ier (1) <b>O</b>n (2) <b>N</b>'a (3) <b>C</b>ouru (4) » → H 1, O 2, N 3, C 4. Le carbone fait toujours <b>4 liaisons</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="c4-rayon">
+        <h3><span class="num">2.2</span> Le rayon de covalence <span class="src">page 7</span></h3>
+<p>Deux atomes liés restent à une certaine distance, qui équilibre forces attractives et répulsives. On assimile chaque atome à une <b>sphère</b> (son nuage électronique) ; la liaison est une petite zone de <b>contact</b> entre les sphères. Pour deux atomes identiques liés, cela définit le <b>rayon covalent r</b>.</p>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Le rayon covalent <b>diminue de gauche à droite</b> dans une période (le noyau, plus chargé, attire plus fort ses électrons) et <b>augmente de haut en bas</b> dans une colonne (électrons plus loin du noyau).</p>
+</div>
+      </article>
+      <article class="notion" id="c4-polarite">
+        <h3><span class="num">2.3</span> Polarité et polarisabilité de la liaison <span class="src">pages 8-9</span></h3>
+<p>Une liaison entre deux atomes A et B peut former un <b>dipôle électrique</b>, représenté par un <b>moment dipolaire</b> (une grandeur <b>vectorielle</b>). L'atome B porte un petit excès de charge négative (<b>δ−</b>), l'atome A la même charge mais positive (<b>δ+</b>). Le doublet de liaison est réparti de façon <b>non uniforme</b> : la densité électronique est plus forte sur B.</p>
+<div class="note def">
+<p class="tag">Électronégativité (échelle de Pauling)</p>
+<p>Capacité d'un atome à attirer un doublet de liaison quand il est lié à un autre atome (valeur <b>relative</b>). Dans une liaison, <b>l'atome le plus électronégatif porte δ−</b>, le moins électronégatif δ+.</p>
+</div>
+<div class="table-wrap"><table><caption>Électronégativités de Pauling (valeurs usuelles)</caption><thead><tr><th>Atome</th><th>H</th><th>C</th><th>N</th><th>O</th><th>F</th><th>S</th><th>Cl</th><th>Br</th><th>I</th><th>P</th></tr></thead><tbody><tr><td>χ</td><td>2,2</td><td>2,55</td><td>3,04</td><td>3,44</td><td>3,98</td><td>2,58</td><td>3,16</td><td>2,96</td><td>2,66</td><td>2,19</td></tr></tbody></table></div>
+<div class="table-wrap"><table><caption>Polarité de quelques liaisons covalentes <span class="src">page 9</span></caption><thead><tr><th>Polarité</th><th>Différence ΔEn</th><th>Exemples</th></tr></thead><tbody><tr><td><b>polaires</b></td><td>ΔEn &gt; 0,4</td><td>O–H, C–O, N–H, C–N, C–F (δ− sur O, O, N, N et F)</td></tr><tr><td><b>peu polaires</b></td><td>faible</td><td>C–S, H–I</td></tr><tr><td><b>apolaires</b></td><td>≈ 0</td><td>C–H, C–C</td></tr></tbody></table></div>
+<p><b>Polarisabilité</b> : même une liaison peu polaire peut devenir polaire sous l'effet d'un champ électrique extérieur, par exemple à l'<b>approche d'une autre molécule</b> (ou d'un réactif) : c'est une <b>polarité induite</b>.</p>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>La polarité d'une liaison vient d'une différence d'<b>électronégativité</b>, pas d'une différence de <b>taille</b> des atomes (question 3B du CC).</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie3">
+      <header>
+        <p class="eyebrow">Partie II · pages 9 à 11</p>
+        <h2>Représenter une molécule organique</h2>
+      </header>
+
+      <article class="notion" id="c4-formules">
+        <h3><span class="num">3.1</span> Formule brute, formule plane, formule spatiale <span class="src">pages 9-10</span></h3>
+<p>Une molécule organique contient des atomes de <b>carbone liés à des hydrogènes</b>, et éventuellement d'autres atomes (O, N, S, P, Cl…) appelés <b>hétéroatomes</b> (tout ce qui n'est ni C ni H).</p>
+<div class="table-wrap"><table><caption>Les trois niveaux de formules</caption><thead><tr><th>Formule</th><th>Ce qu'elle montre</th><th>Exemple (éthanol)</th></tr></thead><tbody><tr><td><b>brute</b></td><td>la <b>nature</b> et le <b>nombre</b> de chaque atome : C<sub>x</sub>H<sub>y</sub>O<sub>z</sub>N<sub>t</sub></td><td>C<sub>2</sub>H<sub>6</sub>O</td></tr><tr><td><b>plane développée</b></td><td>tous les atomes, toutes les liaisons, tous les doublets libres</td><td>chaque H et chaque liaison dessinés</td></tr><tr><td><b>plane semi-développée</b></td><td>on contracte les liaisons avec H (C–H, O–H) pour faire ressortir le <b>squelette carboné</b></td><td>CH<sub>3</sub>–CH<sub>2</sub>–OH</td></tr><tr><td><b>spatiale</b></td><td>la disposition des atomes <b>dans l'espace</b></td><td>représentation de Cram</td></tr></tbody></table></div>
+<ul><li>La formule <b>plane</b> décrit la <b>constitution moléculaire</b> : comment les atomes sont liés les uns aux autres.</li><li>Dans la semi-développée, on peut aussi contracter des groupes identiques qui se suivent : le pentane CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> s'écrit CH<sub>3</sub>(CH<sub>2</sub>)<sub>3</sub>CH<sub>3</sub>.</li><li>La formule <b>spatiale</b> : dans CH<sub>4</sub>, les 4 liaisons C–H pointent vers les <b>sommets d'un tétraèdre régulier</b>. On peut le montrer par un <b>modèle moléculaire</b> (boules et bâtonnets) ou par la <b>représentation de Cram</b> (trait plein : dans le plan ; triangle plein : vers toi ; pointillés : derrière).</li></ul>
+<div class="table-wrap"><table><caption>La géométrie autour d'un atome central <span class="src">page 10</span></caption><thead><tr><th>Atome</th><th>Que des liaisons simples</th><th>Avec une double liaison</th><th>Avec une triple liaison</th></tr></thead><tbody><tr><td><b>C</b></td><td>tétraédrique</td><td>plane et triangulaire</td><td>linéaire</td></tr><tr><td><b>N</b></td><td>pyramidale (avec son doublet libre)</td><td>plane et triangulaire</td><td>linéaire</td></tr><tr><td><b>O</b></td><td>coudée (avec ses 2 doublets libres)</td><td>plane et triangulaire</td><td>néant</td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Ces arrangements <b>limitent la répulsion</b> entre doublets de liaison et doublets libres (modèle VSEPR du <a href="chimie1.html#c1-vsepr">chapitre 1</a>). Autour d'une double liaison, l'atome central et ses voisins directs sont <b>tous dans le même plan</b> (coplanaires).</p>
+</div>
+      </article>
+      <article class="notion" id="c4-topologique">
+        <h3><span class="num">3.2</span> L'écriture topologique <span class="src">page 11</span></h3>
+<p>Pour aller vite, les chimistes dessinent le squelette carboné en <b>ligne brisée</b> (zigzag), en gardant sa géométrie :</p>
+<ol class="steps"><li><span>Chaque <b>segment</b> représente une liaison entre deux atomes de carbone ; chaque <b>sommet</b> ou <b>extrémité</b> est un carbone.</span></li><li><span>On ne dessine <b>pas</b> les C, ni les H portés par les carbones (on les devine : chaque C fait 4 liaisons).</span></li><li><span>On <b>dessine</b> les hétéroatomes (O, N…) et les H qu'ils portent (OH, NH<sub>2</sub>).</span></li><li><span>Une double liaison = deux traits parallèles.</span></li></ol>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 600 170" role="img" aria-labelledby="ch4-s1-t">
+<title id="ch4-s1-t">Propan-1-ol en formule développée, semi-développée et topologique</title>
+<g class="sv-t" style="font-size:15px">
+<text x="10" y="90">H</text><text x="38" y="90">C</text><text x="72" y="90">C</text><text x="106" y="90">C</text><text x="140" y="90">O</text><text x="172" y="90">H</text>
+<text x="38" y="55">H</text><text x="72" y="55">H</text><text x="106" y="55">H</text>
+<text x="38" y="125">H</text><text x="72" y="125">H</text><text x="106" y="125">H</text>
+</g>
+<g class="sv-l"><path d="M22 85h14M50 85h20M84 85h20M118 85h20M154 85h16M43 72v-12M77 72v-12M111 72v-12M43 92v18M77 92v18M111 92v18"/></g>
+<text x="95" y="160" text-anchor="middle" class="sv-ts">développée</text>
+<text x="300" y="90" text-anchor="middle" class="sv-t" style="font-size:15px">CH₃–CH₂–CH₂–OH</text>
+<text x="300" y="160" text-anchor="middle" class="sv-ts">semi-développée</text>
+<path d="M455 100 L485 75 L515 100 L545 75" class="sv-l" style="stroke-width:2.5;fill:none"/>
+<text x="549" y="76" class="sv-t" style="font-size:15px">OH</text>
+<circle cx="455" cy="100" r="3" class="f-eosine"/><circle cx="485" cy="75" r="3" class="f-eosine"/><circle cx="515" cy="100" r="3" class="f-eosine"/>
+<text x="500" y="125" text-anchor="middle" class="sv-ts">● = un carbone (non écrit)</text>
+<text x="500" y="160" text-anchor="middle" class="sv-ts">topologique</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> Le propan-1-ol écrit de trois façons : développée, semi-développée, topologique.</figcaption>
+</figure>
+<div class="note ex">
+<p class="tag">Exemple concret · les 4 molécules de la figure 13</p>
+<ul><li><b>Propane</b> CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub> : un « V » (3 sommets = 3 C).</li><li><b>Propan-1-ol</b> CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH : un « V » terminé par OH.</li><li><b>Propène</b> CH<sub>3</sub>CH=CH<sub>2</sub> : un « V » dont un côté est doublé.</li><li><b>Propanone</b> (acétone) CH<sub>3</sub>COCH<sub>3</sub> : un « V » avec =O sur le sommet du milieu.</li></ul>
+</div>
+      </article>
+      <article class="notion" id="c4-familles">
+        <h3><span class="num">3.3</span> Hydrocarbures et squelettes carbonés <span class="src">pages 11-12</span></h3>
+<p>Les composés organiques de base sont les <b>hydrocarbures</b> : ils ne contiennent <b>que C et H</b>.</p>
+<ul><li><b>Hydrocarbures non aromatiques</b> : <b>alcanes</b> (que des liaisons simples C–C), <b>alcènes</b> (au moins une C=C), <b>alcynes</b> (au moins une C≡C).</li><li><b>Hydrocarbures aromatiques</b> : représentés par le <b>benzène</b> C<sub>6</sub>H<sub>6</sub>, un cycle de 6 carbones avec des <b>doubles liaisons conjuguées</b> (alternance double/simple) qui lui donnent son <b>caractère aromatique</b> (une propriété électronique). Le cycle est <b>plan</b> : tous les C et les H qui leur sont liés sont <b>coplanaires</b>. Le benzène a <b>trois écritures topologiques équivalentes</b> (deux places possibles des doubles liaisons, ou un cercle dans l'hexagone).</li></ul>
+<div class="table-wrap"><table><caption>Décrire un squelette carboné <span class="src">figure 15</span></caption><thead><tr><th>Caractère</th><th>Signification</th></tr></thead><tbody><tr><td><b>linéaire</b></td><td>une seule chaîne, sans branche</td></tr><tr><td><b>ramifié</b></td><td>une <b>chaîne principale</b> (la plus longue) portant des <b>ramifications</b> (branches)</td></tr><tr><td><b>cyclique</b></td><td>les carbones forment un anneau</td></tr><tr><td><b>saturé</b></td><td>uniquement des liaisons simples C–C : chaque C porte le maximum d'H</td></tr><tr><td><b>insaturé</b></td><td>au moins une double ou triple liaison C–C (une <b>insaturation</b>) ; <b>mono-</b> ou <b>poly-insaturé</b></td></tr></tbody></table></div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>« Saturé » veut dire <b>saturé en hydrogène</b>, pas « plein d'atomes ». Un acide gras « insaturé » a des doubles liaisons C=C, donc moins d'H.</p>
+</div>
+      </article>
+      <article class="notion" id="c4-fonctions">
+        <h3><span class="num">3.4</span> Les fonctions chimiques (groupes caractéristiques) <span class="src">pages 12 à 14</span></h3>
+<p>Les autres familles se reconnaissent à leur <b>groupe caractéristique</b>, qui définit une <b>fonction chimique</b>.</p>
+<h4>Alcools et amines : la classe</h4>
+<p>La <b>classe</b> (primaire, secondaire, tertiaire) dit à combien d'atomes de <b>carbone</b> est lié le carbone qui porte le OH, ou l'azote de l'amine.</p>
+<div class="table-wrap"><table><caption>Classes des alcools et des amines <span class="src">figure 16</span></caption><thead><tr><th>Fonction</th><th>Primaire (I)</th><th>Secondaire (II)</th><th>Tertiaire (III)</th><th>Série aromatique</th></tr></thead><tbody><tr><td><b>Alcool</b> (–OH sur un C sp³)</td><td>C–OH lié à <b>1</b> C (ou 0) : R–CH<sub>2</sub>–OH</td><td>lié à <b>2</b> C : R–CH(OH)–R'</td><td>lié à <b>3</b> C : R<sub>3</sub>C–OH</td><td>le <b>phénol</b> (OH sur un cycle benzène), toujours classé primaire dans le cours</td></tr><tr><td><b>Amine</b></td><td>N lié à <b>1</b> C : R–NH<sub>2</sub></td><td>N lié à <b>2</b> C : R–NH–R'</td><td>N lié à <b>3</b> C : R<sub>3</sub>N</td><td>l'<b>aniline</b> C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub> et ses dérivés</td></tr></tbody></table></div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Pour l'<b>alcool</b>, on compte les carbones liés au <b>carbone porteur du OH</b> ; pour l'<b>amine</b>, on compte les carbones liés à l'<b>azote</b>. Ce n'est pas la même règle.</p>
+</div>
+<h4>Les composés carbonylés <span class="src">figure 17</span></h4>
+<p>Le groupe <b>carbonyle</b> est C=O.</p>
+<ul><li><b>Aldéhyde</b> : le C=O est en bout de chaîne, il porte un H : R–CHO.</li><li><b>Cétone</b> : le C=O est entre deux carbones : R–CO–R'.</li><li>Fonctions <b>apparentées</b> (double liaison carbone-hétéroatome, réactivité voisine) : <b>imine</b> (C=N–R) et <b>oxime</b> (C=N–OH).</li></ul>
+<h4>L'acide carboxylique et ses dérivés <span class="src">figures 18-19</span></h4>
+<p>L'<b>acide carboxylique</b> R–COOH a un groupe <b>carboxyle</b> (COOH), formé d'un <b>carbonyle</b> (C=O) et d'un <b>hydroxyle</b> (OH) qu'on ne peut <b>pas</b> considérer séparément (ce n'est ni une cétone ni un alcool).</p>
+<div class="table-wrap"><table><caption>Les dérivés d'acides carboxyliques</caption><thead><tr><th>Fonction</th><th>Formule</th><th>Exemple biologique</th></tr></thead><tbody><tr><td><b>Ester</b></td><td>R–CO–O–R'</td><td>les triglycérides (graisses)</td></tr><tr><td><b>Anhydride d'acide</b></td><td>R–CO–O–CO–R'</td><td>l'anhydride acétique (synthèse de l'aspirine)</td></tr><tr><td><b>Amide</b></td><td>R–CO–NR'<sub>2</sub></td><td>la liaison peptidique des protéines</td></tr><tr><td><b>Thioester</b></td><td>R–CO–S–R'</td><td>l'acétyl-CoA</td></tr></tbody></table></div>
+<p>La fonction <b>ester</b> existe aussi pour l'<b>acide sulfonique</b> (R–SO<sub>3</sub>H → ester d'acide sulfonique) et l'<b>acide phosphorique</b> (H<sub>3</sub>PO<sub>4</sub> → <b>monoester</b> et <b>diester</b> phosphoriques, comme dans l'ADN).</p>
+<h4>Les composés polyfonctionnels <span class="src">figure 20</span></h4>
+<p>Un composé <b>polyfonctionnel</b> porte <b>plusieurs fonctions</b> (identiques ou différentes), un composé <b>monofonctionnel</b> une seule. Quand ils forment une classe biologique, on les nomme par leurs fonctions (acides aminés, hydroxyacides, cétoacides). On repère la position d'une fonction secondaire par rapport à la fonction principale (l'acide carboxylique) avec les <b>lettres grecques</b> : le carbone <b>α</b> est le voisin direct du COOH, puis <b>β</b>, <b>γ</b>…</p>
+<div class="note ex">
+<p class="tag">Exemple concret · alpha, bêta</p>
+<ul><li><b>Acide α-aminé</b> : le NH<sub>2</sub> est sur le carbone voisin du COOH → tous les acides aminés des protéines.</li><li><b>Acide β-hydroxylé</b> (préfixe <b>hydroxy-</b> pour l'alcool), <b>acide α-cétonique</b> (cétone) : le pyruvate CH<sub>3</sub>–CO–COO<sup>−</sup> est un <b>α-cétoacide</b>.</li><li>Préfixe <b>amino-</b> pour une amine secondaire dans le nom.</li></ul>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Du plus oxydé au moins oxydé : « <b>A</b>ctions <b>E</b>t <b>A</b>ventures <b>C</b>hez <b>A</b>mélie » → <b>A</b>cide (et dérivés) &gt; <b>A</b>ldéhyde ≈ <b>C</b>étone &gt; <b>A</b>lcool &gt; alcane. Plus il y a de liaisons C–O, plus le carbone est oxydé.</p>
+</div>
+      </article>
+      <article class="notion" id="c4-heterocycles">
+        <h3><span class="num">3.5</span> Les hétérocycles <span class="src">page 15</span></h3>
+<div class="note def">
+<p class="tag">Définition</p>
+<p>Un <dfn>hétérocycle</dfn> est un enchaînement <b>cyclique</b> d'atomes de carbone avec <b>au moins un hétéroatome</b> (O, N, S).</p>
+</div>
+<ul><li><b>Hétérocycles non aromatiques</b> : l'hétéroatome se comporte comme dans la fonction simple correspondante (un O de cycle = un éther, un N = une amine). Exemples : la <b>pyrrolidine</b> (cycle à 5 avec N), la <b>pipéridine</b> (6 avec N), le <b>tétrahydrofurane</b> (5 avec O).</li><li><b>Hétérocycles aromatiques</b> : propriétés électroniques semblables à celles du benzène (conjugaison de doubles liaisons et éventuellement d'un doublet libre). Un cycle ou <b>deux cycles accolés</b> : <b>pyridine</b>, <b>pyrrole</b>, <b>furane</b>, <b>thiophène</b>, <b>imidazole</b>, <b>pyrimidine</b>, <b>purine</b>, <b>indole</b>.</li></ul>
+      </article>
+      <article class="notion" id="c4-nomenclature">
+        <h3><span class="num">3.6</span> Donner un nom à une molécule (nomenclature IUPAC) <span class="src">pages 15 à 19</span></h3>
+<p>La nomenclature officielle est fixée par l'<b>IUPAC</b> (International Union of Pure and Applied Chemistry). Elle permet de retrouver la structure <b>sans ambiguïté</b> à partir du nom.</p>
+<ol class="steps"><li><span><b>Racine</b> : le nom de la <b>chaîne carbonée principale</b>, tiré du nom de l'alcane linéaire qui a le même nombre de C (méth-, éth-, prop-, but-…).</span></li><li><span><b>Suffixes et préfixes</b> : <b>cyclo-</b> pour un cycle ; <b>-ène</b> (double liaison) ou <b>-yne</b> (triple liaison) pour les insaturations ; le suffixe de la <b>fonction prioritaire</b> ; les <b>autres substituants</b> en préfixes, rangés par <b>ordre alphabétique</b>.</span></li><li><span><b>Numérotation</b> : on numérote la chaîne pour obtenir les <b>indices les plus faibles possibles</b>, en partant de la fonction prioritaire (ou, sans fonction, des insaturations et substituants).</span></li><li><span><b>Préfixes multiplicatifs</b> <b>di-, tri-, tétra-</b> pour des groupes identiques, même s'ils ne sont pas à la même position.</span></li></ol>
+<div class="note ex">
+<p class="tag">Exemple concret · les 4 noms de la figure 22</p>
+<ul><li><b>3,4-Diméthylhexan-1-ol</b> : chaîne de 6 C (<b>hex</b>), fonction alcool en 1 (<b>-1-ol</b>), deux méthyles en 3 et 4 (<b>3,4-diméthyl</b>).</li><li><b>Acide 3-hydroxyhept-5-énoïque</b> : 7 C (<b>hept</b>), acide carboxylique (C1, <b>acide …oïque</b>), double liaison en 5 (<b>-5-én-</b>), OH en 3 (<b>3-hydroxy</b>, car l'alcool n'est pas prioritaire devant l'acide).</li><li><b>3-Méthylcyclohexanol</b> : cycle à 6 C (<b>cyclohexan</b>), alcool (C1, <b>-ol</b>), méthyle en 3.</li><li><b>Acide 3-hydroxycyclohexanecarboxylique</b> : le COOH est porté par le cycle → suffixe <b>…carboxylique</b>.</li></ul>
+</div>
+<div class="table-wrap"><table><caption>Les alcanes linéaires <span class="src">tableau 1</span></caption><thead><tr><th>n</th><th>Nom</th><th>Formule</th><th>n</th><th>Nom</th><th>Formule</th></tr></thead><tbody><tr><td>1</td><td>méthane</td><td>CH<sub>4</sub></td><td>9</td><td>nonane</td><td>C<sub>9</sub>H<sub>20</sub></td></tr><tr><td>2</td><td>éthane</td><td>C<sub>2</sub>H<sub>6</sub></td><td>10</td><td>décane</td><td>C<sub>10</sub>H<sub>22</sub></td></tr><tr><td>3</td><td>propane</td><td>C<sub>3</sub>H<sub>8</sub></td><td>11</td><td>undécane</td><td>C<sub>11</sub>H<sub>24</sub></td></tr><tr><td>4</td><td>butane</td><td>C<sub>4</sub>H<sub>10</sub></td><td>12</td><td>dodécane</td><td>C<sub>12</sub>H<sub>26</sub></td></tr><tr><td>5</td><td>pentane</td><td>C<sub>5</sub>H<sub>12</sub></td><td>16</td><td>hexadécane</td><td>C<sub>16</sub>H<sub>34</sub></td></tr><tr><td>6</td><td>hexane</td><td>C<sub>6</sub>H<sub>14</sub></td><td>18</td><td>octadécane</td><td>C<sub>18</sub>H<sub>38</sub></td></tr><tr><td>7</td><td>heptane</td><td>C<sub>7</sub>H<sub>16</sub></td><td>20</td><td>eicosane</td><td>C<sub>20</sub>H<sub>42</sub></td></tr><tr><td>8</td><td>octane</td><td>C<sub>8</sub>H<sub>18</sub></td><td>30</td><td>triacontane</td><td>C<sub>30</sub>H<sub>62</sub></td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Formule générale des alcanes : <b>C<sub>n</sub>H<sub>2n+2</sub></b>. À partir de 5 C, le nom vient du <b>préfixe numérique grec</b> (pent = 5, hex = 6…) + <b>-ane</b> ; les 4 premiers ont des noms à part (méthane, éthane, propane, butane). Les groupes <b>alkyles</b> correspondants (notés <b>R</b>) : <b>méthyle</b> –CH<sub>3</sub>, <b>éthyle</b> –CH<sub>2</sub>CH<sub>3</sub>, <b>propyle</b>, <b>butyle</b>.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Les 4 premiers : « <b>M</b>on <b>É</b>léphant <b>P</b>orte <b>B</b>ien » → <b>M</b>éthane, <b>É</b>thane, <b>P</b>ropane, <b>B</b>utane (1, 2, 3, 4 carbones).</p>
+</div>
+<div class="table-wrap"><table><caption>Ordre de priorité des fonctions pour le nom <span class="src">tableau 2</span></caption><thead><tr><th>Priorité</th><th>Fonction</th><th>En préfixe</th><th>En suffixe</th></tr></thead><tbody><tr><td>1 (la plus haute)</td><td>acide carboxylique</td><td>carboxy-</td><td>acide …oïque</td></tr><tr><td>2</td><td>ester</td><td>alkoxycarbonyl-</td><td>…oate de R</td></tr><tr><td>3</td><td>halogénure d'acide</td><td>halogénoformyl-</td><td>halogénure de …oyle</td></tr><tr><td>4</td><td>amide</td><td>carbamoyl-</td><td>…amide</td></tr><tr><td>5</td><td>nitrile</td><td>cyano-</td><td>…nitrile</td></tr><tr><td>6</td><td>aldéhyde</td><td>formyl- ou oxo-</td><td>…al</td></tr><tr><td>7</td><td>cétone</td><td>oxo-</td><td>…one</td></tr><tr><td>8</td><td>alcool</td><td>hydroxy-</td><td>…ol</td></tr><tr><td>9</td><td>thiol</td><td>mercapto-</td><td>…thiol</td></tr><tr><td>10</td><td>amine</td><td>amino-</td><td>…amine</td></tr><tr><td>11</td><td>alcène / alcyne</td><td>—</td><td>…ène / …yne</td></tr><tr><td>—</td><td>alkyle, oxyde (éther), halogène, nitro</td><td>alkyl-, alkoxy-, halogéno-, nitro-</td><td>jamais en suffixe</td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>A</b>rthur <b>E</b>st <b>H</b>eureux <b>A</b>vec <b>N</b>adia <b>A</b>u <b>C</b>afé <b>A</b>près <b>T</b>out » : <b>A</b>cide, <b>E</b>ster, <b>H</b>alogénure d'acide, <b>A</b>mide, <b>N</b>itrile, <b>A</b>ldéhyde, <b>C</b>étone, <b>A</b>lcool, <b>T</b>hiol (puis amine).</p>
+</div>
+<div class="table-wrap"><table><caption>Noms usuels des acides carboxyliques <span class="src">tableaux 3 et 4</span></caption><thead><tr><th>n C</th><th>Nom systématique</th><th>Nom usuel</th><th>Remarque</th></tr></thead><tbody><tr><td>1</td><td>acide méthanoïque</td><td>acide <b>formique</b></td><td>piqûre de fourmi</td></tr><tr><td>2</td><td>acide éthanoïque</td><td>acide <b>acétique</b></td><td>le vinaigre</td></tr><tr><td>3</td><td>acide propanoïque</td><td>acide <b>propionique</b></td><td></td></tr><tr><td>4</td><td>acide butanoïque</td><td>acide <b>butyrique</b></td><td>odeur du beurre rance</td></tr><tr><td>5</td><td>acide pentanoïque</td><td>acide <b>valérique</b></td><td></td></tr><tr><td>12</td><td>acide dodécanoïque</td><td>acide <b>laurique</b></td><td>acide gras</td></tr><tr><td>14</td><td>acide tétradécanoïque</td><td>acide <b>myristique</b></td><td>acide gras</td></tr><tr><td>16</td><td>acide hexadécanoïque</td><td>acide <b>palmitique</b></td><td>acide gras</td></tr><tr><td>18</td><td>acide octadécanoïque</td><td>acide <b>stéarique</b></td><td>acide gras</td></tr><tr><td>2 (diacide)</td><td>acide éthanedioïque</td><td>acide <b>oxalique</b></td><td></td></tr><tr><td>3 (diacide)</td><td>acide propanedioïque</td><td>acide <b>malonique</b></td><td></td></tr><tr><td>4 (diacide)</td><td>acide butanedioïque</td><td>acide <b>succinique</b></td><td>cycle de Krebs (succinate)</td></tr><tr><td>5 (diacide)</td><td>acide pentanedioïque</td><td>acide <b>glutarique</b></td><td></td></tr><tr><td>6 (diacide)</td><td>acide hexanedioïque</td><td>acide <b>adipique</b></td><td></td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Diacides : « <b>O</b>h <b>M</b>a <b>S</b>œur <b>G</b>ardons <b>A</b>dèle » → <b>O</b>xalique (2), <b>M</b>alonique (3), <b>S</b>uccinique (4), <b>G</b>lutarique (5), <b>A</b>dipique (6).</p>
+</div>
+<h4>Les noms des hétérocycles <span class="src">tableaux 5-6</span></h4>
+<p>Le nom d'un hétérocycle associe un <b>préfixe</b> pour l'hétéroatome — <b>oxa-</b> (O), <b>thia-</b> (S), <b>aza-</b> (N) — et un <b>suffixe</b> pour la <b>taille du cycle</b> et son <b>degré d'insaturation</b> (par exemple -irane : 3 atomes saturé ; -ole : 5 atomes insaturé ; -ane : 6 atomes saturé).</p>
+<div class="note ex">
+<p class="tag">Exemple concret · figure 24</p>
+<p><b>Oxirane</b> (3 atomes, un O), <b>aziridine</b> (3 atomes, un N), <b>1,3-oxazole</b> (5 atomes, O en 1 et N en 3), <b>1,3-thiazole</b> (S en 1, N en 3), <b>1,3-dioxane</b> (6 atomes, deux O).</p>
+</div>
+<div class="table-wrap"><table><caption>Les bases azotées des acides nucléiques <span class="src">figure 25</span></caption><thead><tr><th>Famille (cycle de base)</th><th>Bases</th><th>Où ?</th></tr></thead><tbody><tr><td><b>puriques</b> (purine : 2 cycles accolés)</td><td><b>adénine (A)</b>, <b>guanine (G)</b></td><td>ADN et ARN</td></tr><tr><td><b>pyrimidiques</b> (pyrimidine : 1 cycle)</td><td><b>cytosine (C)</b></td><td>ADN et ARN</td></tr><tr><td><b>pyrimidiques</b></td><td><b>thymine (T)</b></td><td><b>spécifique de l'ADN</b></td></tr><tr><td><b>pyrimidiques</b></td><td><b>uracile (U)</b></td><td><b>spécifique de l'ARN</b></td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Pur As Gold</b> » : les <b>pur</b>iques sont <b>A</b> et <b>G</b> (deux cycles, les « grosses »). Les autres (C, T, U) sont pyrimidiques. Et « <b>T</b>out <b>D</b>roit = <b>ADN</b> », « <b>U</b> pour l'ARN ».</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie4">
+      <header>
+        <p class="eyebrow">Partie III · pages 19 à 24</p>
+        <h2>Physico-chimie des molécules organiques</h2>
+      </header>
+
+      <article class="notion" id="c4-polarite-molecule">
+        <h3><span class="num">4.1</span> Polarité d'une molécule et caractère amphiphile <span class="src">pages 19-20</span></h3>
+<p>La polarité d'une molécule est liée à sa <b>capacité à être en contact avec l'eau</b>. Une molécule est <b>polaire</b> si elle comporte des <b>liaisons polaires</b> et si la <b>résultante</b> de leurs moments dipolaires <b>n'est pas nulle</b>.</p>
+<div class="note ex">
+<p class="tag">Exemple concret · CH₄, CHCl₃, CCl₄ <span class="src">figure 26</span></p>
+<p>CH<sub>4</sub> est <b>apolaire</b> (liaisons C–H très peu polaires). CHCl<sub>3</sub> est <b>polaire</b> (3 liaisons C–Cl polaires non compensées). CCl<sub>4</sub> est <b>apolaire</b> : ses 4 liaisons C–Cl sont polaires, mais leur disposition en tétraèdre donne une résultante <b>nulle</b>.</p>
+</div>
+<p>Une grosse molécule peut avoir des <b>groupements polaires</b> et des <b>groupements apolaires</b> : c'est ce qui distingue par exemple les acides aminés entre eux (chaînes latérales polaires ou apolaires).</p>
+<div class="note def">
+<p class="tag">Molécule amphiphile</p>
+<p>Molécule à <b>double constitution</b> : une <b>partie hydrophile</b> (« qui aime l'eau », une <b>tête polaire</b>) et une <b>partie hydrophobe</b> (« qui n'aime pas l'eau », une chaîne <b>apolaire</b>). Exemple : les acides gras, les phospholipides des membranes, le savon.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p><b>Hydro-phile</b> = qui aime l'eau (comme un ciné<b>phile</b> aime le cinéma) ; <b>hydro-phobe</b> = qui a peur de l'eau (comme une claustro<b>phobe</b>).</p>
+</div>
+      </article>
+      <article class="notion" id="c4-reductrices">
+        <h3><span class="num">4.2</span> Les fonctions réductrices : le test de Fehling <span class="src">page 20</span></h3>
+<p>Le <b>pouvoir réducteur</b> d'une molécule organique = sa capacité à subir une <b>oxydation</b> pour donner une molécule plus oxydée (le <b>produit d'oxydation</b>). Il est porté par une <b>fonction réductrice</b>, comme la fonction <b>aldéhyde</b>.</p>
+<div class="note ex">
+<p class="tag">Exemple concret · aldéhyde ou cétone ? <span class="src">figure 28</span></p>
+<p>On chauffe la molécule avec la <b>liqueur de Fehling</b> (bleue, contient des ions Cu<sup>2+</sup> ; c'est l'<b>oxydant</b>) en milieu basique.</p>
+<ul><li><b>Aldéhyde</b> : R–CHO est oxydé en <b>acide carboxylique</b> (carboxylate), et le cuivre est réduit en <b>Cu<sub>2</sub>O</b> : un <b>précipité rouge brique</b> apparaît → test <b>positif</b>.</li><li><b>Cétone</b> : <b>rien</b> ne se passe → test négatif.</li></ul>
+</div>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>C'est ce test qui montre que le glucose (un aldose) est un <b>sucre réducteur</b> : voir <a href="chimie6.html#c6-oses">chapitre 6</a>. Et l'oxydoréduction est expliquée au <a href="chimie3.html">chapitre 3</a>.</p>
+</div>
+      </article>
+      <article class="notion" id="c4-ionisables">
+        <h3><span class="num">4.3</span> Les fonctions ionisables <span class="src">pages 21-22</span></h3>
+<p>Certaines fonctions forment un <b>couple acide-base</b> dont une des deux formes est un <b>ion</b>. Quelle forme domine ? Cela dépend du <b>pH</b> et du <b>pKa</b> (diagramme de prédominance du <a href="chimie2.html#c2-predominance">chapitre 2</a>).</p>
+<div class="table-wrap"><table><caption>Les trois fonctions ionisables du cours</caption><thead><tr><th>Fonction</th><th>Forme acide</th><th>Forme basique</th><th>pKa</th><th>Forme dominante à pH 7</th></tr></thead><tbody><tr><td><b>Acide carboxylique</b></td><td>R–COOH</td><td><b>ion carboxylate</b> R–COO<sup>−</sup></td><td>≈ 4-5</td><td><b>carboxylate</b> (base)</td></tr><tr><td><b>Amine non aromatique</b> (diméthylamine)</td><td><b>ion diméthylammonium</b> (CH<sub>3</sub>)<sub>2</sub>NH<sub>2</sub><sup>+</sup></td><td>diméthylamine (CH<sub>3</sub>)<sub>2</sub>NH</td><td><b>10,7</b></td><td><b>ammonium</b> (acide)</td></tr><tr><td><b>Amine aromatique</b> (aniline)</td><td>ion anilinium C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub><sup>+</sup></td><td><b>aniline</b> C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub></td><td><b>4,6</b></td><td><b>aniline</b> (base)</td></tr><tr><td><b>Alcool</b> (éthanol)</td><td>CH<sub>3</sub>CH<sub>2</sub>OH</td><td>ion éthanolate CH<sub>3</sub>CH<sub>2</sub>O<sup>−</sup></td><td><b>15,5</b></td><td>éthanol (acide)</td></tr><tr><td><b>Phénol</b></td><td>C<sub>6</sub>H<sub>5</sub>OH</td><td>ion phénolate C<sub>6</sub>H<sub>5</sub>O<sup>−</sup></td><td><b>9,95</b></td><td>phénol (acide)</td></tr></tbody></table></div>
+<ul><li>Les <b>alcools</b> sont en général des <b>acides très faibles</b> : l'ion <b>alcoolate</b> ne se forme qu'avec une <b>base forte</b>, en milieu <b>suffisamment basique</b>. En série aromatique (phénol), l'acidité est plus élevée.</li><li>Les amines aromatiques sont <b>moins basiques</b> que les autres (le doublet de N est en résonance avec le cycle).</li></ul>
+<div class="note ex">
+<p class="tag">Exemple concret · fabriquer un sel <span class="src">figure 31</span></p>
+<p>La forme ionique peut s'associer à un ion de signe opposé (le <b>contre-ion</b>) : c'est un <b>sel</b>, tenu par une <b>liaison ionique</b>.</p>
+<ul><li>CH<sub>3</sub>COOH + NaOH → CH<sub>3</sub>COO<sup>−</sup>, Na<sup>+</sup> (<b>acétate de sodium</b>) + H<sub>2</sub>O.</li><li>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> (propylamine, <b>peu soluble</b>) + HCl → CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>, Cl<sup>−</sup> (<b>chlorhydrate de propylamine</b>, <b>hydrosoluble</b>).</li><li>CH<sub>3</sub>CH<sub>2</sub>OH + Na → CH<sub>3</sub>CH<sub>2</sub>O<sup>−</sup>, Na<sup>+</sup> (<b>éthanolate de sodium</b>) + ½ H<sub>2</sub>.</li></ul>
+</div>
+<div class="note plus">
+<p class="tag">Complément hors cours · pourquoi tant de médicaments sont des « chlorhydrates »</p>
+<p>Beaucoup de médicaments sont des amines peu solubles dans l'eau. Les vendre sous forme de <b>chlorhydrate</b> (le sel avec HCl) les rend <b>hydrosolubles</b> : ils se dissolvent mieux dans le tube digestif ou dans une perfusion.</p>
+</div>
+      </article>
+      <article class="notion" id="c4-associations">
+        <h3><span class="num">4.4</span> Liaisons faibles et forces des liaisons <span class="src">pages 22 à 24</span></h3>
+<p>Des interactions de <b>faible énergie</b>, <b>électrostatiques</b>, de <b>faible portée</b>, peuvent s'établir <b>dans</b> une molécule ou <b>entre</b> molécules. Elles ne sont pas négligeables : elles changent beaucoup les propriétés physicochimiques.</p>
+<ul><li><b>Liaison hydrogène</b> (pont hydrogène) : entre un <b>atome donneur d'hydrogène</b> (le H d'une liaison covalente polaire, O–H ou N–H) et un <b>atome accepteur d'hydrogène</b> (plus électronégatif que H, avec un doublet) situé au voisinage. Elle peut être <b>intramoléculaire</b> (dans l'acide ortho-hydroxybenzoïque, entre OH et C=O voisins) ou <b>intermoléculaire</b> (entre molécules d'eau).</li><li><b>Forces de Van der Waals</b>, trois effets : <b>orientation</b> (Keesom, entre molécules à dipôle permanent), <b>induction</b> (Debye, une molécule polaire polarise une molécule apolaire voisine), <b>dispersion</b> (London, dipôles instantanés qui en induisent d'autres).</li><li>Ces forces expliquent la <b>solubilité</b> et la <b>miscibilité</b>. L'<b>effet hydrophobe</b> (interaction hydrophobe) est le regroupement des groupes hydrophobes repoussés par l'eau : l'eau et l'huile agitées se séparent en <b>deux phases</b>.</li></ul>
+<div class="table-wrap"><table><caption>Classement des liaisons par énergie (ordres de grandeur, tableau 7)</caption><thead><tr><th>Liaison</th><th>Énergie typique</th><th>Caractère</th></tr></thead><tbody><tr><td><b>covalente</b></td><td>150 à 800 kJ/mol</td><td>forte, stable</td></tr><tr><td><b>ionique</b></td><td>plus faible que la covalente (dans l'eau)</td><td></td></tr><tr><td><b>hydrogène</b></td><td>≈ 10 à 40 kJ/mol</td><td>faible, réversible</td></tr><tr><td><b>Van der Waals</b></td><td>≈ 1 à 10 kJ/mol</td><td>très faible, réversible</td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Une liaison <b>covalente</b> est plus forte qu'une liaison <b>ionique</b>. Les liaisons de faible énergie sont <b>instables et réversibles</b> : c'est ce qui explique la dynamique des systèmes (le mélange eau/huile, la double hélice de l'ADN qui s'ouvre et se referme).</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie5">
+      <header>
+        <p class="eyebrow">Partie IV · pages 25-26</p>
+        <h2>Les transformations des molécules organiques</h2>
+      </header>
+
+      <article class="notion" id="c4-reactions">
+        <h3><span class="num">5.1</span> Représenter une transformation et les 3 grands types de réactions <span class="src">pages 25-26</span></h3>
+<p>Une transformation chimique repose sur une <b>réaction chimique</b> symbolisée par une <b>équation</b> rigoureusement ajustée (proportions stœchiométriques). On la représente de trois façons :</p>
+<ol class="steps"><li><span><b>Équation-bilan</b> complète : combustion du méthane CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O.</span></li><li><span><b>En synthèse organique</b>, on simplifie : précurseur → molécule-cible, avec le <b>réactif</b> et les <b>conditions</b> au-dessus de la flèche. Exemple : pent-2-ène → pentane par <b>hydrogénation catalytique</b> (réactif H<sub>2</sub>, catalyseur palladium sur charbon).</span></li><li><span><b>En biochimie</b>, réaction <b>enzymatique</b> : un <b>substrat</b> donne un <b>produit</b>. Exemple : l'<b>alcool déshydrogénase</b> oxyde l'éthanol en éthanal, avec le coenzyme <b>NAD<sup>+</sup></b> (nicotinamide adénine dinucléotide).</span></li></ol>
+<p>On décrit une transformation par un <b>bilan structural</b> : on compare le <b>substrat</b> et le <b>produit</b> (le squelette carboné a-t-il changé ? quelle fonction a changé ?).</p>
+<div class="table-wrap"><table><caption>Les 3 grands types de réactions <span class="src">tableau 8</span></caption><thead><tr><th>Type</th><th>Ce qui se passe</th><th>Exemple</th></tr></thead><tbody><tr><td><b>Addition</b></td><td>des atomes se fixent <b>sur une double liaison</b>, qui devient simple (formation de deux nouvelles liaisons simples)</td><td>CH<sub>2</sub>=CH<sub>2</sub> + H<sub>2</sub> → CH<sub>3</sub>–CH<sub>3</sub></td></tr><tr><td><b>Élimination</b></td><td>on <b>enlève</b> des atomes pour former une <b>double liaison</b></td><td>un alcool perd H<sub>2</sub>O et donne un alcène</td></tr><tr><td><b>Substitution</b></td><td>un atome ou groupe (le <b>groupe partant</b>, Gp) est <b>remplacé</b> par un groupe entrant X</td><td>R–Cl + OH<sup>−</sup> → R–OH + Cl<sup>−</sup></td></tr></tbody></table></div>
+<div class="table-wrap"><table><caption>Les réactions typiques <span class="src">tableau 9</span></caption><thead><tr><th>Réaction</th><th>Définition</th></tr></thead><tbody><tr><td><b>Condensation</b></td><td>deux molécules (ou deux parties) s'unissent en une molécule plus complexe, avec <b>élimination d'une petite molécule</b> (souvent H<sub>2</sub>O)</td></tr><tr><td><b>Estérification</b></td><td>introduction d'une fonction <b>ester</b> –CO–OR</td></tr><tr><td><b>Hydrolyse</b></td><td><b>coupure sous l'action de l'eau</b></td></tr><tr><td><b>Méthylation</b></td><td>introduction d'un groupe <b>méthyle</b> –CH<sub>3</sub></td></tr><tr><td><b>Acétylation</b></td><td>introduction d'un groupe <b>acétyle</b> –CO–CH<sub>3</sub></td></tr><tr><td><b>Hydroxylation</b></td><td>introduction d'un groupe <b>hydroxyle</b> –OH</td></tr><tr><td><b>Phosphorylation</b></td><td>introduction d'un groupe <b>phosphate</b> –PO<sub>4</sub><sup>3−</sup></td></tr><tr><td><b>Oxydation</b></td><td>obtention d'une forme oxydée : –CH=O → –COOH</td></tr><tr><td><b>Réduction</b></td><td>obtention d'une forme réduite : –CH=CH– → –CH<sub>2</sub>–CH<sub>2</sub>–</td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>A</b>dd = <b>a</b>jouter sur la double liaison ; <b>É</b>limination = <b>é</b>jecter pour créer une double liaison ; <b>S</b>ubstitution = <b>s</b>ubstituer, échanger un joueur contre un autre ».</p>
+</div>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>Ces réactions sont partout dans le métabolisme : la <b>décarboxylation</b> (une élimination de CO<sub>2</sub>) de la L-Dopa en dopamine, la <b>phosphorylation</b> du glucose, l'<b>hydrolyse</b> des triglycérides : voir <a href="chimie6.html">chapitre 6</a>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="exos">
+      <header>
+        <p class="eyebrow">Exercices du TD 1 et du CC</p>
+        <h2>Les questions sans dessin du TD 1 (Dr Sélambarom) et du contrôle continu, corrigées</h2>
+      </header>
+<p class="muted">Pour chaque question, coche les affirmations exactes parmi A à D, sinon coche E. Les questions qui reposent sur un dessin que je n'ai pas pu reproduire sont réécrites avec la molécule décrite en toutes lettres.</p>
+<div class="serie" id="serie-cc">
+<header><h3>Série A · Contrôle continu du 1er octobre</h3></header>
+<p class="consigne">Questions 1, 3, 9, 10 et 11 du CC.</p>
+<div class="qcm" data-answer="A,B,C">
+<p class="q"><span class="qn">1</span><span class="q-body">À propos des molécules organiques :</span></p>
+
+<ol class="opts"><li data-k="A">Elles sont toujours constituées d'au moins un atome de carbone relié à un atome d'hydrogène.</li><li data-k="B">Elles sont principalement constituées des éléments chimiques C, H, O et N.</li><li data-k="C">Elles composent une grande diversité structurale.</li><li data-k="D">Elles sont constituées par des liaisons de faible énergie.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Définition du cours : au moins une liaison C–H.</li><li class="ok"><b>B — Vrai.</b> Plus quelques autres (P, S, halogènes).</li><li class="ok"><b>C — Vrai.</b> Linéaires, ramifiées, cycliques, multiples fonctions…</li><li class="ko"><b>D — Faux.</b> Leurs atomes sont reliés par des liaisons <b>covalentes</b>, fortes.</li><li class="ko"><b>E — Faux.</b> A, B et C sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C,D">
+<p class="q"><span class="qn">2</span><span class="q-body">La liaison covalente entre deux atomes :</span></p>
+
+<ol class="opts"><li data-k="A">s'interprète par la mise en commun d'un doublet d'électrons (doublet de liaison).</li><li data-k="B">se caractérise par une polarité permanente si les deux atomes liés présentent une différence significative de taille.</li><li data-k="C">se caractérise par une polarité permanente si les deux atomes liés présentent une différence significative d'électronégativité.</li><li data-k="D">est polarisable, par exemple à l'approche d'un réactif.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Définition.</li><li class="ko"><b>B — Faux.</b> C'est la différence d'<b>électronégativité</b> qui compte.</li><li class="ok"><b>C — Vrai.</b> ΔEn &gt; 0,4.</li><li class="ok"><b>D — Vrai.</b> Polarité induite.</li><li class="ko"><b>E — Faux.</b> A, C et D sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">3</span><span class="q-body">D'après la structure du D-glucose en forme ouverte, CH<sub>2</sub>OH–(CHOH)<sub>4</sub>–CHO :</span></p>
+
+<ol class="opts"><li data-k="A">Elle comporte une fonction alcool primaire.</li><li data-k="B">Elle comporte plusieurs fonctions alcool primaire.</li><li data-k="C">Elle comporte une fonction alcool tertiaire.</li><li data-k="D">Elle comporte plusieurs fonctions alcool secondaire.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Le CH<sub>2</sub>OH du carbone 6.</li><li class="ko"><b>B — Faux.</b> Une seule.</li><li class="ko"><b>C — Faux.</b> Aucun C portant OH n'est lié à 3 carbones.</li><li class="ok"><b>D — Vrai.</b> Les 4 CHOH (C2 à C5).</li><li class="ko"><b>E — Faux.</b> A et D sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">4</span><span class="q-body">D'après la structure de la L-thréonine, CH<sub>3</sub>–CH(OH)–CH(NH<sub>2</sub>)–COOH :</span></p>
+
+<ol class="opts"><li data-k="A">Elle comporte une fonction amine secondaire.</li><li data-k="B">Elle comporte une fonction cétone.</li><li data-k="C">Elle comporte une fonction acide carboxylique.</li><li data-k="D">Elle comporte une fonction alcool primaire.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Le NH<sub>2</sub> est porté par un seul carbone : amine <b>primaire</b>.</li><li class="ko"><b>B — Faux.</b> Pas de C=O entre deux carbones.</li><li class="ok"><b>C — Vrai.</b> Le COOH.</li><li class="ko"><b>D — Faux.</b> Le CH(OH) est lié à 2 carbones : alcool <b>secondaire</b>.</li><li class="ko"><b>E — Faux.</b> C est exacte.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,C,D">
+<p class="q"><span class="qn">5</span><span class="q-body">À propos des hétérocycles pyrrolidine (cycle saturé à 5 avec un N), pyrimidine et purine :</span></p>
+
+<ol class="opts"><li data-k="A">Un hétérocycle est défini par un cycle carboné qui comporte au moins un hétéroatome.</li><li data-k="B">La pyrrolidine est un hétérocycle non aromatique.</li><li data-k="C">La pyrimidine est un hétérocycle aromatique.</li><li data-k="D">La purine est un hétérocycle aromatique.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Définition.</li><li class="ok"><b>B — Vrai.</b> Cycle saturé.</li><li class="ok"><b>C — Vrai.</b> Comme le benzène, avec 2 N.</li><li class="ok"><b>D — Vrai.</b> Deux cycles aromatiques accolés.</li><li class="ko"><b>E — Faux.</b> Tout est exact.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-td">
+<header><h3>Série B · TD 1 de chimie organique</h3></header>
+<p class="consigne">Questions 3, 4, 5 et 7 à 10 du TD.</p>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">1</span><span class="q-body">Pour la formule brute C<sub>4</sub>H<sub>10</sub>O, il existe au moins :</span></p>
+
+<ol class="opts"><li data-k="A">une formule plane qui comporte une fonction alcool.</li><li data-k="B">une formule plane qui comporte une insaturation.</li><li data-k="C">une formule plane qui décrit une structure symétrique.</li><li data-k="D">une formule plane qui décrit une structure cyclique.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Butan-1-ol, butan-2-ol…</li><li class="ko"><b>B — Faux.</b> C<sub>4</sub>H<sub>10</sub>O a le maximum d'H (comme C<sub>4</sub>H<sub>10</sub>) : aucune insaturation possible.</li><li class="ok"><b>C — Vrai.</b> L'éthoxyéthane CH<sub>3</sub>CH<sub>2</sub>–O–CH<sub>2</sub>CH<sub>3</sub> ou le tert-butanol.</li><li class="ko"><b>D — Faux.</b> Un cycle « coûte » 2 H, comme une double liaison : impossible ici.</li><li class="ko"><b>E — Faux.</b> A et C sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,D">
+<p class="q"><span class="qn">2</span><span class="q-body">L'adrénaline a pour formule plane un cycle benzène portant 2 OH, relié à CH(OH)–CH<sub>2</sub>–NH–CH<sub>3</sub> :</span></p>
+
+<ol class="opts"><li data-k="A">La formule brute du composé est C<sub>9</sub>H<sub>13</sub>NO<sub>3</sub>.</li><li data-k="B">Le composé est constitué d'une fonction alcool secondaire.</li><li data-k="C">Le composé est constitué d'une fonction amine tertiaire.</li><li data-k="D">Le composé est constitué d'un cycle plan aromatique.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> 6 C du cycle + 3 C ; 3 OH ; 1 N.</li><li class="ok"><b>B — Vrai.</b> Le CH(OH) de la chaîne est lié à 2 carbones.</li><li class="ko"><b>C — Faux.</b> NH–CH<sub>3</sub> : N lié à 2 carbones, amine <b>secondaire</b>.</li><li class="ok"><b>D — Vrai.</b> Le cycle benzène.</li><li class="ko"><b>E — Faux.</b> A, B et D sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,C,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Liaisons hydrogène entre bases azotées (A–T et G–C) dans l'ADN :</span></p>
+
+<ol class="opts"><li data-k="A">Un atome d'azote de A est donneur d'hydrogène.</li><li data-k="B">Un atome d'azote de A est accepteur d'hydrogène.</li><li data-k="C">Un atome d'oxygène de G est accepteur d'hydrogène.</li><li data-k="D">Deux atomes d'azote de G sont donneurs d'hydrogène.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Le NH<sub>2</sub> de l'adénine donne un H à un O de la thymine.</li><li class="ok"><b>B — Vrai.</b> Un N du cycle de A (avec son doublet) reçoit le H du N–H de la thymine.</li><li class="ok"><b>C — Vrai.</b> Le C=O de la guanine reçoit un H du NH<sub>2</sub> de la cytosine.</li><li class="ok"><b>D — Vrai.</b> Le N–H du cycle et le NH<sub>2</sub> de G donnent chacun un H à la cytosine.</li><li class="ko"><b>E — Faux.</b> Tout est exact : A–T = 2 ponts H, G–C = 3 ponts H.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C,D">
+<p class="q"><span class="qn">4</span><span class="q-body">Le pyruvate CH<sub>3</sub>–CO–COO<sup>−</sup> (cycle de Krebs) :</span></p>
+
+<ol class="opts"><li data-k="A">Tous ses atomes sont coplanaires.</li><li data-k="B">Il comporte une fonction cétone et une fonction acide carboxylique.</li><li data-k="C">C'est un alpha-cétoacide.</li><li data-k="D">Il est transformé en acétyl-CoA, qui possède une fonction thioester.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Le C du CH<sub>3</sub> est tétraédrique (sp³) : ses H sortent du plan.</li><li class="ok"><b>B — Vrai.</b> C=O entre deux C, et le COO<sup>−</sup> (forme ionisée de l'acide).</li><li class="ok"><b>C — Vrai.</b> La cétone est sur le carbone α du COOH.</li><li class="ok"><b>D — Vrai.</b> R–CO–S–CoA.</li><li class="ko"><b>E — Faux.</b> B, C et D sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,D">
+<p class="q"><span class="qn">5</span><span class="q-body">Le citrate <sup>−</sup>OOC–CH<sub>2</sub>–C(OH)(COO<sup>−</sup>)–CH<sub>2</sub>–COO<sup>−</sup> :</span></p>
+
+<ol class="opts"><li data-k="A">Il provient d'une réaction de condensation entre l'oxaloacétate et l'acétyl-CoA.</li><li data-k="B">C'est un triacide carboxylique.</li><li data-k="C">Il possède une fonction alcool primaire.</li><li data-k="D">Il est transformé en isocitrate, qui possède la même formule brute.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Première étape du cycle de Krebs.</li><li class="ok"><b>B — Vrai.</b> 3 fonctions COOH (sous forme carboxylate).</li><li class="ko"><b>C — Faux.</b> Son C–OH est lié à 3 carbones : alcool <b>tertiaire</b>.</li><li class="ok"><b>D — Vrai.</b> Ce sont des isomères (le OH change de place).</li><li class="ko"><b>E — Faux.</b> A, B et D sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C,D">
+<p class="q"><span class="qn">6</span><span class="q-body">L'alpha-cétoglutarate <sup>−</sup>OOC–CO–CH<sub>2</sub>–CH<sub>2</sub>–COO<sup>−</sup> :</span></p>
+
+<ol class="opts"><li data-k="A">Il provient de l'oxydation de l'isocitrate.</li><li data-k="B">Il provient de la réduction de l'isocitrate.</li><li data-k="C">Il possède une fonction cétone.</li><li data-k="D">Il est transformé en succinyl-CoA, qui possède une fonction thioester.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> L'alcool secondaire de l'isocitrate devient une cétone (avec perte de CO<sub>2</sub>).</li><li class="ko"><b>B — Faux.</b> C'est une oxydation (alcool → cétone).</li><li class="ok"><b>C — Vrai.</b> C'est un α-cétoacide.</li><li class="ok"><b>D — Vrai.</b> R–CO–S–CoA.</li><li class="ko"><b>E — Faux.</b> A, C et D sont exactes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,C,D">
+<p class="q"><span class="qn">7</span><span class="q-body">Le fumarate <sup>−</sup>OOC–CH=CH–COO<sup>−</sup> (forme trans) :</span></p>
+
+<ol class="opts"><li data-k="A">Il est formé par déshydrogénation du succinate.</li><li data-k="B">Tous ses atomes sont coplanaires.</li><li data-k="C">Il est transformé en malate par une réaction d'addition.</li><li data-k="D">Il est transformé en malate par hydratation.</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Le succinate –CH<sub>2</sub>–CH<sub>2</sub>– perd 2 H et forme une double liaison.</li><li class="ok"><b>B — Vrai.</b> Tous les carbones sont sp² : la molécule est plane.</li><li class="ok"><b>C — Vrai.</b> L'eau s'additionne sur la double liaison.</li><li class="ok"><b>D — Vrai.</b> L'addition d'eau s'appelle une hydratation.</li><li class="ko"><b>E — Faux.</b> Tout est exact.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>QCM pour vérifier que tu maîtrises le chapitre</h2>
+      </header>
+<div class="serie" id="serie-n1">
+<header><h3>Niveau 1 · Les bases</h3></header>
+<p class="consigne">Définitions et noms.</p>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">1</span><span class="q-body">Un hétéroatome est :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">un atome de carbone lié à 4 atomes différents</li><li data-k="B">un atome autre que C et H dans une molécule organique</li><li data-k="C">par exemple O, N, S ou Cl</li><li data-k="D">un isotope radioactif</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est un carbone asymétrique (chapitre 5).</li><li class="ok"><b>B — Vrai.</b> Définition.</li><li class="ok"><b>C — Vrai.</b> Oui.</li><li class="ko"><b>D — Faux.</b> Aucun rapport.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">2</span><span class="q-body">L'écriture topologique :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">représente le squelette carboné par une ligne brisée</li><li data-k="B">montre tous les atomes d'hydrogène</li><li data-k="C">ne montre pas les hétéroatomes</li><li data-k="D">place un carbone à chaque sommet</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Chaque segment = une liaison C–C.</li><li class="ko"><b>B — Faux.</b> Seulement ceux portés par un hétéroatome.</li><li class="ko"><b>C — Faux.</b> Ils sont toujours dessinés.</li><li class="ok"><b>D — Vrai.</b> Et à chaque extrémité.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">3</span><span class="q-body">Le nom de l'alcane à 6 atomes de carbone est :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">le pentane</li><li data-k="B">l'heptane</li><li data-k="C">l'hexane</li><li data-k="D">le butane</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> 5 C.</li><li class="ko"><b>B — Faux.</b> 7 C.</li><li class="ok"><b>C — Vrai.</b> C<sub>6</sub>H<sub>14</sub>.</li><li class="ko"><b>D — Faux.</b> 4 C.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">4</span><span class="q-body">Une cétone :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">possède un groupe carbonyle C=O</li><li data-k="B">donne un précipité rouge brique avec la liqueur de Fehling</li><li data-k="C">a son C=O entre deux atomes de carbone</li><li data-k="D">a pour suffixe -al</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Comme l'aldéhyde.</li><li class="ko"><b>B — Faux.</b> C'est l'aldéhyde ; la cétone ne réagit pas.</li><li class="ok"><b>C — Vrai.</b> R–CO–R'.</li><li class="ko"><b>D — Faux.</b> -al = aldéhyde ; cétone = -one.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n2">
+<header><h3>Niveau 2 · Comprendre</h3></header>
+<p class="consigne">Classer, nommer, prévoir.</p>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">1</span><span class="q-body">Le butan-2-ol CH<sub>3</sub>–CH(OH)–CH<sub>2</sub>–CH<sub>3</sub> est un alcool :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">primaire</li><li data-k="B">secondaire</li><li data-k="C">tertiaire</li><li data-k="D">aromatique</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Son C–OH est lié à 2 carbones.</li><li class="ok"><b>B — Vrai.</b> 2 carbones voisins.</li><li class="ko"><b>C — Faux.</b> Il faudrait 3 carbones.</li><li class="ko"><b>D — Faux.</b> Pas de cycle benzène.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">2</span><span class="q-body">À pH 7 (sang, cellules) :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">l'acide acétique est surtout sous forme d'acétate CH<sub>3</sub>COO<sup>−</sup></li><li data-k="B">la diméthylamine est surtout sous forme d'ion ammonium</li><li data-k="C">l'aniline est surtout sous forme anilinium</li><li data-k="D">l'éthanol est surtout sous forme d'éthanolate</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> pKa ≈ 4,8 &lt; 7.</li><li class="ok"><b>B — Vrai.</b> pKa 10,7 &gt; 7.</li><li class="ko"><b>C — Faux.</b> pKa 4,6 &lt; 7 : c'est la base aniline qui domine.</li><li class="ko"><b>D — Faux.</b> pKa 15,5 : l'éthanol reste neutre.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Dans le nom « acide 3-hydroxybutanoïque » :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">la fonction alcool est prioritaire</li><li data-k="B">la chaîne principale compte 3 carbones</li><li data-k="C">le carbone 1 est celui du COOH</li><li data-k="D">le OH est sur le carbone β</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> L'acide carboxylique est prioritaire, c'est pourquoi l'alcool passe en préfixe.</li><li class="ko"><b>B — Faux.</b> <b>but</b> = 4 carbones.</li><li class="ok"><b>C — Vrai.</b> On numérote à partir de la fonction prioritaire.</li><li class="ok"><b>D — Vrai.</b> C3 = 2ᵉ carbone après le COOH : β. C'est un β-hydroxyacide (le β-hydroxybutyrate des corps cétoniques).</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C,D">
+<p class="q"><span class="qn">4</span><span class="q-body">Une molécule amphiphile :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">possède une partie hydrophile et une partie hydrophobe</li><li data-k="B">est forcément apolaire</li><li data-k="C">peut être un acide gras</li><li data-k="D">peut former des membranes</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Définition.</li><li class="ko"><b>B — Faux.</b> Elle a une tête polaire.</li><li class="ok"><b>C — Vrai.</b> COOH polaire + longue chaîne apolaire.</li><li class="ok"><b>D — Vrai.</b> Les phospholipides.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Niveau 3 · Type examen et pièges</h3></header>
+<p class="consigne">Plusieurs notions à la fois.</p>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">1</span><span class="q-body">La transformation de l'éthanol en éthanal par l'alcool déshydrogénase et le NAD⁺ :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">est une oxydation de l'éthanol</li><li data-k="B">est une réduction de l'éthanol</li><li data-k="C">est une substitution</li><li data-k="D">est une réaction enzymatique : substrat éthanol, produit éthanal</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Alcool primaire → aldéhyde.</li><li class="ko"><b>B — Faux.</b> Le NAD<sup>+</sup> est réduit, l'éthanol est oxydé.</li><li class="ko"><b>C — Faux.</b> C'est une oxydation (perte de 2 H).</li><li class="ok"><b>D — Vrai.</b> Représentation biochimique du cours.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">2</span><span class="q-body">On transforme une amine peu soluble en chlorhydrate :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">on la fait réagir avec NaOH</li><li data-k="B">on obtient un sel d'ammonium</li><li data-k="C">le produit est plus soluble dans l'eau</li><li data-k="D">la liaison entre R-NH<sub>3</sub><sup>+</sup> et Cl<sup>−</sup> est covalente</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il faut un acide : HCl.</li><li class="ok"><b>B — Vrai.</b> R–NH<sub>3</sub><sup>+</sup>, Cl<sup>−</sup>.</li><li class="ok"><b>C — Vrai.</b> La forme ionique est hydrosoluble.</li><li class="ko"><b>D — Faux.</b> C'est une liaison ionique.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,C">
+<p class="q"><span class="qn">3</span><span class="q-body">Ordre de priorité pour nommer une molécule qui porte un COOH, un OH et un NH<sub>2</sub> :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">l'acide carboxylique donne le suffixe</li><li data-k="B">l'alcool est nommé par le préfixe hydroxy-</li><li data-k="C">l'amine est nommée par le préfixe amino-</li><li data-k="D">on numérote à partir du OH</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Priorité 1.</li><li class="ok"><b>B — Vrai.</b> Il n'est pas prioritaire.</li><li class="ok"><b>C — Vrai.</b> Exemple : acide 2-amino-3-hydroxybutanoïque (la thréonine).</li><li class="ko"><b>D — Faux.</b> On part de la fonction prioritaire, le COOH.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Tous les mots techniques du chapitre</h2>
+      </header>
+<dl class="lexique"><div><dt>Acide carboxylique</dt><dd>R–COOH, groupe carboxyle (carbonyle + hydroxyle).</dd></div><div><dt>Addition</dt><dd>Fixation d'atomes sur une double liaison.</dd></div><div><dt>Alcane</dt><dd>Hydrocarbure saturé (liaisons simples), C<sub>n</sub>H<sub>2n+2</sub>.</dd></div><div><dt>Alcène</dt><dd>Hydrocarbure avec au moins une double liaison C=C.</dd></div><div><dt>Alcool</dt><dd>Fonction –OH sur un carbone sp³ ; primaire, secondaire ou tertiaire.</dd></div><div><dt>Alcyne</dt><dd>Hydrocarbure avec au moins une triple liaison C≡C.</dd></div><div><dt>Aldéhyde</dt><dd>R–CHO, carbonyle en bout de chaîne ; fonction réductrice (Fehling +).</dd></div><div><dt>Amide</dt><dd>R–CO–N, dérivé d'acide (liaison peptidique).</dd></div><div><dt>Amine</dt><dd>Fonction azotée R–NH<sub>2</sub> (I), R–NH–R' (II), R<sub>3</sub>N (III) ; basique.</dd></div><div><dt>Amphiphile</dt><dd>Molécule à tête hydrophile et queue hydrophobe.</dd><dd class="etym">grec <i>amphi</i>, « des deux côtés », et <i>philos</i>, « ami »</dd></div><div><dt>Aromatique</dt><dd>Cycle plan à doubles liaisons conjuguées, comme le benzène.</dd><dd class="etym">grec <i>arôma</i>, « parfum » (les premiers étaient odorants)</dd></div><div><dt>Bases puriques</dt><dd>Adénine (A) et guanine (G) : deux cycles accolés.</dd></div><div><dt>Bases pyrimidiques</dt><dd>Cytosine (C), thymine (T, ADN) et uracile (U, ARN) : un cycle.</dd></div><div><dt>Biomolécule</dt><dd>Molécule constitutive des êtres vivants (protides, glucides, lipides, acides nucléiques).</dd></div><div><dt>Carboxylate</dt><dd>Ion R–COO<sup>−</sup>, base conjuguée d'un acide carboxylique.</dd></div><div><dt>Cétone</dt><dd>R–CO–R', carbonyle entre deux carbones ; Fehling −.</dd></div><div><dt>Chimie organique</dt><dd>Chimie des composés du carbone (au moins une liaison C–H).</dd></div><div><dt>Chlorhydrate</dt><dd>Sel d'une amine avec HCl, hydrosoluble.</dd></div><div><dt>Condensation</dt><dd>Union de deux molécules avec élimination d'une petite molécule (souvent H<sub>2</sub>O).</dd></div><div><dt>Contre-ion</dt><dd>Ion de charge opposée qui accompagne un ion dans un sel.</dd></div><div><dt>Doublet libre</dt><dd>Paire d'électrons de valence non engagée dans une liaison (doublet non liant).</dd></div><div><dt>Écriture topologique</dt><dd>Squelette carboné en ligne brisée, sans C ni H portés par C.</dd><dd class="etym">grec <i>topos</i>, « lieu »</dd></div><div><dt>Effet hydrophobe</dt><dd>Regroupement des groupes apolaires repoussés par l'eau (eau/huile).</dd></div><div><dt>Élimination</dt><dd>Départ d'atomes qui crée une double liaison.</dd></div><div><dt>Ester</dt><dd>R–CO–O–R', dérivé d'acide (triglycérides).</dd></div><div><dt>Formule brute</dt><dd>Nature et nombre des atomes : C<sub>x</sub>H<sub>y</sub>O<sub>z</sub>N<sub>t</sub>.</dd></div><div><dt>Formule développée</dt><dd>Tous les atomes, toutes les liaisons et tous les doublets libres (schéma de Lewis).</dd></div><div><dt>Formule semi-développée</dt><dd>Formule plane où les liaisons avec H sont contractées (CH<sub>3</sub>–CH<sub>2</sub>–OH).</dd></div><div><dt>Groupe alkyle (R)</dt><dd>Substituant dérivé d'un alcane : méthyle, éthyle, propyle, butyle.</dd></div><div><dt>Hétéroatome</dt><dd>Atome autre que C et H dans une molécule organique (O, N, S, P, halogènes).</dd><dd class="etym">grec <i>heteros</i>, « autre »</dd></div><div><dt>Hétérocycle</dt><dd>Cycle carboné contenant au moins un hétéroatome.</dd></div><div><dt>Hydrocarbure</dt><dd>Composé formé uniquement de C et H (alcanes, alcènes, alcynes, aromatiques).</dd></div><div><dt>Hydrolyse</dt><dd>Coupure d'une liaison par l'eau.</dd><dd class="etym">grec <i>hudôr</i>, « eau », et <i>lusis</i>, « dissolution »</dd></div><div><dt>Hydrophile / hydrophobe</dt><dd>Qui aime l'eau (polaire) / qui la fuit (apolaire).</dd></div><div><dt>Imine</dt><dd>Fonction C=N, apparentée aux carbonylés.</dd></div><div><dt>Insaturation</dt><dd>Double ou triple liaison carbone-carbone (ou cycle).</dd></div><div><dt>IUPAC</dt><dd>Organisme qui fixe la nomenclature officielle des composés chimiques.</dd><dd class="etym">International Union of Pure and Applied Chemistry</dd></div><div><dt>Liqueur de Fehling</dt><dd>Réactif bleu (Cu<sup>2+</sup>) qui oxyde les aldéhydes ; précipité rouge brique de Cu<sub>2</sub>O.</dd></div><div><dt>Macromolécule</dt><dd>Très grande molécule formée de nombreuses unités (protéines, ADN, polysaccharides).</dd></div><div><dt>Phénol</dt><dd>OH porté par un cycle benzène ; plus acide qu'un alcool (pKa ≈ 10).</dd></div><div><dt>Phosphorylation</dt><dd>Ajout d'un groupe phosphate.</dd></div><div><dt>Rayon covalent</dt><dd>Rayon d'un atome déduit de la longueur d'une liaison covalente entre deux atomes identiques.</dd></div><div><dt>Règle du duet</dt><dd>L'hydrogène s'entoure de 2 électrons.</dd></div><div><dt>Représentation de Cram</dt><dd>Formule spatiale : trait plein (plan), triangle plein (vers l'avant), pointillés (vers l'arrière).</dd></div><div><dt>Substitution</dt><dd>Remplacement d'un groupe partant par un groupe entrant.</dd></div><div><dt>Thioester</dt><dd>R–CO–S–R' (acétyl-CoA).</dd></div><div><dt>Valence normale</dt><dd>Nombre de liaisons covalentes qu'un atome forme avec ses électrons célibataires (H 1, O 2, N 3, C 4).</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span>Molécule organique = au moins une liaison <b>C–H</b>, atomes liés par des liaisons <b>covalentes</b> ; éléments principaux <b>C, H, O, N</b> (+ P, S, halogènes). Isotopes du C : 12, 13, 14 ; radiopharmaceutiques <sup>18</sup>F, <sup>123</sup>I.</span></li><li><span>Lewis : doublet de liaison, électrons célibataires, doublets libres ; valence <b>H 1, O 2, N 3, C 4</b> ; <b>duet</b> (H) et <b>octet</b> (C, N, O). NH<sub>4</sub><sup>+</sup> : N tétravalent chargé + ; phosphate : P pentavalent.</span></li><li><span>Rayon covalent : ↓ vers la droite, ↑ vers le bas. Liaison polaire si <b>ΔEn &gt; 0,4</b> ; le plus électronégatif porte δ− ; polarisabilité = polarité induite.</span></li><li><span>Formules : <b>brute</b> (C<sub>x</sub>H<sub>y</sub>O<sub>z</sub>N<sub>t</sub>), <b>plane</b> développée ou semi-développée (constitution), <b>spatiale</b> (Cram, tétraèdre de CH<sub>4</sub>). Géométries : C tétraédrique / plan triangulaire / linéaire ; N pyramidal ; O coudé.</span></li><li><span><b>Topologique</b> : ligne brisée, un C à chaque sommet, H des C non écrits.</span></li><li><span>Hydrocarbures : <b>alcanes</b> (C<sub>n</sub>H<sub>2n+2</sub>), <b>alcènes</b>, <b>alcynes</b>, <b>aromatiques</b> (benzène plan, doubles liaisons conjuguées). Squelettes linéaire / ramifié / cyclique ; saturé / insaturé.</span></li><li><span>Fonctions : alcool et amine (<b>I, II, III</b>), aldéhyde et cétone (carbonyle ; imine, oxime apparentées), acide carboxylique et dérivés (<b>ester, anhydride, amide, thioester</b>), esters sulfoniques et phosphoriques. α, β, γ = position par rapport au COOH.</span></li><li><span><b>Nomenclature IUPAC</b> : racine (chaîne principale), cyclo-, -ène/-yne, suffixe de la fonction prioritaire, préfixes par ordre alphabétique, indices les plus faibles, di/tri/tétra. Priorité : acide &gt; ester &gt; halogénure d'acide &gt; amide &gt; nitrile &gt; aldéhyde &gt; cétone &gt; alcool &gt; thiol &gt; amine.</span></li><li><span>Hétérocycles : oxa (O), thia (S), aza (N) ; bases <b>puriques A, G</b> ; <b>pyrimidiques C, T (ADN), U (ARN)</b>.</span></li><li><span>Molécule polaire si résultante non nulle (CHCl<sub>3</sub> oui, CCl<sub>4</sub> non). <b>Amphiphile</b> = tête hydrophile + queue hydrophobe.</span></li><li><span><b>Aldéhyde = fonction réductrice</b> : Fehling → précipité <b>rouge brique</b> Cu<sub>2</sub>O ; cétone : rien.</span></li><li><span>À pH 7 : acide carboxylique → <b>carboxylate</b> ; amine → <b>ammonium</b> (sauf aniline, pKa 4,6) ; alcool reste neutre (pKa 15,5 ; phénol 9,95). Sels : acétate de sodium, <b>chlorhydrate</b> (hydrosoluble), éthanolate.</span></li><li><span>Liaisons faibles : pont H (intra/inter), Van der Waals (orientation, induction, dispersion), effet hydrophobe. Covalente &gt; ionique &gt; H &gt; VdW.</span></li><li><span>Réactions : <b>addition</b> (sur double liaison), <b>élimination</b> (crée une double liaison), <b>substitution</b> (Gp remplacé) ; typiques : condensation, estérification, hydrolyse, méthylation, acétylation, hydroxylation, phosphorylation, oxydation, réduction.</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="chimie3.html">← Ch. 3 · Oxydoréduction</a>
+      <a href="chimie5.html">Ch. 5 · Isomérie et stéréoisomérie →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

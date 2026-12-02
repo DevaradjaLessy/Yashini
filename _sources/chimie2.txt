@@ -1,0 +1,666 @@
+---
+fichier: chimie2.html
+titre: Chimie 2 · Équilibres, acides et bases
+description: Fiche de révision du chapitre 2 de chimie (UE3 RA1) : solutions et concentrations, constante d'équilibre, acides et bases, Ka, pKa, pH, tampons, acides aminés, dosages, acidité des molécules organiques, avec exercices corrigés.
+matiere: chimie
+eyebrow: Chapitre 2 sur 6 · Chimie générale · Loi des équilibres et équilibres acido-basiques · Dr Marine Lacritick · 3 diaporamas (46 + 11 + 16 diapos)
+h1: Équilibres, acides et bases
+precedent: chimie1.html | ← Ch. 1 · Atomes et liaisons
+suivant: chimie3.html | Ch. 3 · Oxydoréduction →
+---
+!lead Dans le corps, presque tout se passe en solution dans l'eau, et presque tout dépend du pH : l'action des enzymes, le transport de l'oxygène, l'effet des médicaments. Ce chapitre explique comment on mesure ce qui est dissous (concentrations), pourquoi certaines réactions s'arrêtent à un équilibre (constante K), ce qu'est un acide ou une base, et comment calculer un pH. Il se termine par l'acidité des molécules organiques et par le cas du sang dans la SAé.
+:::objectifs Les trois diaporamas réunis ici
+- **Partie I** (46 diapos) : la loi des équilibres puis l'équilibre acido-basique : définitions, forces, Ka et pKa, pH, tampons, acides aminés, dosages, indicateurs colorés.
+- **Partie II** (11 diapos, « Test d'application ») : les formules de pH et 6 exercices corrigés.
+- **Partie III** (16 diapos) : l'acido-basicité des molécules organiques (atome, résonance, effets inductif et mésomère, effet stérique, liaison hydrogène, hybridation).
+- **En plus** : le TD SAé « ypérite », qui applique tout cela au pH du sang.
+:::
+
+== partie1 | Partie 1 · diapos I-3 à I-17 | La loi des équilibres | 1 · Loi des équilibres
+
+=== c2-solutions | 1.1 | Les solutions et la dissolution | diapos I-3 à I-5 | Les solutions
+:::def | Définition
+<p><dfn>Solution</dfn> : mélange **homogène** (on ne distingue plus ses constituants) d'espèces chimiques différentes, formé :</p>
+- d'un **solvant** liquide, en grande quantité (l'eau pour les solutions **aqueuses**) ;
+- d'un ou plusieurs **solutés**, dissous en petites quantités.
+:::
+**Comment un solide se dissout.** Un cristal comme le sel NaCl est un ensemble d'ions Na^{+} et Cl^{−} collés entre eux par des forces **coulombiennes** (attraction entre charges opposées). Dans l'eau, les molécules d'eau, polaires, entourent chaque ion et l'arrachent au cristal : NaCl_{(s)} se transforme en ions Na^{+} et Cl^{−} dispersés dans l'eau.
+:::ex | Exemple concret · le méthanol dans l'eau [[diapo I-5]]
+Le méthanol se dissout dans l'eau parce que son groupe OH fait des **liaisons hydrogène** avec l'eau ; l'éthane, sans OH, y est insoluble (voir <a href="chimie1.html#c1-liaison-h">chapitre 1</a>). Règle utile : « **qui se ressemble s'assemble** » : un soluté polaire se dissout dans un solvant polaire.
+:::
+
+=== c2-quantites | 1.2 | Les façons d'exprimer une quantité dissoute | diapos I-6-7 | Concentrations, molalité, fraction molaire
+:::table Les 4 grandeurs du cours
+Grandeur | Définition | Formule | Unité
+**Concentration molaire** (molarité) | nombre de **moles** de soluté par **litre de solution** | C = n / V | mol/L (ou M)
+**Concentration massique** | nombre de **grammes** de soluté par **litre de solution** | C_{m} = m / V | g/L
+**Molalité** | nombre de moles de soluté par **kilogramme de solvant** | b = n / m_{solvant} | mol/kg
+**Fraction molaire** X_{i} | moles de i divisées par le nombre total de moles du mélange | X_{i} = n_{i} / n_{t} (n_{t} = Σn_{i}) | sans unité
+:::
+- La concentration molaire d'une espèce A s'écrit souvent entre crochets : **[A]**, en mol/L.
+- Lien entre les deux concentrations : **C (g/L) = C (mol/L) × M (g/mol)**, avec M la masse molaire.
+:::ex | Exemple concret · un comprimé d'aspirine
+3,6 g d'aspirine (M = 180 g/mol) dans 500 mL d'eau : n = 3,6 / 180 = 0,02 mol ; C = 0,02 / 0,5 = **0,04 mol/L** ; C_{m} = 3,6 / 0,5 = **7,2 g/L** (et on vérifie : 0,04 × 180 = 7,2).
+:::
+:::piege
+La **molarité** se rapporte au litre de **solution** (solvant + soluté), la **molalité** au kilo de **solvant** seul. Les deux mots ne diffèrent que d'une lettre : « mola**R**ité = le **R**écipient entier, mola**L**ité = **L**e solvant seul ».
+:::
+
+=== c2-activite | 1.3 | L'activité d'une espèce | diapo I-8 | L'activité
+Pour écrire les lois des équilibres, on n'utilise pas directement les concentrations mais l'**activité** a, un nombre **sans unité** qui dit « combien l'espèce compte » dans l'équilibre.
+:::table Valeur de l'activité selon l'état
+Espèce | Activité | Ce qu'il faut retenir
+**Gaz** | a = P_{i} / P^{0} = X_{i} × P_{t} | pression partielle en bar, divisée par P^{0} = 1 bar
+**Liquide** (dans un mélange) | a = X_{i} | sa fraction molaire dans sa phase
+**Solide** | a = 1 | les solides sont purs dans leur phase
+**Solvant** | a = 1 | presque pur (fraction molaire ≈ 1)
+**Soluté** | a = [soluté] / C^{0} | sa concentration, divisée par C^{0} = 1 mol/L
+:::
+:::retenir
+En pratique : **soluté → sa concentration ; gaz → sa pression (en bar) ; solide et solvant (l'eau) → 1**. C'est pour cela que l'eau et les solides « disparaissent » des constantes d'équilibre.
+:::
+
+=== c2-reaction | 1.4 | La réaction chimique : totale ou équilibrée | diapos I-9 à I-13 | Réactions totales et équilibrées
+Au cours d'une réaction, des **réactifs** se transforment en **produits**. Deux lois sont toujours respectées :
+- **conservation de la matière** : on retrouve les mêmes atomes avant et après (rien ne se crée, rien ne se perd) ;
+- **conservation de la charge électrique** : les charges peuvent passer d'un élément à un autre, mais elles ne sont ni créées ni détruites.
+On assure ces deux conservations avec les **coefficients stœchiométriques** (les nombres devant les formules).
+:::ex | Exemple concret · l'acide iodhydrique [[diapo I-10]]
+~H2~ + ~I2~ → 2 HI. On peut aussi écrire ½ ~H2~ + ½ ~I2~ → HI : c'est la même réaction, ramenée à une mole de HI.
+:::
+:::duo
+:::def | Réaction totale (quantitative)
+La transformation se fait **dans un seul sens** (A + B → C + D) jusqu'à épuisement d'un réactif.
+Exemple : au-dessus de 570 °C, Fe + ~Fe3O4~ → 4 FeO, toujours dans le sens de formation de FeO.
+:::
+:::def | Réaction partielle (équilibrée)
+La réaction se fait **dans les deux sens en même temps** : A + B ⇌ C + D. Sens direct (1) et sens indirect (−1).
+Exemple : la synthèse de l'ammoniac ~N2~(g) + 3 ~H2~(g) ⇌ 2 ~NH3~(g).
+:::
+:::
+Pour une réaction équilibrée, deux questions se posent : **dans quel sens** évoluera le mélange ? Et **quelle sera sa composition finale** une fois l'équilibre atteint ? C'est la constante d'équilibre qui répond.
+
+=== c2-constante | 1.5 | La constante d'équilibre K | diapos I-14 à I-17 | La constante d'équilibre K
+À l'équilibre, la composition du mélange n'est pas quelconque : elle obéit à la **loi d'action de masse**.
+:::def | Constante d'équilibre
+<p>K = Π a_{i}^{νi} : le **produit** (Π) des activités à l'équilibre, chacune élevée à la puissance de son coefficient stœchiométrique ν, compté **positif pour les produits** et **négatif pour les réactifs**.</p>
+<p>Pour A + B ⇌ C + D en solution : **K = [C][D] / [A][B]** (produits en haut, réactifs en bas).</p>
+<p>K est **caractéristique de l'équilibre** étudié et **ne dépend que de la température**.</p>
+:::
+:::ex | Exemple concret · les 3 réactions de la diapo I-16
+1. A(l) + 2 B(l) ⇌ C(s) + 2 D(l) → **K = X_{D}² / (X_{A} × X_{B}²)** (liquides → fractions molaires ; solide C → 1).
+2. A(g) + 3 B(s) ⇌ C(s) + D(g) → **K = P_{D} / P_{A}** (gaz → pressions ; solides → 1).
+3. 2 A(aq) + B(aq) ⇌ 2 C(s) + D(aq) → **K = [D] / ([A]² × [B])** (solutés → concentrations ; solide → 1).
+:::
+:::retenir
+La constante du sens inverse est l'**inverse** : K_{sens 2} = 1 / K_{sens 1}. Un grand K (≫ 1) : l'équilibre est très déplacé vers les produits ; un petit K (≪ 1) : il reste surtout des réactifs.
+:::
+:::piege
+Les coefficients deviennent des **puissances** dans K (2 D → [D]²), et on n'écrit **jamais** les solides ni le solvant (activité = 1).
+:::
+
+== partie2 | Partie 2 · diapos I-18 à I-33 | Acides, bases et pH | 2 · Acides, bases, pH
+
+=== c2-definitions | 2.1 | Qu'est-ce qu'un acide, qu'est-ce qu'une base ? | diapos I-18 à I-22 | Arrhenius et Brønsted
+:::duo
+:::def | Définition d'Arrhenius
+Un **acide** HA s'ionise dans l'eau en libérant des protons hydratés : HA → A^{−}(aq) + H^{+}(aq).
+Une **base** BOH s'ionise dans l'eau en libérant des ions hydroxyde : BOH → OH^{−}(aq) + B^{+}(aq).
+:::
+:::def | Définition de Brønsted-Lowry
+Un **acide** est un **donneur de protons** : HA ⇌ A^{−} + H^{+}.
+Une **base** est un **accepteur de protons** : B + H^{+} ⇌ BH^{+}.
+HA et A^{−} forment un **couple acide/base conjugués**.
+:::
+:::
+La définition de Brønsted est plus générale : ~NH3~ n'a pas de OH, mais c'est une base car elle capte un proton.
+==== Les polyacides et les ampholytes [[diapo I-20]]
+- L'acide sulfurique ~H2SO4~ est un **diacide** : ~H2SO4~ → H^{+} + ~HSO4^-~, puis ~HSO4^-~ ⇌ H^{+} + ~SO4^2-~. L'ion ~HSO4^-~ est **amphotère** : il est la base de ~H2SO4~ et l'acide de ~SO4^2-~.
+- L'ion phosphate ~PO4^3-~ est une **tribase** : il peut capter 3 protons → ~HPO4^2-~ (hydrogénophosphate) → ~H2PO4^-~ (dihydrogénophosphate) → ~H3PO4~ (acide orthophosphorique).
+==== L'eau, un ampholyte [[diapo I-21]]
+L'eau peut perdre un proton (~H2O~ ⇌ H^{+} + ~OH^-~) ou en gagner un (~H2O~ + H^{+} ⇌ ~H3O^+~). C'est une espèce **amphotère** ou **ampholyte**. ~H3O^+~ s'appelle ion **hydroxonium**, **hydronium** ou plus simplement **oxonium**.
+:::def | Définition
+<p><dfn>Ampholyte (espèce amphotère)</dfn> : espèce qui peut se comporter comme un acide **ou** comme une base selon le partenaire (~H2O~, ~HSO4^-~, ~HPO4^2-~, les acides aminés).</p>
+:::
+:::retenir
+**Le proton n'existe pas à l'état libre en solution** [[diapo I-22]] : un acide ne cède son H^{+} que si une base est là pour le capter. Une réaction acide-base est donc un **échange de proton** entre deux couples : HA + B ⇌ A^{−} + BH^{+}.
+:::
+
+=== c2-force | 2.2 | Acides forts, acides faibles | diapos I-23 à I-27 | Forts et faibles
+Acides et bases libèrent des ions dans l'eau : ce sont des **électrolytes**. Leur **force** correspond au **pourcentage de dissociation** en ions.
+:::duo
+:::def | Électrolyte fort = dissociation totale
+HA + ~H2O~ → ~H3O^+~ + A^{−} (une seule flèche).
+Acide fort : **HCl**. Base forte : **NaOH**.
+:::
+:::def | Électrolyte faible = dissociation partielle
+HA + ~H2O~ ⇌ ~H3O^+~ + A^{−} (double flèche : équilibre).
+Acide faible : **~CH3COOH~** (acide acétique). Base faible : **~NH3~**.
+:::
+:::
+Le degré de transfert du proton dépend de deux choses indépendantes : l'aptitude de l'acide à **donner** son proton, et l'aptitude du **solvant** à le capter.
+:::mnemo
+« **Fort = tout part** » : un acide fort est entièrement dissocié, il ne reste plus de HA dans l'eau. « **Faible = il en reste** ».
+:::
+
+=== c2-ka | 2.3 | Ka et pKa : chiffrer la force d'un acide | diapos I-28-29 | Ka et pKa
+La force d'un acide dans l'eau se mesure par la constante d'équilibre de sa réaction avec l'eau, HA + ~H2O~ ⇌ ~H3O^+~ + A^{−}. L'eau étant le solvant (activité 1), on obtient :
+:::def | Constante d'acidité
+<p>**Ka = [~H3O^+~] × [A^{−}] / [HA]** : constante de dissociation acide du couple HA/A^{−} (ou constante d'ionisation de l'acide).</p>
+<p>**pKa = −log_{10} Ka**.</p>
+:::
+:::retenir
+**Plus Ka est grand (pKa petit), plus l'acide est fort.** Un pKa bas = un acide qui lâche facilement son proton.
+:::
+:::piege
+Le « p » veut dire « −log » : les sens s'inversent. Ka grand ⇔ pKa petit. Un acide de pKa 3,2 (HF) est **plus fort** qu'un acide de pKa 9,2 (~HBO2~).
+:::
+
+=== c2-ke | 2.4 | L'autoprotolyse de l'eau et le produit ionique Ke | diapo I-30 | Le produit ionique de l'eau
+Même pure, l'eau réagit un tout petit peu avec elle-même : 2 ~H2O~ ⇌ ~H3O^+~ + ~OH^-~.
+:::def | Produit ionique de l'eau
+<p>**Ke = [~H3O^+~] × [~OH^-~]** (aussi noté Ki ou Kw : constante de dissociation de l'eau).</p>
+<p>À **25 °C : Ke = 1,0 × 10^{−14}**, donc pKe = 14.</p>
+:::
+:::table Ke dépend de la température [[diapo I-30]]
+Température | Ke
+25 °C | 1,0 × 10^{−14}
+50 °C | 5,6 × 10^{−14}
+100 °C | 6,0 × 10^{−14} (sur la diapo)
+:::
+:::nuance | Nuance · la valeur à 100 °C
+Les tables donnent plutôt Ke ≈ 5 × 10^{−13} à 100 °C (et 5,5 × 10^{−14} à 50 °C). L'idée à retenir est juste : **Ke augmente avec la température**, donc le pH de l'eau pure neutre descend sous 7 quand on chauffe.
+:::
+
+=== c2-ph | 2.5 | Le pH | diapos I-31 à I-35 | Le pH
+:::def | Définition
+<p><dfn>pH</dfn> = −log [~H3O^+~] (concentration en mol/L). Plus il y a de ~H3O^+~, plus le pH est **bas**.</p>
+:::
+- **Solution acide** : [~H3O^+~] &gt; [~OH^-~], pH &lt; 7 (à 25 °C).
+- **Solution neutre** : [~H3O^+~] = [~OH^-~] = 10^{−7} mol/L, pH = 7. Le cours précise qu'une solution « neutre » en pratique a un pH **proche de 7 (6 &lt; pH &lt; 8)**.
+- **Solution basique** : [~H3O^+~] &lt; [~OH^-~], pH &gt; 7.
+:::ex | Exemple concret · le pH dans ton corps (hors cours)
+Suc gastrique ≈ 1,5 à 2 ; peau ≈ 5,5 ; sang **7,40** (7,35 à 7,45) ; intestin grêle ≈ 7,5 à 8. Une unité de pH = une concentration en ~H3O^+~ **10 fois** plus grande ou plus petite.
+:::
+==== Acides et bases « forts » ou « faibles » selon le pKa [[diapo I-33]]
+:::table Définitions du cours
+L'espèce est… | si le pKa de son couple est…
+un **acide fort** dans l'eau | **négatif** (pKa &lt; 0)
+un **acide faible** dans l'eau | **positif** (pKa &gt; 0)
+une **base forte** dans l'eau | **supérieur à 14**
+une **base faible** dans l'eau | **inférieur à 14**
+:::
+:::retenir
+**Plus l'acide est fort, plus sa base conjuguée est faible**, et inversement. Les bases conjuguées des acides forts (Cl^{−}, Br^{−}, I^{−}, ~ClO4^-~, ~NO3^-~) sont des **bases de force nulle** : elles ne captent pas de proton dans l'eau.
+:::
+:::table Les acides et bases forts à connaître [[diapo II-3]]
+Catégorie | Exemples
+**Acides forts** (Ka &gt; 10^{1,74}) | HCl, HBr, HI, ~HClO4~, ~HNO3~, ~H2SO4~ (1ʳᵉ fonction)
+**Bases de force nulle** | Cl^{−}, Br^{−}, I^{−}, ~ClO4^-~, ~NO3^-~
+**Bases fortes** | les hydroxydes M(OH)_{n} de métaux **alcalins** ou **alcalino-terreux** : NaOH, KOH, LiOH, ~Ca(OH)2~…
+:::
+
+=== c2-predominance | 2.6 | Qui domine selon le pH : le diagramme de prédominance | diapo I-35 | Diagramme de prédominance
+En réécrivant Ka avec des logarithmes, on obtient la **relation d'Henderson-Hasselbalch** :
+:::def | Relation à connaître
+<p>**pH = pKa + log ([A^{−}] / [AH])**</p>
+:::
+:::schema <b>Schéma 1</b> Le diagramme de prédominance d'un couple AH/A⁻ : le pKa est la frontière.
+<svg class="w-md" viewBox="0 0 620 190" role="img" aria-labelledby="ch2-s1-t">
+<title id="ch2-s1-t">Axe de pH de 0 à 14 : AH domine sous le pKa, A moins au-dessus ; à plus ou moins une unité, l'autre forme est négligeable</title>
+<defs><marker id="ch2-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrow"/></marker></defs>
+<rect x="40" y="70" width="270" height="44" class="sv-boxe"/>
+<rect x="310" y="70" width="270" height="44" class="sv-boxh"/>
+<line x1="30" y1="114" x2="600" y2="114" class="sv-l" marker-end="url(#ch2-fl)"/>
+<text x="592" y="136" class="sv-ts">pH</text>
+<text x="40" y="136" text-anchor="middle" class="sv-ts">0</text>
+<text x="580" y="136" text-anchor="middle" class="sv-ts">14</text>
+<line x1="310" y1="58" x2="310" y2="124" class="sv-l" style="stroke-width:2.5"/>
+<text x="310" y="50" text-anchor="middle" class="sv-tb">pKa</text>
+<text x="310" y="148" text-anchor="middle" class="sv-ts">[AH] = [A⁻]</text>
+<line x1="250" y1="104" x2="250" y2="124" class="sv-lt"/><text x="250" y="168" text-anchor="middle" class="sv-ts">pKa − 1</text>
+<line x1="370" y1="104" x2="370" y2="124" class="sv-lt"/><text x="370" y="168" text-anchor="middle" class="sv-ts">pKa + 1</text>
+<text x="160" y="98" text-anchor="middle" class="sv-te">AH prédomine</text>
+<text x="460" y="98" text-anchor="middle" class="sv-th" style="font-size:14px">A⁻ prédomine</text>
+<text x="130" y="30" text-anchor="middle" class="sv-ts">sous pKa − 1 : A⁻ négligeable</text>
+<text x="490" y="30" text-anchor="middle" class="sv-ts">au-dessus de pKa + 1 : AH négligeable</text>
+<text x="150" y="186" text-anchor="middle" class="sv-ts">milieu plus acide</text>
+<text x="470" y="186" text-anchor="middle" class="sv-ts">milieu plus basique</text>
+</svg>
+:::
+- Si **pH = pKa** : [AH] = [A^{−}], les deux formes sont en quantités égales.
+- Si **pH &lt; pKa** : **AH prédomine** ; si pH &lt; pKa − 1, [AH] ≥ 10 × [A^{−}] : A^{−} est **négligeable**.
+- Si **pH &gt; pKa** : **A^{−} prédomine** ; si pH &gt; pKa + 1, [A^{−}] ≥ 10 × [AH] : AH est **négligeable**.
+:::mnemo
+« **Sous le pKa, le proton reste** (forme AH) ; **au-dessus, il s'en va** (forme A^{−}) ». Un milieu acide, riche en H^{+}, « rend » le proton à la base.
+:::
+:::lien
+C'est ce diagramme qui explique pourquoi, à pH 7, un acide carboxylique est sous forme d'ion carboxylate (–COO^{−}) et une amine sous forme d'ion ammonium (–NH_{3}^{+}) : voir <a href="chimie4.html#c4-ionisables">chapitre 4</a>.
+:::
+
+== partie3 | Partie 3 · diapos I-36 à I-46 | Tampons, acides aminés et dosages | 3 · Tampons, acides aminés, dosages
+
+=== c2-tampon | 3.1 | Le pouvoir tampon | diapo I-36 | Le pouvoir tampon
+:::def | Solution tampon
+<p>Mélange d'un **acide faible** et de **sa base conjuguée**, en concentrations proches, dont le pH **varie peu**, voire de façon négligeable, quand on le **dilue** ou qu'on y ajoute un peu d'**acide fort** ou de **base forte**.</p>
+<p>Son pH vaut environ **pKa** (pH = pKa + log (C_{B}/C_{A}) ; = pKa quand C_{B} = C_{A}).</p>
+:::
+Sur la courbe de titrage d'un acide faible par une base forte, on voit une **zone tampon** : une partie presque plate où le pH bouge à peine alors qu'on ajoute de la base. Elle est centrée sur le pKa (à la **demi-équivalence**).
+:::ex | Exemple concret · le sang (TD SAé)
+Le tampon le plus important du sang est le couple **acide carbonique / ion bicarbonate** : ~H2CO3~ / ~HCO3^-~. Il « encaisse » les H^{+} en trop : ~HCO3^-~ + H^{+} → ~H2CO3~ → ~CO2~ + ~H2O~. Voir la <a href="#c2-sang">notion 6.1</a>.
+:::
+
+=== c2-acides-amines | 3.2 | Les acides aminés : des ampholytes | diapos I-37 à I-41 | Les acides aminés
+Un acide aminé porte **deux fonctions** : un acide carboxylique (–COOH) et une amine (–NH_{2}). Dans l'eau, elles s'échangent un proton : la forme neutre est un **zwitterion** (ion « hybride ») ^{+}~NH3~–CHR–~COO^-~, qui porte une charge + et une charge −. C'est un **amphotère**.
+:::steps
+- **pH très acide** : tout est protoné → ^{+}~NH3~–CHR–COOH (cation, charge +1).
+- **pH intermédiaire** : ^{+}~NH3~–CHR–~COO^-~ (zwitterion, charge globale 0).
+- **pH très basique** : tout est déprotoné → ~NH2~–CHR–~COO^-~ (anion, charge −1).
+:::
+Entre ces formes, la courbe de titrage montre **deux zones d'effet tampon**, autour de chacun des deux pKa (exemples du cours : alanine, glycine, acide aspartique).
+:::def | Point isoélectrique
+<p><dfn>pHi</dfn> : pH auquel la charge globale de la molécule est **nulle** (forme zwitterion majoritaire). Pour un acide aminé à chaîne latérale neutre : **pHi = (pKa_{1} + pKa_{2}) / 2**.</p>
+<p>Pour un peptide, on prend la **moyenne des deux pKa qui encadrent la forme neutre**.</p>
+:::
+:::ex | Exemple concret · deux peptides du cours [[diapos I-40-41]]
+- Un peptide acide : **pHi = (3,86 + 9,72) / 2 = 6,8**.
+- Le peptide histidyl-phénylalanyl-alanyl-arginine (His-Phe-Ala-Arg), riche en chaînes basiques : **pHi = (9,17 + 12,48) / 2 = 10,8**.
+:::
+:::def | La liaison peptidique
+<p>Liaison covalente (fonction **amide**) entre le groupement **acide carboxylique** d'un acide aminé et le groupement **amine** du suivant, avec **perte d'une molécule d'eau**. Exemple du cours : valyl-aspartyl-lysyl-leucyl-sérine (Val-Asp-Lys-Leu-Ser).</p>
+:::
+:::lien
+La liaison peptidique et la structure des protéines sont détaillées au <a href="chimie6.html#c6-peptides">chapitre 6</a>.
+:::
+
+=== c2-dosage | 3.3 | Le dosage acido-basique | diapos I-42 à I-44 | Le dosage
+:::def | Définitions
+<p><dfn>Doser</dfn> : déterminer la concentration d'une espèce.</p>
+<p><dfn>Titrer</dfn> : doser en faisant réagir l'espèce avec un autre réactif selon une transformation chimique (dosage **destructif**). La réaction de titrage doit être **totale et rapide**.</p>
+<p><dfn>Point d'équivalence</dfn> : le volume exact de solution **titrante** à verser pour que toute l'espèce **à titrer** ait réagi.</p>
+:::
+:::steps
+- Dans la burette : la **solution titrante** (B), de concentration [B] connue.
+- Dans le bécher : la **solution à titrer** (A), de concentration [A] inconnue.
+- On verse B jusqu'à l'**équivalence** ; à ce moment, les réactifs ont été mélangés en **proportions stœchiométriques** : on en déduit [A].
+:::
+:::retenir
+Pour un acide fort par une base forte (1 H^{+} pour 1 OH^{−}) : à l'équivalence **C_{A} × V_{A} = C_{B} × V_{B}**. S'il y a plusieurs H^{+} ou OH^{−} par molécule, on en tient compte (voir l'<a href="#exos">exercice 4</a>).
+:::
+==== Deux applications en pharmacie [[diapo I-44]]
+- **Les médicaments anti-acides** agissent par **effet tampon** ou en **neutralisant** une partie de l'acidité de l'estomac : phosphate d'aluminium, hydroxyde d'aluminium, hydroxyde de magnésium (Maalox)…
+- **Les comprimés effervescents** se délitent grâce au **dégagement de dioxyde de carbone** (anhydride carbonique) produit par l'action d'un acide organique sur un sel de carbonate.
+
+=== c2-indicateurs | 3.4 | Les indicateurs colorés | diapo I-45 | Les indicateurs colorés
+Un **indicateur coloré** est lui-même un couple acide/base dont les deux formes n'ont **pas la même couleur**. Il change de teinte dans sa **zone de virage** (environ pKa ± 1). On le choisit pour que sa zone de virage contienne le pH de l'équivalence.
+:::table Zones de virage du cours [[diapo I-45]]
+Indicateur | Domaine de pH
+Violet de méthyle | 0 – 1,6
+Bleu de thymol | 1,2 – 2,8
+Jaune de méthyle | 2,9 – 4
+Hélianthine | 3,1 – 4,4
+Vert de bromocrésol | 3,8 – 5,4
+Rouge de méthyle | 4,2 – 6,2
+Bleu de bromothymol | 4,8 – 6,4 (souvent donné 6,0 – 7,6)
+Rouge de phénol | 6 – 7,6
+Phénolphtaléine | 8 – 9,8
+Thymolphtaléine | 9,3 – 10,5
+Jaune d'alizarine | 10,1 – 12
+:::
+:::ex | Exemple concret · quel indicateur ?
+Acide fort + base forte : équivalence à pH 7 → **bleu de bromothymol** ou rouge de phénol. Acide faible + base forte : équivalence en milieu basique (pH ≈ 8-9) → **phénolphtaléine** (incolore → rose).
+:::
+
+== partie4 | Partie 4 · diaporama II, diapos 2 à 4 | Calculer un pH | 4 · Calculer un pH
+
+=== c2-formules | 4.1 | Les 6 formules de pH | diapo II-2 | Les formules de pH
+:::table Le rappel de la diapo II-2 (C en mol/L)
+Solution | Formule du pH
+**Acide fort** (concentration C_{A}) | pH = −log C_{A}
+**Base forte** (C_{B}) | pH = 14 + log C_{B}
+**Acide faible** (C_{A}) | pH = ½ pKa − ½ log C_{A}
+**Base faible** (C_{B}) | pH = 7 + ½ pKa + ½ log C_{B}
+**Acide faible + base faible en quantités équimolaires** (ou ampholyte) | pH = ½ (pKa_{1} + pKa_{2})
+**Acide faible + sa base conjuguée** (tampon) | pH = pKa + log (C_{B} / C_{BH+})
+:::
+:::steps
+- **Identifier** chaque espèce dissoute : acide fort, base forte, acide faible, base faible, ampholyte, spectateur ?
+- **Choisir** la formule qui correspond.
+- **Calculer** C en mol/L (n = m/M, C = n/V) avant de remplacer.
+- **Vérifier** l'ordre de grandeur : un acide a un pH &lt; 7, une base &gt; 7.
+:::
+:::mnemo
+Pour les faibles, retiens le **½** : « acide faible = ½ pKa − ½ log C » ; la base faible, c'est la même chose « vue depuis 14 » : on part de 7 et on **ajoute** les deux moitiés.
+:::
+
+=== c2-sels | 4.2 | Le pH d'une solution de sel | diapo II-4 | Le pH des sels
+**Méthode** : dissocier le sel en ions, analyser la nature de **chacun** des ions, puis choisir la formule de pH.
+:::table Les 5 sels de la diapo II-4
+Sel | Ions dans l'eau | Nature des ions | pH
+NaCl | Na^{+} + Cl^{−} | spectateur + base de force nulle | **pH = 7**
+NaCN | Na^{+} + CN^{−} | spectateur + **base faible** | pH = 7 + ½ pKa + ½ log C_{B}
+~Na2HPO4~ | 2 Na^{+} + ~HPO4^2-~ | spectateur + **ampholyte** | pH = ½ (pKa_{1} + pKa_{2})
+~NH4Cl~ | ~NH4^+~ + Cl^{−} | **acide faible** + base de force nulle | pH = ½ pKa − ½ log C_{A}
+~NH4F~ | ~NH4^+~ + F^{−} | **acide faible** + **base faible** | pH = ½ (pKa_{1} + pKa_{2})
+:::
+:::piege
+Na^{+}, K^{+} (cations des bases fortes) et Cl^{−}, ~NO3^-~ (anions des acides forts) sont **spectateurs** : ils ne changent pas le pH. Il ne faut pas les compter comme acides ou bases.
+:::
+
+== partie5 | Partie 5 · diaporama III | L'acidité des molécules organiques | 5 · Acidité des molécules organiques
+
+=== c2-effets | 5.1 | Ce qui rend une molécule organique plus ou moins acide | diapos III-3 à III-16 | Les 6 effets sur l'acidité
+**Le principe général** : un acide est d'autant plus **fort** que sa **base conjuguée est stable**. Tout ce qui stabilise la charge négative laissée après le départ de H^{+} rend l'acide plus fort.
+:::retenir
+**Rappel** [[diapo III-3]] : plus l'acide est fort, plus sa base conjuguée est faible ; plus la base est forte, plus son acide conjugué est faible.
+:::
+==== I. L'atome qui porte la charge [[diapos III-4-5]]
+- **Dans une période** (une ligne) : c'est l'**électronégativité** qui compte. Plus l'atome est électronégatif, mieux il supporte la charge négative : acidité CH_{4} (pKa 48) &lt; NH_{3} (33) &lt; H_{2}O (14, ou 15,74) &lt; HF (3).
+- **Dans une colonne** : c'est la **taille** (le « gabarit ») qui compte. La charge est mieux stabilisée sur un **anion volumineux** : HF (3,17) &lt; HCl (−7) &lt; HBr (−9) &lt; HI (−10). HI est l'acide le plus fort, même si I est moins électronégatif que F.
+==== II. La résonance [[diapos III-6 à III-8]]
+La **résonance** (et encore plus l'**aromaticité**) stabilise les charges : si la charge négative de la base peut se **délocaliser** (s'étaler sur plusieurs atomes), la base est plus stable et l'acide plus fort.
+- Un **acide** sera plus fort si le doublet libéré **est** en résonance.
+- Une **base** sera plus forte si son doublet **n'est pas** en résonance (il reste disponible pour capter H^{+}).
+:::ex | Exemple concret · cyclohexanol et phénol
+Le **cyclohexanol** (pKa ≈ 16) et le **phénol** (pKa ≈ 10) ont tous deux un OH. Dans le phénol, le OH est lié à un cycle benzène : une fois le H^{+} parti, la charge négative se délocalise dans le cycle. Le phénol est **un million de fois plus acide**.
+De même, un acide carboxylique R–COOH est plus acide qu'un alcool R–CH_{2}OH : dans l'ion carboxylate, la charge est partagée entre les **deux** oxygènes.
+:::
+:::def | Écrire les formes limites de résonance [[diapo III-9]]
+- Écrire la forme basique (déprotonée).
+- Délocaliser les électrons des liaisons **π** (et des doublets).
+- Ne **jamais rompre de liaison σ**.
+- Respecter la règle de l'**octet**.
+- Respecter la **charge** globale.
+La structure réelle est un **hybride** de ces formes limites.
+:::
+==== III. Les effets inductif et mésomère [[diapos III-10 à III-13]]
+:::duo
+:::def | Effet inductif (I)
+Il passe **à travers le squelette** de la molécule, par les électrons des liaisons **σ**.
+- augmente avec l'**électronégativité** ;
+- effets **additifs** ;
+- **diminue avec la distance**.
+**−I (électroattracteur)** : éléments électronégatifs (halogènes, hétéroatomes F, N, O, Br, I…).
+**+I (électrodonneur)** : chaînes carbonées alkyles (–~CH3~, –~CH2CH3~…).
+:::
+:::def | Effet mésomère (M)
+Il concerne les électrons des liaisons **π** et des **doublets non liants**.
+- effets **additifs** ;
+- **ne diminue pas avec la distance**.
+**−M (électroattracteur)** : –~NO2~ (nitro), –COOH, –CHO (aldéhyde), –CN (nitrile).
+**+M (électrodonneur)** : –OH, –OR, –~NH2~, –~NR2~.
+:::
+:::
+:::retenir
+Un groupe **électroattracteur (−I, −M)** stabilise la base conjuguée → **acide plus fort**. Un groupe **électrodonneur (+I, +M)** déstabilise la base → **acide plus faible**. **L'effet mésomère est plus important que l'effet inductif.**
+:::
+:::table L'effet −I du chlore sur l'acide acétique [[diapo III-10]]
+Acide | pKa | Ka
+~CH3CO2H~ | 4,7 | 1,8 × 10^{−5}
+~ClCH2CO2H~ | 2,8 | 1,5 × 10^{−3}
+~Cl2CHCO2H~ | 1,3 | 5 × 10^{−2}
+~Cl3CCO2H~ | 0,7 | 2 × 10^{−1}
+:::
+:::ex | Exemple concret · l'effet de la distance et l'effet +I
+- Acide butanoïque : pKa 4,8. Avec un Cl de plus en plus près du COOH : 4,5 → 4,1 → **2,8**. Plus le Cl est proche, plus l'acide est fort (−I diminue avec la distance).
+- Alcools : méthanol 15,5 &lt; éthanol 16,0 &lt; propan-2-ol 17,1 &lt; tert-butanol 19,2. Chaque CH_{3} ajouté (+I) **déstabilise** l'alcoolate : l'acidité **diminue**.
+- Phénols : avec un –CN (−M) en para, pKa = **7,9** ; avec un –~NH2~ (+M), pKa = **9,9**.
+:::
+==== IV. L'effet stérique [[diapo III-14]]
+L'**encombrement stérique diminue l'acidité** : des groupes volumineux autour de la charge empêchent l'eau de bien l'entourer (solvater), la base conjuguée est moins stabilisée.
+==== V. L'effet électrostatique : la liaison hydrogène [[diapos III-15-16]]
+Une liaison hydrogène **intramoléculaire** peut stabiliser la base conjuguée.
+:::ex | Exemple concret · l'acide salicylique
+**Acide ortho-hydroxybenzoïque** (acide salicylique) : pK_{1} = **2,8** ; pK_{2} = 12,3. **Acide para-hydroxybenzoïque** : pK_{1} = **4,3** ; pK_{2} = 9,8.
+En position ortho, le OH voisin fait une liaison hydrogène avec le carboxylate ~COO^-~ et le stabilise : le premier H part plus facilement (acide plus fort). Mais le second H (celui du OH), retenu par ce pont H, part beaucoup plus difficilement (pK_{2} plus élevé).
+:::
+==== VI. L'effet de l'hybridation [[diapo III-16]]
+Plus l'orbitale qui porte le doublet a de **caractère s** (sp &gt; sp² &gt; sp³), plus les électrons sont tenus près du noyau et mieux la charge est stabilisée : un H porté par un carbone **sp** est plus acide.
+:::plus | Complément hors cours · les valeurs
+Éthyne H–C≡C–H (C sp) : pKa ≈ 25 ; éthène (C sp²) : ≈ 44 ; éthane (C sp³) : ≈ 50.
+:::
+:::mnemo | Mnémo · les 6 effets du cours
+« **A**h ! **R**ien **I**nquiète **S**ophie **E**n **H**iver » : **A**tome, **R**ésonance, **I**nductif-mésomère, **S**térique, **É**lectrostatique (pont H), **H**ybridation.
+:::
+
+== partie6 | Application · TD SAé | Le pH du sang : le cas de l'ypérite | 6 · Application : le pH du sang
+
+=== c2-sang | 6.1 | Acidoses et tampon bicarbonate | TD SAé | Acidoses et tampon bicarbonate
+Le TD SAé imagine des patients exposés à l'**ypérite** (gaz moutarde). Les analyses de sang montrent deux types de perturbation du pH. Pour les comprendre, il faut savoir comment le corps règle son pH.
+:::table Les normes en sang artériel (TD SAé)
+Paramètre | Valeur normale
+pH | 7,38 à 7,42
+Pa~O2~ | 90 à 100 mmHg (12 à 13,3 kPa)
+Pa~CO2~ | 38 à 42 mmHg (5 à 5,6 kPa)
+Bicarbonates ~HCO3^-~ | 22 à 26 mmol/L
+~CO2~ total | 23 à 27 mmol/L
+:::
+**Trois systèmes règlent l'équilibre acido-basique** :
+:::steps
+- **Les poumons** éliminent le ~CO2~. Le ~CO2~, légèrement acide, est produit par les cellules ; s'il s'accumule dans le sang, le pH **diminue**.
+- **Les reins** éliminent l'excès d'acides ou de bases dans l'urine (réglage plus lent).
+- **Les systèmes tampons** corrigent les variations brutales. Le plus important : **~CO2~ + ~H2O~ ⇌ ~H2CO3~ ⇌ ~HCO3^-~ + H^{+}**.
+:::
+:::duo
+:::def | Acidose respiratoire
+**Hypoventilation** : le ~CO2~ est mal éliminé, il s'accumule (Pa~CO2~ ↑). L'équilibre est poussé vers la droite : plus de H^{+} → **pH ↓**.
+:::
+:::def | Acidose métabolique
+Trop d'acides ou pas assez de bicarbonate (~HCO3^-~ ↓) → **pH ↓**. Pour compenser, le centre respiratoire fait **accélérer la respiration** (**hyperventilation**) pour évacuer du ~CO2~ : Pa~CO2~ ↓.
+:::
+:::
+:::ex | Exemple concret · le patient du TD
+pH = **7,25** (bas : acidose), ~HCO3^-~ = **15 mmol/L** (bas), Pa~CO2~ = **30 mmHg** (bas).
+Le bicarbonate est effondré : c'est une **acidose métabolique**. La Pa~CO2~ basse montre que le patient **hyperventile** pour compenser, mais pas assez (le pH reste bas).
+**Traitement** : du **bicarbonate de sodium** ~NaHCO3~ → Na^{+} + ~HCO3^-~. Le bicarbonate ajouté capte les H^{+} en trop : ~HCO3^-~ + H^{+} → ~H2CO3~ → ~CO2~ + ~H2O~, et le ~CO2~ est expiré. Le pH remonte vers la normale.
+:::
+:::mnemo
+« **Respiratoire = le CO₂ bouge en premier ; métabolique = le bicarbonate bouge en premier.** » Si pH et ~HCO3^-~ baissent ensemble → métabolique. Si le ~CO2~ monte et le pH baisse → respiratoire.
+:::
+:::lien
+Toute la SAé est reprise, côté hématologie, dans la fiche <a href="sae.html">Alerte à l'ypérite</a>.
+:::
+
+== exos | Exercices du cours | Les 6 exercices du « Test d'application », corrigés pas à pas | Exercices corrigés
+:::serie serie-exos | Série A · Les exercices de la diapo II | Fais le calcul au brouillon avec ta calculatrice avant d'ouvrir la solution.
+:::qc Ex. 1
+Deux solutions d'aspirine RCOOH (Ka = 10^{−3,48} ; M = 180 g/mol) : un comprimé de 3,6 g dans 500 mL d'eau (solution 1), puis dans 1 250 mL (solution 2). Calcule le pH de chacune.
+**Étape 1 — Nature** : l'aspirine est un **acide faible** (pKa = 3,48) → pH = ½ pKa − ½ log C_{A}.
+**Étape 2 — Quantité** : n = 3,6 / 180 = 0,02 mol.
+**Solution 1** : C = 0,02 / 0,5 = 0,04 mol/L → pH = 1,74 − ½ log 0,04 = 1,74 + 0,70 = **2,44**.
+**Solution 2** : C = 0,02 / 1,25 = 0,016 mol/L → pH = 1,74 − ½ log 0,016 = 1,74 + 0,90 = **2,64** (le corrigé donne 2,63).
+**Conclusion** : diluer un acide faible fait monter son pH, mais lentement.
+:::
+:::qc Ex. 2
+On dissout 5 millimoles d'une base faible (pKa = 9,2) dans 50 mL d'eau pure. Calcule le pH.
+C_{B} = 5 × 10^{−3} / 0,050 = **0,1 mol/L**. Base faible → pH = 7 + ½ pKa + ½ log C_{B} = 7 + 4,6 + ½ × (−1) = **11,1**.
+:::
+:::qc Ex. 3
+Titrage de 20 mL de HCl (0,5 M) par NaOH (0,5 M). a) Quel est le pH avant l'ajout de NaOH ? b) Après l'ajout de 10 mL de NaOH ?
+**a)** Acide fort : pH = −log 0,5 = **0,30**.
+**b)** n(H^{+}) au départ = 0,5 × 20 = 10 mmol ; n(OH^{−}) ajoutés = 0,5 × 10 = 5 mmol. Il reste 10 − 5 = 5 mmol de H^{+} dans 20 + 10 = **30 mL** → [~H3O^+~] = 5/30 = 0,167 mol/L → pH = −log 0,167 = **0,78**.
+**Piège** : ne pas oublier que le volume total a augmenté.
+:::
+:::qc Ex. 4
+On dose 20 mL d'un triacide fort ~H3X~ par une base forte ~M(OH)2~. Il faut verser 10,5 mL de ~M(OH)2~ à 0,2 mol/L pour atteindre l'équivalence. Calcule la molarité de ~H3X~.
+**Étape 1 — Équation équilibrée** (par les demi-équations) : ~H3X~ libère 3 H^{+}, ~M(OH)2~ fixe 2 H^{+}. Pour égaliser : × 2 pour l'acide, × 3 pour la base : **2 ~H3X~ + 3 ~M(OH)2~ → ~M3X2~ + 6 ~H2O~**.
+**Étape 2 — Équivalence** : n(H^{+} libérés) = n(OH^{−} apportés) → 3 × C_{A} × V_{A} = 2 × C_{B} × V_{B}.
+**Étape 3 — Calcul** : C_{A} = (2 × 0,2 × 10,5) / (3 × 20) = 4,2 / 60 = **0,07 mol/L**.
+:::
+:::qc Ex. 5
+Acide benzoïque ~C6H5COOH~ (Ka = 6,5 × 10^{−5}). 1) Calcule le pH de 0,61 g d'acide dissous dans 500 mL d'eau. 2) On y dissout 0,72 g de benzoate de sodium ~C6H5COONa~. Comment s'appelle cette solution ? Calcule son pH.
+**Masses molaires** : ~C6H5COOH~ = 7 × 12 + 6 × 1 + 2 × 16 = 122 g/mol ; ~C6H5COONa~ = 144 g/mol. pKa = −log (6,5 × 10^{−5}) = 4,19.
+**1)** n = 0,61 / 122 = 0,005 mol → C = 0,01 mol/L. Acide faible : pH = ½ × 4,19 − ½ log 0,01 = 2,09 + 1 = **3,09**.
+**2)** n(benzoate) = 0,72 / 144 = 0,005 mol → C_{B} = 0,01 mol/L = C_{A}. Acide faible + sa base conjuguée en quantités égales : c'est une **solution tampon**. pH = pKa + log (0,01/0,01) = **4,19** (le corrigé donne 4,18).
+:::
+:::qc Ex. 6
+I. pKa : ~HBO2~/~BO2^-~ = 9,2 ; HClO/ClO^{−} = 7,5 ; HF/F^{−} = 3,2. Classe les acides puis les bases par force croissante. II. Solution 1 M d'acide méthanoïque ~HCO2H~ (pKa = 3,8) : écris sa dissociation, calcule le pH, puis la concentration des ions ~H3O^+~ venant de l'eau.
+**I.** Acides (plus fort = pKa plus petit) : **~HBO2~ &lt; HClO &lt; HF**. Bases (ordre inverse) : **F^{−} &lt; ClO^{−} &lt; ~BO2^-~**.
+**II.1** ~HCO2H~ + ~H2O~ ⇌ ~HCO2^-~ + ~H3O^+~ (acide faible : double flèche).
+**II.2** pH = ½ × 3,8 − ½ log 1 = **1,9** (le corrigé donne 1,89).
+**II.3** Les ~H3O^+~ venant de l'eau sont aussi nombreux que les ~OH^-~ : [~OH^-~] = Ke / [~H3O^+~] = 10^{−14} / 10^{−1,89} = **10^{−12,11} mol/L** : négligeable devant ceux de l'acide.
+:::
+:::
+
+== entrainement | Entraînement | QCM pour vérifier que tu maîtrises le chapitre
+!lead Une ou plusieurs réponses peuvent être justes. Coche, vérifie, puis lis la correction de chaque proposition.
+:::serie serie-n1 | Niveau 1 · Les bases | Définitions et formules.
+:::qcm A,C | N1
+La concentration molaire :
+A) s'exprime en mol/L || C = n / V.
+B) se rapporte au kilogramme de solvant || C'est la molalité.
+C) est notée entre crochets, par exemple [A] || Convention du cours.
+D) est égale à la concentration massique multipliée par M || C (g/L) = C (mol/L) × M : c'est l'inverse.
+:::
+:::qcm B,D | N1
+Dans l'expression d'une constante d'équilibre K :
+A) on écrit les solides avec leur concentration || Leur activité vaut 1 : on ne les écrit pas.
+B) les produits sont au numérateur || K = Π[produits] / Π[réactifs].
+C) K dépend des concentrations de départ || Il ne dépend que de la **température**.
+D) un gaz intervient par sa pression partielle || a = P_{i} / P^{0}.
+:::
+:::qcm A,C | N1
+Selon Brønsted-Lowry :
+A) un acide est un donneur de protons || Définition.
+B) une base libère forcément des ions ~OH^-~ || C'est Arrhenius ; ~NH3~ est une base de Brønsted sans OH.
+C) l'eau est un ampholyte || Elle peut donner ou capter un proton.
+D) le proton existe à l'état libre dans l'eau || Il est toujours capté (~H3O^+~).
+:::
+:::qcm B,C | N1
+À 25 °C, une solution de pH 3 :
+A) est basique || pH &lt; 7 : acide.
+B) contient [~H3O^+~] = 10^{−3} mol/L || pH = −log [~H3O^+~].
+C) contient [~OH^-~] = 10^{−11} mol/L || Ke / 10^{−3} = 10^{−11}.
+D) est 3 fois plus acide qu'une solution de pH 6 || 3 unités de pH = facteur 10³ = **1 000 fois**.
+:::
+:::qcm A,D | N1
+Quels sont des acides forts dans l'eau ?
+A) HCl || Liste du cours.
+B) ~CH3COOH~ || Acide faible (pKa 4,7).
+C) HF || Acide faible (pKa 3,2), malgré la forte électronégativité de F.
+D) ~HNO3~ || Liste du cours.
+:::
+:::
+:::serie serie-n2 | Niveau 2 · Comprendre | Appliquer une formule ou une règle.
+:::qcm C | N2
+Un couple AH/A⁻ a un pKa de 4,8. À pH 7 :
+A) AH prédomine || pH &gt; pKa : c'est A^{−}.
+B) [AH] = [A^{−}] || Ce serait à pH = 4,8.
+C) A^{−} prédomine et AH est négligeable || 7 &gt; 4,8 + 1.
+D) la solution est un tampon || Il faudrait AH et A^{−} en quantités proches.
+:::
+:::qcm A,B | N2
+On dissout du chlorure d'ammonium ~NH4Cl~ dans l'eau :
+A) ~NH4^+~ est un acide faible || Couple ~NH4^+~/~NH3~, pKa ≈ 9,2.
+B) Cl^{−} est une base de force nulle || Base conjuguée d'un acide fort.
+C) le pH est égal à 7 || ~NH4^+~ acidifie la solution : pH &lt; 7.
+D) on utilise pH = 7 + ½ pKa + ½ log C || C'est la formule d'une base faible.
+:::
+:::qcm B,D | N2
+Une solution tampon :
+A) est un mélange d'un acide fort et de sa base conjuguée || Il faut un acide **faible**.
+B) a un pH qui varie peu par dilution || Définition du cours.
+C) a un pH toujours égal à 7 || Son pH est voisin du **pKa** du couple.
+D) peut être formée par ~H2CO3~ et ~HCO3^-~ dans le sang || Le principal tampon sanguin.
+:::
+:::qcm A,C | N2
+L'acide trichloroacétique ~Cl3CCO2H~ (pKa 0,7) est plus fort que l'acide acétique (pKa 4,7) car :
+A) les 3 chlores ont un effet −I || Ils attirent les électrons à travers les liaisons σ.
+B) les chlores ont un effet +I || Les halogènes sont électroattracteurs (−I).
+C) la base conjuguée trichloroacétate est mieux stabilisée || Charge négative « diluée ».
+D) l'effet inductif augmente avec la distance || Il **diminue** avec la distance.
+:::
+:::qcm A,B,D | N2
+Un acide aminé comme l'alanine :
+A) existe sous forme de zwitterion ^{+}~NH3~–CHR–~COO^-~ || C'est sa forme neutre.
+B) est un ampholyte || Il a une fonction acide et une fonction base.
+C) a un pHi égal à pKa_{1} || pHi = (pKa_{1} + pKa_{2}) / 2.
+D) présente deux zones tampons sur sa courbe de titrage || Une autour de chaque pKa.
+:::
+:::
+:::serie serie-n3 | Niveau 3 · Type examen et pièges | Calculs et raisonnements complets.
+:::qcm B | N3
+20 mL de HCl à 0,1 mol/L sont titrés par NaOH à 0,1 mol/L. Le volume équivalent vaut :
+A) 10 mL || Ce serait la demi-équivalence.
+B) 20 mL || C_{A}V_{A} = C_{B}V_{B} → V_{B} = 20 mL.
+C) 40 mL || Il faudrait deux fois plus de base que d'acide.
+D) 2 mL || Erreur d'un facteur 10.
+:::
+:::qcm C | N3
+Le pH d'une solution d'acide acétique à 0,01 mol/L (pKa 4,8) vaut environ :
+A) 2 || Ce serait un acide fort.
+B) 4,8 || Ce serait un tampon à quantités égales.
+C) 3,4 || ½ × 4,8 − ½ × (−2) = 2,4 + 1 = 3,4.
+D) 7 || Une solution d'acide n'est pas neutre.
+:::
+:::qcm A,D | N3
+Un patient a un pH sanguin de 7,25, ~HCO3^-~ = 15 mmol/L et Pa~CO2~ = 30 mmHg :
+A) il est en acidose || pH &lt; 7,38.
+B) il s'agit d'une acidose respiratoire || La Pa~CO2~ est basse, pas haute : le problème vient du bicarbonate.
+C) il hypoventile || Une Pa~CO2~ basse signe une **hyper**ventilation.
+D) le bicarbonate de sodium peut corriger son pH || ~HCO3^-~ capte les H^{+} en trop.
+:::
+:::qcm A,C | N3
+Classe par acidité. Lesquelles sont justes ?
+A) HI est plus acide que HF || En descendant une colonne, l'anion plus gros stabilise mieux la charge.
+B) le cyclohexanol est plus acide que le phénol || C'est l'inverse : la charge du phénolate est délocalisée (pKa 10 contre 16).
+C) l'éthyne est plus acide que l'éthane || C sp plus électronégatif que C sp³.
+D) le tert-butanol est plus acide que le méthanol || Les CH_{3} (+I) déstabilisent l'alcoolate : 19,2 contre 15,5.
+:::
+:::
+== lexique | Lexique | Tous les mots techniques du chapitre
+:::lexique
+Solution | Mélange homogène d'un solvant (en grande quantité) et de solutés dissous. | latin <i>solutio</i>, « action de dissoudre »
+Solvant | Liquide majoritaire qui dissout les solutés (l'eau pour une solution aqueuse). |
+Soluté | Espèce dissoute en petite quantité dans le solvant. |
+Concentration molaire | Moles de soluté par litre de solution (mol/L, M). Aussi appelée molarité. |
+Concentration massique | Grammes de soluté par litre de solution (g/L). |
+Molalité | Moles de soluté par kilogramme de solvant. |
+Fraction molaire | X_{i} = n_{i} / n_{total}, sans unité. |
+Activité | Grandeur sans unité qui remplace la concentration dans les lois d'équilibre (1 pour solides et solvant). |
+Coefficient stœchiométrique | Nombre placé devant une formule pour équilibrer une équation. | grec <i>stoikheion</i>, « élément », et <i>metron</i>, « mesure »
+Réaction totale | Réaction qui se fait dans un seul sens jusqu'à épuisement d'un réactif. |
+Équilibre chimique | État où la réaction directe et la réaction inverse se compensent ; composition fixée par K. |
+Constante d'équilibre (K) | Produit des activités à l'équilibre, chacune à la puissance de son coefficient ; ne dépend que de T. |
+Acide (Brønsted) | Espèce capable de céder un proton H^{+}. | latin <i>acidus</i>, « aigre »
+Base (Brønsted) | Espèce capable de capter un proton H^{+}. |
+Couple acide/base | Acide et base conjugués qui diffèrent d'un proton (HA/A^{−}). |
+Ampholyte | Espèce à la fois acide et base (amphotère) : eau, ~HSO4^-~, acides aminés. | grec <i>amphô</i>, « les deux »
+Oxonium | Ion ~H3O^+~ (aussi hydronium ou hydroxonium). |
+Électrolyte | Substance qui libère des ions en solution ; forte si dissociation totale. | grec <i>êlektron</i> et <i>lutos</i>, « soluble »
+Ka | Constante d'acidité : [~H3O^+~][A^{−}] / [HA]. |
+pKa | −log Ka ; plus il est petit, plus l'acide est fort. |
+Ke | Produit ionique de l'eau [~H3O^+~][~OH^-~] = 10^{−14} à 25 °C. |
+pH | −log [~H3O^+~] ; &lt; 7 acide, = 7 neutre, &gt; 7 basique (à 25 °C). | « potentiel hydrogène »
+Henderson-Hasselbalch | Relation pH = pKa + log ([A^{−}]/[AH]). |
+Base de force nulle | Base conjuguée d'un acide fort, qui ne capte pas de proton dans l'eau (Cl^{−}, ~NO3^-~). |
+Solution tampon | Mélange acide faible + base conjuguée dont le pH varie peu par dilution ou ajout modéré d'acide ou de base. |
+Zwitterion | Forme d'un acide aminé portant à la fois une charge + (~NH3^+~) et une charge − (~COO^-~). | allemand <i>Zwitter</i>, « hybride »
+pHi (point isoélectrique) | pH où la charge globale d'un acide aminé ou d'un peptide est nulle. |
+Liaison peptidique | Liaison amide entre le COOH d'un acide aminé et le ~NH2~ du suivant, avec perte d'eau. | grec <i>peptos</i>, « digéré »
+Titrage | Dosage par une réaction chimique totale et rapide avec un réactif de concentration connue. |
+Équivalence | Moment du titrage où les réactifs ont été mélangés en proportions stœchiométriques. |
+Indicateur coloré | Couple acide/base dont les deux formes ont des couleurs différentes ; change de couleur dans sa zone de virage. |
+Effet inductif | Attraction (−I) ou don (+I) d'électrons à travers les liaisons σ ; diminue avec la distance. | latin <i>inducere</i>, « conduire »
+Effet mésomère | Attraction (−M) ou don (+M) d'électrons par les liaisons π et les doublets ; ne diminue pas avec la distance. | grec <i>mesos</i>, « milieu », et <i>meros</i>, « partie »
+Résonance | Délocalisation des électrons π sur plusieurs atomes ; la molécule réelle est un hybride des formes limites. |
+Acidose | pH sanguin inférieur à la normale (&lt; 7,38) ; respiratoire (~CO2~ ↑) ou métabolique (~HCO3^-~ ↓). |
+Hyperventilation | Respiration accélérée qui élimine plus de ~CO2~ (compensation d'une acidose métabolique). | grec <i>huper</i>, « au-dessus »
+:::
+== resume | L'essentiel | Ce qu'il faut savoir le jour du contrôle
+:::recap
+- Solution = solvant + solutés. **C = n/V** (mol/L) ; **C_{m} = m/V** (g/L) ; C_{m} = C × M ; molalité = mol/kg de **solvant** ; X_{i} = n_{i}/n_{t}.
+- Activité : soluté → [ ] ; gaz → P (bar) ; **solide et solvant → 1**.
+- Réaction totale (→) ou équilibrée (⇌). **K = Π[produits]^{ν} / Π[réactifs]^{ν}**, ne dépend que de **T** ; K_{inverse} = 1/K.
+- **Brønsted** : acide = donneur de H^{+}, base = accepteur. Ampholytes : ~H2O~, ~HSO4^-~, acides aminés. Le proton n'est jamais libre : ~H3O^+~.
+- Fort = dissociation **totale** (HCl, ~HNO3~, ~H2SO4~, NaOH) ; faible = **partielle** (~CH3COOH~, ~NH3~).
+- **Ka = [~H3O^+~][A^{−}]/[HA]**, pKa = −log Ka : pKa petit = acide fort. Acide fort si pKa &lt; 0 ; base forte si pKa &gt; 14.
+- **Ke = [~H3O^+~][~OH^-~] = 10^{−14}** à 25 °C (augmente avec T). **pH = −log[~H3O^+~]** ; neutre ≈ 7.
+- **pH = pKa + log([A^{−}]/[AH])** : sous le pKa, AH domine ; au-dessus, A^{−} ; à ± 1, l'autre forme est négligeable.
+- Formules : acide fort −log C ; base forte 14 + log C ; acide faible ½pKa − ½log C ; base faible 7 + ½pKa + ½log C ; ampholyte ½(pKa_{1} + pKa_{2}) ; tampon pKa + log(C_{B}/C_{A}).
+- **Tampon** = acide faible + base conjuguée, pH ≈ pKa, résiste à la dilution et aux petits ajouts. Sang : ~H2CO3~/~HCO3^-~.
+- Acide aminé = zwitterion, **pHi = (pKa_{1} + pKa_{2})/2** ; liaison peptidique = COOH + ~NH2~ − ~H2O~.
+- Titrage : réaction totale et rapide ; à l'équivalence, n(H^{+}) = n(~OH^-~) (C_{A}V_{A} = C_{B}V_{B} pour 1 H^{+} et 1 ~OH^-~).
+- Acidité organique : base conjuguée stable = acide fort. Atome (électronégativité en ligne, taille en colonne), résonance, **−I/−M** renforcent l'acidité, **+I/+M** l'affaiblissent, M &gt; I, stérique ↓, pont H intramoléculaire, hybridation sp &gt; sp² &gt; sp³.
+- Sang : pH 7,38-7,42, ~HCO3^-~ 22-26 mmol/L, Pa~CO2~ 38-42 mmHg. Acidose respiratoire = ~CO2~ ↑ (hypoventilation) ; métabolique = ~HCO3^-~ ↓, compensée par hyperventilation ; traitement : ~NaHCO3~.
+:::

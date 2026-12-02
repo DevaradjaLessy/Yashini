@@ -1,0 +1,427 @@
+---
+fichier: chimie6.html
+titre: Chimie 6 · Les biomolécules
+description: Fiche de révision des biomolécules (UE3 RA1, Dr Sélambarom) : acides aminés, peptides et protéines, oses et polysaccharides, lipides, nucléotides, ADN et ARN, structure et réactivité, avec QCM corrigés.
+matiere: chimie
+eyebrow: Chapitre 6 sur 6 · Chimie organique · Biomolécules : structure et réactivité · Dr Jimmy Sélambarom · polycopié de 22 pages
+h1: Les biomolécules
+precedent: chimie5.html | ← Ch. 5 · Isomérie
+suivant: chimie.html | Retour à la chimie →
+---
+!lead Les **biomolécules** sont les molécules **naturellement présentes dans l'organisme**, qui participent à son fonctionnement et à son entretien. Il en existe quatre grandes familles : les **protides**, les **glucides**, les **lipides** et les **acides nucléiques**. Ce chapitre utilise tout ce que tu as vu avant (fonctions, isomérie, acides-bases, liaisons faibles) pour comprendre leur forme et leurs réactions. Les détails de leur rôle seront vus en biochimie.
+:::table Les 4 familles en un coup d'œil
+Famille | Unité de base | Liaison qui relie les unités | Exemples
+**Protides** | acide aminé | **liaison peptidique** (amide) | peptides, protéines, enzymes, hémoglobine
+**Glucides** | ose (monosaccharide) | **liaison osidique** | glucose, lactose, glycogène, cellulose
+**Lipides** | acide gras (+ glycérol, cholestérol…) | **ester** (ou amide) | triglycérides, phospholipides, stérides
+**Acides nucléiques** | nucléotide | **liaison phosphodiester** | ADN, ARN, ATP
+:::
+
+== partie1 | Partie I · pages 4 à 8 | Les protides | I · Les protides
+
+=== c6-acides-amines | 1.1 | Les acides aminés | pages 4-5 | Les acides aminés
+Il existe **20 acides aminés protéinogènes** (ceux qui entrent dans la composition des protéines fabriquées par l'organisme). **9 sont dits essentiels** chez l'Homme : indispensables, ils ne proviennent **que de l'alimentation**.
+- Par leur constitution, ce sont des **α-aminoacides** : le ~NH2~ est sur le carbone α, voisin du COOH.
+- **Sauf la glycine**, ils ont tous au moins un **carbone asymétrique**, dont le **C-α**, qui les place dans la **série stéréochimique L** (voir <a href="chimie5.html#c5-fischer">chapitre 5</a>).
+- Ce sont des composés **polyfonctionnels**, qui se distinguent par leur **chaîne latérale** (R). C'est elle qui leur donne un caractère **acido-basique**, **polaire** ou **apolaire**.
+:::table Classement des 20 acides aminés selon leur chaîne latérale (classement usuel, figure 1)
+Caractère de la chaîne latérale | Acides aminés
+**apolaire** (hydrophobe) | glycine, alanine, valine, leucine, isoleucine, méthionine, proline, phénylalanine, tryptophane
+**polaire non chargée** | sérine, thréonine, cystéine, tyrosine, asparagine, glutamine
+**acide** (chargée −) | acide aspartique, acide glutamique
+**basique** (chargée +) | lysine, arginine, histidine
+:::
+:::mnemo | Mnémo · les 9 essentiels
+« **Le Très Lyrique Tristan Fait Vachement Méditer Iseult… et Hélène** » → **Le**ucine, **Thr**éonine, **Ly**sine, **Tr**yptophane, **Ph**énylalanine, **Va**line, **Mé**thionine, **I**soleucine, **H**istidine.
+:::
+==== Deux réactions des acides aminés
+:::def | La racémisation [[figure 2]]
+<p>Inversion de la configuration absolue du **C-α**.</p>
+- **Acide L-aspartique** (un seul C*) → mélange équimoléculaire d'acide L- et D-aspartique : un **mélange racémique** (deux énantiomères).
+- **L-isoleucine** (deux C* : C-2 et C-3) → seul le C-α s'inverse, le C-3 ne change pas : le mélange obtenu contient deux **diastéréoisomères** (et non deux énantiomères).
+:::
+:::def | La décarboxylation [[figure 3]]
+<p>Réaction d'**élimination** : perte d'une molécule de ~CO2~. Elle transforme un acide aminé en **amine**.</p>
+<p>Exemple : la biosynthèse de la **dopamine**. **L-tyrosine** → (tyrosine hydroxylase) → **L-Dopa** → (Dopa décarboxylase, perte de ~CO2~) → **dopamine**.</p>
+:::
+:::plus | Complément hors cours · la L-Dopa en médecine
+Dans la maladie de Parkinson, certains neurones ne fabriquent plus assez de dopamine. On donne la L-Dopa en médicament : elle passe dans le cerveau, où la Dopa décarboxylase la transforme en dopamine.
+:::
+
+=== c6-peptides | 1.2 | La liaison peptidique et la structure des protéines | pages 6 à 8 | Peptides et protéines
+Un enchaînement d'acides aminés reliés par des **liaisons peptidiques** forme un **peptide** (jusqu'à quelques dizaines d'acides aminés) ou une **protéine** (plus de 100 acides aminés). Un enchaînement **cyclique** forme un **cyclopeptide** (produit par certains organismes).
+- La chaîne s'écrit de l'**extrémité N-terminale** (à gauche, le ~NH2~ libre) vers l'**extrémité C-terminale** (à droite, le COOH libre). Chaque acide aminé de la chaîne s'appelle un **résidu**.
+- La **liaison peptidique** est une fonction **amide** entre deux acides aminés successifs : formellement, la **condensation** du COOH du premier avec le ~NH2~ du second (perte d'eau).
+- L'ordre des acides aminés est la **séquence** : elle définit la **structure primaire** de la protéine.
+:::def | La résonance de la liaison peptidique [[figure 5]]
+<p>La liaison peptidique peut s'écrire de deux façons : la formule courante O=C–NH, ou une formule où un doublet de C=O et le doublet libre de N se sont déplacés (^{−}O–C=N^{+}H). Ce sont deux **formes de résonance** ; la structure réelle est un **hybride** : les électrons sont étalés sur O–C–N et la liaison C–N a un **caractère partiellement double**.</p>
+- Conséquence : **pas de rotation** autour de cette liaison. La liaison peptidique est soit **trans** (cas favorisé : moins d'encombrement entre les chaînes latérales et les C-α voisins), soit **cis** (observée pour certaines liaisons avec la **proline**).
+- Les atomes **C-α, C, O, N, H** sont **coplanaires** : ils forment le **plan amide**.
+:::
+:::nuance | Nuance · quelle liaison est « partiellement double » ?
+Le polycopié écrit « liaison Cα–N ». La liaison qui devient partiellement double est celle entre le **carbone du carbonyle (C=O) et l'azote** : c'est elle qui ne tourne pas. Les liaisons N–Cα et Cα–C, elles, tournent librement, ce qui permet les repliements.
+:::
+:::table Les 4 niveaux de structure d'une protéine [[figures 6-7]]
+Niveau | Ce qui le définit | Ce qui le stabilise
+**Primaire** | la **séquence** des acides aminés | liaisons peptidiques (covalentes)
+**Secondaire** | des structures régulières locales : **hélice α**, **feuillet β** | **liaisons H** entre liaisons peptidiques
+**Tertiaire** | le **repliement** de toute la chaîne en 3D | interactions entre **chaînes latérales** (pont H, ionique, hydrophobe, pont disulfure)
+**Quaternaire** | l'**association** de plusieurs chaînes | les mêmes interactions entre chaînes
+:::
+:::mnemo
+« **P**ierre **S**e **T**ord **Q**uatre fois » : **P**rimaire = la phrase (l'ordre des lettres), **S**econdaire = les boucles de l'écriture, **T**ertiaire = la feuille froissée en boule, **Q**uaternaire = plusieurs boules collées.
+:::
+:::ex | Exemple concret · l'α-chymotrypsine, une enzyme digestive [[figure 8]]
+Les **enzymes** sont des protéines qui **catalysent** (accélèrent) des réactions biochimiques. Leur repliement crée une cavité ou un sillon, le **site actif**, où se fixe le **substrat**.
+L'**α-chymotrypsine** est une **peptidase** digestive : elle **hydrolyse** les protéines en coupant **préférentiellement après un résidu à chaîne latérale hydrophobe**. Pourquoi ? Cette chaîne latérale se loge dans une **poche hydrophobe** du site actif, ce qui place la bonne liaison peptidique juste en face des acides aminés qui coupent : la **triade catalytique** (AA57, AA102, AA195).
+:::
+:::plus | Complément hors cours · qui sont 57, 102 et 195 ?
+La triade catalytique de la chymotrypsine est **histidine 57, aspartate 102 et sérine 195** (on parle de « protéase à sérine »).
+:::
+:::ex | Exemple concret · l'hémoglobine change de forme [[figure 9]]
+Une protéine n'est pas rigide : grâce aux rotations possibles autour de ses liaisons simples, elle peut changer de **conformation**. Quand l'hémoglobine fixe l'~O2~, sa forme change, ce qui facilite la fixation des molécules d'~O2~ suivantes.
+:::
+
+== partie2 | Partie II · pages 9 à 14 | Les glucides | II · Les glucides
+
+=== c6-oses | 2.1 | Les oses : aldoses et cétoses, série D, épimères | pages 9-10 | Aldoses et cétoses
+Les **monosaccharides** (ou **oses simples**) ont la formule brute générale **C_{n}(H_{2}O)_{n}** : on les appelle aussi **hydrates de carbone**. Ce sont des composés **polyfonctionnels** : plusieurs fonctions **alcool** (primaires et secondaires), et une fonction principale :
+:::duo
+:::def | Aldose
+Fonction principale **aldéhyde** (en C-1).
+Exemples : glucose, galactose, mannose, ribose.
+:::
+:::def | Cétose
+Fonction principale **cétone** (en C-2).
+Exemple : fructose.
+:::
+:::
+- Les oses courants sont de la **série D** (avant-dernier OH à droite en Fischer).
+- On les classe selon leur nombre de carbones : **C3 trioses** (glycéraldéhyde), **C4 tétroses**, **C5 pentoses** (ribose), **C6 hexoses** (glucose).
+:::def | Épimères
+<p>Deux oses qui ne diffèrent que par la **configuration d'un seul carbone asymétrique**.</p>
+- **D-glucose et D-mannose** : épimères **en position 2**.
+- **D-glucose et D-galactose** : épimères **en position 4**.
+:::
+:::mnemo
+« **Man**ger **2** fois, **Gala** à **4** » : **man**nose = épimère en **2** ; **gala**ctose = épimère en **4**.
+:::
+
+=== c6-cyclisation | 2.2 | Les formes cycliques : pyranose, furanose, anomères α et β | pages 10-11 | Formes cycliques et anomères
+En solution, un pentose ou un hexose existe sous **forme linéaire** (ouverte) en **équilibre** avec des **formes cycliques**. Le cycle se forme quand une fonction **alcool** de la molécule réagit avec sa propre fonction **aldéhyde** (ou cétone).
+:::table Les trois cyclisations du cours
+Ose | Réaction | Cycle obtenu
+**D-glucose** | OH du **C-5** + aldéhyde du **C-1** | cycle à **6** atomes : **pyranose**
+**D-ribose** | OH du **C-4** + aldéhyde du **C-1** | cycle à **5** atomes : **furanose**
+**D-fructose** | OH du **C-5** + cétone du **C-2** | cycle à **5** atomes : **furanose**
+:::
+:::def | Carbone anomère et anomères α / β
+<p>La cyclisation crée un **nouveau carbone asymétrique** (C-1 pour le glucose) : le <dfn>carbone anomère</dfn>. Son OH peut être placé de deux façons par rapport au groupe ~CH2OH~ terminal :</p>
+- **α** : le OH anomérique et le ~CH2OH~ sont **de part et d'autre** du cycle ;
+- **β** : ils sont **du même côté** du cycle.
+<p>Le motif O-5–C-1–O-1–H forme une fonction **hémiacétal**.</p>
+:::
+- Représentation de **Haworth** : le cycle dessiné à plat en perspective, pour montrer si chaque OH est au-dessus ou au-dessous.
+- Représentation de **Reeves** : la vraie forme 3D du cycle (une **chaise**, comme le cyclohexane).
+:::mnemo
+« **β = Bien ensemble** » (même côté que le ~CH2OH~) ; « **α = À l'opposé** ».
+:::
+:::piege
+Les anomères α et β ne diffèrent que par la configuration du **carbone anomère** : ce sont des diastéréoisomères particuliers (des épimères en C-1), pas des énantiomères.
+:::
+
+=== c6-reactions-oses | 2.3 | Les réactions des oses | pages 11-12 | Réactions des oses
+:::table Quatre transformations du D-glucose [[figures 15 à 18]]
+Réaction | Ce qui change | Produit
+**Oxydation de l'aldéhyde** (C-1) | –CHO → –COOH | **acide D-gluconique** (test de Fehling positif : pouvoir réducteur)
+**Oxydation de l'alcool terminal** (C-6) | –~CH2OH~ → –COOH | **acide D-glucuronique** (un acide **uronique**)
+**Phosphorylation** (C-6) | un phosphate de l'**ATP** est transféré sur l'alcool primaire en 6 | **D-glucose-6-phosphate** (G6P)
+**Substitution d'un OH** | un OH est remplacé par une amine | **osamines** : **D-glucosamine**, **N-acétyl-D-glucosamine** (NAG)
+:::
+:::ex | Exemple concret · le fructose est aussi réducteur
+Le D-fructose est un **cétose** : il n'a pas d'aldéhyde. Pourtant, il donne un test de Fehling positif. Explication : en milieu basique, il peut **s'isomériser en D-glucose**, qui, lui, possède la fonction aldéhyde réductrice.
+:::
+:::plus | Complément hors cours · à quoi sert l'acide glucuronique
+Le foie accroche de l'acide glucuronique sur des médicaments ou des déchets (comme la bilirubine) pour les rendre plus solubles et les éliminer dans l'urine ou la bile : c'est la **glucuronoconjugaison**.
+:::
+
+=== c6-polyosides | 2.4 | Oligosaccharides, polysaccharides et glycoconjugués | pages 13-14 | Lactose, glycogène, cellulose
+Des oses reliés entre eux deviennent des **unités glucidiques** : **oligosaccharides** (quelques unités, jusqu'à 10) ou **polysaccharides** (plus de 10). La liaison entre deux oses, formée à partir du **carbone anomère** de l'un, est la **liaison osidique** (ou **interglycosidique**). On la décrit par l'anomérie (α ou β) du carbone de départ et les numéros des deux carbones liés.
+:::table Trois glucides à connaître
+Glucide | Composition | Liaison(s) | Structure
+**D-lactose** (disaccharide du lait) | une unité **D-galactose** + une unité **D-glucose** | **β(1→4)** | 2 unités
+**Glycogène** (réserve animale, foie et muscles) | polymère de **D-glucose** | **α(1→4)** + embranchements **α(1→6)** | **ramifiée**
+**Cellulose** (paroi des plantes) | polymère de **D-glucose** | **β(1→4)** | **linéaire** ; chaînes associées par des **liaisons H** en un complexe rigide
+:::
+:::nuance | Nuance · le sens de la liaison dans le lactose
+Le texte du polycopié relie « le C-1 du glucose au C-4 du galactose ». Dans le lactose, c'est le **carbone anomère C-1 du galactose** (en β) qui est lié au **C-4 du glucose** : galactose-β(1→4)-glucose. Le glucose garde ainsi son carbone anomère libre, ce qui rend le lactose **réducteur**.
+:::
+:::retenir
+Même unité (le glucose), liaisons différentes, propriétés opposées : le **glycogène** (α, ramifié) est vite digéré et mobilisé ; la **cellulose** (β, linéaire, liaisons H entre chaînes) forme des fibres rigides que nous ne digérons pas.
+:::
+:::def | Glycoconjugués [[figure 22]]
+<p>Structure **covalente** entre une partie **glucidique** et une partie **non glucidique** :</p>
+- **glycoprotéines** et **protéoglycanes** : glucide + protéine ; ils se distinguent par l'importance relative de chaque partie (beaucoup de protéine pour les glycoprotéines, beaucoup de glucide pour les protéoglycanes) ;
+- **glycolipides** : glucide + lipide, liés par le **OH de la fonction hémiacétal** du glucide.
+:::
+
+== partie3 | Partie III · pages 15 à 17 | Les lipides | III · Les lipides
+
+=== c6-acides-gras | 3.1 | Les acides gras et la β-oxydation | pages 15-16 | Acides gras
+Il n'y a **pas de formule générale** des lipides : on les définit comme des composés **peu solubles dans l'eau**.
+- Un **acide gras** = une fonction **acide carboxylique** (partie **polaire**) + une **chaîne hydrocarbonée** (partie **hydrophobe**) : il est **amphiphile**.
+- **Saturé** (que des liaisons simples) ou **insaturé** (une ou plusieurs doubles liaisons C=C, chacune de configuration **cis** ou **trans**).
+:::ex | Exemple concret · des acides gras courants (hors cours)
+Acide **palmitique** (16 C, saturé), acide **stéarique** (18 C, saturé), acide **oléique** (18 C, une double liaison **cis** : huile d'olive), acide **linoléique** (18 C, deux doubles liaisons). Une double liaison cis fait un « coude » dans la chaîne : les graisses insaturées sont liquides (huiles), les saturées plutôt solides (beurre).
+:::
+:::def | La β-oxydation [[figure 24]]
+<p>Réaction caractéristique des acides gras **et** voie métabolique de leur **dégradation**. On forme un **intermédiaire activé**, le **β-cétoacyl-CoA** (le carbone β est oxydé en cétone), qui **facilite la rupture de la liaison C-α–C-β**. On obtient un **acyl-CoA** plus court de 2 carbones (et une molécule d'acétyl-CoA).</p>
+:::
+
+=== c6-glycerides | 3.2 | Glycérides, stérides, phospholipides et sphingolipides | pages 16-17 | Glycérides et lipides complexes
+:::table Les lipides du cours
+Famille | Construction | Liaison
+**Glycérides** (lipides simples) | **glycérol** (2 alcools primaires + 1 secondaire) + **1, 2 ou 3 acides gras** → **mono-, di- ou triglycéride** | **ester**
+**Stérides** (lipides simples) | **cholestérol** (son alcool secondaire) + un **acide gras** | **ester**
+**Glycérophospholipides** (lipides complexes) | **acide phosphatidique** (glycérol + 2 acides gras + acide phosphorique) + la fonction alcool d'un autre composé (choline, éthanolamine, sérine…) | 2 esters + 2 **phosphoesters**
+**Sphingolipides** (lipides complexes) | **sphingosine** dont le groupe amine est lié au COOH d'un **acide gras** | **amide**
+:::
+:::schema <b>Schéma 1</b> Un triglycéride : le glycérol estérifié par trois acides gras, et ce que font les lipases.
+<svg class="w-md" viewBox="0 0 600 240" role="img" aria-labelledby="ch6-s1-t">
+<title id="ch6-s1-t">Glycérol vertical relié par trois liaisons ester à trois chaînes d'acides gras</title>
+<rect x="30" y="30" width="90" height="160" rx="10" class="sv-boxh"/>
+<text x="75" y="22" text-anchor="middle" class="sv-tb">glycérol</text>
+<text x="75" y="64" text-anchor="middle" class="sv-t">CH₂–O</text>
+<text x="75" y="114" text-anchor="middle" class="sv-t">CH–O</text>
+<text x="75" y="164" text-anchor="middle" class="sv-t">CH₂–O</text>
+<g><rect x="120" y="44" width="60" height="30" rx="6" class="sv-boxe"/><text x="150" y="64" text-anchor="middle" class="sv-te">–CO–</text>
+<path d="M180 59 l20 -10 l20 10 l20 -10 l20 10 l20 -10 l20 10 l20 -10 l20 10 l20 -10 l20 10 l20 -10 l20 10" class="sv-l" style="stroke-width:2.5;fill:none"/></g>
+<g><rect x="120" y="94" width="60" height="30" rx="6" class="sv-boxe"/><text x="150" y="114" text-anchor="middle" class="sv-te">–CO–</text>
+<path d="M180 109 l20 -10 l20 10 l20 -10 l20 10 l20 -10 l20 10 l14 14 l20 -10 l20 10 l20 -10 l20 10" class="sv-l" style="stroke-width:2.5;fill:none"/></g>
+<g><rect x="120" y="144" width="60" height="30" rx="6" class="sv-boxe"/><text x="150" y="164" text-anchor="middle" class="sv-te">–CO–</text>
+<path d="M180 159 l20 -10 l20 10 l20 -10 l20 10 l20 -10 l20 10 l20 -10 l20 10 l20 -10 l20 10" class="sv-l" style="stroke-width:2.5;fill:none"/></g>
+<text x="420" y="40" class="sv-ts">chaîne saturée : bien droite</text>
+<text x="440" y="96" class="sv-ts">« coude » : double liaison cis</text>
+<text x="150" y="208" text-anchor="middle" class="sv-te">3 liaisons ester</text>
+<text x="300" y="232" text-anchor="middle" class="sv-ts">lipases : hydrolyse → monoglycéride (partielle) ou glycérol (totale)</text>
+</svg>
+:::
+- L'**hydrolyse** des esters d'un triglycéride par les enzymes (les **lipases**) donne un **monoglycéride** (hydrolyse **partielle**) ou le **glycérol** (hydrolyse **totale**), plus les acides gras libérés.
+:::mnemo
+« **Glycérol + 3 gras = TRI-glycéride** » ; « **Sphingo = amide** » (S et A comme « **S**phingosine **A**ccroche par l'**A**mine »).
+:::
+:::lien
+Les phospholipides sont **amphiphiles** : tête polaire (phosphate + alcool), deux queues hydrophobes. Dans l'eau, ils forment spontanément la **bicouche** des membranes cellulaires, grâce à l'**effet hydrophobe** (<a href="chimie4.html#c4-associations">chapitre 4</a>).
+:::
+
+== partie4 | Partie IV · pages 18 à 22 | Les acides nucléiques | IV · Les acides nucléiques
+
+=== c6-nucleotides | 4.1 | Nucléosides et nucléotides | pages 18-19 | Les nucléotides
+Les **acides nucléiques** sont des macromolécules de deux types : l'**ADN** (acide 2-**désoxy**ribonucléique) et l'**ARN** (acide **ribo**nucléique). Leur unité est le **nucléotide**.
+:::schema <b>Schéma 2</b> Un nucléotide : une base azotée, un ose à 5 carbones (numérotés avec un « prime ») et un phosphate en 5'.
+<svg class="w-md" viewBox="0 0 600 240" role="img" aria-labelledby="ch6-s2-t">
+<title id="ch6-s2-t">Phosphate relié au carbone 5 prime de l'ose, base azotée reliée au carbone 1 prime</title>
+<circle cx="80" cy="70" r="40" class="sv-boxe"/>
+<text x="80" y="66" text-anchor="middle" class="sv-te">phosphate</text>
+<text x="80" y="84" text-anchor="middle" class="sv-ts">en 5'</text>
+<polygon points="250,40 320,85 295,165 205,165 180,85" class="sv-boxh"/>
+<text x="250" y="110" text-anchor="middle" class="sv-tb">ose</text>
+<text x="250" y="132" text-anchor="middle" class="sv-ts">5 carbones</text>
+<text x="150" y="98" class="sv-ts">C4'</text><text x="326" y="80" class="sv-ts">C1'</text>
+<text x="298" y="182" class="sv-ts">C2'</text><text x="180" y="182" class="sv-ts">C3'</text>
+<polyline points="120,70 160,58 180,85" class="sv-l" style="stroke-width:2.5;fill:none"/>
+<text x="150" y="50" class="sv-ts">C5'</text>
+<rect x="400" y="50" width="170" height="70" rx="12" class="sv-box2"/>
+<text x="485" y="80" text-anchor="middle" class="sv-tb">base azotée</text>
+<text x="485" y="100" text-anchor="middle" class="sv-ts">A, G (puriques) · C, T, U</text>
+<line x1="320" y1="85" x2="400" y2="85" class="sv-l" style="stroke-width:2.5"/>
+<text x="362" y="108" text-anchor="middle" class="sv-ts">N-glycosidique β</text>
+<text x="105" y="125" text-anchor="middle" class="sv-ts">liaison 5'-phosphoester</text>
+<text x="250" y="204" text-anchor="middle" class="sv-ts">ribose (ARN) ou 2'-désoxyribose (ADN)</text>
+<text x="300" y="232" text-anchor="middle" class="sv-ts">nucléoside = base + ose · nucléotide = nucléoside + phosphate(s)</text>
+</svg>
+:::
+- Un **nucléotide** = une unité **osidique** (**ribofuranose** pour l'ARN, **2'-désoxyribofuranose** pour l'ADN) + une **base azotée** (purique ou pyrimidique) fixée sur le **carbone anomère C-1'** par une **liaison N-glycosidique β** + un ou plusieurs **phosphates en position 5'** (liaison **5'-phosphoester**).
+- Sans phosphate, c'est un **nucléoside** (ex. l'adénosine).
+:::ex | Exemple concret · l'adénosine et ses phosphates [[figure 30]]
+**AMP** (adénosine **mono**phosphate), **ADP** (**di**phosphate), **ATP** (**tri**phosphate, la « monnaie énergétique » de la cellule). L'**AMP cyclique** (**AMPc**) a un cycle formé entre les positions **3' et 5'** du ribose : c'est un messager à l'intérieur des cellules.
+:::
+
+=== c6-adn-arn | 4.2 | ADN et ARN : de la chaîne à la double hélice | pages 19 à 22 | ADN et ARN
+- Les nucléotides s'enchaînent par des **liaisons 3',5'-phosphodiester** : **oligonucléotides** (jusqu'à 13 nucléotides) ou **polynucléotides** (au moins 13). La séquence **orientée** des nucléotides est la **structure primaire**.
+:::table ADN et ARN : les différences [[page 19]]
+| ADN | ARN
+Ose | **2'-désoxyribose** | **ribose**
+Bases | A, C, G, **T (thymine)** | A, C, G, **U (uracile)**
+Brins | **2 brins** (bicaténaire), double hélice | **1 brin** (monocaténaire)
+Appariements | A–T, G–C | internes : A–U, G–C et non conventionnel G–U
+:::
+==== La double hélice de l'ADN [[figures 32-33]]
+- Deux brins **complémentaires** (A en face de T, G en face de C) et **antiparallèles** (l'un orienté 5'→3', l'autre 3'→5') : c'est la **structure secondaire**.
+- L'appariement des bases est assuré par des **liaisons H intercaténaires** (entre les deux brins) : **2 ponts H pour A–T**, **3 pour G–C**.
+- Des **interactions hydrophobes** empilent les bases à l'**intérieur**, comme les marches d'un escalier en colimaçon ; les oses et les phosphates forment à l'**extérieur** une **épine dorsale hydrophile**.
+- L'ADN est flexible : trois conformations **A**, **B** (la plus stable physiologiquement) et **Z**, qui diffèrent notamment par le **sens de l'hélice** (Z tourne à gauche).
+- L'ADN s'enroule autour de protéines, les **histones**, pour former des **nucléosomes** (**structure tertiaire**), puis se compacte jusqu'au **chromosome**.
+==== L'ARN [[figures 34-35]]
+- L'ARN est **monocaténaire** ; il **provient de l'ADN**, comme l'**ARN messager** (ARNm), nécessaire à la biosynthèse des protéines.
+- **Structure secondaire** : le brin se replie sur lui-même grâce à des appariements **internes**, conventionnels (A–U, G–C) ou non conventionnels (G–U), formant des **hélices** et des **boucles**.
+- **Structure tertiaire** : la forme 3D qui résulte des interactions entre différentes régions repliées.
+:::mnemo
+« **A**mour **T**oujours, **G**rand **C**œur » : A–T, G–C ; et G–C, le « **grand cœur** », est uni par **3** ponts H (plus solide), A–T par 2.
+:::
+:::piege
+Dans l'ADN, il n'y a **jamais d'uracile**, et dans l'ARN **jamais de thymine**. Et le sucre de l'ADN a perdu un O en **2'** (« **2'-désoxy** »), pas en 3'.
+:::
+:::lien
+Les bases puriques et pyrimidiques et leurs noms sont au <a href="chimie4.html#c4-nomenclature">chapitre 4</a> ; les liaisons H entre bases sont corrigées dans le TD du <a href="chimie4.html#serie-td">chapitre 4</a>.
+:::
+
+== entrainement | Entraînement | QCM pour vérifier que tu maîtrises le chapitre
+:::serie serie-n1 | Niveau 1 · Les bases | Ce qu'il faut connaître par cœur.
+:::qcm A,C | N1
+Les acides aminés des protéines :
+A) sont au nombre de 20 || Protéinogènes.
+B) sont tous chiraux || La glycine n'a pas de C*.
+C) sont des α-aminoacides de la série L || Le ~NH2~ est sur le C-α.
+D) sont tous essentiels || Seulement 9 le sont.
+:::
+:::qcm B,D | N1
+Le D-glucose :
+A) est un cétose || Il a une fonction aldéhyde : aldose.
+B) a pour formule ~C6H12O6~ || C_{n}(H_{2}O)_{n} avec n = 6.
+C) se cyclise en furanose || En **pyranose** (C-5 + C-1).
+D) est réducteur au test de Fehling || Il est oxydé en acide D-gluconique.
+:::
+:::qcm A,B | N1
+Dans l'ADN :
+A) l'ose est le 2'-désoxyribose || D'où le nom « désoxyribonucléique ».
+B) les deux brins sont antiparallèles || 5'→3' et 3'→5'.
+C) on trouve de l'uracile || Uracile = ARN ; ADN = thymine.
+D) les bases sont tournées vers l'extérieur || Elles sont à l'intérieur ; oses et phosphates à l'extérieur.
+:::
+:::qcm C | N1
+Un triglycéride est formé :
+A) de cholestérol et d'un acide gras || C'est un stéride.
+B) de sphingosine et d'un acide gras || C'est un sphingolipide.
+C) de glycérol et de trois acides gras liés par des esters || Définition.
+D) de trois glycérols et d'un acide gras || C'est l'inverse.
+:::
+:::
+:::serie serie-n2 | Niveau 2 · Comprendre | Relier structure et propriétés.
+:::qcm A,C | N2
+La liaison peptidique :
+A) est une fonction amide || COOH + ~NH2~ − ~H2O~.
+B) tourne librement || Son caractère partiellement double (résonance) empêche la rotation.
+C) est le plus souvent en configuration trans || Moins d'encombrement ; cis surtout avec la proline.
+D) stabilise directement la structure quaternaire par des ponts disulfure || Les ponts disulfure relient des chaînes latérales de cystéine.
+:::
+:::qcm B,D | N2
+D-glucose et D-galactose :
+A) sont énantiomères || Ils ne diffèrent que par un seul C*.
+B) sont épimères en position 4 || Cours, page 10.
+C) sont épimères en position 2 || C'est le couple glucose / mannose.
+D) forment le lactose lorsqu'ils sont liés || Galactose-β(1→4)-glucose.
+:::
+:::qcm A,D | N2
+Glycogène et cellulose :
+A) sont tous deux des polymères de D-glucose || Même unité de base.
+B) ont tous deux des liaisons β(1→4) || Le glycogène a des liaisons α(1→4) et α(1→6).
+C) sont tous deux ramifiés || La cellulose est linéaire.
+D) diffèrent par l'anomérie de leurs liaisons osidiques || α pour le glycogène, β pour la cellulose.
+:::
+:::qcm B,C | N2
+La décarboxylation de la L-Dopa :
+A) est une addition || C'est une **élimination** (perte de ~CO2~).
+B) donne la dopamine || Une amine.
+C) est catalysée par la Dopa décarboxylase || Figure 3.
+D) transforme une amine en acide aminé || C'est l'inverse.
+:::
+:::
+:::serie serie-n3 | Niveau 3 · Type examen et pièges | Plusieurs chapitres à la fois.
+:::qcm A,B,D | N3
+La racémisation de la L-isoleucine (2 C*) :
+A) inverse la configuration du C-α || Définition.
+B) ne modifie pas le C-3 || Seul le C-α est concerné.
+C) donne un mélange racémique de deux énantiomères || Un seul centre sur deux change : on obtient des **diastéréoisomères**.
+D) donne un mélange équimoléculaire de deux diastéréoisomères || L-isoleucine et D-allo-isoleucine.
+:::
+:::qcm A,C | N3
+Le D-fructose :
+A) est un cétose qui se cyclise en furanose || C-5 + C-2.
+B) ne peut pas être réducteur car il n'a pas d'aldéhyde || Il s'isomérise en glucose en milieu basique : test positif.
+C) possède un carbone anomère en C-2 dans sa forme cyclique || Le carbone de l'ancienne cétone.
+D) est un épimère du glucose en position 2 || Le fructose est un isomère de **fonction** du glucose (cétone / aldéhyde), pas un épimère.
+:::
+:::qcm B,C,D | N3
+Une paire G–C de l'ADN est plus stable qu'une paire A–T car :
+A) elle est reliée par des liaisons covalentes || Les bases sont reliées par des liaisons H.
+B) elle forme 3 liaisons hydrogène au lieu de 2 || C'est la différence.
+C) les liaisons H sont des interactions électrostatiques entre un H porté par N ou O et un atome électronégatif || Définition du pont H.
+D) il faut plus d'énergie pour séparer les deux brins riches en G–C || Ils « fondent » à plus haute température.
+:::
+:::
+== lexique | Lexique | Tous les mots techniques du chapitre
+:::lexique
+Biomolécule | Molécule naturellement présente dans l'organisme : protides, glucides, lipides, acides nucléiques. |
+Protides | Acides aminés, peptides et protéines. | grec <i>prôtos</i>, « premier »
+Acide aminé protéinogène | L'un des 20 acides aminés qui forment les protéines. |
+Acide aminé essentiel | Acide aminé que l'organisme ne sait pas fabriquer (9 chez l'Homme). |
+Chaîne latérale (R) | Partie variable d'un acide aminé qui lui donne ses propriétés. |
+Racémisation | Inversion de configuration du C-α d'un acide aminé. |
+Décarboxylation | Élimination d'une molécule de ~CO2~. |
+Peptide / protéine | Enchaînement d'acides aminés : quelques dizaines / plus de 100. |
+Résidu | Acide aminé engagé dans une chaîne peptidique. |
+N-terminal / C-terminal | Extrémité de la chaîne avec le ~NH2~ libre / le COOH libre. |
+Plan amide | Plan qui contient les atomes de la liaison peptidique (non rotative). |
+Structure primaire | Séquence (ordre) des unités : acides aminés ou nucléotides. |
+Structure secondaire | Structures régulières locales (hélice, feuillet ; double hélice d'ADN). |
+Structure tertiaire / quaternaire | Repliement 3D d'une chaîne / association de plusieurs chaînes. |
+Enzyme | Protéine qui catalyse une réaction ; le substrat se fixe dans le site actif. | grec <i>en</i>, « dans », et <i>zumê</i>, « levain »
+Site actif | Cavité de l'enzyme où se fixe et se transforme le substrat. |
+Triade catalytique | Trois acides aminés du site actif qui réalisent la coupure (chymotrypsine). |
+Ose (monosaccharide) | Glucide simple C_{n}(H_{2}O)_{n}, aldose ou cétose. |
+Aldose / cétose | Ose à fonction aldéhyde / cétone. |
+Épimères | Oses qui ne diffèrent que par la configuration d'un seul C*. | grec <i>epi</i>, « sur », et <i>meros</i>, « partie »
+Pyranose / furanose | Forme cyclique d'un ose à 6 / 5 atomes. | d'après le pyrane et le furane
+Carbone anomère | Nouveau C* créé par la cyclisation d'un ose (C-1 du glucose). | grec <i>anô</i>, « en haut »
+Anomères α / β | OH anomérique de part et d'autre / du même côté que le ~CH2OH~ terminal. |
+Hémiacétal | Fonction formée par un alcool et un aldéhyde (motif O–C–OH du cycle). |
+Haworth / Reeves | Représentation plane en perspective / vraie forme chaise du cycle d'un ose. |
+Liaison osidique | Liaison entre le carbone anomère d'un ose et un OH d'un autre ose. |
+Acide uronique | Ose dont l'alcool terminal est oxydé en COOH (acide glucuronique). |
+Osamine | Ose dont un OH est remplacé par une amine (glucosamine, NAG). |
+Glycogène | Polymère ramifié de glucose α(1→4) et α(1→6) ; réserve animale. | grec <i>glukus</i>, « doux », et <i>genês</i>, « qui produit »
+Cellulose | Polymère linéaire de glucose β(1→4) ; fibres rigides des plantes. |
+Glycoconjugué | Association covalente glucide + non-glucide (glycoprotéine, protéoglycane, glycolipide). |
+Lipide | Composé peu soluble dans l'eau, sans formule générale. | grec <i>lipos</i>, « graisse »
+Acide gras | COOH + chaîne hydrocarbonée ; amphiphile ; saturé ou insaturé. |
+β-oxydation | Dégradation des acides gras par coupure entre C-α et C-β, 2 C à la fois. |
+Glycéride | Ester du glycérol avec 1, 2 ou 3 acides gras. |
+Lipase | Enzyme qui hydrolyse les esters des glycérides. |
+Stéride | Ester du cholestérol et d'un acide gras. |
+Glycérophospholipide | Acide phosphatidique + un alcool (choline…) ; lipide des membranes. |
+Sphingolipide | Sphingosine liée à un acide gras par une liaison amide. |
+Nucléoside | Base azotée + ose (sans phosphate). |
+Nucléotide | Nucléoside + un ou plusieurs phosphates en 5'. |
+Liaison N-glycosidique | Liaison entre le C-1' de l'ose et un N de la base. |
+Liaison phosphodiester | Phosphate qui relie le C-3' d'un nucléotide au C-5' du suivant. |
+AMPc | AMP cyclique, cycle entre 3' et 5' ; messager intracellulaire. |
+Antiparallèle | Se dit des deux brins de l'ADN, orientés en sens opposés (5'→3' / 3'→5'). |
+Histones | Protéines autour desquelles s'enroule l'ADN (nucléosomes). |
+ARN messager | ARN copié sur l'ADN, qui sert de modèle pour fabriquer une protéine. |
+:::
+== resume | L'essentiel | Ce qu'il faut savoir le jour du contrôle
+:::recap
+- 4 familles : **protides**, **glucides**, **lipides**, **acides nucléiques**.
+- **20** acides aminés protéinogènes, **9** essentiels ; α-aminoacides de série **L** (sauf glycine, non chirale) ; chaîne latérale **apolaire, polaire, acide ou basique**.
+- **Racémisation** = inversion du C-α (L-Asp → racémique ; L-Ile → 2 diastéréoisomères). **Décarboxylation** = perte de ~CO2~ (L-tyrosine → L-Dopa → **dopamine**).
+- Peptide (&lt; quelques dizaines) / protéine (&gt; 100) ; N-ter → C-ter ; **liaison peptidique** = amide, résonance, **plan amide**, **trans** (cis avec la proline).
+- Structures : **primaire** (séquence), **secondaire** (hélice, feuillet, liaisons H), **tertiaire** (repliement), **quaternaire** (association). Enzyme = **site actif** ; chymotrypsine : poche hydrophobe, triade catalytique. Hémoglobine : changement de conformation.
+- Oses **C_{n}(H_{2}O)_{n}** : **aldoses** / **cétoses**, série **D**. Épimères : glucose/**mannose (2)**, glucose/**galactose (4)**.
+- Cyclisation : glucose C5 + C1 → **pyranose** ; ribose C4 + C1 et fructose C5 + C2 → **furanose**. **Carbone anomère**, **α** (opposés) / **β** (même côté) ; fonction **hémiacétal** ; Haworth / Reeves.
+- Réactions : aldéhyde → **acide gluconique** (réducteur, Fehling) ; C6 → **acide glucuronique** ; **G6P** (phosphorylation par l'ATP) ; **osamines** (glucosamine, NAG). Le fructose est réducteur par isomérisation.
+- **Lactose** = galactose-**β(1→4)**-glucose ; **glycogène** α(1→4) + α(1→6) ramifié ; **cellulose** β(1→4) linéaire + liaisons H. Glycoconjugués : glycoprotéines, protéoglycanes, glycolipides.
+- Lipides = peu solubles dans l'eau. **Acide gras** amphiphile, saturé/insaturé (cis/trans) ; **β-oxydation** via β-cétoacyl-CoA. **Glycérides** (glycérol + 1 à 3 AG, esters ; lipases), **stérides** (cholestérol + AG), **glycérophospholipides** (acide phosphatidique + alcool), **sphingolipides** (sphingosine + AG, amide).
+- **Nucléotide** = base + ose (C-1', liaison N-glycosidique β) + phosphate(s) en 5'. AMP, ADP, ATP, **AMPc** (3',5').
+- Chaînes : liaisons **3',5'-phosphodiester**. **ADN** : désoxyribose, A T G C, double hélice **antiparallèle**, A–T (2 H), G–C (3 H), bases dedans, phosphates dehors, formes A, **B**, Z, histones → chromosome. **ARN** : ribose, **U** au lieu de T, monocaténaire, ARNm, appariements internes (A–U, G–C, G–U).
+:::

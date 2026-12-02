@@ -377,3 +377,8 @@ a { color: inherit; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Plusieurs matières sur la même feuille : un filet et de l'air entre elles */
+.matiere + .matiere { margin-top: 2.5rem; padding-top: 2.5rem; border-top: 2px dashed var(--filet); }
+/* Une matière qui n'a qu'un seul chapitre : la carte garde la taille d'une carte normale */
+.chapitres--seul { grid-template-columns: minmax(0, 22rem); }

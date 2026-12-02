@@ -1,0 +1,63 @@
+---
+type: hub
+fichier: mesure.html
+titre: Mesures et modélisation · RA2
+description: Accueil de Mesures et modélisation : optique géométrique, lentilles, œil et instruments, numérisation et imagerie médicale, expliqués simplement, avec tous les TD corrigés et des QCM.
+matiere: mesure
+eyebrow: UE3 · RA2 (UE4.S1 dans les TD) · Mesures et modélisation · Licence 1 Sciences pour la Santé · Université de La Réunion
+h1: Mesures et modélisation
+---
+!lead Les cours de M. Beya, repris pas à pas pour que tu maîtrises chaque notion : la lumière et ses lois, les lentilles et la formation des images, l'œil et les instruments, puis la numérisation et l'imagerie médicale. Chaque cours se termine par ses exercices de TD corrigés (avec la méthode, pas seulement le résultat) et par des QCM pour t'entraîner.
+<div class="start"><a class="btn primary" href="mesure1.html">Commencer par le cours 1</a><a class="btn" href="#entrainer">Voir tous les TD corrigés</a><a class="btn" href="#formules">Les formules</a></div>
+
+== apprendre | 1 · Apprendre | Les 3 cours
+<p class="muted" style="max-width: var(--measure)">Fais les cours 1 et 2 dans l'ordre : les lentilles utilisent la réfraction. Le cours 3 (numérisation) est indépendant, tu peux le faire quand tu veux.</p>
+:::hub two
+@bloc mesure1.html | apprendre | Cours 1 · CM1 · 69 diapos | La lumière et l'optique géométrique | Rayon ou onde, fréquence et longueur d'onde, énergie, indice, lois de Snell-Descartes, réflexion totale, fibre optique, objets et images. | Ouvrir le cours 1 →
+@bloc mesure2.html | apprendre | Cours 2 · CM2 · 34 diapos + TD | Lentilles, œil et instruments | Conditions de Gauss, foyers, vergence, construction des images, conjugaison, grandissement ; miroirs, œil, myopie, loupe, microscope, lunette. | Ouvrir le cours 2 →
+@bloc mesure3.html | apprendre | Cours 3 · CM6 · 72 diapos | Numérisation et imagerie médicale | Binaire, octal, hexadécimal, conversions et calculs, codes-barres et QR codes, couleurs, octets, pixels, résolution, IRM. | Ouvrir le cours 3 →
+:::
+
+== entrainer | 2 · S'entraîner | Tous les TD corrigés et les QCM
+<p class="muted" style="max-width: var(--measure)">Les solutions restent cachées jusqu'à ce que tu cliques : fais toujours le calcul et le schéma sur papier d'abord.</p>
+:::hub
+@bloc mesure1.html#exos | entrainer | TD 1 · série A | Réflexion et réfraction | Énergie de dissociation, Soleil sous l'eau, prisme à 45°, filtre chromatique, angle de Brewster, mirage. | S'exercer →
+@bloc mesure2.html#serie-td02 | entrainer | TD 02 | Lentilles convergentes | Les 4 exercices : position, taille et nature de l'image, grandissement, focale. | S'exercer →
+@bloc mesure2.html#serie-td1-b | entrainer | TD 1 · séries B, C, D | Lentilles, miroirs, œil, instruments | Formule des lunettiers, miroir du dentiste, myopie, presbytie, permis de conduire, microscope, lunette, loupe. | S'exercer →
+@bloc mesure3.html#exos | entrainer | TD 04 | Numérisation | Toutes les conversions et les opérations dans les différentes bases, avec la méthode. | S'exercer →
+@bloc mesure1.html#entrainement | entrainer | 3 cours · niveaux 1 → 3 | QCM d'entraînement | À la fin de chaque cours : les bases, comprendre, type examen et pièges. | S'entraîner →
+:::
+
+== memoriser | 3 · Mémoriser | Lexiques et « L'essentiel »
+:::hub
+@bloc mesure1.html#resume | memoriser | Cours 1 · résumé | L'essentiel : la lumière | Indices, Snell-Descartes, réflexion totale, fibre. | Lire →
+@bloc mesure2.html#resume | memoriser | Cours 2 · résumé | L'essentiel : les lentilles | Les 3 rayons, la conjugaison, l'œil. | Lire →
+@bloc mesure3.html#resume | memoriser | Cours 3 · résumé | L'essentiel : la numérisation | Bases, conversions, octets, pixels. | Lire →
+@bloc mesure1.html#lexique | memoriser | 3 lexiques · flashcards | Les mots de l'optique et du numérique | En bas de chaque cours, en mode flashcards. | Réviser les mots →
+:::
+
+== formules | Les formules | Tout ce qu'il faut savoir refaire
+:::table Les formules de Mesures et modélisation
+Formule | Signification | Unités
+**f = 1/T** | fréquence et période | Hz, s
+**c = λ × ν** | célérité, longueur d'onde, fréquence | m/s, m, Hz
+**E = hν = hc/λ** | énergie d'une onde (h = 6,62 × 10^{−34} J·s) | J (1 eV ≈ 1,6 × 10^{−19} J)
+**n = c/v** | indice de réfraction | sans unité, n ≥ 1
+**n_{1} sin i = n_{2} sin r** | loi de la réfraction | angles depuis la normale
+**sin i_{l} = n_{2}/n_{1}** | angle limite de réflexion totale (n_{1} &gt; n_{2}) |
+**V = 1/f'** | vergence | dioptries (f' en m)
+**V = (n − 1)(1/R_{1} − 1/R_{2})** | formule des lunettiers |
+**1/OA' − 1/OA = 1/f'** | relation de conjugaison (lentille mince) | valeurs algébriques
+**γ = A'B'/AB = OA'/OA** | grandissement | γ &lt; 0 : renversée
+**N = Σ b_{i} a^{i}** | valeur d'un nombre écrit en base a |
+**1 octet = 8 bits = 256 valeurs** | quantité d'information | 1 Kio = 1 024 o
+**1 pouce = 2,54 cm** | résolution en dpi (points par pouce) |
+:::
+
+== analyse | Analyse de tes documents | Ce que j'ai repéré en lisant tes cours
+:::findings
+@finding CM1 · d.32 | **1 eV = 1,62 × 10⁻¹⁹ J** sur la diapo : la bonne valeur est 1,602 × 10⁻¹⁹ J. Utilise 1,6 × 10⁻¹⁹ J.
+@finding CM1 · d.34 | **Eau : n = 1,3.** Valeur arrondie ; on utilise en général 1,33 (comme dans les corrections de cette fiche).
+@finding TD 1 | **Le TD va plus loin que les diapos** : miroirs sphériques, œil, microscope, lunette. Tout ce qu'il faut est expliqué dans le cours 2, partie « Compléments pour le TD ».
+@finding Intitulés | **UE3 RA2 sur les CM, UE4.S1 sur les TD** : c'est la même matière, Mesures et modélisation.
+:::

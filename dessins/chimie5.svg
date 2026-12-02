@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#FDE7E3"/>
+  <circle cx="160" cy="95" r="84" fill="#FEF3F1"/>
+  <!-- Deux molécules en miroir -->
+  <line x1="160" y1="20" x2="160" y2="170" stroke="#27384F" stroke-width="4" stroke-dasharray="8 8"/>
+  <g stroke="#27384F" stroke-width="5" stroke-linecap="round">
+    <path d="M100 95L70 60M100 95L72 128M100 95L134 104M100 95l2-48"/>
+    <path d="M220 95L250 60M220 95L248 128M220 95L186 104M220 95l-2-48"/>
+  </g>
+  <circle cx="100" cy="95" r="13" fill="#27384F"/><circle cx="220" cy="95" r="13" fill="#27384F"/>
+  <circle cx="70" cy="60" r="12" fill="#F0655A"/><circle cx="72" cy="128" r="12" fill="#3FA7C9"/><circle cx="134" cy="104" r="11" fill="#F6B93B"/><circle cx="102" cy="45" r="9" fill="#fff" stroke="#27384F" stroke-width="3"/>
+  <circle cx="250" cy="60" r="12" fill="#F0655A"/><circle cx="248" cy="128" r="12" fill="#3FA7C9"/><circle cx="186" cy="104" r="11" fill="#F6B93B"/><circle cx="218" cy="45" r="9" fill="#fff" stroke="#27384F" stroke-width="3"/>
+</svg>
