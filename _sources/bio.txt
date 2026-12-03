@@ -16,7 +16,7 @@ h1: Biologie cellulaire
 @bloc bio1.html | apprendre | Cours 1 · Rousselet · 2 diaporamas | La cellule, unité du vivant | Ordres de grandeur, procaryotes et eucaryotes, endosymbiose, membrane et paroi, récepteurs, quorum sensing, jonctions, interactions, biofilm, microbiotes. | Ouvrir le cours 1 →
 @bloc bio2.html | apprendre | Cours 2 · Rousselet · 96 diapos | Le système endomembranaire | Noyau et pores, RE rugueux et lisse, signal peptide et SRP, BiP, ERGIC, appareil de Golgi, voies sécrétoire et endocytaire, lysosomes. | Ouvrir le cours 2 →
 @bloc bio3.html | apprendre | Cours 3 · Rousselet · 70 diapos | Mitochondries et peroxysomes | Membranes et matrice, ADN mitochondrial, TOM et TIM, ATP, chaîne respiratoire, couplages chimio-osmotique et osmochimique, catalase, maladies. | Ouvrir le cours 3 →
-@bloc bio4.html | apprendre | Cours 4 · Krejbich-Trotot · 45 diapos | L'imagerie en fluorescence | Fluorochromes, DAPI et phalloïdine, immunodétection directe et indirecte, GFP, FISH, calcium, épifluorescence et confocal. | Ouvrir le cours 4 →
+@bloc bio4.html | apprendre | Cours 4 · Krejbich-Trotot · 48 diapos | L'imagerie en fluorescence | Fluorochromes, DAPI et phalloïdine, immunodétection directe et indirecte, GFP, FISH, calcium, épifluorescence et confocal. | Ouvrir le cours 4 →
 :::
 
 == entrainer | 2 · S'entraîner | Les quiz du cours et les QCM corrigés
@@ -51,6 +51,7 @@ h1: Biologie cellulaire
 @finding Cours 3 · d.11 | **« L'ADN code 100 protéines »** : chez l'humain, l'ADN mitochondrial code **13 protéines**, 22 ARNt et 2 ARNr. Le reste des protéines de la mitochondrie vient du noyau.
 @finding Cours 1 · cellule | **« Les eucaryotes sont pluricellulaires »** : il existe beaucoup d'eucaryotes **unicellulaires** (levures, paramécies). Les procaryotes, eux, sont toujours unicellulaires.
 @finding Cours 3 · d.42 | **32 à 34 ATP** par la phosphorylation oxydative : valeur classique ; les manuels récents donnent un peu moins (30 à 32 ATP au total par glucose). Retiens celle du cours.
-@finding Cours 4 · d.23 et 27 | **Deux quiz reposent sur des photos illisibles** : le quiz des cinq marquages est reformulé en mots, la question « cette base est une… » est laissée de côté.
+@finding Cours 3 · d.23 | **« Pores d'environ 0,2 nm de diamètre »** : la figure de la même diapo indique **2 nm**, la bonne valeur pour TOM40. 0,2 nm, c'est la taille de deux atomes, trop petit pour une chaîne d'acides aminés.
+@finding Cours 3 · d.57 | Le schéma du peroxysome écrit **« plasma membrane »** : il s'agit de la **membrane du peroxysome** (une seule bicouche), pas de la membrane plasmique de la cellule.
 @finding Lien Drive | **Le fichier « kre Exploration Monde vivant cellules »** était un lien Google Drive que je n'ai pas pu ouvrir. S'il contient une autre partie du cours de P. Krejbich-Trotot (microscopie classique, par exemple), envoie-le en pièce jointe pour qu'il soit ajouté.
 :::

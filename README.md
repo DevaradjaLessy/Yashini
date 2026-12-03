@@ -10,7 +10,7 @@ La page d'accueil est un cahier général qui range les cours par matière. Cinq
 - **Chimie** (UE3 – RA1, Chimie pour le vivant) : 6 chapitres, de l'atome aux biomolécules, expliqués simplement sans rien supprimer ni changer les mots scientifiques ; TD et CC corrigés, QCM sur 3 niveaux.
 - **Mesures et modélisation** (UE3 – RA2) : optique géométrique, lentilles, œil et instruments, numérisation et imagerie ; tous les TD corrigés pas à pas.
 - **SAé « Alerte à l'ypérite : l'enquête des 47 »** : le cours court de la SAé (scénario, mécanisme, symptômes, prise de sang J0/J4, pH, test t apparié, rapport), seulement l'essentiel, avec QCM.
-- **Biologie cellulaire** (UE2 – RA1) : ordres de grandeur et cellule, système endomembranaire, mitochondries et peroxysomes, imagerie en fluorescence ; tous les quiz des diapos corrigés, QCM jusqu'au niveau type examen.
+- **Biologie cellulaire** (UE2 – RA1) : ordres de grandeur et cellule, système endomembranaire, mitochondries et peroxysomes, imagerie en fluorescence ; 35 schémas redessinés d'après les diapos, tous les quiz des diapos corrigés, QCM jusqu'au niveau type examen.
 
 | | |
 |---|---|

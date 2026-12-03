@@ -427,6 +427,11 @@ caption { caption-side: bottom; text-align: left; padding: .5rem .75rem; font-si
 .sv-arrow { fill: var(--ink-2); }
 .sv-arrowh { fill: var(--hema); }
 .sv-arrowe { fill: var(--eosine); }
+/* Texte posé sur une couleur claire fixe du dessin : reste foncé, même en mode sombre */
+.schema .sv-on { fill: #1d1a2a; }
+/* Trait ou point couleur d'encre posé sur le fond de la page : suit le thème */
+.schema .sv-k { stroke: var(--ink); }
+.schema .sv-kf { fill: var(--ink); }
 
 /* Remplissages anatomiques (f-) et contours (s-) */
 .f-nerf { fill: var(--a-nerf); }        .f-nerf-l { fill: var(--a-nerf-l); }
