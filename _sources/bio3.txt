@@ -1,0 +1,332 @@
+---
+fichier: bio3.html
+titre: Biologie cellulaire 3 · Mitochondries et peroxysomes
+description: Fiche de révision des organites non endomembranaires (UE2 RA1) : structure des mitochondries, membranes, ADN mitochondrial, import des protéines (TOM, TIM), métabolisme, ATP, chaîne respiratoire, couplages chimio-osmotique et osmochimique, peroxysomes, catalase et maladies, avec QCM corrigés.
+matiere: bio
+eyebrow: Cours 3 sur 4 · UE2 RA1 · Les organites non endomembranaires · M. Rousselet · 70 diapos
+h1: Mitochondries et peroxysomes
+precedent: bio2.html | ← Cours 2 · Le système endomembranaire
+suivant: bio4.html | Cours 4 · L'imagerie en fluorescence →
+---
+!lead Deux organites ne participent **pas** au grand échange de membranes du système endomembranaire : la **mitochondrie**, la centrale électrique de la cellule, et le **peroxysome**, son atelier d'oxydation. Ce sont des **organites clos** : leurs membranes ne se mélangent pas avec celles des autres, et ils se multiplient **par division**.
+:::objectifs Ce qu'il faut savoir faire à la fin
+- Reconnaître et schématiser une mitochondrie ; expliquer comment elle se forme.
+- Schématiser la structure générale de l'**ATP** et de l'**ADP**.
+- Expliquer les caractéristiques des membranes mitochondriales en lien avec la **phosphorylation oxydative**.
+- Expliquer les **couplages chimio-osmotique et osmochimique**.
+- Caractériser un **peroxysome**, expliquer comment il se forme et son rôle.
+:::
+
+== partie1 | Diapos 3 à 34 | Les mitochondries : structure | 1 · La mitochondrie
+
+=== b3-structure | 1.1 | Carte d'identité de la mitochondrie | diapos 4 à 8 | Carte d'identité
+:::table La mitochondrie en chiffres [[diapos 5-6]]
+Caractéristique | Valeur
+Rôle | « **source centrale énergétique** » de la cellule
+Nombre | ≈ **2 000 par cellule**
+Abondante dans | les cellules **musculaires** et les **spermatozoïdes** (gros besoins en énergie)
+Forme | **ovoïde** (en haricot)
+Longueur | **1 à 5 µm**
+Diamètre | **0,5 à 1 µm**
+Durée de vie | **15 à 20 jours**
+Dégradation | par **autophagie** (dans un lysosome)
+Renouvellement | par **division** (scission)
+:::
+:::piege
+La mitochondrie est un **organite clos** mais **non endomembranaire** : elle ne reçoit pas de vésicules du Golgi. Elle n'est pas dégradée par phagocytose (qui concerne ce qui vient de l'extérieur) mais par **autophagie**.
+:::
+
+=== b3-membranes | 1.2 | Deux membranes, deux compartiments | diapo 10-11 | Membranes et matrice
+:::schema <b>Schéma 1</b> La mitochondrie en coupe : deux membranes, l'espace intermembranaire et la matrice.
+<svg class="w-md" viewBox="0 0 730 260" role="img" aria-labelledby="b3-s1-t">
+<title id="b3-s1-t">Mitochondrie ovale avec membrane externe lisse, membrane interne repliée en crêtes, espace intermembranaire et matrice contenant l'ADN circulaire</title>
+<ellipse cx="260" cy="130" rx="220" ry="100" fill="#fde7e3" stroke="#c8323c" stroke-width="4"/>
+<path d="M60 130 C 60 70, 120 46, 140 46 L140 150 L170 150 L170 46 C 200 40, 210 40, 220 40 L220 170 L250 170 L250 38 C 270 38, 280 38, 300 40 L300 170 L330 170 L330 44 C 350 46, 360 48, 380 54 L380 160 L410 160 L410 70 C 440 90, 460 110, 460 130 C 460 180, 400 216, 260 216 C 120 216, 60 180, 60 130 Z" fill="#fff6ea" stroke="#d55e00" stroke-width="3"/>
+<circle cx="200" cy="190" r="14" fill="none" stroke="#5a4fb0" stroke-width="3"/>
+<g fill="#5a4fb0"><circle cx="270" cy="194" r="3.5"/><circle cx="282" cy="200" r="3.5"/><circle cx="350" cy="190" r="3.5"/></g>
+<text x="490" y="40" class="sv-tb">membrane externe</text><text x="490" y="56" class="sv-ts">perméable (porines)</text>
+<line x1="486" y1="44" x2="440" y2="70" class="sv-l"/>
+<text x="490" y="120" class="sv-tb" style="fill:#d55e00">membrane interne</text><text x="490" y="136" class="sv-ts">imperméable, crêtes,</text><text x="490" y="150" class="sv-ts">chaîne respiratoire, ATP synthase</text>
+<line x1="486" y1="124" x2="458" y2="128" class="sv-l"/>
+<text x="490" y="200" class="sv-tb">espace intermembranaire</text><text x="490" y="216" class="sv-ts">riche en H⁺</text>
+<line x1="486" y1="204" x2="430" y2="196" class="sv-l"/>
+<text x="250" y="120" text-anchor="middle" class="sv-tb">matrice</text>
+<text x="200" y="240" text-anchor="middle" class="sv-ts">ADN circulaire</text>
+<text x="300" y="240" text-anchor="middle" class="sv-ts">mitoribosomes</text>
+</svg>
+:::
+:::table Les 4 parties de la mitochondrie [[diapos 10-11]]
+Partie | Caractéristiques
+**Membrane externe** | 4 à 7 nm ; **riche en porines** (gros canaux) → **perméable** aux petites molécules
+**Espace intermembranaire** | composition **proche du cytosol** + nombreuses enzymes ; **[H^{+}] élevée**, bien plus que dans la matrice
+**Membrane interne** | 5 à 7 nm ; repliée en **crêtes** (surface **5 fois** celle de la membrane externe) ; **imperméable** ; très riche en protéines : **chaîne respiratoire**, **ATP synthase**, perméases
+**Matrice** | limitée par la membrane interne ; contient l'**ADN mitochondrial** et des **mitoribosomes** ; lieu de la **β-oxydation** des acides gras, de la production d'**acétyl-CoA** et du **cycle de Krebs**
+:::
+:::mnemo
+Crêtes = surface ×5 = plus de place pour les machines à ATP. Comme un radiateur à ailettes : on replie pour gagner de la surface.
+:::
+
+=== b3-adn-mito | 1.3 | L'ADN mitochondrial | diapos 12 à 14 | L'ADN mitochondrial
+- **Circulaire** (comme celui des bactéries : un argument pour l'**endosymbiose**, voir <a href="bio1.html#b1-endosymbiose">cours 1</a>).
+- Environ **16 kb** (16 000 paires de bases) chez l'Homme, contre 3,4 milliards pour le génome du noyau.
+- Il ne code qu'une **minorité** des protéines nécessaires à la mitochondrie : des **enzymes de la phosphorylation oxydative**, des **ARN ribosomiaux** et des **ARN de transfert**. Toutes les autres protéines viennent du **noyau**.
+- Il est transcrit et traduit **dans la matrice** (pas dans le cytosol), avec les mêmes nucléotides que l'ADN du noyau.
+- Les mitochondries viennent de l'ovule : les **maladies mitochondriales** se transmettent par la **mère** (transmission maternelle).
+:::table Taille des génomes (en paires de bases) [[diapo 13]]
+Espèce | Génome nucléaire | Génome mitochondrial
+Homme | 3 400 000 000 | 16 000
+Plante (nénuphar) | ≈ 36 000 000 000 | 200 000 à 2 000 000
+Levure (*S. cerevisiae*) | 13 000 000 | 80 000
+:::
+:::nuance | Nuance · combien de protéines code l'ADN mitochondrial ?
+La diapo 11 indique « l'ADN code 100 protéines » (un symbole est peut-être perdu devant le nombre). Chez l'humain, l'ADN mitochondrial code **13 protéines** (toutes de la chaîne respiratoire et de l'ATP synthase), **22 ARN de transfert** et **2 ARN ribosomiaux**. La mitochondrie utilise pourtant plus de 1 000 protéines différentes : presque toutes viennent du noyau. Autre nuance : le code génétique mitochondrial est **légèrement différent** du code universel (UGA y code le tryptophane au lieu d'un stop).
+:::
+
+=== b3-import | 1.4 | Comment les protéines du noyau entrent dans la mitochondrie | diapos 19 à 23 | Import des protéines
+- Les protéines destinées au **noyau**, aux **mitochondries**, aux **peroxysomes** (et aux chloroplastes) sont fabriquées **dans le cytosol** ; celles destinées à la membrane plasmique, aux vésicules de sécrétion et aux lysosomes passent par le **RE** (voir <a href="bio2.html#b2-entree-re">cours 2</a>).
+- Les protéines d'origine nucléaire qui vont dans la mitochondrie servent à la réplication et à l'expression de l'ADN mitochondrial, et au métabolisme. Leur import est **compliqué** : plusieurs compartiments dans un seul organite et **deux membranes** de perméabilité différente à traverser.
+:::def | TOM et TIM
+<p>**TOM** (*Translocon of the Outer Membrane*) fait passer la membrane **externe** ; **TIM** (*Translocon of the Inner Membrane*) fait passer la membrane **interne**. Ce passage **nécessite de l'énergie** sous forme d'**ATP**.</p>
+:::
+:::mnemo
+« TOM est **dehors** (Outer), TIM est **dedans** (Inner) ».
+:::
+
+== partie2 | Diapos 36 à 55 | Le métabolisme mitochondrial | 2 · Produire l'ATP
+
+=== b3-atp | 2.1 | L'ATP, la monnaie d'énergie, et ses transporteurs | diapos 36 à 43 | L'ATP et les transporteurs
+:::def | ATP et ADP
+<p>L'**ATP** (adénosine **tri**phosphate) = une base **adénine** + un sucre **ribose** + **3 groupes phosphate**. En perdant le dernier phosphate, il devient **ADP** (**di**phosphate) et libère de l'énergie utilisable par la cellule. La mitochondrie fait l'inverse : ADP + P_{i} → ATP.</p>
+:::
+- Le **métabolisme** est l'ensemble des réactions régulées de la cellule. La mitochondrie récupère des **substrats** (pyruvate venant de la **glycolyse**, acides gras, acétyl-CoA) et forme de l'**ATP**.
+- En **aérobie** (avec ~O2~), le glucose est entièrement oxydé dans la mitochondrie ; en **anaérobie** (sans ~O2~), la cellule se contente de la glycolyse et d'une fermentation (beaucoup moins d'ATP).
+- L'énergie est transportée sous trois formes : **ATP**, **NADH** et **~FADH2~**. NADH = NAD^{+} + H^{+} + 2 e⁻ ; ~FADH2~ = FAD + 2 H^{+} + 2 e⁻ : ce sont des réactions d'**oxydation** (voir <a href="chimie3.html#c3-dismutation">chimie, chapitre 3</a>).
+:::table Le bilan à retenir [[diapo 42]]
+Étape | Lieu | Ce qu'elle fournit
+**Glycolyse** | cytosol | pyruvate (+ un peu d'ATP)
+**β-oxydation** des acides gras | matrice | acétyl-CoA, NADH, ~FADH2~
+**Cycle de Krebs** | matrice | NADH, ~FADH2~ (+ ~CO2~)
+**Phosphorylation oxydative** | **membrane interne** | **32 à 34 ATP** par glucose
+:::
+:::retenir
+La réoxydation d'**1 NADH** en NAD^{+} permet la synthèse d'environ **3 ATP** ; celle d'**1 ~FADH2~** en FAD, d'environ **2 ATP**.
+:::
+
+=== b3-chaine | 2.2 | La chaîne respiratoire et les deux couplages | diapos 45 à 55 | Couplages chimio-osmotique et osmochimique
+:::steps
+- Les **électrons** apportés par NADH et ~FADH2~ passent de complexe en complexe dans la **chaîne de transport d'électrons** de la membrane interne.
+- Cette circulation d'électrons fournit l'énergie pour **pomper des H^{+}** de la matrice vers l'**espace intermembranaire** : la concentration en H^{+} y devient très élevée. Une **réaction chimique** permet un **mouvement contre le gradient** : c'est le **couplage chimio-osmotique**. Il n'est possible que parce que la membrane interne est **imperméable** (les H^{+} ne peuvent pas revenir seuls).
+- Au bout de la chaîne, le **complexe IV** donne les électrons à l'oxygène : **½ ~O2~ + 2 H^{+} + 2 e⁻ → ~H2O~** (c'est pour cela qu'on respire).
+- Les H^{+} reviennent dans la matrice **dans le sens de leur gradient** en passant par l'**ATP synthase** (**complexe V**) : ce **mouvement** apporte l'énergie qui transforme **ADP + P_{i} en ATP**. Un mouvement permet une **réaction chimique** : c'est le **couplage osmochimique**.
+:::
+:::schema <b>Schéma 2</b> Les deux couplages de la membrane interne : la chaîne pompe les H⁺, l'ATP synthase les laisse revenir et fabrique l'ATP.
+<svg class="w-md" viewBox="0 0 620 250" role="img" aria-labelledby="b3-s2-t">
+<title id="b3-s2-t">La chaîne respiratoire pompe les protons vers l'espace intermembranaire ; l'ATP synthase les laisse revenir dans la matrice en produisant de l'ATP</title>
+<defs><marker id="b3-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker>
+<marker id="b3-flh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowh"/></marker></defs>
+<rect x="20" y="110" width="580" height="36" fill="#fff6ea" stroke="#d55e00" stroke-width="2"/>
+<text x="30" y="40" class="sv-tb">Espace intermembranaire : beaucoup de H⁺</text>
+<text x="30" y="230" class="sv-tb">Matrice : peu de H⁺</text>
+<g class="sv-boxh"><rect x="70" y="96" width="50" height="64" rx="10"/><rect x="150" y="96" width="50" height="64" rx="10"/><rect x="230" y="96" width="50" height="64" rx="10"/></g>
+<text x="95" y="133" text-anchor="middle" class="sv-tb">I</text><text x="175" y="133" text-anchor="middle" class="sv-tb">III</text><text x="255" y="133" text-anchor="middle" class="sv-tb">IV</text>
+<g class="sv-le"><path d="M95 168 V80" marker-end="url(#b3-fl)"/><path d="M175 168 V80" marker-end="url(#b3-fl)"/><path d="M255 168 V80" marker-end="url(#b3-fl)"/></g>
+<text x="175" y="70" text-anchor="middle" class="sv-te">H⁺ pompés (chimio-osmotique)</text>
+<text x="290" y="200" class="sv-ts">½ O₂ + 2 H⁺ + 2 e⁻ → H₂O</text>
+<rect x="440" y="88" width="60" height="80" rx="14" fill="#e3f3ec" stroke="#07694d" stroke-width="2"/>
+<text x="470" y="133" text-anchor="middle" class="sv-tb">V</text>
+<path d="M470 60 V176" class="sv-lh" marker-end="url(#b3-flh)"/>
+<text x="510" y="66" class="sv-th" style="font-size:14px">H⁺ revient</text>
+<text x="510" y="200" class="sv-tb" style="fill:#07694d">ADP + Pᵢ → ATP</text>
+<text x="510" y="216" class="sv-ts">(osmochimique)</text>
+<text x="30" y="190" class="sv-ts">membrane interne (imperméable)</text>
+</svg>
+:::
+:::mnemo
+Lis les mots dans l'ordre : **chimio → osmotique** = une réaction **chimique** fait bouger les ions (pompage) ; **osmo → chimique** = un mouvement d'ions fait une réaction **chimique** (l'ATP). L'ATP synthase est un **barrage hydroélectrique** : l'eau (les H^{+}) qui redescend fait tourner la turbine.
+:::
+
+== partie3 | Diapos 56 à 70 | Les peroxysomes | 3 · Les peroxysomes
+
+=== b3-peroxysomes | 3.1 | Carte d'identité et activités du peroxysome | diapos 58 à 62 | Le peroxysome
+:::table Le peroxysome en bref [[diapo 58]]
+Caractéristique | Valeur
+Taille | **moins de 1 µm** (0,2 à 0,5 µm)
+Membrane | **une seule** membrane (une bicouche)
+Type | organite **clos**, **non endomembranaire**
+Génome | **aucun** (toutes ses protéines viennent du noyau)
+Multiplication | **par division**, comme les mitochondries
+Présence | dans **toutes les cellules eucaryotes sauf les hématies matures**
+:::
+:::def | Une activité oxydative… qui fabrique un poison et le détruit
+<p>**Oxydation** par des oxydases : **RH_{2} + ~O2~ → R + ~H2O2~**. Le **peroxyde d'hydrogène** (eau oxygénée) est **toxique** pour la cellule.</p>
+<p>**Peroxydation** par la **catalase**, qui utilise ce ~H2O2~ pour oxyder autre chose et le détruit : **R'H_{2} + ~H2O2~ → R' + 2 ~H2O~**.</p>
+:::
+- Le peroxysome **oxyde** : l'**acide urique**, des **acides aminés**, des **acides gras**. Les acides gras à **chaîne courte** sont oxydés dans les **mitochondries**, ceux à **chaîne (très) longue** dans les **peroxysomes**.
+- Il **synthétise** : le **cholestérol** et le dolichol, les **acides biliaires** (dérivés du cholestérol), les **plasmalogènes** (phospholipides à liaison **éther** au lieu d'ester, constituants de la **myéline**).
+- Chez les plantes : la **photorespiration** et le **cycle du glyoxylate** (une variante du cycle de Krebs).
+:::piege
+La catalase **détruit** le ~H2O2~ (elle ne le forme pas) ; elle réalise une **peroxydation**. Ce sont les **oxydases** qui forment le ~H2O2~.
+:::
+
+=== b3-assemblage | 3.2 | Comment se forme un peroxysome | diapos 65-66 | Assemblage
+:::steps
+- Ses protéines sont fabriquées par des **ribosomes libres** du cytosol ; ses phospholipides sont apportés par des protéines de transfert.
+- Les protéines portent un signal d'adressage : **SAP1** (Ser-Lys-Leu à l'extrémité **C-terminale**) ou **SAP2** (9 acides aminés à l'extrémité **N-terminale**), reconnu par des **récepteurs** de la membrane du peroxysome.
+- Les protéines **entrent** dans un peroxysome **déjà existant** (translocation) et les phospholipides s'insèrent dans sa membrane : le peroxysome **grandit**.
+- Il se **divise** en deux peroxysomes fils (**scission binaire**).
+:::
+
+=== b3-maladies | 3.3 | Deux maladies des peroxysomes | diapos 63-64 | Maladies peroxysomales
+:::table Les deux maladies du cours
+Maladie | Cause | Conséquences | Fréquence
+**Adrénoleucodystrophie (ADL)** | mutation du gène **ABCD1** (chromosome **X**) → défaut de la protéine **ALD**, un transporteur ABC du peroxysome | accumulation d'**acides gras à très longue chaîne**, **démyélinisation** du système nerveux, **insuffisance surrénale**, décès | 1 / 20 000 à 50 000 ; surtout les **garçons** (lié à l'X), formes légères chez des femmes porteuses
+**Syndrome de Zellweger** | mutation des gènes d'**import** : les voies SAP1 ou SAP2 ne marchent pas, les enzymes n'entrent pas dans les peroxysomes | souvent **mortel** dans les premiers mois ou années ; pas de traitement curatif, soins palliatifs | 1 / 50 000 à 100 000
+:::
+
+== plus | Au cas où · hors cours | Les notions voisines qui peuvent tomber | Au cas où (hors cours)
+
+=== b3-bilan | A.1 | Le bilan d'un glucose et les poisons de la respiration | hors cours | Bilan et poisons
+- **Bilan total** : C_{6}H_{12}O_{6} + 6 ~O2~ → 6 ~CO2~ + 6 ~H2O~ + environ **36 à 38 ATP** (manuels récents : 30 à 32). Sans oxygène (fermentation lactique) : seulement **2 ATP** par glucose, et du lactate (les crampes du sprint).
+- **Poisons de la chaîne respiratoire** : le **cyanure** et le **monoxyde de carbone** bloquent le **complexe IV** : l'oxygène ne peut plus être utilisé, la cellule n'a plus d'ATP. C'est pour cela qu'ils tuent si vite.
+- **Thermogenèse** : dans la **graisse brune** du nouveau-né, une protéine (thermogénine) laisse les H^{+} revenir **sans passer par l'ATP synthase** : l'énergie part en **chaleur** au lieu de faire de l'ATP.
+
+:::serie serie-plus | Au cas où · QCM | Pour vérifier les compléments.
+:::qcm B,D
+Le cyanure :
+A) bloque l'ATP synthase || Il bloque le complexe IV.
+B) empêche l'utilisation de l'oxygène par la chaîne respiratoire || Le complexe IV ne peut plus réduire ~O2~.
+C) augmente la production d'ATP || Elle s'effondre.
+D) peut tuer rapidement par manque d'ATP || Les cellules (cœur, cerveau) s'arrêtent.
+:::
+:::
+
+== entrainement | Entraînement | Les quiz du cours corrigés, puis le type examen
+:::serie serie-quiz | Les quiz des diapos | Une ou plusieurs bonnes réponses ; si aucune, aucune case.
+:::qcm A
+Les mitochondries :
+A) sont des organites clos || Elles n'échangent pas leurs membranes.
+B) sont des organites endomembranaires || Non endomembranaires.
+C) ne sont pas des organites || Ce sont bien des organites (délimités par des membranes).
+D) sont particulièrement abondantes dans les cellules épithéliales || Dans les cellules musculaires et les spermatozoïdes.
+:::
+:::qcm E
+Les mitochondries (taille, durée de vie, dégradation) :
+A) font environ 10 nm de long || 1 à 5 µm.
+B) font environ 10 µm de long || 1 à 5 µm.
+C) ont une durée de vie d'environ 2 mois || 15 à 20 jours.
+D) sont dégradées par phagocytose || Par autophagie.
+E) Aucune des propositions ci-dessus n'est exacte. || A, B, C et D sont fausses.
+:::
+:::qcm A
+L'ADN mitochondrial :
+A) est composé des mêmes nucléotides que l'ADN nucléaire || A, T, G, C.
+B) respecte exactement les mêmes règles de correspondance lors de la traduction (code génétique) || Le code mitochondrial a quelques différences (complément hors cours).
+C) est transcrit et traduit dans le cytosol || Dans la matrice.
+D) se situe dans l'espace intermembranaire || Dans la matrice.
+:::
+:::qcm B,C
+L'espace intermembranaire :
+A) a une composition semblable au milieu extérieur || Semblable au cytosol.
+B) a une composition semblable au cytosol || La membrane externe, riche en porines, laisse passer les petites molécules.
+C) contient des enzymes || Oui.
+D) a un pH plus élevé que la matrice || Il est riche en H^{+} : son pH est plus **bas**.
+:::
+:::qcm A,C
+Le complexe de transfert des protéines au niveau de la membrane interne des mitochondries :
+A) se nomme TIM || Inner Membrane.
+B) se nomme TOM || TOM est dans la membrane externe.
+C) nécessite un apport d'ATP pour fonctionner || Oui.
+D) n'a pas besoin d'énergie pour fonctionner || Il en a besoin.
+:::
+:::qcm A,D
+Les réactions de couplage chimio-osmotique :
+A) correspondent à une réaction chimique permettant un déplacement dans le sens inverse du gradient de concentration || Le pompage des H^{+}.
+B) correspondent à un mouvement osmotique dans le sens du gradient apportant l'énergie d'une réaction chimique || C'est le couplage osmochimique.
+C) sont par exemple le phénomène de l'ATP synthase || L'ATP synthase fait le couplage osmochimique.
+D) sont par exemple le phénomène de la majorité des complexes de la chaîne de la phosphorylation oxydative || Les complexes qui pompent les H^{+}.
+:::
+:::qcm B,C
+Les peroxysomes :
+A) font partie du système endomembranaire || Non.
+B) sont des organites clos || Oui.
+C) ont une membrane composée de 2 feuillets de lipides || Une membrane = une bicouche (2 feuillets).
+D) sont délimités par 2 membranes || Une seule membrane.
+:::
+:::qcm B,D
+La catalase :
+A) est une enzyme dont l'action conduit à la formation de peroxyde d'hydrogène || Ce sont les oxydases.
+B) est une enzyme dont l'action conduit à la dégradation de peroxyde d'hydrogène || Elle le transforme en eau.
+C) est une enzyme impliquée dans une réaction d'oxydation || La réaction d'oxydation est celle des oxydases.
+D) est une enzyme impliquée dans une réaction de peroxydation || R'H_{2} + ~H2O2~ → R' + 2 ~H2O~.
+:::
+:::
+:::serie serie-n3 | Type examen | Des questions qui demandent de raisonner ; une ou plusieurs bonnes réponses.
+:::qcm A,C | N3
+Une molécule rend la membrane interne des mitochondries perméable aux H^{+}. Que se passe-t-il ?
+A) Le gradient de H^{+} disparaît || Les H^{+} reviennent sans passer par l'ATP synthase.
+B) La production d'ATP augmente || Elle chute : l'ATP synthase n'est plus utilisée.
+C) L'énergie de la chaîne respiratoire part en chaleur || Comme dans la graisse brune (hors cours).
+D) Le complexe IV arrête de consommer de l'oxygène || La chaîne continue de fonctionner (elle accélère même).
+:::
+:::qcm B | N3
+La réoxydation de 1 NADH et de 1 ~FADH2~ par la chaîne respiratoire permet de fabriquer environ :
+A) 2 ATP || 3 + 2 = 5.
+B) 5 ATP || ≈ 3 ATP pour NADH et ≈ 2 ATP pour ~FADH2~.
+C) 6 ATP || 3 + 2 = 5.
+D) 32 ATP || C'est le bilan pour un glucose entier.
+:::
+:::qcm A,B,D | N3
+Le peroxysome et la mitochondrie ont en commun :
+A) d'être des organites clos non endomembranaires || Oui.
+B) de se multiplier par division || Oui.
+C) de posséder leur propre génome || Seule la mitochondrie a un ADN.
+D) d'oxyder des acides gras || Chaînes courtes dans la mitochondrie, très longues dans le peroxysome.
+:::
+:::qcm C | N3
+Un garçon présente une démyélinisation, une insuffisance surrénale et des acides gras à très longue chaîne en excès ; sa mère est porteuse saine. On pense à :
+A) un syndrome de Zellweger || C'est un défaut d'import, qui n'est pas lié à l'X.
+B) une maladie de l'ADN mitochondrial || Elle passe par la mère mais touche les deux sexes et ne donne pas ce tableau.
+C) une adrénoleucodystrophie || Gène ABCD1 sur l'X : les garçons sont touchés, les mères transmettent.
+D) une maladie de surcharge lysosomale || Les acides gras à très longue chaîne sont oxydés dans le peroxysome.
+:::
+:::
+== lexique | Lexique | Les mots du cours
+:::lexique
+Mitochondrie | Organite clos à double membrane qui produit l'ATP. | grec <i>mitos</i>, « fil », et <i>khondros</i>, « grain »
+Organite clos | Organite qui n'échange pas ses membranes avec le système endomembranaire. |
+Porine | Protéine-canal de la membrane externe mitochondriale. |
+Crêtes | Replis de la membrane interne mitochondriale (surface ×5). |
+Matrice mitochondriale | Intérieur de la mitochondrie : ADN, mitoribosomes, cycle de Krebs, β-oxydation. |
+Espace intermembranaire | Espace entre les deux membranes, riche en H^{+}. |
+ADN mitochondrial | ADN circulaire d'environ 16 kb chez l'Homme, transmis par la mère. |
+TOM / TIM | Translocons des membranes externe / interne de la mitochondrie. |
+ATP | Adénosine triphosphate : adénine + ribose + 3 phosphates ; monnaie d'énergie. |
+NADH, FADH₂ | Transporteurs d'électrons (≈ 3 et ≈ 2 ATP à leur réoxydation). |
+Cycle de Krebs | Suite de réactions de la matrice qui oxyde l'acétyl-CoA et produit NADH et FADH₂. | du biochimiste Hans Krebs
+Phosphorylation oxydative | Production d'ATP par la chaîne respiratoire et l'ATP synthase (32-34 ATP). |
+Chaîne respiratoire | Complexes de la membrane interne qui transportent les électrons et pompent les H^{+}. |
+ATP synthase | Complexe V : fabrique l'ATP grâce au retour des H^{+}. |
+Couplage chimio-osmotique | Une réaction chimique entraîne un mouvement d'ions contre leur gradient. |
+Couplage osmochimique | Un mouvement d'ions dans le sens du gradient fournit l'énergie d'une réaction chimique. |
+Aérobie / anaérobie | En présence / en absence d'oxygène. | grec <i>aêr</i>, « air »
+Peroxysome | Petit organite clos à membrane simple, sans génome : oxydations, catalase, synthèses. |
+Peroxyde d'hydrogène | ~H2O2~, eau oxygénée, toxique pour la cellule. |
+Catalase | Enzyme du peroxysome qui détruit le ~H2O2~ (peroxydation). |
+Plasmalogène | Phospholipide à liaison éther, constituant de la myéline, synthétisé dans le peroxysome. |
+SAP1 / SAP2 | Signaux d'adressage au peroxysome (C-terminal / N-terminal). |
+Adrénoleucodystrophie | Maladie liée à l'X (gène ABCD1) : acides gras à très longue chaîne, démyélinisation, insuffisance surrénale. |
+Syndrome de Zellweger | Maladie de l'import des protéines peroxysomales, souvent mortelle tôt. |
+:::
+== resume | L'essentiel | Ce qu'il faut savoir le jour du contrôle
+:::recap
+- Mitochondries et peroxysomes : **organites clos, non endomembranaires**, qui se multiplient **par division**.
+- **Mitochondrie** : ≈ 2 000/cellule (muscles, spermatozoïdes), ovoïde, **1-5 µm × 0,5-1 µm**, vit **15-20 jours**, dégradée par **autophagie**.
+- **Membrane externe** perméable (porines) ; **espace intermembranaire** proche du cytosol, riche en H^{+} ; **membrane interne** imperméable, **crêtes** (×5), chaîne respiratoire + ATP synthase ; **matrice** : ADN, mitoribosomes, Krebs, β-oxydation.
+- **ADN mitochondrial** circulaire, **16 kb**, code une minorité de protéines (OXPHOS), ARNr, ARNt ; transmission **maternelle**.
+- Import : protéines du cytosol, **TOM** (externe) et **TIM** (interne), **ATP** nécessaire.
+- **ATP** = adénine + ribose + 3 P. Énergie : ATP, NADH (≈ 3 ATP), ~FADH2~ (≈ 2 ATP). Glycolyse (cytosol) → Krebs, β-oxydation (matrice) → **phosphorylation oxydative** (membrane interne) : **32-34 ATP**.
+- **Chimio-osmotique** : la chaîne pompe les H^{+} contre le gradient ; **complexe IV** : ½ ~O2~ + 2 H^{+} + 2 e⁻ → ~H2O~ ; **osmochimique** : les H^{+} reviennent par l'**ATP synthase** (complexe V) → ADP + P_{i} → ATP.
+- **Peroxysome** : &lt; 1 µm, **une membrane**, **pas de génome**, partout sauf hématies matures. **Oxydases** : RH_{2} + ~O2~ → R + ~H2O2~ ; **catalase** : R'H_{2} + ~H2O2~ → R' + 2 ~H2O~.
+- Il oxyde acide urique, acides aminés, **acides gras à très longue chaîne** ; il synthétise cholestérol, acides biliaires, **plasmalogènes** (myéline).
+- Assemblage : ribosomes libres, signaux **SAP1** (C-term, Ser-Lys-Leu) / **SAP2** (N-term), croissance puis **division**. Maladies : **adrénoleucodystrophie** (ABCD1, X), **Zellweger** (import).
+:::

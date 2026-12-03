@@ -1,0 +1,56 @@
+---
+type: hub
+fichier: bio.html
+titre: Biologie cellulaire · UE2
+description: Accueil de la biologie cellulaire (UE2 RA1) : ordres de grandeur, la cellule, le système endomembranaire, mitochondries et peroxysomes, imagerie en fluorescence, expliqués simplement avec les quiz du cours corrigés et des QCM.
+matiere: bio
+eyebrow: UE2 · RA1 · Biologie cellulaire · Licence 1 Sciences pour la Santé · Université de La Réunion
+h1: Biologie cellulaire
+---
+!lead Les cours de M. Rousselet et de P. Krejbich-Trotot, repris pas à pas : de l'atome au corps entier, la cellule et ses voisines, la chaîne de production des protéines (noyau, RE, Golgi, lysosomes), la centrale électrique (mitochondrie) et l'atelier d'oxydation (peroxysome), puis les techniques pour voir tout cela en couleur. Rien n'est supprimé, les mots scientifiques sont gardés et expliqués, et chaque quiz des diapos est corrigé.
+<div class="start"><a class="btn primary" href="bio1.html">Commencer par le cours 1</a><a class="btn" href="#entrainer">Tous les quiz corrigés</a><a class="btn" href="#memoriser">Réviser vite</a></div>
+
+== apprendre | 1 · Apprendre | Les 4 cours
+<p class="muted" style="max-width: var(--measure)">Fais-les dans l'ordre : le cours 2 suit le trajet d'une protéine dans les organites présentés au cours 1, le cours 3 termine le tour des organites, et le cours 4 montre comment on les observe.</p>
+:::hub two
+@bloc bio1.html | apprendre | Cours 1 · Rousselet · 2 diaporamas | La cellule, unité du vivant | Ordres de grandeur, procaryotes et eucaryotes, endosymbiose, membrane et paroi, récepteurs, quorum sensing, jonctions, interactions, biofilm, microbiotes. | Ouvrir le cours 1 →
+@bloc bio2.html | apprendre | Cours 2 · Rousselet · 96 diapos | Le système endomembranaire | Noyau et pores, RE rugueux et lisse, signal peptide et SRP, BiP, ERGIC, appareil de Golgi, voies sécrétoire et endocytaire, lysosomes. | Ouvrir le cours 2 →
+@bloc bio3.html | apprendre | Cours 3 · Rousselet · 70 diapos | Mitochondries et peroxysomes | Membranes et matrice, ADN mitochondrial, TOM et TIM, ATP, chaîne respiratoire, couplages chimio-osmotique et osmochimique, catalase, maladies. | Ouvrir le cours 3 →
+@bloc bio4.html | apprendre | Cours 4 · Krejbich-Trotot · 45 diapos | L'imagerie en fluorescence | Fluorochromes, DAPI et phalloïdine, immunodétection directe et indirecte, GFP, FISH, calcium, épifluorescence et confocal. | Ouvrir le cours 4 →
+:::
+
+== entrainer | 2 · S'entraîner | Les quiz du cours et les QCM corrigés
+<p class="muted" style="max-width: var(--measure)">Les quiz posés sur les diapos sont tous repris et corrigés, avec l'explication de chaque proposition. Réponds d'abord, puis vérifie.</p>
+:::hub
+@bloc bio1.html#entrainement | entrainer | Cours 1 · quiz des diapos | La cellule et son voisinage | Les quiz des deux diaporamas et des QCM sur les ordres de grandeur. | S'entraîner →
+@bloc bio2.html#entrainement | entrainer | Cours 2 · quiz des diapos | Le système endomembranaire | Noyau, RE, Golgi, lysosomes : tous les quiz corrigés. | S'entraîner →
+@bloc bio3.html#entrainement | entrainer | Cours 3 · quiz des diapos | Mitochondries et peroxysomes | Taille, ADN, espace intermembranaire, TIM, couplages, catalase. | S'entraîner →
+@bloc bio4.html#entrainement | entrainer | Cours 4 · quiz et 3 niveaux | La fluorescence | La sonde FISH à écrire, puis QCM niveaux 1 → 3 (les bases, comprendre, type examen). | S'entraîner →
+:::
+
+== memoriser | 3 · Mémoriser | Lexiques et « L'essentiel »
+:::hub
+@bloc bio1.html#resume | memoriser | Cours 1 · résumé | L'essentiel : la cellule | Tailles, procaryote ou eucaryote, jonctions, interactions. | Lire →
+@bloc bio2.html#resume | memoriser | Cours 2 · résumé | L'essentiel : le système endomembranaire | Le trajet d'une protéine du noyau à la sortie. | Lire →
+@bloc bio3.html#resume | memoriser | Cours 3 · résumé | L'essentiel : mitochondries et peroxysomes | Les deux membranes, l'ATP, la catalase. | Lire →
+@bloc bio4.html#resume | memoriser | Cours 4 · résumé | L'essentiel : la fluorescence | Traceurs, anticorps, GFP, FISH, microscopes. | Lire →
+@bloc bio1.html#lexique | memoriser | 4 lexiques · flashcards | Les mots de la biologie cellulaire | En bas de chaque cours, avec souvent l'origine du mot. | Réviser les mots →
+:::
+
+== aucasou | 4 · Au cas où | Les notions voisines, hors cours
+<p class="muted" style="max-width: var(--measure)">Pas sur les diapos, mais très proches et souvent utiles en biologie cellulaire. Chaque cours a sa partie « Au cas où » avec ses QCM.</p>
+:::hub
+@bloc bio1.html#plus | imprimer | Cours 1 · au cas où | Échelles et cellule végétale | Calculer une taille réelle à partir d'une échelle, comparer cellule animale et végétale. | Lire →
+@bloc bio2.html#plus | imprimer | Cours 2 · au cas où | Cytosquelette et maladies | Les rails du trafic, Tay-Sachs et mucoviscidose. | Lire →
+@bloc bio3.html#plus | imprimer | Cours 3 · au cas où | Bilan du glucose et poisons | 36-38 ATP, fermentation, cyanure et monoxyde de carbone, graisse brune. | Lire →
+@bloc bio4.html#plus | imprimer | Cours 4 · au cas où | Protocole et limites | Les étapes d'une immunofluorescence, photoblanchiment, résolution, contrôles. | Lire →
+:::
+
+== analyse | Analyse de tes documents | Ce que j'ai repéré en lisant tes cours
+:::findings
+@finding Cours 3 · d.11 | **« L'ADN code 100 protéines »** : chez l'humain, l'ADN mitochondrial code **13 protéines**, 22 ARNt et 2 ARNr. Le reste des protéines de la mitochondrie vient du noyau.
+@finding Cours 1 · cellule | **« Les eucaryotes sont pluricellulaires »** : il existe beaucoup d'eucaryotes **unicellulaires** (levures, paramécies). Les procaryotes, eux, sont toujours unicellulaires.
+@finding Cours 3 · d.42 | **32 à 34 ATP** par la phosphorylation oxydative : valeur classique ; les manuels récents donnent un peu moins (30 à 32 ATP au total par glucose). Retiens celle du cours.
+@finding Cours 4 · d.23 et 27 | **Deux quiz reposent sur des photos illisibles** : le quiz des cinq marquages est reformulé en mots, la question « cette base est une… » est laissée de côté.
+@finding Lien Drive | **Le fichier « kre Exploration Monde vivant cellules »** était un lien Google Drive que je n'ai pas pu ouvrir. S'il contient une autre partie du cours de P. Krejbich-Trotot (microscopie classique, par exemple), envoie-le en pièce jointe pour qu'il soit ajouté.
+:::

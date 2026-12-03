@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biologie cellulaire 3 · Mitochondries et peroxysomes</title>
+<meta name="description" content="Fiche de révision des organites non endomembranaires (UE2 RA1) : structure des mitochondries, membranes, ADN mitochondrial, import des protéines (TOM, TIM), métabolisme, ATP, chaîne respiratoire, couplages chimio-osmotique et osmochimique, peroxysomes, catalase et maladies, avec QCM corrigés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="bio.html"><span class="brand__mark">UE2</span><span class="brand__sub">Biologie cellulaire</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="bio.html">Biologie cellulaire</a>
+      <a href="bio1.html">1 · La cellule</a>
+      <a href="bio2.html">2 · Endomembranes</a>
+      <a href="bio3.html" aria-current="page">3 · Mitochondries</a>
+      <a href="bio4.html">4 · Fluorescence</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">1 · La mitochondrie</a>
+          <ol>
+            <li><a href="#b3-structure">1.1 Carte d'identité</a></li>
+            <li><a href="#b3-membranes">1.2 Membranes et matrice</a></li>
+            <li><a href="#b3-adn-mito">1.3 L'ADN mitochondrial</a></li>
+            <li><a href="#b3-import">1.4 Import des protéines</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">2 · Produire l'ATP</a>
+          <ol>
+            <li><a href="#b3-atp">2.1 L'ATP et les transporteurs</a></li>
+            <li><a href="#b3-chaine">2.2 Couplages chimio-osmotique et osmochimique</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie3">3 · Les peroxysomes</a>
+          <ol>
+            <li><a href="#b3-peroxysomes">3.1 Le peroxysome</a></li>
+            <li><a href="#b3-assemblage">3.2 Assemblage</a></li>
+            <li><a href="#b3-maladies">3.3 Maladies peroxysomales</a></li>
+          </ol>
+        </li>
+        <li><a href="#plus">Au cas où (hors cours)</a>
+          <ol>
+            <li><a href="#b3-bilan">A.1 Bilan et poisons</a></li>
+          </ol>
+        </li>
+        <li><a href="#entrainement">Les quiz du cours corrigés, puis le type examen</a></li>
+        <li><a href="#lexique">Les mots du cours</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Cours 3 sur 4 · UE2 RA1 · Les organites non endomembranaires · M. Rousselet · 70 diapos</p>
+      <h1>Mitochondries et peroxysomes</h1>
+<p class="lead">Deux organites ne participent <b>pas</b> au grand échange de membranes du système endomembranaire : la <b>mitochondrie</b>, la centrale électrique de la cellule, et le <b>peroxysome</b>, son atelier d'oxydation. Ce sont des <b>organites clos</b> : leurs membranes ne se mélangent pas avec celles des autres, et ils se multiplient <b>par division</b>.</p>
+<div class="objectifs">
+<h2>Ce qu'il faut savoir faire à la fin</h2>
+<ul><li>Reconnaître et schématiser une mitochondrie ; expliquer comment elle se forme.</li><li>Schématiser la structure générale de l'<b>ATP</b> et de l'<b>ADP</b>.</li><li>Expliquer les caractéristiques des membranes mitochondriales en lien avec la <b>phosphorylation oxydative</b>.</li><li>Expliquer les <b>couplages chimio-osmotique et osmochimique</b>.</li><li>Caractériser un <b>peroxysome</b>, expliquer comment il se forme et son rôle.</li></ul>
+</div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Diapos 3 à 34</p>
+        <h2>Les mitochondries : structure</h2>
+      </header>
+
+      <article class="notion" id="b3-structure">
+        <h3><span class="num">1.1</span> Carte d'identité de la mitochondrie <span class="src">diapos 4 à 8</span></h3>
+<div class="table-wrap"><table><caption>La mitochondrie en chiffres <span class="src">diapos 5-6</span></caption><thead><tr><th>Caractéristique</th><th>Valeur</th></tr></thead><tbody><tr><td>Rôle</td><td>« <b>source centrale énergétique</b> » de la cellule</td></tr><tr><td>Nombre</td><td>≈ <b>2 000 par cellule</b></td></tr><tr><td>Abondante dans</td><td>les cellules <b>musculaires</b> et les <b>spermatozoïdes</b> (gros besoins en énergie)</td></tr><tr><td>Forme</td><td><b>ovoïde</b> (en haricot)</td></tr><tr><td>Longueur</td><td><b>1 à 5 µm</b></td></tr><tr><td>Diamètre</td><td><b>0,5 à 1 µm</b></td></tr><tr><td>Durée de vie</td><td><b>15 à 20 jours</b></td></tr><tr><td>Dégradation</td><td>par <b>autophagie</b> (dans un lysosome)</td></tr><tr><td>Renouvellement</td><td>par <b>division</b> (scission)</td></tr></tbody></table></div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>La mitochondrie est un <b>organite clos</b> mais <b>non endomembranaire</b> : elle ne reçoit pas de vésicules du Golgi. Elle n'est pas dégradée par phagocytose (qui concerne ce qui vient de l'extérieur) mais par <b>autophagie</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="b3-membranes">
+        <h3><span class="num">1.2</span> Deux membranes, deux compartiments <span class="src">diapo 10-11</span></h3>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 730 260" role="img" aria-labelledby="b3-s1-t">
+<title id="b3-s1-t">Mitochondrie ovale avec membrane externe lisse, membrane interne repliée en crêtes, espace intermembranaire et matrice contenant l'ADN circulaire</title>
+<ellipse cx="260" cy="130" rx="220" ry="100" fill="#fde7e3" stroke="#c8323c" stroke-width="4"/>
+<path d="M60 130 C 60 70, 120 46, 140 46 L140 150 L170 150 L170 46 C 200 40, 210 40, 220 40 L220 170 L250 170 L250 38 C 270 38, 280 38, 300 40 L300 170 L330 170 L330 44 C 350 46, 360 48, 380 54 L380 160 L410 160 L410 70 C 440 90, 460 110, 460 130 C 460 180, 400 216, 260 216 C 120 216, 60 180, 60 130 Z" fill="#fff6ea" stroke="#d55e00" stroke-width="3"/>
+<circle cx="200" cy="190" r="14" fill="none" stroke="#5a4fb0" stroke-width="3"/>
+<g fill="#5a4fb0"><circle cx="270" cy="194" r="3.5"/><circle cx="282" cy="200" r="3.5"/><circle cx="350" cy="190" r="3.5"/></g>
+<text x="490" y="40" class="sv-tb">membrane externe</text><text x="490" y="56" class="sv-ts">perméable (porines)</text>
+<line x1="486" y1="44" x2="440" y2="70" class="sv-l"/>
+<text x="490" y="120" class="sv-tb" style="fill:#d55e00">membrane interne</text><text x="490" y="136" class="sv-ts">imperméable, crêtes,</text><text x="490" y="150" class="sv-ts">chaîne respiratoire, ATP synthase</text>
+<line x1="486" y1="124" x2="458" y2="128" class="sv-l"/>
+<text x="490" y="200" class="sv-tb">espace intermembranaire</text><text x="490" y="216" class="sv-ts">riche en H⁺</text>
+<line x1="486" y1="204" x2="430" y2="196" class="sv-l"/>
+<text x="250" y="120" text-anchor="middle" class="sv-tb">matrice</text>
+<text x="200" y="240" text-anchor="middle" class="sv-ts">ADN circulaire</text>
+<text x="300" y="240" text-anchor="middle" class="sv-ts">mitoribosomes</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> La mitochondrie en coupe : deux membranes, l'espace intermembranaire et la matrice.</figcaption>
+</figure>
+<div class="table-wrap"><table><caption>Les 4 parties de la mitochondrie <span class="src">diapos 10-11</span></caption><thead><tr><th>Partie</th><th>Caractéristiques</th></tr></thead><tbody><tr><td><b>Membrane externe</b></td><td>4 à 7 nm ; <b>riche en porines</b> (gros canaux) → <b>perméable</b> aux petites molécules</td></tr><tr><td><b>Espace intermembranaire</b></td><td>composition <b>proche du cytosol</b> + nombreuses enzymes ; <b>[H<sup>+</sup>] élevée</b>, bien plus que dans la matrice</td></tr><tr><td><b>Membrane interne</b></td><td>5 à 7 nm ; repliée en <b>crêtes</b> (surface <b>5 fois</b> celle de la membrane externe) ; <b>imperméable</b> ; très riche en protéines : <b>chaîne respiratoire</b>, <b>ATP synthase</b>, perméases</td></tr><tr><td><b>Matrice</b></td><td>limitée par la membrane interne ; contient l'<b>ADN mitochondrial</b> et des <b>mitoribosomes</b> ; lieu de la <b>β-oxydation</b> des acides gras, de la production d'<b>acétyl-CoA</b> et du <b>cycle de Krebs</b></td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Crêtes = surface ×5 = plus de place pour les machines à ATP. Comme un radiateur à ailettes : on replie pour gagner de la surface.</p>
+</div>
+      </article>
+      <article class="notion" id="b3-adn-mito">
+        <h3><span class="num">1.3</span> L'ADN mitochondrial <span class="src">diapos 12 à 14</span></h3>
+<ul><li><b>Circulaire</b> (comme celui des bactéries : un argument pour l'<b>endosymbiose</b>, voir <a href="bio1.html#b1-endosymbiose">cours 1</a>).</li><li>Environ <b>16 kb</b> (16 000 paires de bases) chez l'Homme, contre 3,4 milliards pour le génome du noyau.</li><li>Il ne code qu'une <b>minorité</b> des protéines nécessaires à la mitochondrie : des <b>enzymes de la phosphorylation oxydative</b>, des <b>ARN ribosomiaux</b> et des <b>ARN de transfert</b>. Toutes les autres protéines viennent du <b>noyau</b>.</li><li>Il est transcrit et traduit <b>dans la matrice</b> (pas dans le cytosol), avec les mêmes nucléotides que l'ADN du noyau.</li><li>Les mitochondries viennent de l'ovule : les <b>maladies mitochondriales</b> se transmettent par la <b>mère</b> (transmission maternelle).</li></ul>
+<div class="table-wrap"><table><caption>Taille des génomes (en paires de bases) <span class="src">diapo 13</span></caption><thead><tr><th>Espèce</th><th>Génome nucléaire</th><th>Génome mitochondrial</th></tr></thead><tbody><tr><td>Homme</td><td>3 400 000 000</td><td>16 000</td></tr><tr><td>Plante (nénuphar)</td><td>≈ 36 000 000 000</td><td>200 000 à 2 000 000</td></tr><tr><td>Levure (*S. cerevisiae*)</td><td>13 000 000</td><td>80 000</td></tr></tbody></table></div>
+<div class="note nuance">
+<p class="tag">Nuance · combien de protéines code l'ADN mitochondrial ?</p>
+<p>La diapo 11 indique « l'ADN code 100 protéines » (un symbole est peut-être perdu devant le nombre). Chez l'humain, l'ADN mitochondrial code <b>13 protéines</b> (toutes de la chaîne respiratoire et de l'ATP synthase), <b>22 ARN de transfert</b> et <b>2 ARN ribosomiaux</b>. La mitochondrie utilise pourtant plus de 1 000 protéines différentes : presque toutes viennent du noyau. Autre nuance : le code génétique mitochondrial est <b>légèrement différent</b> du code universel (UGA y code le tryptophane au lieu d'un stop).</p>
+</div>
+      </article>
+      <article class="notion" id="b3-import">
+        <h3><span class="num">1.4</span> Comment les protéines du noyau entrent dans la mitochondrie <span class="src">diapos 19 à 23</span></h3>
+<ul><li>Les protéines destinées au <b>noyau</b>, aux <b>mitochondries</b>, aux <b>peroxysomes</b> (et aux chloroplastes) sont fabriquées <b>dans le cytosol</b> ; celles destinées à la membrane plasmique, aux vésicules de sécrétion et aux lysosomes passent par le <b>RE</b> (voir <a href="bio2.html#b2-entree-re">cours 2</a>).</li><li>Les protéines d'origine nucléaire qui vont dans la mitochondrie servent à la réplication et à l'expression de l'ADN mitochondrial, et au métabolisme. Leur import est <b>compliqué</b> : plusieurs compartiments dans un seul organite et <b>deux membranes</b> de perméabilité différente à traverser.</li></ul>
+<div class="note def">
+<p class="tag">TOM et TIM</p>
+<p><b>TOM</b> (*Translocon of the Outer Membrane*) fait passer la membrane <b>externe</b> ; <b>TIM</b> (*Translocon of the Inner Membrane*) fait passer la membrane <b>interne</b>. Ce passage <b>nécessite de l'énergie</b> sous forme d'<b>ATP</b>.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« TOM est <b>dehors</b> (Outer), TIM est <b>dedans</b> (Inner) ».</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Diapos 36 à 55</p>
+        <h2>Le métabolisme mitochondrial</h2>
+      </header>
+
+      <article class="notion" id="b3-atp">
+        <h3><span class="num">2.1</span> L'ATP, la monnaie d'énergie, et ses transporteurs <span class="src">diapos 36 à 43</span></h3>
+<div class="note def">
+<p class="tag">ATP et ADP</p>
+<p>L'<b>ATP</b> (adénosine <b>tri</b>phosphate) = une base <b>adénine</b> + un sucre <b>ribose</b> + <b>3 groupes phosphate</b>. En perdant le dernier phosphate, il devient <b>ADP</b> (<b>di</b>phosphate) et libère de l'énergie utilisable par la cellule. La mitochondrie fait l'inverse : ADP + P<sub>i</sub> → ATP.</p>
+</div>
+<ul><li>Le <b>métabolisme</b> est l'ensemble des réactions régulées de la cellule. La mitochondrie récupère des <b>substrats</b> (pyruvate venant de la <b>glycolyse</b>, acides gras, acétyl-CoA) et forme de l'<b>ATP</b>.</li><li>En <b>aérobie</b> (avec O<sub>2</sub>), le glucose est entièrement oxydé dans la mitochondrie ; en <b>anaérobie</b> (sans O<sub>2</sub>), la cellule se contente de la glycolyse et d'une fermentation (beaucoup moins d'ATP).</li><li>L'énergie est transportée sous trois formes : <b>ATP</b>, <b>NADH</b> et <b>FADH<sub>2</sub></b>. NADH = NAD<sup>+</sup> + H<sup>+</sup> + 2 e⁻ ; FADH<sub>2</sub> = FAD + 2 H<sup>+</sup> + 2 e⁻ : ce sont des réactions d'<b>oxydation</b> (voir <a href="chimie3.html#c3-dismutation">chimie, chapitre 3</a>).</li></ul>
+<div class="table-wrap"><table><caption>Le bilan à retenir <span class="src">diapo 42</span></caption><thead><tr><th>Étape</th><th>Lieu</th><th>Ce qu'elle fournit</th></tr></thead><tbody><tr><td><b>Glycolyse</b></td><td>cytosol</td><td>pyruvate (+ un peu d'ATP)</td></tr><tr><td><b>β-oxydation</b> des acides gras</td><td>matrice</td><td>acétyl-CoA, NADH, FADH<sub>2</sub></td></tr><tr><td><b>Cycle de Krebs</b></td><td>matrice</td><td>NADH, FADH<sub>2</sub> (+ CO<sub>2</sub>)</td></tr><tr><td><b>Phosphorylation oxydative</b></td><td><b>membrane interne</b></td><td><b>32 à 34 ATP</b> par glucose</td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>La réoxydation d'<b>1 NADH</b> en NAD<sup>+</sup> permet la synthèse d'environ <b>3 ATP</b> ; celle d'<b>1 FADH<sub>2</sub></b> en FAD, d'environ <b>2 ATP</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="b3-chaine">
+        <h3><span class="num">2.2</span> La chaîne respiratoire et les deux couplages <span class="src">diapos 45 à 55</span></h3>
+<ol class="steps"><li><span>Les <b>électrons</b> apportés par NADH et FADH<sub>2</sub> passent de complexe en complexe dans la <b>chaîne de transport d'électrons</b> de la membrane interne.</span></li><li><span>Cette circulation d'électrons fournit l'énergie pour <b>pomper des H<sup>+</sup></b> de la matrice vers l'<b>espace intermembranaire</b> : la concentration en H<sup>+</sup> y devient très élevée. Une <b>réaction chimique</b> permet un <b>mouvement contre le gradient</b> : c'est le <b>couplage chimio-osmotique</b>. Il n'est possible que parce que la membrane interne est <b>imperméable</b> (les H<sup>+</sup> ne peuvent pas revenir seuls).</span></li><li><span>Au bout de la chaîne, le <b>complexe IV</b> donne les électrons à l'oxygène : <b>½ O<sub>2</sub> + 2 H<sup>+</sup> + 2 e⁻ → H<sub>2</sub>O</b> (c'est pour cela qu'on respire).</span></li><li><span>Les H<sup>+</sup> reviennent dans la matrice <b>dans le sens de leur gradient</b> en passant par l'<b>ATP synthase</b> (<b>complexe V</b>) : ce <b>mouvement</b> apporte l'énergie qui transforme <b>ADP + P<sub>i</sub> en ATP</b>. Un mouvement permet une <b>réaction chimique</b> : c'est le <b>couplage osmochimique</b>.</span></li></ol>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 620 250" role="img" aria-labelledby="b3-s2-t">
+<title id="b3-s2-t">La chaîne respiratoire pompe les protons vers l'espace intermembranaire ; l'ATP synthase les laisse revenir dans la matrice en produisant de l'ATP</title>
+<defs><marker id="b3-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker>
+<marker id="b3-flh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowh"/></marker></defs>
+<rect x="20" y="110" width="580" height="36" fill="#fff6ea" stroke="#d55e00" stroke-width="2"/>
+<text x="30" y="40" class="sv-tb">Espace intermembranaire : beaucoup de H⁺</text>
+<text x="30" y="230" class="sv-tb">Matrice : peu de H⁺</text>
+<g class="sv-boxh"><rect x="70" y="96" width="50" height="64" rx="10"/><rect x="150" y="96" width="50" height="64" rx="10"/><rect x="230" y="96" width="50" height="64" rx="10"/></g>
+<text x="95" y="133" text-anchor="middle" class="sv-tb">I</text><text x="175" y="133" text-anchor="middle" class="sv-tb">III</text><text x="255" y="133" text-anchor="middle" class="sv-tb">IV</text>
+<g class="sv-le"><path d="M95 168 V80" marker-end="url(#b3-fl)"/><path d="M175 168 V80" marker-end="url(#b3-fl)"/><path d="M255 168 V80" marker-end="url(#b3-fl)"/></g>
+<text x="175" y="70" text-anchor="middle" class="sv-te">H⁺ pompés (chimio-osmotique)</text>
+<text x="290" y="200" class="sv-ts">½ O₂ + 2 H⁺ + 2 e⁻ → H₂O</text>
+<rect x="440" y="88" width="60" height="80" rx="14" fill="#e3f3ec" stroke="#07694d" stroke-width="2"/>
+<text x="470" y="133" text-anchor="middle" class="sv-tb">V</text>
+<path d="M470 60 V176" class="sv-lh" marker-end="url(#b3-flh)"/>
+<text x="510" y="66" class="sv-th" style="font-size:14px">H⁺ revient</text>
+<text x="510" y="200" class="sv-tb" style="fill:#07694d">ADP + Pᵢ → ATP</text>
+<text x="510" y="216" class="sv-ts">(osmochimique)</text>
+<text x="30" y="190" class="sv-ts">membrane interne (imperméable)</text>
+</svg>
+</div>
+<figcaption><b>Schéma 2</b> Les deux couplages de la membrane interne : la chaîne pompe les H⁺, l'ATP synthase les laisse revenir et fabrique l'ATP.</figcaption>
+</figure>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Lis les mots dans l'ordre : <b>chimio → osmotique</b> = une réaction <b>chimique</b> fait bouger les ions (pompage) ; <b>osmo → chimique</b> = un mouvement d'ions fait une réaction <b>chimique</b> (l'ATP). L'ATP synthase est un <b>barrage hydroélectrique</b> : l'eau (les H<sup>+</sup>) qui redescend fait tourner la turbine.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie3">
+      <header>
+        <p class="eyebrow">Diapos 56 à 70</p>
+        <h2>Les peroxysomes</h2>
+      </header>
+
+      <article class="notion" id="b3-peroxysomes">
+        <h3><span class="num">3.1</span> Carte d'identité et activités du peroxysome <span class="src">diapos 58 à 62</span></h3>
+<div class="table-wrap"><table><caption>Le peroxysome en bref <span class="src">diapo 58</span></caption><thead><tr><th>Caractéristique</th><th>Valeur</th></tr></thead><tbody><tr><td>Taille</td><td><b>moins de 1 µm</b> (0,2 à 0,5 µm)</td></tr><tr><td>Membrane</td><td><b>une seule</b> membrane (une bicouche)</td></tr><tr><td>Type</td><td>organite <b>clos</b>, <b>non endomembranaire</b></td></tr><tr><td>Génome</td><td><b>aucun</b> (toutes ses protéines viennent du noyau)</td></tr><tr><td>Multiplication</td><td><b>par division</b>, comme les mitochondries</td></tr><tr><td>Présence</td><td>dans <b>toutes les cellules eucaryotes sauf les hématies matures</b></td></tr></tbody></table></div>
+<div class="note def">
+<p class="tag">Une activité oxydative… qui fabrique un poison et le détruit</p>
+<p><b>Oxydation</b> par des oxydases : <b>RH<sub>2</sub> + O<sub>2</sub> → R + H<sub>2</sub>O<sub>2</sub></b>. Le <b>peroxyde d'hydrogène</b> (eau oxygénée) est <b>toxique</b> pour la cellule.</p>
+<p><b>Peroxydation</b> par la <b>catalase</b>, qui utilise ce H<sub>2</sub>O<sub>2</sub> pour oxyder autre chose et le détruit : <b>R'H<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> → R' + 2 H<sub>2</sub>O</b>.</p>
+</div>
+<ul><li>Le peroxysome <b>oxyde</b> : l'<b>acide urique</b>, des <b>acides aminés</b>, des <b>acides gras</b>. Les acides gras à <b>chaîne courte</b> sont oxydés dans les <b>mitochondries</b>, ceux à <b>chaîne (très) longue</b> dans les <b>peroxysomes</b>.</li><li>Il <b>synthétise</b> : le <b>cholestérol</b> et le dolichol, les <b>acides biliaires</b> (dérivés du cholestérol), les <b>plasmalogènes</b> (phospholipides à liaison <b>éther</b> au lieu d'ester, constituants de la <b>myéline</b>).</li><li>Chez les plantes : la <b>photorespiration</b> et le <b>cycle du glyoxylate</b> (une variante du cycle de Krebs).</li></ul>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>La catalase <b>détruit</b> le H<sub>2</sub>O<sub>2</sub> (elle ne le forme pas) ; elle réalise une <b>peroxydation</b>. Ce sont les <b>oxydases</b> qui forment le H<sub>2</sub>O<sub>2</sub>.</p>
+</div>
+      </article>
+      <article class="notion" id="b3-assemblage">
+        <h3><span class="num">3.2</span> Comment se forme un peroxysome <span class="src">diapos 65-66</span></h3>
+<ol class="steps"><li><span>Ses protéines sont fabriquées par des <b>ribosomes libres</b> du cytosol ; ses phospholipides sont apportés par des protéines de transfert.</span></li><li><span>Les protéines portent un signal d'adressage : <b>SAP1</b> (Ser-Lys-Leu à l'extrémité <b>C-terminale</b>) ou <b>SAP2</b> (9 acides aminés à l'extrémité <b>N-terminale</b>), reconnu par des <b>récepteurs</b> de la membrane du peroxysome.</span></li><li><span>Les protéines <b>entrent</b> dans un peroxysome <b>déjà existant</b> (translocation) et les phospholipides s'insèrent dans sa membrane : le peroxysome <b>grandit</b>.</span></li><li><span>Il se <b>divise</b> en deux peroxysomes fils (<b>scission binaire</b>).</span></li></ol>
+      </article>
+      <article class="notion" id="b3-maladies">
+        <h3><span class="num">3.3</span> Deux maladies des peroxysomes <span class="src">diapos 63-64</span></h3>
+<div class="table-wrap"><table><caption>Les deux maladies du cours</caption><thead><tr><th>Maladie</th><th>Cause</th><th>Conséquences</th><th>Fréquence</th></tr></thead><tbody><tr><td><b>Adrénoleucodystrophie (ADL)</b></td><td>mutation du gène <b>ABCD1</b> (chromosome <b>X</b>) → défaut de la protéine <b>ALD</b>, un transporteur ABC du peroxysome</td><td>accumulation d'<b>acides gras à très longue chaîne</b>, <b>démyélinisation</b> du système nerveux, <b>insuffisance surrénale</b>, décès</td><td>1 / 20 000 à 50 000 ; surtout les <b>garçons</b> (lié à l'X), formes légères chez des femmes porteuses</td></tr><tr><td><b>Syndrome de Zellweger</b></td><td>mutation des gènes d'<b>import</b> : les voies SAP1 ou SAP2 ne marchent pas, les enzymes n'entrent pas dans les peroxysomes</td><td>souvent <b>mortel</b> dans les premiers mois ou années ; pas de traitement curatif, soins palliatifs</td><td>1 / 50 000 à 100 000</td></tr></tbody></table></div>
+      </article>
+    </section>
+
+    <section class="chap" id="plus">
+      <header>
+        <p class="eyebrow">Au cas où · hors cours</p>
+        <h2>Les notions voisines qui peuvent tomber</h2>
+      </header>
+
+      <article class="notion" id="b3-bilan">
+        <h3><span class="num">A.1</span> Le bilan d'un glucose et les poisons de la respiration <span class="src">hors cours</span></h3>
+<ul><li><b>Bilan total</b> : C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6 O<sub>2</sub> → 6 CO<sub>2</sub> + 6 H<sub>2</sub>O + environ <b>36 à 38 ATP</b> (manuels récents : 30 à 32). Sans oxygène (fermentation lactique) : seulement <b>2 ATP</b> par glucose, et du lactate (les crampes du sprint).</li><li><b>Poisons de la chaîne respiratoire</b> : le <b>cyanure</b> et le <b>monoxyde de carbone</b> bloquent le <b>complexe IV</b> : l'oxygène ne peut plus être utilisé, la cellule n'a plus d'ATP. C'est pour cela qu'ils tuent si vite.</li><li><b>Thermogenèse</b> : dans la <b>graisse brune</b> du nouveau-né, une protéine (thermogénine) laisse les H<sup>+</sup> revenir <b>sans passer par l'ATP synthase</b> : l'énergie part en <b>chaleur</b> au lieu de faire de l'ATP.</li></ul>
+<div class="serie" id="serie-plus">
+<header><h3>Au cas où · QCM</h3></header>
+<p class="consigne">Pour vérifier les compléments.</p>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">1</span><span class="q-body">Le cyanure :</span></p>
+
+<ol class="opts"><li data-k="A">bloque l'ATP synthase</li><li data-k="B">empêche l'utilisation de l'oxygène par la chaîne respiratoire</li><li data-k="C">augmente la production d'ATP</li><li data-k="D">peut tuer rapidement par manque d'ATP</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il bloque le complexe IV.</li><li class="ok"><b>B — Vrai.</b> Le complexe IV ne peut plus réduire O<sub>2</sub>.</li><li class="ko"><b>C — Faux.</b> Elle s'effondre.</li><li class="ok"><b>D — Vrai.</b> Les cellules (cœur, cerveau) s'arrêtent.</li></ul></div>
+</div>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>Les quiz du cours corrigés, puis le type examen</h2>
+      </header>
+<div class="serie" id="serie-quiz">
+<header><h3>Les quiz des diapos</h3></header>
+<p class="consigne">Une ou plusieurs bonnes réponses ; si aucune, aucune case.</p>
+<div class="qcm" data-answer="A">
+<p class="q"><span class="qn">1</span><span class="q-body">Les mitochondries :</span></p>
+
+<ol class="opts"><li data-k="A">sont des organites clos</li><li data-k="B">sont des organites endomembranaires</li><li data-k="C">ne sont pas des organites</li><li data-k="D">sont particulièrement abondantes dans les cellules épithéliales</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Elles n'échangent pas leurs membranes.</li><li class="ko"><b>B — Faux.</b> Non endomembranaires.</li><li class="ko"><b>C — Faux.</b> Ce sont bien des organites (délimités par des membranes).</li><li class="ko"><b>D — Faux.</b> Dans les cellules musculaires et les spermatozoïdes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="E">
+<p class="q"><span class="qn">2</span><span class="q-body">Les mitochondries (taille, durée de vie, dégradation) :</span></p>
+
+<ol class="opts"><li data-k="A">font environ 10 nm de long</li><li data-k="B">font environ 10 µm de long</li><li data-k="C">ont une durée de vie d'environ 2 mois</li><li data-k="D">sont dégradées par phagocytose</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> 1 à 5 µm.</li><li class="ko"><b>B — Faux.</b> 1 à 5 µm.</li><li class="ko"><b>C — Faux.</b> 15 à 20 jours.</li><li class="ko"><b>D — Faux.</b> Par autophagie.</li><li class="ok"><b>E — Vrai.</b> A, B, C et D sont fausses.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A">
+<p class="q"><span class="qn">3</span><span class="q-body">L'ADN mitochondrial :</span></p>
+
+<ol class="opts"><li data-k="A">est composé des mêmes nucléotides que l'ADN nucléaire</li><li data-k="B">respecte exactement les mêmes règles de correspondance lors de la traduction (code génétique)</li><li data-k="C">est transcrit et traduit dans le cytosol</li><li data-k="D">se situe dans l'espace intermembranaire</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> A, T, G, C.</li><li class="ko"><b>B — Faux.</b> Le code mitochondrial a quelques différences (complément hors cours).</li><li class="ko"><b>C — Faux.</b> Dans la matrice.</li><li class="ko"><b>D — Faux.</b> Dans la matrice.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">4</span><span class="q-body">L'espace intermembranaire :</span></p>
+
+<ol class="opts"><li data-k="A">a une composition semblable au milieu extérieur</li><li data-k="B">a une composition semblable au cytosol</li><li data-k="C">contient des enzymes</li><li data-k="D">a un pH plus élevé que la matrice</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Semblable au cytosol.</li><li class="ok"><b>B — Vrai.</b> La membrane externe, riche en porines, laisse passer les petites molécules.</li><li class="ok"><b>C — Vrai.</b> Oui.</li><li class="ko"><b>D — Faux.</b> Il est riche en H<sup>+</sup> : son pH est plus <b>bas</b>.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">5</span><span class="q-body">Le complexe de transfert des protéines au niveau de la membrane interne des mitochondries :</span></p>
+
+<ol class="opts"><li data-k="A">se nomme TIM</li><li data-k="B">se nomme TOM</li><li data-k="C">nécessite un apport d'ATP pour fonctionner</li><li data-k="D">n'a pas besoin d'énergie pour fonctionner</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Inner Membrane.</li><li class="ko"><b>B — Faux.</b> TOM est dans la membrane externe.</li><li class="ok"><b>C — Vrai.</b> Oui.</li><li class="ko"><b>D — Faux.</b> Il en a besoin.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">6</span><span class="q-body">Les réactions de couplage chimio-osmotique :</span></p>
+
+<ol class="opts"><li data-k="A">correspondent à une réaction chimique permettant un déplacement dans le sens inverse du gradient de concentration</li><li data-k="B">correspondent à un mouvement osmotique dans le sens du gradient apportant l'énergie d'une réaction chimique</li><li data-k="C">sont par exemple le phénomène de l'ATP synthase</li><li data-k="D">sont par exemple le phénomène de la majorité des complexes de la chaîne de la phosphorylation oxydative</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Le pompage des H<sup>+</sup>.</li><li class="ko"><b>B — Faux.</b> C'est le couplage osmochimique.</li><li class="ko"><b>C — Faux.</b> L'ATP synthase fait le couplage osmochimique.</li><li class="ok"><b>D — Vrai.</b> Les complexes qui pompent les H<sup>+</sup>.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">7</span><span class="q-body">Les peroxysomes :</span></p>
+
+<ol class="opts"><li data-k="A">font partie du système endomembranaire</li><li data-k="B">sont des organites clos</li><li data-k="C">ont une membrane composée de 2 feuillets de lipides</li><li data-k="D">sont délimités par 2 membranes</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Non.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ok"><b>C — Vrai.</b> Une membrane = une bicouche (2 feuillets).</li><li class="ko"><b>D — Faux.</b> Une seule membrane.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">8</span><span class="q-body">La catalase :</span></p>
+
+<ol class="opts"><li data-k="A">est une enzyme dont l'action conduit à la formation de peroxyde d'hydrogène</li><li data-k="B">est une enzyme dont l'action conduit à la dégradation de peroxyde d'hydrogène</li><li data-k="C">est une enzyme impliquée dans une réaction d'oxydation</li><li data-k="D">est une enzyme impliquée dans une réaction de peroxydation</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Ce sont les oxydases.</li><li class="ok"><b>B — Vrai.</b> Elle le transforme en eau.</li><li class="ko"><b>C — Faux.</b> La réaction d'oxydation est celle des oxydases.</li><li class="ok"><b>D — Vrai.</b> R'H<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> → R' + 2 H<sub>2</sub>O.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Type examen</h3></header>
+<p class="consigne">Des questions qui demandent de raisonner ; une ou plusieurs bonnes réponses.</p>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">1</span><span class="q-body">Une molécule rend la membrane interne des mitochondries perméable aux H<sup>+</sup>. Que se passe-t-il ?</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">Le gradient de H<sup>+</sup> disparaît</li><li data-k="B">La production d'ATP augmente</li><li data-k="C">L'énergie de la chaîne respiratoire part en chaleur</li><li data-k="D">Le complexe IV arrête de consommer de l'oxygène</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Les H<sup>+</sup> reviennent sans passer par l'ATP synthase.</li><li class="ko"><b>B — Faux.</b> Elle chute : l'ATP synthase n'est plus utilisée.</li><li class="ok"><b>C — Vrai.</b> Comme dans la graisse brune (hors cours).</li><li class="ko"><b>D — Faux.</b> La chaîne continue de fonctionner (elle accélère même).</li></ul></div>
+</div>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">2</span><span class="q-body">La réoxydation de 1 NADH et de 1 FADH<sub>2</sub> par la chaîne respiratoire permet de fabriquer environ :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">2 ATP</li><li data-k="B">5 ATP</li><li data-k="C">6 ATP</li><li data-k="D">32 ATP</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> 3 + 2 = 5.</li><li class="ok"><b>B — Vrai.</b> ≈ 3 ATP pour NADH et ≈ 2 ATP pour FADH<sub>2</sub>.</li><li class="ko"><b>C — Faux.</b> 3 + 2 = 5.</li><li class="ko"><b>D — Faux.</b> C'est le bilan pour un glucose entier.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Le peroxysome et la mitochondrie ont en commun :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">d'être des organites clos non endomembranaires</li><li data-k="B">de se multiplier par division</li><li data-k="C">de posséder leur propre génome</li><li data-k="D">d'oxyder des acides gras</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Oui.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Seule la mitochondrie a un ADN.</li><li class="ok"><b>D — Vrai.</b> Chaînes courtes dans la mitochondrie, très longues dans le peroxysome.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">4</span><span class="q-body">Un garçon présente une démyélinisation, une insuffisance surrénale et des acides gras à très longue chaîne en excès ; sa mère est porteuse saine. On pense à :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">un syndrome de Zellweger</li><li data-k="B">une maladie de l'ADN mitochondrial</li><li data-k="C">une adrénoleucodystrophie</li><li data-k="D">une maladie de surcharge lysosomale</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est un défaut d'import, qui n'est pas lié à l'X.</li><li class="ko"><b>B — Faux.</b> Elle passe par la mère mais touche les deux sexes et ne donne pas ce tableau.</li><li class="ok"><b>C — Vrai.</b> Gène ABCD1 sur l'X : les garçons sont touchés, les mères transmettent.</li><li class="ko"><b>D — Faux.</b> Les acides gras à très longue chaîne sont oxydés dans le peroxysome.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Les mots du cours</h2>
+      </header>
+<dl class="lexique"><div><dt>ADN mitochondrial</dt><dd>ADN circulaire d'environ 16 kb chez l'Homme, transmis par la mère.</dd></div><div><dt>Adrénoleucodystrophie</dt><dd>Maladie liée à l'X (gène ABCD1) : acides gras à très longue chaîne, démyélinisation, insuffisance surrénale.</dd></div><div><dt>Aérobie / anaérobie</dt><dd>En présence / en absence d'oxygène.</dd><dd class="etym">grec <i>aêr</i>, « air »</dd></div><div><dt>ATP</dt><dd>Adénosine triphosphate : adénine + ribose + 3 phosphates ; monnaie d'énergie.</dd></div><div><dt>ATP synthase</dt><dd>Complexe V : fabrique l'ATP grâce au retour des H<sup>+</sup>.</dd></div><div><dt>Catalase</dt><dd>Enzyme du peroxysome qui détruit le H<sub>2</sub>O<sub>2</sub> (peroxydation).</dd></div><div><dt>Chaîne respiratoire</dt><dd>Complexes de la membrane interne qui transportent les électrons et pompent les H<sup>+</sup>.</dd></div><div><dt>Couplage chimio-osmotique</dt><dd>Une réaction chimique entraîne un mouvement d'ions contre leur gradient.</dd></div><div><dt>Couplage osmochimique</dt><dd>Un mouvement d'ions dans le sens du gradient fournit l'énergie d'une réaction chimique.</dd></div><div><dt>Crêtes</dt><dd>Replis de la membrane interne mitochondriale (surface ×5).</dd></div><div><dt>Cycle de Krebs</dt><dd>Suite de réactions de la matrice qui oxyde l'acétyl-CoA et produit NADH et FADH₂.</dd><dd class="etym">du biochimiste Hans Krebs</dd></div><div><dt>Espace intermembranaire</dt><dd>Espace entre les deux membranes, riche en H<sup>+</sup>.</dd></div><div><dt>Matrice mitochondriale</dt><dd>Intérieur de la mitochondrie : ADN, mitoribosomes, cycle de Krebs, β-oxydation.</dd></div><div><dt>Mitochondrie</dt><dd>Organite clos à double membrane qui produit l'ATP.</dd><dd class="etym">grec <i>mitos</i>, « fil », et <i>khondros</i>, « grain »</dd></div><div><dt>NADH, FADH₂</dt><dd>Transporteurs d'électrons (≈ 3 et ≈ 2 ATP à leur réoxydation).</dd></div><div><dt>Organite clos</dt><dd>Organite qui n'échange pas ses membranes avec le système endomembranaire.</dd></div><div><dt>Peroxyde d'hydrogène</dt><dd>H<sub>2</sub>O<sub>2</sub>, eau oxygénée, toxique pour la cellule.</dd></div><div><dt>Peroxysome</dt><dd>Petit organite clos à membrane simple, sans génome : oxydations, catalase, synthèses.</dd></div><div><dt>Phosphorylation oxydative</dt><dd>Production d'ATP par la chaîne respiratoire et l'ATP synthase (32-34 ATP).</dd></div><div><dt>Plasmalogène</dt><dd>Phospholipide à liaison éther, constituant de la myéline, synthétisé dans le peroxysome.</dd></div><div><dt>Porine</dt><dd>Protéine-canal de la membrane externe mitochondriale.</dd></div><div><dt>SAP1 / SAP2</dt><dd>Signaux d'adressage au peroxysome (C-terminal / N-terminal).</dd></div><div><dt>Syndrome de Zellweger</dt><dd>Maladie de l'import des protéines peroxysomales, souvent mortelle tôt.</dd></div><div><dt>TOM / TIM</dt><dd>Translocons des membranes externe / interne de la mitochondrie.</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span>Mitochondries et peroxysomes : <b>organites clos, non endomembranaires</b>, qui se multiplient <b>par division</b>.</span></li><li><span><b>Mitochondrie</b> : ≈ 2 000/cellule (muscles, spermatozoïdes), ovoïde, <b>1-5 µm × 0,5-1 µm</b>, vit <b>15-20 jours</b>, dégradée par <b>autophagie</b>.</span></li><li><span><b>Membrane externe</b> perméable (porines) ; <b>espace intermembranaire</b> proche du cytosol, riche en H<sup>+</sup> ; <b>membrane interne</b> imperméable, <b>crêtes</b> (×5), chaîne respiratoire + ATP synthase ; <b>matrice</b> : ADN, mitoribosomes, Krebs, β-oxydation.</span></li><li><span><b>ADN mitochondrial</b> circulaire, <b>16 kb</b>, code une minorité de protéines (OXPHOS), ARNr, ARNt ; transmission <b>maternelle</b>.</span></li><li><span>Import : protéines du cytosol, <b>TOM</b> (externe) et <b>TIM</b> (interne), <b>ATP</b> nécessaire.</span></li><li><span><b>ATP</b> = adénine + ribose + 3 P. Énergie : ATP, NADH (≈ 3 ATP), FADH<sub>2</sub> (≈ 2 ATP). Glycolyse (cytosol) → Krebs, β-oxydation (matrice) → <b>phosphorylation oxydative</b> (membrane interne) : <b>32-34 ATP</b>.</span></li><li><span><b>Chimio-osmotique</b> : la chaîne pompe les H<sup>+</sup> contre le gradient ; <b>complexe IV</b> : ½ O<sub>2</sub> + 2 H<sup>+</sup> + 2 e⁻ → H<sub>2</sub>O ; <b>osmochimique</b> : les H<sup>+</sup> reviennent par l'<b>ATP synthase</b> (complexe V) → ADP + P<sub>i</sub> → ATP.</span></li><li><span><b>Peroxysome</b> : &lt; 1 µm, <b>une membrane</b>, <b>pas de génome</b>, partout sauf hématies matures. <b>Oxydases</b> : RH<sub>2</sub> + O<sub>2</sub> → R + H<sub>2</sub>O<sub>2</sub> ; <b>catalase</b> : R'H<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> → R' + 2 H<sub>2</sub>O.</span></li><li><span>Il oxyde acide urique, acides aminés, <b>acides gras à très longue chaîne</b> ; il synthétise cholestérol, acides biliaires, <b>plasmalogènes</b> (myéline).</span></li><li><span>Assemblage : ribosomes libres, signaux <b>SAP1</b> (C-term, Ser-Lys-Leu) / <b>SAP2</b> (N-term), croissance puis <b>division</b>. Maladies : <b>adrénoleucodystrophie</b> (ABCD1, X), <b>Zellweger</b> (import).</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="bio2.html">← Cours 2 · Le système endomembranaire</a>
+      <a href="bio4.html">Cours 4 · L&#x27;imagerie en fluorescence →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

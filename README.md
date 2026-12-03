@@ -4,12 +4,13 @@ L1 Sciences pour la Santé · Université de La Réunion
 
 **Site interactif : https://devaradjalessy.github.io/Yashini/**
 
-La page d'accueil est un cahier général qui range les cours par matière. Quatre matières y sont rangées :
+La page d'accueil est un cahier général qui range les cours par matière. Cinq matières y sont rangées :
 
 - **Physiologie** (UE1 – RA1, Grandes fonctions physiologiques) : les fiches des trois cours, reprises notion par notion, avec des exercices corrigés.
 - **Chimie** (UE3 – RA1, Chimie pour le vivant) : 6 chapitres, de l'atome aux biomolécules, expliqués simplement sans rien supprimer ni changer les mots scientifiques ; TD et CC corrigés, QCM sur 3 niveaux.
 - **Mesures et modélisation** (UE3 – RA2) : optique géométrique, lentilles, œil et instruments, numérisation et imagerie ; tous les TD corrigés pas à pas.
 - **SAé « Alerte à l'ypérite : l'enquête des 47 »** : le cours court de la SAé (scénario, mécanisme, symptômes, prise de sang J0/J4, pH, test t apparié, rapport), seulement l'essentiel, avec QCM.
+- **Biologie cellulaire** (UE2 – RA1) : ordres de grandeur et cellule, système endomembranaire, mitochondries et peroxysomes, imagerie en fluorescence ; tous les quiz des diapos corrigés, QCM jusqu'au niveau type examen.
 
 | | |
 |---|---|
@@ -33,7 +34,8 @@ Chaque soir, une tâche planifiée regarde si Yashini a envoyé un mail contenan
 - `chimie.html`, `chimie1.html` à `chimie6.html` : la chimie (accueil et 6 chapitres).
 - `mesure.html`, `mesure1.html` à `mesure3.html` : Mesures et modélisation (accueil et 3 cours).
 - `sae.html` : le cours de la SAé.
-- `_sources/*.txt`, `_tools/make_cours.py`, `matiere.css` : les pages de chimie, de mesures et de la SAé sont écrites dans `_sources/` avec quelques conventions simples (expliquées en tête de `make_cours.py`) puis fabriquées avec `python _tools/make_cours.py`. Après une modification, relancer aussi `python _tools/make_recherche.py`.
+- `bio.html`, `bio1.html` à `bio4.html` : la biologie cellulaire (accueil et 4 cours).
+- `_sources/*.txt`, `_tools/make_cours.py`, `matiere.css` : les pages de chimie, de mesures, de la SAé et de biologie cellulaire sont écrites dans `_sources/` avec quelques conventions simples (expliquées en tête de `make_cours.py`) puis fabriquées avec `python _tools/make_cours.py`. Après une modification, relancer aussi `python _tools/make_recherche.py`.
 - `physio.html` : l'accueil de la physiologie, avec un bloc vers chaque ressource (cours, exercices, lexiques, résumés, mnémos, pièges, PDF).
 - `cours1.html`, `cours2.html`, `cours3.html`, `synthese.html` : les fiches interactives (QCM corrigés au clic, vue essentielle, lexique en flashcards, mémoire des questions ratées).
 - `pdf/RA1-1-Fiches-de-cours.pdf` : les cours à imprimer.

@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biologie cellulaire 4 · L&#x27;imagerie en fluorescence</title>
+<meta name="description" content="Fiche de révision de l&#x27;imagerie en fluorescence (UE2) : fluorochromes et sondes (DAPI, phalloïdine, MitoTracker), immunodétection directe et indirecte, anticorps polyclonaux et monoclonaux, protéines chimères (GFP, mCherry), hybridation in situ (FISH), indicateurs du calcium, microscope à épifluorescence et microscope confocal, avec QCM corrigés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="bio.html"><span class="brand__mark">UE2</span><span class="brand__sub">Biologie cellulaire</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="bio.html">Biologie cellulaire</a>
+      <a href="bio1.html">1 · La cellule</a>
+      <a href="bio2.html">2 · Endomembranes</a>
+      <a href="bio3.html">3 · Mitochondries</a>
+      <a href="bio4.html" aria-current="page">4 · Fluorescence</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">1 · Les fluorochromes</a>
+          <ol>
+            <li><a href="#b4-fluorochromes">1.1 Fluorochromes et traceurs</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">2 · L'immunodétection</a>
+          <ol>
+            <li><a href="#b4-anticorps">2.1 Les anticorps</a></li>
+            <li><a href="#b4-directe-indirecte">2.2 Directe ou indirecte</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie3">3 · Les protéines chimères</a>
+          <ol>
+            <li><a href="#b4-gfp">3.1 GFP et chimères</a></li>
+            <li><a href="#b4-ce-quon-voit">3.2 Ce que l'on voit</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie4">4 · FISH et indicateurs ioniques</a>
+          <ol>
+            <li><a href="#b4-fish">4.1 Hybridation in situ (FISH)</a></li>
+            <li><a href="#b4-calcium">4.2 Indicateurs du calcium</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie5">5 · Épifluorescence et confocal</a>
+          <ol>
+            <li><a href="#b4-epifluo">5.1 L'épifluorescence</a></li>
+            <li><a href="#b4-confocal">5.2 Le confocal</a></li>
+          </ol>
+        </li>
+        <li><a href="#plus">Au cas où (hors cours)</a>
+          <ol>
+            <li><a href="#b4-protocole">A.1 Le protocole</a></li>
+            <li><a href="#b4-limites">A.2 Les limites</a></li>
+          </ol>
+        </li>
+        <li><a href="#entrainement">Les quiz du cours, puis 3 niveaux de QCM</a></li>
+        <li><a href="#lexique">Les mots du cours</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Cours 4 sur 4 · UE2 · Exploration du monde vivant à l'échelle des cellules · P. Krejbich-Trotot</p>
+      <h1>L'imagerie en fluorescence</h1>
+<p class="lead">Une cellule est presque transparente : au microscope ordinaire, on distingue mal ses organites. L'idée de la <b>fluorescence</b> : accrocher une molécule qui <b>brille</b> sur ce qu'on veut voir (l'ADN, l'actine, une protéine précise, un ARN), puis l'éclairer avec la bonne lumière. On voit alors chaque constituant <b>en couleur</b>, de façon <b>précise et hautement spécifique</b>, et même dans des cellules <b>vivantes</b>.</p>
+<div class="objectifs">
+<h2>Ce qu'il faut savoir faire à la fin</h2>
+<ul><li>Citer les 5 grandes façons de marquer une cellule en fluorescence et donner un exemple de chacune.</li><li>Expliquer le principe de l'<b>immunodétection</b> et la différence entre <b>directe</b> et <b>indirecte</b>.</li><li>Distinguer anticorps <b>polyclonaux</b> et <b>monoclonaux</b>.</li><li>Expliquer ce qu'est une <b>protéine chimère fluorescente</b> (GFP) et son avantage.</li><li>Trouver la séquence d'une <b>sonde</b> d'hybridation in situ à partir de la séquence cible.</li><li>Décrire le trajet de la lumière dans un <b>microscope à épifluorescence</b> et le principe du <b>microscope confocal</b>.</li></ul>
+</div>
+<div class="table-wrap"><table><caption>Les 5 techniques de marquage du cours <span class="src">diapo 2</span></caption><thead><tr><th>Technique</th><th>Ce qu'on accroche</th><th>Exemple</th></tr></thead><tbody><tr><td><b>Traceurs</b> et molécules couplées à des fluorochromes</td><td>une petite molécule fluorescente qui a une affinité pour une structure</td><td>DAPI (ADN), phalloïdine (actine), MitoTracker (mitochondries)</td></tr><tr><td><b>Immunodétection</b></td><td>un <b>anticorps</b> couplé à un fluorochrome</td><td>anticorps anti-tubuline</td></tr><tr><td><b>Protéines chimères</b> fluorescentes</td><td>une protéine fluorescente <b>fusionnée</b> à la protéine étudiée</td><td>histone H2B-GFP</td></tr><tr><td><b>Hybridation in situ</b> (FISH)</td><td>une <b>sonde</b> d'acide nucléique complémentaire d'un ADN ou d'un ARN</td><td>sondes de l'ARN 16S des bactéries</td></tr><tr><td><b>Indicateurs ioniques</b></td><td>une molécule dont la lumière dépend de la concentration d'un ion</td><td>aequorine, fura-2 (Ca<sup>2+</sup>)</td></tr></tbody></table></div>
+<p>Deux microscopes pour observer : le <b>microscope optique à fluorescence</b> (épifluorescence) et le <b>microscope confocal</b>.</p>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Diapos 3 à 6</p>
+        <h2>Les molécules fluorescentes</h2>
+      </header>
+
+      <article class="notion" id="b4-fluorochromes">
+        <h3><span class="num">1.1</span> Fluorochromes, sondes et traceurs <span class="src">diapos 3 à 6</span></h3>
+<div class="note def">
+<p class="tag">Fluorochrome</p>
+<p>Molécule qui <b>absorbe</b> une lumière d'une certaine longueur d'onde (lumière d'<b>excitation</b>) et <b>réémet</b> une lumière d'une autre longueur d'onde, plus grande (lumière d'<b>émission</b>). Historiquement : la <b>fluorescéine</b> (FITC, verte) et la <b>rhodamine</b> (rouge), puis les <b>Alexa</b> et les protéines fluorescentes.</p>
+</div>
+<div class="table-wrap"><table><caption>Trois traceurs à connaître <span class="src">diapo 4</span></caption><thead><tr><th>Traceur</th><th>Se fixe sur</th><th>Ce qu'il révèle</th></tr></thead><tbody><tr><td><b>MitoTracker</b> (CMXRos : excitation 581 nm, émission 644 nm)</td><td>s'<b>accumule dans les mitochondries</b></td><td>les mitochondries (rouge)</td></tr><tr><td><b>Phalloïdine</b> couplée à l'Alexa 488</td><td>l'<b>actine</b></td><td>les <b>microfilaments</b> du cytosquelette</td></tr><tr><td><b>DAPI</b></td><td>s'<b>intercale dans l'ADN</b></td><td>l'ADN du <b>noyau</b> (bleu)</td></tr></tbody></table></div>
+<ul><li>Chaque fluorochrome a sa <b>fiche produit</b> avec ses deux longueurs d'onde : par exemple excitation <b>488/490 nm</b> (bleu) et émission <b>525 nm</b> (vert) pour la fluorescéine ou l'Alexa 488.</li><li>Ces deux valeurs servent à choisir la <b>longueur d'onde du laser</b> (microscopie confocale) ou les <b>filtres d'excitation et d'émission</b> (microscopie à épifluorescence).</li><li>Une même molécule (la phalloïdine) peut être couplée à différents fluorochromes : Alexa 488, 350 ou 594, FITC, rhodamine… On choisit la couleur selon les autres marquages.</li></ul>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>L'énergie d'une lumière est <b>E = hc/λ</b> (voir <a href="mesure1.html#m1-onde">Mesures, cours 1</a>). La lumière émise a une <b>plus grande λ</b>, donc <b>moins d'énergie</b> que la lumière absorbée : une partie de l'énergie est perdue dans la molécule. C'est pour cela qu'on excite en bleu et qu'on voit du vert.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Diapos 7 à 14</p>
+        <h2>Marquer avec des anticorps</h2>
+      </header>
+
+      <article class="notion" id="b4-anticorps">
+        <h3><span class="num">2.1</span> Les anticorps, des outils de détection <span class="src">diapos 7 à 10</span></h3>
+<ul><li>La reconnaissance d'un <b>épitope</b> (la petite partie de l'antigène que touche l'anticorps) par un <b>anticorps</b> est <b>hautement spécifique</b>.</li><li>Un anticorps est donc un moyen de <b>marquer un antigène</b> : on fait de l'<b>immunolocalisation</b> (savoir <b>où</b> se trouve une molécule dans la cellule), avec possibilité de <b>marquages multiples</b> (un constituant de la membrane plasmique et un constituant du noyau en même temps, par exemple).</li></ul>
+<div class="duo">
+<div class="note def">
+<p class="tag">Anticorps polyclonaux</p>
+<p>On <b>immunise un animal</b> avec l'antigène. Son sang donne un <b>immunsérum</b> : un <b>mélange d'anticorps</b> dirigés contre <b>plusieurs épitopes</b> de l'antigène.</p>
+</div>
+<div class="note def">
+<p class="tag">Anticorps monoclonaux</p>
+<p>On cultive des <b>hybridomes</b> (cellules qui produisent sans fin un seul anticorps) : tous les anticorps sont <b>identiques</b> et reconnaissent <b>un seul épitope</b> de l'antigène. Ils sont <b>hautement spécifiques</b>.</p>
+</div>
+</div>
+<ul><li>Il faut ensuite <b>rendre visible</b> l'interaction anticorps-antigène : on <b>couple l'anticorps à un fluorochrome</b>, ce qui rend le complexe antigène-anticorps fluorescent.</li></ul>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p><b>Poly</b> = plusieurs épitopes, plusieurs anticorps (un mélange). <b>Mono</b> = un seul épitope, un seul clone, tous pareils.</p>
+</div>
+      </article>
+      <article class="notion" id="b4-directe-indirecte">
+        <h3><span class="num">2.2</span> Immunodétection directe et indirecte <span class="src">diapos 11 à 14</span></h3>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 620 270" role="img" aria-labelledby="b4-s1-t">
+<title id="b4-s1-t">À gauche, un anticorps fluorescent fixé sur l'antigène ; à droite, un anticorps primaire sur l'antigène, lui-même reconnu par trois anticorps secondaires fluorescents</title>
+<text x="150" y="28" text-anchor="middle" class="sv-tb">Directe</text>
+<text x="430" y="28" text-anchor="middle" class="sv-tb">Indirecte</text>
+<line x1="300" y1="20" x2="300" y2="260" class="sv-l" stroke-dasharray="4 5"/>
+<ellipse cx="150" cy="222" rx="44" ry="16" fill="#e7e5df" stroke="#6b675f" stroke-width="2"/>
+<ellipse cx="430" cy="222" rx="44" ry="16" fill="#e7e5df" stroke="#6b675f" stroke-width="2"/>
+<text x="150" y="258" text-anchor="middle" class="sv-ts">antigène</text>
+<text x="430" y="258" text-anchor="middle" class="sv-ts">antigène</text>
+<path d="M150 130 V180 M150 180 L134 204 M150 180 L166 204" fill="none" stroke="#5a4fb0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="150" cy="118" r="14" fill="#1f9d55" opacity=".25"/><circle cx="150" cy="118" r="7" fill="#1f9d55"/>
+<text x="176" y="122" class="sv-ts">fluorochrome</text>
+<text x="176" y="164" class="sv-ts">anticorps</text>
+<path d="M430 120 V180 M430 180 L414 204 M430 180 L446 204" fill="none" stroke="#5a4fb0" stroke-width="6" stroke-linecap="round"/>
+<g fill="none" stroke="#d55e00" stroke-width="5" stroke-linecap="round">
+<path d="M381.5 122 L412.7 140 M412.7 140 L415.7 164.1 M412.7 140 L430 150"/>
+<path d="M478.5 122 L447.3 140 M447.3 140 L444.3 164.1 M447.3 140 L430 150"/>
+<path d="M430 64 V100 M430 100 L416 120 M430 100 L444 120"/>
+</g>
+<g fill="#1f9d55"><circle cx="372.9" cy="117" r="14" opacity=".25"/><circle cx="372.9" cy="117" r="7"/><circle cx="487.1" cy="117" r="14" opacity=".25"/><circle cx="487.1" cy="117" r="7"/><circle cx="430" cy="54" r="14" opacity=".25"/><circle cx="430" cy="54" r="7"/></g>
+<text x="458" y="196" class="sv-ts" style="fill:#5a4fb0">primaire</text>
+<text x="500" y="80" class="sv-ts" style="fill:#d55e00">secondaires</text>
+<text x="500" y="96" class="sv-ts" style="fill:#d55e00">fluorescents</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> Directe : un seul anticorps, déjà fluorescent. Indirecte : un anticorps primaire non fluorescent, reconnu par plusieurs anticorps secondaires fluorescents.</figcaption>
+</figure>
+<div class="table-wrap"><table><caption>Les deux anticorps de l'immunodétection indirecte <span class="src">diapo 12</span></caption><thead><tr><th>Anticorps</th><th>Dirigé contre</th><th>Fluorescent ?</th></tr></thead><tbody><tr><td><b>Primaire</b></td><td>la <b>molécule d'intérêt</b> (l'antigène qu'on veut voir)</td><td>non (en indirecte)</td></tr><tr><td><b>Secondaire</b></td><td>les <b>immunoglobulines de l'animal</b> chez lequel on a fabriqué le primaire (par exemple un anticorps de chèvre anti-lapin)</td><td><b>oui</b>, couplé au traceur</td></tr></tbody></table></div>
+<ul><li><b>Pourquoi l'indirecte ?</b> Si l'antigène est <b>peu représenté</b> dans la cellule, le signal est trop faible. Plusieurs anticorps secondaires se fixent sur <b>un seul</b> primaire : le signal est <b>amplifié</b>.</li><li>Observation au <b>microscope optique à épifluorescence</b>, avec des <b>filtres d'excitation et d'émission sélectifs</b> du fluorochrome.</li><li><b>Marquages multiples</b> : on utilise des primaires faits chez des animaux différents (lapin, souris, poulet) et des secondaires de couleurs différentes. Exemple du cours : des cellules infectées par le virus <b>Zika</b>.</li><li>Les anticorps peuvent aussi être couplés à des <b>enzymes</b> qui donnent un produit coloré : c'est l'<b>immunohistochimie</b> (on regarde alors au microscope ordinaire).</li></ul>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Le secondaire ne reconnaît <b>pas</b> l'antigène : il reconnaît le <b>primaire</b> (c'est un anticorps « anti-anticorps »). Un secondaire « anti-lapin » ne marchera que si le primaire a été fait <b>chez le lapin</b>.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · cortex cérébral de rat</p>
+<p>Dans une culture de cortex, on détecte deux filaments intermédiaires : la <b>vimentine</b> (vert) et la <b>GFAP</b> (rouge). Les fibroblastes sont verts (vimentine seule), les <b>astrocytes</b> expriment les deux et apparaissent <b>jaune-orangé</b> (le vert et le rouge se superposent), d'autres cellules sont rouges (GFAP surtout).</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie3">
+      <header>
+        <p class="eyebrow">Diapos 15 à 18</p>
+        <h2>Faire fabriquer la fluorescence par la cellule</h2>
+      </header>
+
+      <article class="notion" id="b4-gfp">
+        <h3><span class="num">3.1</span> Bioluminescence, GFP et protéines chimères <span class="src">diapos 15 à 18</span></h3>
+<ul><li><b>Bioluminescence</b> : des êtres vivants produisent de la lumière grâce à des enzymes, les <b>luciférases</b>. Elles sont fréquentes chez les espèces marines des <b>abysses</b> (diatomées, cnidaires, méduses, crevettes, poissons), plus rares sur terre (<b>lucioles</b>, scarabées, larves de moustiques, champignons).</li><li>La méduse <b>Aequorea victoria</b> possède deux protéines : l'<b>aequorine</b> (qui émet de la lumière en présence de Ca<sup>2+</sup>) et la <b>GFP</b> (*Green Fluorescent Protein*, protéine fluorescente <b>verte</b>).</li><li>Le corail <b>Discosoma</b> produit une protéine fluorescente <b>rouge</b> ; son gène cloné donne la protéine <b>mCherry</b>.</li></ul>
+<ol class="steps"><li><span>On prend le <b>gène de la GFP</b> et on le <b>fusionne</b> au gène de la protéine qu'on veut suivre (par exemple l'<b>histone H2B</b>, une protéine de l'ADN) dans un <b>plasmide vecteur</b>.</span></li><li><span>On fait entrer ce plasmide dans des cellules : elles deviennent <b>transgéniques</b>.</span></li><li><span>Elles fabriquent une <b>protéine chimère</b> H2B-GFP : là où va H2B, la GFP brille. Ici, les <b>noyaux</b> deviennent vert fluo.</span></li></ol>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p><b>Avantages</b> : pas de toxicité, on travaille sur des <b>cellules vivantes</b> et on <b>suit sous le microscope</b>, en direct, les déplacements de certains constituants. Exemple : des cellules rénales LLC-PK1 qui expriment <b>H2B-mCherry</b> (chromosomes en rouge) et <b>EB3-mEmerald</b> (une protéine des microtubules du fuseau mitotique, en vert) : on filme la <b>mitose</b>.</p>
+</div>
+<div class="note def">
+<p class="tag">Protéine chimère</p>
+<p>Protéine formée de <b>deux protéines fusionnées</b> grâce à la fusion de leurs gènes (comme la chimère de la mythologie, faite de plusieurs animaux).</p>
+</div>
+      </article>
+      <article class="notion" id="b4-ce-quon-voit">
+        <h3><span class="num">3.2</span> Ce que la fluorescence permet de voir <span class="src">diapos 19 à 23</span></h3>
+<p>Avec les sondes, l'immunofluorescence et les protéines chimères, on observe de manière <b>précise et hautement spécifique</b> :</p>
+<ul><li>les <b>compartiments cellulaires</b> : mitochondries, appareil de Golgi, RE, lysosomes (voir <a href="bio2.html#b2-golgi">cours 2</a> et <a href="bio3.html#b3-structure">cours 3</a>), même l'<b>ADN mitochondrial</b> ;</li><li>leur <b>répartition</b> dans la cellule et leurs <b>liens avec le cytosquelette</b> (mitochondries le long des microtubules) ;</li><li>le <b>cytosquelette</b> lui-même : <b>actine</b> (phalloïdine), <b>tubuline</b> (microtubules), <b>cytokératine</b> (filaments intermédiaires) ;</li><li>des <b>processus de la vie cellulaire</b> : la production d'<b>interleukine 6</b> par des fibroblastes, ou une cellule en <b>apoptose</b> (mort programmée) qu'on reconnaît à la <b>fragmentation du noyau</b> et des compartiments et au <b>blebbing</b> (la membrane forme des bulles).</li></ul>
+      </article>
+    </section>
+
+    <section class="chap" id="partie4">
+      <header>
+        <p class="eyebrow">Diapos 24 à 31</p>
+        <h2>Marquer un ADN ou un ARN, mesurer un ion</h2>
+      </header>
+
+      <article class="notion" id="b4-fish">
+        <h3><span class="num">4.1</span> L'hybridation in situ en fluorescence (FISH) <span class="src">diapos 24 à 28</span></h3>
+<div class="note def">
+<p class="tag">Hybridation in situ (HIS, ISH, FISH)</p>
+<p>Une <b>sonde</b> est un petit morceau d'acide nucléique <b>complémentaire</b> d'une séquence cible (ADN ou ARN) et <b>couplé à un fluorochrome</b>. Elle s'<b>hybride</b> (s'apparie) à sa cible <b>dans la cellule</b> (*in situ* = « sur place »). <b>FISH</b> = *Fluorescent In Situ Hybridization*.</p>
+</div>
+<ul><li><b>Exemple du cours</b> : comment dénombrer les bactéries de la <b>flore buccale</b> ? Avec des sondes spécifiques de l'<b>ARN ribosomique 16S</b> de chaque famille de bactéries (« génétiquement différentes »), on a mis en évidence <b>15 espèces</b> dans la cavité buccale, chacune d'une couleur.</li><li>Autres usages : repérer des <b>gènes portés par le chromosome X</b>, suivre la <b>réplication du génome du virus de la grippe</b> (H1N1) pendant une infection.</li><li>Il existe des systèmes pour <b>amplifier</b> le signal produit par la sonde.</li></ul>
+<ol class="steps"><li><span>La sonde est <b>antiparallèle</b> à la cible : en face du 5' de la cible se trouve le 3' de la sonde.</span></li><li><span>Elle est <b>complémentaire</b> : A en face de U (ARN) ou de T (ADN), G en face de C.</span></li><li><span>On l'écrit ensuite, comme toute séquence, <b>de 5' vers 3'</b>.</span></li></ol>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 600 160" role="img" aria-labelledby="b4-s2-t">
+<title id="b4-s2-t">Séquence cible 5' AAUGGACAGUGCAC 3' et sonde 3' UUACCUG 5' appariée sous les sept premières bases, fluorochrome sur l'extrémité 5' de la sonde</title>
+<text x="20" y="50" class="sv-tb">5'</text>
+<g class="sv-tm" font-size="20"><text x="60" y="50">A</text><text x="90" y="50">A</text><text x="120" y="50">U</text><text x="150" y="50">G</text><text x="180" y="50">G</text><text x="210" y="50">A</text><text x="240" y="50">C</text><text x="270" y="50" opacity=".55">A G U G C A C …</text></g>
+<text x="470" y="50" class="sv-tb">3'</text>
+<text x="510" y="50" class="sv-ts">ARN 16S cible</text>
+<g class="sv-l"><line x1="66" y1="58" x2="66" y2="82"/><line x1="96" y1="58" x2="96" y2="82"/><line x1="126" y1="58" x2="126" y2="82"/><line x1="156" y1="58" x2="156" y2="82"/><line x1="186" y1="58" x2="186" y2="82"/><line x1="216" y1="58" x2="216" y2="82"/><line x1="246" y1="58" x2="246" y2="82"/></g>
+<text x="20" y="104" class="sv-tb">3'</text>
+<g class="sv-tm" font-size="20" style="fill:#5a4fb0"><text x="60" y="104">U</text><text x="90" y="104">U</text><text x="120" y="104">A</text><text x="150" y="104">C</text><text x="180" y="104">C</text><text x="210" y="104">U</text><text x="240" y="104">G</text></g>
+<text x="268" y="104" class="sv-tb">5'</text>
+<circle cx="306" cy="98" r="14" fill="#1f9d55" opacity=".25"/><circle cx="306" cy="98" r="7" fill="#1f9d55"/>
+<text x="330" y="104" class="sv-ts">sonde + fluorochrome</text>
+<text x="20" y="146" class="sv-ts">Sonde écrite de 5' vers 3' : 5'-GUCCAUU-3' (ARN) ou 5'-GTCCATT-3' (ADN)</text>
+</svg>
+</div>
+<figcaption><b>Schéma 2</b> La sonde (en bas) s'apparie à l'ARN 16S cible (en haut) : complémentaire et antiparallèle. Le fluorochrome est sur l'extrémité 5' de la sonde.</figcaption>
+</figure>
+      </article>
+      <article class="notion" id="b4-calcium">
+        <h3><span class="num">4.2</span> Mesurer le calcium dans une cellule <span class="src">diapos 29 à 31</span></h3>
+<ul><li><b>Par bioluminescence</b> : l'<b>aequorine</b> de la méduse émet de la lumière quand elle fixe du Ca<sup>2+</sup> ; elle fonctionne pour des concentrations entre environ <b>0,5 et 10 µM</b>. On l'injecte dans un <b>ovocyte</b> et on suit les variations de Ca<sup>2+</sup> pendant la <b>fécondation</b>.</li><li><b>Par fluorescence</b> : des sondes dont la fluorescence change avec le Ca<sup>2+</sup>, comme le <b>Calcium Green-1</b> (on voit la <b>vague calcique</b> qui traverse un ovocyte d'étoile de mer à la fécondation) ou le <b>fura-2</b> (concentrations de Ca<sup>2+</sup> dans un neurone, la cellule de Purkinje du cervelet).</li></ul>
+<div class="note nuance">
+<p class="tag">Nuance · luminescence ou fluorescence ?</p>
+<p><b>Luminescence</b> : la molécule produit sa lumière <b>toute seule</b> par une réaction chimique (pas besoin d'éclairer). <b>Fluorescence</b> : la molécule doit d'abord <b>absorber</b> une lumière pour en réémettre une autre. L'aequorine est luminescente ; la GFP, le DAPI, le fura-2 sont fluorescents.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie5">
+      <header>
+        <p class="eyebrow">Diapos 32 à 44</p>
+        <h2>Les microscopes</h2>
+      </header>
+
+      <article class="notion" id="b4-epifluo">
+        <h3><span class="num">5.1</span> Le microscope à épifluorescence <span class="src">diapos 32 à 38</span></h3>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-md" viewBox="0 0 620 300" role="img" aria-labelledby="b4-s3-t">
+<title id="b4-s3-t">La lumière de la lampe traverse le filtre d'excitation, est réfléchie vers l'échantillon par le miroir dichroïque ; la lumière émise remonte à travers le miroir et le filtre d'émission jusqu'à l'oculaire</title>
+<defs><marker id="b4-fb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2b6cb0"/></marker>
+<marker id="b4-fv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f9d55"/></marker></defs>
+<circle cx="50" cy="150" r="22" fill="#fff3c4" stroke="#b7791f" stroke-width="2"/>
+<text x="50" y="196" text-anchor="middle" class="sv-ts">lampe</text>
+<path d="M74 150 H286" stroke="#2b6cb0" stroke-width="4" fill="none" marker-end="url(#b4-fb)"/>
+<rect x="140" y="128" width="12" height="44" fill="#bcd4ee" stroke="#2b6cb0" stroke-width="2"/>
+<text x="146" y="116" text-anchor="middle" class="sv-ts">filtre d'excitation</text>
+<text x="200" y="174" text-anchor="middle" class="sv-ts" style="fill:#2b6cb0">bleu, 490 nm</text>
+<line x1="270" y1="128" x2="320" y2="178" stroke="#6b675f" stroke-width="5"/>
+<path d="M290 156 V236" stroke="#2b6cb0" stroke-width="4" fill="none" marker-end="url(#b4-fb)"/>
+<path d="M306 244 V48" stroke="#1f9d55" stroke-width="4" fill="none" marker-end="url(#b4-fv)"/>
+<path d="M270 206 H326 L316 228 H280 Z" fill="#e7e5df" stroke="#6b675f" stroke-width="2"/>
+<rect x="250" y="246" width="96" height="14" rx="3" fill="#d9f2e3" stroke="#1f9d55" stroke-width="2"/>
+<rect x="282" y="86" width="48" height="10" fill="#c9ecd6" stroke="#1f9d55" stroke-width="2"/>
+<path d="M290 40 H322 L316 20 H296 Z" fill="#e7e5df" stroke="#6b675f" stroke-width="2"/>
+<text x="340" y="34" class="sv-ts">oculaire ou caméra</text>
+<text x="340" y="95" class="sv-ts">filtre d'émission (d'arrêt)</text>
+<text x="340" y="70" class="sv-ts" style="fill:#1f9d55">vert, 525 nm</text>
+<text x="336" y="158" class="sv-ts">miroir dichroïque : il renvoie</text>
+<text x="336" y="174" class="sv-ts">le bleu, laisse passer le vert</text>
+<text x="340" y="222" class="sv-ts">objectif</text>
+<text x="356" y="258" class="sv-ts">échantillon marqué</text>
+</svg>
+</div>
+<figcaption><b>Schéma 3</b> Le cube du microscope à épifluorescence : filtre d'excitation, miroir dichroïque, filtre d'émission.</figcaption>
+</figure>
+<ol class="steps"><li><span>La <b>lampe</b> donne une lumière blanche ; le <b>filtre d'excitation</b> ne laisse passer que la couleur qui excite le fluorochrome (par exemple le bleu).</span></li><li><span>Le <b>miroir dichroïque</b> (« de fractionnement du faisceau ») <b>réfléchit</b> cette lumière vers l'<b>objectif</b> et l'échantillon.</span></li><li><span>Le fluorochrome <b>émet</b> une lumière de plus grande longueur d'onde (le vert), qui remonte et <b>traverse</b> le miroir dichroïque.</span></li><li><span>Le <b>filtre d'émission</b> (filtre d'<b>arrêt</b>) ne garde que cette lumière émise et bloque le reste : on voit le marquage en couleur sur fond noir.</span></li></ol>
+<ul><li>Ces trois pièces forment un <b>cube</b> (2 filtres + 1 miroir), un par fluorochrome. « Épi » : l'éclairage et l'observation se font <b>du même côté</b>, par l'objectif.</li><li><b>Sur cellules vivantes</b> : on suit les processus en direct ; les avantages et les inconvénients restent ceux de la <b>microscopie optique</b> (résolution limitée).</li><li><b>Sur cellules fixées</b>, cultivées sur des <b>lamelles de verre</b> : on photographie chaque marquage séparément, puis on <b>superpose</b> les images (reconstruction <b>RVB</b>, rouge-vert-bleu). Exemple : dans des cellules HeLa infectées par le virus du <b>chikungunya</b>, on suit la mort par <b>apoptose</b> (marquages du virus, de la protéine Bax et de l'ADN au DAPI).</li><li><b>Sur coupes histologiques</b> (tissus fixés) : coupes d'intestin, de rein, de langue (papilles gustatives), de tissu végétal.</li></ul>
+      </article>
+      <article class="notion" id="b4-confocal">
+        <h3><span class="num">5.2</span> Le microscope confocal <span class="src">diapos 39 à 44</span></h3>
+<ol class="steps"><li><span>Un <b>laser</b> éclaire l'échantillon <b>point par point</b> ; la fluorescence émise par chaque point est analysée.</span></li><li><span>L'image est construite <b>point à point</b> par <b>balayage (X, Y)</b> du champ, grâce à des <b>miroirs de déflexion</b> qui déplacent le faisceau.</span></li><li><span>Un petit trou, le <b>pinhole</b> (diaphragme confocal, de diamètre réglable), ne laisse passer que la lumière qui vient du <b>plan net</b> : la lumière floue des autres plans est éliminée.</span></li><li><span>Une <b>platine motorisée</b> déplace la préparation selon l'<b>axe Z</b> : on obtient différents <b>plans optiques</b> dans l'épaisseur de l'objet (des « tranches » qu'on peut empiler en 3D).</span></li></ol>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p><b>Avantages du confocal</b> : meilleure <b>qualité</b> et <b>résolution</b> de l'image, et une information <b>précise</b> sur la <b>colocalisation</b> de certains constituants (deux molécules au même endroit apparaissent vraiment superposées, et non pas seulement l'une au-dessus de l'autre dans l'épaisseur). Exemple : vimentine (vert) et clathrine (rouge).</p>
+</div>
+<div class="table-wrap"><table><caption>Épifluorescence ou confocal ?</caption><thead><tr><th>Point</th><th>Épifluorescence</th><th>Confocal</th></tr></thead><tbody><tr><td>Source</td><td>lampe + filtre d'excitation</td><td><b>laser</b> (longueur d'onde choisie)</td></tr><tr><td>Éclairage</td><td>tout le champ d'un coup</td><td><b>point par point</b> (balayage X, Y)</td></tr><tr><td>Lumière floue</td><td>gardée (image plus floue en épaisseur)</td><td>éliminée par le <b>pinhole</b></td></tr><tr><td>Épaisseur</td><td>une seule image</td><td><b>plans optiques</b> successifs (axe Z), reconstruction 3D</td></tr><tr><td>Coût et vitesse</td><td>simple, rapide</td><td>plus cher, plus lent</td></tr></tbody></table></div>
+      </article>
+    </section>
+
+    <section class="chap" id="plus">
+      <header>
+        <p class="eyebrow">Au cas où · hors cours</p>
+        <h2>Les notions voisines qui peuvent tomber</h2>
+      </header>
+<p class="muted">Complément hors cours : utile pour comprendre et pour les questions de réflexion.</p>
+      <article class="notion" id="b4-protocole">
+        <h3><span class="num">A.1</span> Les étapes d'une immunofluorescence indirecte <span class="src">hors cours</span></h3>
+<ol class="steps"><li><span><b>Fixation</b> des cellules (paraformaldéhyde ou méthanol) : on les « fige » pour garder leur forme.</span></li><li><span><b>Perméabilisation</b> (détergent doux) : on fait des trous dans la membrane pour que les anticorps entrent.</span></li><li><span><b>Saturation</b> (albumine, sérum) : on bloque les sites où les anticorps se colleraient au hasard.</span></li><li><span><b>Anticorps primaire</b>, puis <b>lavages</b> ; <b>anticorps secondaire fluorescent</b>, puis lavages.</span></li><li><span><b>Contre-coloration</b> des noyaux au <b>DAPI</b>, montage entre lame et lamelle, observation.</span></li></ol>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Une immunofluorescence classique se fait sur des cellules <b>fixées et perméabilisées</b>, donc <b>mortes</b>. Pour suivre une cellule <b>vivante</b>, on utilise une <b>protéine chimère</b> (GFP) ou une sonde qui entre seule (MitoTracker, indicateurs du Ca<sup>2+</sup>).</p>
+</div>
+      </article>
+      <article class="notion" id="b4-limites">
+        <h3><span class="num">A.2</span> Les limites : photoblanchiment, résolution, contrôles <span class="src">hors cours</span></h3>
+<ul><li><b>Photoblanchiment</b> : à force d'être éclairé, un fluorochrome finit par <b>s'éteindre</b>. On limite le temps d'exposition.</li><li><b>Résolution</b> : un microscope optique (épifluorescence ou confocal) ne sépare pas deux points plus proches que <b>≈ 0,2 µm</b> (la lumière visible est trop « grosse »). Pour voir une membrane ou un ribosome, il faut le <b>microscope électronique</b> (≈ 0,2 nm), mais sur des cellules mortes. Les tailles des structures sont dans le <a href="bio1.html#b1-niveaux">cours 1</a>.</li><li><b>Contrôles</b> : on fait toujours une lame <b>sans anticorps primaire</b> (le secondaire seul ne doit rien marquer), pour être sûr que le signal est spécifique.</li><li><b>Histoire</b> : le prix Nobel de chimie <b>2008</b> a récompensé la découverte et le développement de la <b>GFP</b> (Shimomura, Chalfie, Tsien).</li></ul>
+<div class="serie" id="serie-plus">
+<header><h3>Au cas où · QCM</h3></header>
+<p class="consigne">Pour vérifier les compléments.</p>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">1</span><span class="q-body">Pour suivre en direct le déplacement d'une protéine dans une cellule vivante :</span></p>
+
+<ol class="opts"><li data-k="A">on fait une immunofluorescence indirecte classique</li><li data-k="B">on exprime la protéine fusionnée à la GFP</li><li data-k="C">on peut l'observer au microscope à épifluorescence ou confocal</li><li data-k="D">on utilise le microscope électronique</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elle demande de fixer et perméabiliser les cellules : elles sont mortes.</li><li class="ok"><b>B — Vrai.</b> C'est l'intérêt des protéines chimères.</li><li class="ok"><b>C — Vrai.</b> Les deux observent des cellules vivantes.</li><li class="ko"><b>D — Faux.</b> Il travaille sur des cellules mortes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Le photoblanchiment :</span></p>
+
+<ol class="opts"><li data-k="A">est la perte de fluorescence d'un fluorochrome trop éclairé</li><li data-k="B">augmente la résolution</li><li data-k="C">est provoqué par le pinhole</li><li data-k="D">oblige à limiter le temps d'exposition</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Oui.</li><li class="ko"><b>B — Faux.</b> Aucun rapport.</li><li class="ko"><b>C — Faux.</b> Il est dû à l'excitation lumineuse.</li><li class="ok"><b>D — Vrai.</b> Oui.</li></ul></div>
+</div>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>Les quiz du cours, puis 3 niveaux de QCM</h2>
+      </header>
+<div class="serie" id="serie-quiz">
+<header><h3>Les quiz des diapos, corrigés</h3></header>
+<p class="consigne">Rédige ta réponse avant d'ouvrir la solution.</p>
+<div class="qc">
+<p class="q"><span class="qn">Q1</span><span class="q-body">Diapo 23 · Une même cellule porte cinq marquages fluorescents. Les quatre légendes lisibles sont : actine, appareil de Golgi, mitochondries, lysosomes. Avec quels outils peut-on obtenir chacun d'eux, et quel est probablement le cinquième ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p><b>Actine</b> : phalloïdine couplée à un fluorochrome. <b>Mitochondries</b> : MitoTracker (ou une protéine chimère adressée à la mitochondrie). <b>Golgi</b> et <b>lysosomes</b> : immunodétection d'une protéine propre à chaque organite (ou une protéine chimère fluorescente). Le cinquième marquage est très probablement le <b>noyau</b> au <b>DAPI</b> (bleu), présent sur presque toutes les images du cours. La photo de la diapo n'est pas lisible : la question est reformulée.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Q2</span><span class="q-body">Diapo 27 · Une sonde fluorescente doit détecter l'ARN 16S dont la séquence cible commence par 5'-AAUGGACAGUGCAC…-3'. Oriente la sonde de 7 bases qui s'apparie aux 7 premières bases, puis écris-la de 5' vers 3'.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>La sonde est <b>complémentaire</b> et <b>antiparallèle</b> : sous 5'-AAUGGAC-3', on lit <b>3'-UUACCUG-5'</b>. Écrite dans le sens conventionnel : <b>5'-GUCCAUU-3'</b> (sonde ARN), ou <b>5'-GTCCATT-3'</b> si la sonde est un ADN (T à la place de U). Vérifie : G-C, U-A, C-G, C-G, A-U, U-A, U-A en remontant la cible.</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Q3</span><span class="q-body">Diapo 27 · Le fluorochrome est-il en 5' ou en 3' de cette sonde ? Sur quoi est-il accroché (base azotée, sucre, autre) ?</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>Sur la diapo, la sonde est dessinée « -5'-G……-3' » avec le fluorochrome du côté <b>5'</b>. Il est accroché à l'<b>extrémité 5'</b>, par un petit bras, sur le <b>groupement phosphate (ou le OH) porté par le carbone 5' du sucre</b> du premier nucléotide, <b>pas sur une base azotée</b> : une base marquée s'apparierait mal avec la cible. (La diapo ne donne pas la réponse écrite : c'est la réponse habituelle pour une sonde marquée en 5'.)</p>
+</div></details>
+</div>
+<div class="qc">
+<p class="q"><span class="qn">Q4</span><span class="q-body">Diapo 27 · Une question demande « Cette base est une : guanine, thymine, uracile, cytosine ou adénine ? » en montrant une base sur le dessin.</span></p>
+<details><summary>Voir la solution</summary><div class="sol">
+<p>La flèche du dessin n'est pas lisible dans le document : la question est laissée de côté. Retiens la règle : dans un <b>ARN</b> il n'y a <b>jamais de thymine</b> (elle est remplacée par l'<b>uracile</b>), et une base se lit en face de sa complémentaire (A-U, G-C).</p>
+</div></details>
+</div>
+</div>
+<div class="serie" id="serie-n1">
+<header><h3>Niveau 1 · Les bases</h3></header>
+<p class="consigne">Une ou plusieurs bonnes réponses.</p>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">1</span><span class="q-body">Le DAPI :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">s'intercale dans l'ADN</li><li data-k="B">révèle l'actine</li><li data-k="C">colore le noyau en bleu</li><li data-k="D">s'accumule dans les mitochondries</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Oui.</li><li class="ko"><b>B — Faux.</b> C'est la phalloïdine.</li><li class="ok"><b>C — Vrai.</b> Oui.</li><li class="ko"><b>D — Faux.</b> C'est le MitoTracker.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">2</span><span class="q-body">La phalloïdine couplée à un fluorochrome permet de voir :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">les microtubules</li><li data-k="B">les microfilaments d'actine</li><li data-k="C">l'ADN mitochondrial</li><li data-k="D">les lysosomes</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Ils contiennent de la tubuline.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Non.</li><li class="ko"><b>D — Faux.</b> Non.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">3</span><span class="q-body">La GFP :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">vient de la méduse Aequorea victoria</li><li data-k="B">est une protéine fluorescente rouge</li><li data-k="C">vient du corail Discosoma</li><li data-k="D">peut être fusionnée à une autre protéine pour la suivre</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Oui.</li><li class="ko"><b>B — Faux.</b> Verte (Green).</li><li class="ko"><b>C — Faux.</b> Le corail donne la protéine rouge (mCherry).</li><li class="ok"><b>D — Vrai.</b> Protéine chimère.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">4</span><span class="q-body">Dans un microscope confocal, l'échantillon est éclairé :</span><span class="lvl n1">N1</span></p>
+
+<ol class="opts"><li data-k="A">par une lampe, tout le champ d'un coup</li><li data-k="B">par des électrons</li><li data-k="C">par un laser, point par point</li><li data-k="D">en lumière blanche, sans filtre</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est l'épifluorescence.</li><li class="ko"><b>B — Faux.</b> C'est le microscope électronique.</li><li class="ok"><b>C — Vrai.</b> Avec balayage X, Y.</li><li class="ko"><b>D — Faux.</b> Non.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n2">
+<header><h3>Niveau 2 · Comprendre</h3></header>
+<p class="consigne">Une ou plusieurs bonnes réponses.</p>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">1</span><span class="q-body">Dans une immunodétection indirecte :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">l'anticorps primaire porte le fluorochrome</li><li data-k="B">l'anticorps secondaire est dirigé contre les immunoglobulines de l'animal qui a produit le primaire</li><li data-k="C">l'anticorps secondaire reconnaît directement l'antigène</li><li data-k="D">le signal est amplifié</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est le secondaire.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Il reconnaît le primaire.</li><li class="ok"><b>D — Vrai.</b> Plusieurs secondaires par primaire.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">2</span><span class="q-body">Les anticorps monoclonaux :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">sont produits par des hybridomes en culture</li><li data-k="B">sont un mélange d'anticorps contre plusieurs épitopes</li><li data-k="C">reconnaissent un seul épitope</li><li data-k="D">s'obtiennent directement dans l'immunsérum d'un animal immunisé</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Oui.</li><li class="ko"><b>B — Faux.</b> Ce sont les polyclonaux.</li><li class="ok"><b>C — Vrai.</b> Oui.</li><li class="ko"><b>D — Faux.</b> L'immunsérum contient des polyclonaux.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Dans le cube d'un microscope à épifluorescence :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">le filtre d'excitation sélectionne la lumière qui excite le fluorochrome</li><li data-k="B">le miroir dichroïque réfléchit la lumière d'excitation vers l'échantillon</li><li data-k="C">le filtre d'émission laisse passer la lumière d'excitation</li><li data-k="D">la lumière émise a une longueur d'onde plus grande que la lumière d'excitation</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Oui.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Il l'arrête : c'est un filtre d'arrêt.</li><li class="ok"><b>D — Vrai.</b> Oui (moins d'énergie).</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">4</span><span class="q-body">L'aequorine :</span><span class="lvl n2">N2</span></p>
+
+<ol class="opts"><li data-k="A">est fluorescente</li><li data-k="B">émet de la lumière en présence d'ions Ca<sup>2+</sup></li><li data-k="C">a permis de suivre le calcium dans un ovocyte pendant la fécondation</li><li data-k="D">vient du corail Discosoma</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elle est luminescente : elle produit sa lumière par une réaction.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ok"><b>C — Vrai.</b> Oui.</li><li class="ko"><b>D — Faux.</b> De la méduse Aequorea victoria.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Niveau 3 · Type examen et pièges</h3></header>
+<p class="consigne">Une ou plusieurs bonnes réponses ; si aucune, aucune case.</p>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">1</span><span class="q-body">On veut détecter une protéine X avec un anticorps primaire fait chez la souris. Quel anticorps secondaire choisir ?</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">un anticorps de souris anti-X couplé à la FITC</li><li data-k="B">un anticorps de chèvre anti-lapin couplé à l'Alexa 488</li><li data-k="C">un anticorps de chèvre anti-souris couplé à l'Alexa 488</li><li data-k="D">n'importe quel anticorps fluorescent</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est un primaire direct, pas un secondaire.</li><li class="ko"><b>B — Faux.</b> Il ne reconnaîtrait pas un primaire de souris.</li><li class="ok"><b>C — Vrai.</b> Il reconnaît les immunoglobulines de souris.</li><li class="ko"><b>D — Faux.</b> Non, le secondaire doit viser l'espèce du primaire.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">2</span><span class="q-body">La cible d'une sonde est 5'-GGCAUU-3'. Quelles écritures de la sonde ARN sont justes ?</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">5'-AAUGCC-3'</li><li data-k="B">3'-CCGUAA-5'</li><li data-k="C">5'-CCGUAA-3'</li><li data-k="D">5'-AATGCC-3'</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Complémentaire et antiparallèle, écrite de 5' vers 3'.</li><li class="ok"><b>B — Vrai.</b> C'est la même sonde écrite dans l'autre sens.</li><li class="ko"><b>C — Faux.</b> Complémentaire mais pas antiparallèle.</li><li class="ko"><b>D — Faux.</b> Avec T, c'est une sonde ADN, pas ARN.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">3</span><span class="q-body">Avantages du microscope confocal sur l'épifluorescence :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">il n'a pas besoin de fluorochrome</li><li data-k="B">il élimine la lumière floue grâce au pinhole</li><li data-k="C">il voit des structures plus petites que 1 nm</li><li data-k="D">il permet de vérifier la colocalisation de deux constituants</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il en a besoin.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Il reste un microscope optique (≈ 0,2 µm).</li><li class="ok"><b>D — Vrai.</b> Oui.</li></ul></div>
+</div>
+<div class="qcm" data-answer="E">
+<p class="q"><span class="qn">4</span><span class="q-body">La FISH :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">utilise un anticorps pour reconnaître un ARN</li><li data-k="B">ne peut détecter que de l'ADN</li><li data-k="C">ne marche que sur des cellules eucaryotes</li><li data-k="D">repose sur l'interaction épitope-anticorps</li><li data-k="E">Aucune des propositions ci-dessus n'est exacte.</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elle utilise une sonde d'acide nucléique.</li><li class="ko"><b>B — Faux.</b> ADN ou ARN (ARN 16S, ARN viraux).</li><li class="ko"><b>C — Faux.</b> Exemple du cours : des bactéries de la bouche.</li><li class="ko"><b>D — Faux.</b> C'est l'immunodétection ; la FISH repose sur l'appariement des bases.</li><li class="ok"><b>E — Vrai.</b> A, B, C et D sont fausses.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Les mots du cours</h2>
+      </header>
+<dl class="lexique"><div><dt>Aequorine</dt><dd>Protéine luminescente de la méduse, sensible au calcium.</dd></div><div><dt>Anticorps monoclonaux</dt><dd>Anticorps identiques, produits par des hybridomes, contre un seul épitope.</dd></div><div><dt>Anticorps polyclonaux</dt><dd>Mélange d'anticorps (immunsérum) contre plusieurs épitopes.</dd></div><div><dt>Anticorps primaire</dt><dd>Anticorps dirigé contre la molécule d'intérêt.</dd></div><div><dt>Anticorps secondaire</dt><dd>Anticorps fluorescent dirigé contre les immunoglobulines de l'espèce du primaire.</dd></div><div><dt>Apoptose</dt><dd>Mort cellulaire programmée (noyau fragmenté, blebbing).</dd><dd class="etym">grec <i>apoptôsis</i>, « chute des feuilles »</dd></div><div><dt>Bioluminescence</dt><dd>Production de lumière par un être vivant (luciférases).</dd><dd class="etym">latin <i>lux</i>, « lumière »</dd></div><div><dt>Colocalisation</dt><dd>Présence de deux molécules au même endroit.</dd></div><div><dt>DAPI</dt><dd>Traceur qui s'intercale dans l'ADN : noyau en bleu.</dd></div><div><dt>Épifluorescence</dt><dd>Microscopie où l'éclairage et l'observation passent par l'objectif.</dd><dd class="etym">grec <i>epi</i>, « sur »</dd></div><div><dt>Épitope</dt><dd>Petite partie d'un antigène reconnue par un anticorps.</dd><dd class="etym">grec <i>epi</i>, « sur »</dd></div><div><dt>Excitation / émission</dt><dd>Lumière absorbée / lumière réémise par le fluorochrome.</dd></div><div><dt>FISH</dt><dd>Hybridation in situ en fluorescence : une sonde s'apparie à un ADN ou un ARN.</dd><dd class="etym">Fluorescent In Situ Hybridization</dd></div><div><dt>FITC</dt><dd>Isothiocyanate de fluorescéine, fluorochrome vert.</dd></div><div><dt>Fluorescence</dt><dd>Une molécule absorbe une lumière et en réémet une autre, de plus grande longueur d'onde.</dd><dd class="etym">du minéral fluorite</dd></div><div><dt>Fluorochrome</dt><dd>Molécule fluorescente (fluorescéine, rhodamine, Alexa, GFP…).</dd><dd class="etym">latin <i>fluor</i> et grec <i>khrôma</i>, « couleur »</dd></div><div><dt>GFP</dt><dd>Green Fluorescent Protein, de la méduse Aequorea victoria.</dd></div><div><dt>Hybridome</dt><dd>Cellule en culture qui produit un seul anticorps sans fin.</dd></div><div><dt>Immunodétection</dt><dd>Repérage d'une molécule grâce à un anticorps.</dd></div><div><dt>Immunohistochimie</dt><dd>Anticorps couplés à une enzyme qui donne un produit coloré.</dd></div><div><dt>mCherry</dt><dd>Protéine fluorescente rouge issue du corail Discosoma.</dd></div><div><dt>Microscope confocal</dt><dd>Microscope à laser, balayage point par point et pinhole.</dd></div><div><dt>Miroir dichroïque</dt><dd>Miroir qui réfléchit une couleur et laisse passer l'autre.</dd><dd class="etym">grec <i>di</i>, « deux », et <i>khrôs</i>, « couleur »</dd></div><div><dt>MitoTracker</dt><dd>Traceur qui s'accumule dans les mitochondries.</dd></div><div><dt>Phalloïdine</dt><dd>Toxine d'un champignon qui se fixe sur l'actine.</dd><dd class="etym">du champignon <i>Amanita phalloides</i></dd></div><div><dt>Pinhole</dt><dd>Petit trou qui élimine la lumière des plans flous.</dd><dd class="etym">anglais, « trou d'épingle »</dd></div><div><dt>Protéine chimère</dt><dd>Deux protéines fusionnées par fusion de leurs gènes.</dd><dd class="etym">la Chimère, monstre fait de plusieurs animaux</dd></div><div><dt>Sonde</dt><dd>Courte séquence d'acide nucléique, complémentaire de la cible et marquée.</dd></div><div><dt>Transgénique</dt><dd>Se dit d'une cellule ou d'un organisme qui a reçu un gène étranger.</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span><b>Fluorochrome</b> : absorbe une lumière (<b>excitation</b>) et en réémet une de plus grande λ (<b>émission</b>), par exemple 490 nm → 525 nm.</span></li><li><span><b>Traceurs</b> : <b>DAPI</b> (ADN, noyau), <b>phalloïdine</b> (actine), <b>MitoTracker</b> (mitochondries).</span></li><li><span><b>Immunodétection</b> : un <b>anticorps</b> reconnaît un <b>épitope</b> de façon hautement spécifique. <b>Polyclonaux</b> : immunsérum, plusieurs épitopes. <b>Monoclonaux</b> : hybridomes, un seul épitope.</span></li><li><span><b>Directe</b> : un anticorps fluorescent. <b>Indirecte</b> : <b>primaire</b> contre la molécule + <b>secondaires</b> fluorescents contre les immunoglobulines de l'espèce du primaire → <b>amplification</b>.</span></li><li><span><b>Protéines chimères</b> : gène de la <b>GFP</b> (méduse Aequorea victoria) ou de la <b>mCherry</b> (corail Discosoma) fusionné au gène étudié → suivi sur <b>cellules vivantes</b>, sans toxicité.</span></li><li><span><b>FISH</b> : <b>sonde</b> complémentaire et <b>antiparallèle</b> d'un ADN ou d'un ARN (ex. ARN 16S, 15 espèces de bactéries buccales) ; on écrit la sonde de 5' vers 3'.</span></li><li><span><b>Calcium</b> : <b>aequorine</b> (luminescence, 0,5-10 µM) ; <b>Calcium Green</b>, <b>fura-2</b> (fluorescence).</span></li><li><span><b>Épifluorescence</b> : filtre d'<b>excitation</b> → miroir <b>dichroïque</b> → objectif → échantillon → lumière émise → filtre d'<b>émission</b> (arrêt). Cellules vivantes, fixées (superposition RVB) ou coupes.</span></li><li><span><b>Confocal</b> : <b>laser</b> point par point, <b>balayage X, Y</b>, <b>pinhole</b>, plans optiques en <b>Z</b> → meilleure résolution et <b>colocalisation</b>.</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="bio3.html">← Cours 3 · Mitochondries et peroxysomes</a>
+      <a href="bio.html">Accueil de la biologie cellulaire →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

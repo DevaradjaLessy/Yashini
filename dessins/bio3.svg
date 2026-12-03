@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#FDE7E3"/>
+  <circle cx="160" cy="95" r="84" fill="#FEF3F1"/>
+  <!-- Une mitochondrie et ses crêtes, un peroxysome -->
+  <ellipse cx="146" cy="95" rx="92" ry="48" fill="#F6B8A8" stroke="#C8323C" stroke-width="4"/>
+  <path d="M66 95 C66 70 90 58 100 58 V112 H116 V56 C126 54 136 54 146 54 V120 H162 V54 C172 54 182 56 192 58 V112 H208 V64 C220 72 226 84 226 95 C226 122 196 136 146 136 C96 136 66 122 66 95 Z" fill="#FFF6EA" stroke="#D55E00" stroke-width="3"/>
+  <circle cx="132" cy="126" r="6" fill="none" stroke="#5A4FB0" stroke-width="3"/>
+  <circle cx="270" cy="62" r="20" fill="#FFF0C4" stroke="#E2B100" stroke-width="4"/>
+  <rect x="261" y="54" width="18" height="16" rx="3" fill="#E2B100"/>
+  <text x="268" y="140" font-family="'Courier New',monospace" font-size="18" font-weight="700" fill="#1F9D55">ATP</text>
+</svg>

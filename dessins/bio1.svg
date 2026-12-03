@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" aria-hidden="true">
+  <rect width="320" height="190" fill="#E3F4EC"/>
+  <circle cx="160" cy="95" r="84" fill="#F1FAF5"/>
+  <!-- Une cellule eucaryote : membrane, noyau, organites -->
+  <ellipse cx="160" cy="95" rx="96" ry="64" fill="#FFF6EA" stroke="#27384F" stroke-width="4"/>
+  <circle cx="150" cy="92" r="28" fill="#B9B2EE" stroke="#5A4FB0" stroke-width="4"/>
+  <circle cx="156" cy="86" r="8" fill="#5A4FB0"/>
+  <ellipse cx="216" cy="70" rx="20" ry="10" fill="#F6B8A8" stroke="#D55E00" stroke-width="3" transform="rotate(-20 216 70)"/>
+  <ellipse cx="208" cy="122" rx="18" ry="9" fill="#F6B8A8" stroke="#D55E00" stroke-width="3" transform="rotate(15 208 122)"/>
+  <circle cx="98" cy="70" r="7" fill="#1F9D55"/><circle cx="104" cy="124" r="6" fill="#1F9D55"/><circle cx="246" cy="98" r="5" fill="#1F9D55"/>
+  <path d="M86 98 q8 -10 16 0 t16 0" fill="none" stroke="#2B6CB0" stroke-width="3" stroke-linecap="round"/>
+</svg>

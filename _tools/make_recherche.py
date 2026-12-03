@@ -32,6 +32,11 @@ PAGES = [
     ("mesure2.html", "Mesures 2 · Lentilles et œil"),
     ("mesure3.html", "Mesures 3 · Numérisation"),
     ("sae.html", "SAé · Alerte à l'ypérite"),
+    ("bio.html", "Biologie cellulaire"),
+    ("bio1.html", "Bio 1 · La cellule"),
+    ("bio2.html", "Bio 2 · Système endomembranaire"),
+    ("bio3.html", "Bio 3 · Mitochondries et peroxysomes"),
+    ("bio4.html", "Bio 4 · Imagerie en fluorescence"),
 ]
 
 VIDES = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}

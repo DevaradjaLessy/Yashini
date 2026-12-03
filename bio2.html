@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biologie cellulaire 2 · Le système endomembranaire</title>
+<meta name="description" content="Fiche de révision du système endomembranaire (UE2 RA1) : noyau et pores nucléaires, réticulum endoplasmique, SRP et translocation, BiP, ERGIC, appareil de Golgi, maturations, lysosomes, voies sécrétoire, endocytaire et rétrograde, avec QCM corrigés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="bio.html"><span class="brand__mark">UE2</span><span class="brand__sub">Biologie cellulaire</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="bio.html">Biologie cellulaire</a>
+      <a href="bio1.html">1 · La cellule</a>
+      <a href="bio2.html" aria-current="page">2 · Endomembranes</a>
+      <a href="bio3.html">3 · Mitochondries</a>
+      <a href="bio4.html">4 · Fluorescence</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">1 · Définition</a>
+          <ol>
+            <li><a href="#b2-definition">1.1 Le système endomembranaire</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">2 · Le noyau</a>
+          <ol>
+            <li><a href="#b2-noyau">2.1 Le noyau</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie3">3 · Le réticulum endoplasmique</a>
+          <ol>
+            <li><a href="#b2-re">3.1 RE rugueux et lisse</a></li>
+            <li><a href="#b2-entree-re">3.2 Entrée dans le RE</a></li>
+            <li><a href="#b2-activite-re">3.3 Activité du RE</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie4">4 · L'appareil de Golgi</a>
+          <ol>
+            <li><a href="#b2-ergic">4.1 ERGIC et RTG</a></li>
+            <li><a href="#b2-golgi">4.2 Le Golgi et ses maturations</a></li>
+            <li><a href="#b2-voies">4.3 Les voies de transport</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie5">5 · Les lysosomes</a>
+          <ol>
+            <li><a href="#b2-lysosomes">5.1 Les lysosomes</a></li>
+          </ol>
+        </li>
+        <li><a href="#plus">Au cas où (hors cours)</a>
+          <ol>
+            <li><a href="#b2-cytosquelette">A.1 Le cytosquelette</a></li>
+            <li><a href="#b2-maladies">A.2 Maladies liées au trafic</a></li>
+          </ol>
+        </li>
+        <li><a href="#entrainement">Les quiz du cours corrigés, puis le type examen</a></li>
+        <li><a href="#lexique">Les mots du cours</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Cours 2 sur 4 · UE2 RA1 · Les organites du système endomembranaire · M. Rousselet · 96 diapos</p>
+      <h1>Le système endomembranaire</h1>
+<p class="lead">Une cellule eucaryote fabrique en permanence des protéines et des lipides, et elle doit les envoyer au bon endroit : dans la membrane, dans un organite, ou à l'extérieur (une hormone, une enzyme digestive). Ce travail est fait par une véritable <b>chaîne de production</b> d'organites reliés entre eux : le <b>système endomembranaire</b>. Suis le trajet d'une protéine : <b>noyau → réticulum endoplasmique → appareil de Golgi → vésicules → membrane plasmique ou lysosome</b>.</p>
+<div class="objectifs">
+<h2>Ce qu'il faut savoir faire à la fin</h2>
+<ul><li>Schématiser le noyau, l'appareil de Golgi et un lysosome.</li><li>Expliquer le rôle du noyau, des deux formes du réticulum endoplasmique, de l'appareil de Golgi et des lysosomes.</li><li>Expliquer comment une protéine entre dans le RE (signal, SRP, translocation) et le rôle des protéines chaperonnes (BiP).</li><li>Placer l'<b>ERGIC</b> et le <b>réseau trans-golgien</b>, reconnaître les maturations du Golgi.</li><li>Différencier <b>phagocytose</b>, <b>autophagie</b> et <b>endocytose</b> ; voies <b>antérograde</b>, <b>rétrograde</b>, <b>constitutive</b> et <b>contrôlée</b>.</li></ul>
+</div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Diapos 3 à 10</p>
+        <h2>Qu'est-ce que le système endomembranaire ?</h2>
+      </header>
+
+      <article class="notion" id="b2-definition">
+        <h3><span class="num">1.1</span> Un réseau de compartiments qui échangent leurs membranes <span class="src">diapos 3 à 10</span></h3>
+<div class="note def">
+<p class="tag">Système endomembranaire</p>
+<p>Ensemble des <b>compartiments intracellulaires limités par une membrane simple</b>, liés par un <b>système de recyclage des membranes</b>. Ce système complexe est fait de <b>cavités</b>, de <b>vésicules</b> et de <b>canalicules</b> en <b>communication permanente</b> entre eux et avec la <b>membrane plasmique</b>.</p>
+</div>
+<ul><li>Il existe <b>uniquement chez les eucaryotes</b>.</li><li>Il <b>comprend</b> : le <b>noyau</b> (son enveloppe), le <b>réticulum endoplasmique (RE)</b>, l'<b>appareil de Golgi</b>, les <b>lysosomes</b> et les <b>vésicules</b> (et les endosomes).</li><li>Il <b>ne comprend pas</b> : les <b>mitochondries</b> et les <b>peroxysomes</b> (ni les chloroplastes), qui sont des organites <b>clos</b>, sans échange de membrane (voir le <a href="bio3.html">cours 3</a>).</li><li>Ce qui le caractérise : la <b>membrane est recyclée</b> d'un organite à l'autre, par exemple pour les protéines fabriquées dans le RE.</li></ul>
+<figure class="schema">
+<div class="schema__scroll">
+<svg class="w-lg" viewBox="0 0 700 200" role="img" aria-labelledby="b2-s1-t">
+<title id="b2-s1-t">Noyau, réticulum endoplasmique, ERGIC, appareil de Golgi cis puis trans, réseau trans-golgien, puis membrane plasmique ou lysosome</title>
+<defs><marker id="b2-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="sv-arrowe"/></marker></defs>
+<circle cx="60" cy="100" r="46" class="sv-boxh"/><text x="60" y="96" text-anchor="middle" class="sv-tb">Noyau</text><text x="60" y="114" text-anchor="middle" class="sv-ts">transcription</text>
+<rect x="128" y="60" width="110" height="80" rx="30" class="sv-box2"/><text x="183" y="92" text-anchor="middle" class="sv-tb">RE</text><text x="183" y="110" text-anchor="middle" class="sv-ts">traduction,</text><text x="183" y="125" text-anchor="middle" class="sv-ts">repliement</text>
+<rect x="262" y="76" width="70" height="48" rx="20" class="sv-box"/><text x="297" y="105" text-anchor="middle" class="sv-tb">ERGIC</text>
+<g class="sv-boxe"><rect x="356" y="62" width="22" height="76" rx="9"/><rect x="384" y="62" width="22" height="76" rx="9"/><rect x="412" y="62" width="22" height="76" rx="9"/></g>
+<text x="395" y="52" text-anchor="middle" class="sv-tb">Golgi</text><text x="367" y="156" text-anchor="middle" class="sv-ts">cis</text><text x="423" y="156" text-anchor="middle" class="sv-ts">trans</text>
+<rect x="452" y="76" width="64" height="48" rx="20" class="sv-box"/><text x="484" y="105" text-anchor="middle" class="sv-tb">RTG</text>
+<rect x="560" y="22" width="130" height="44" rx="10" class="sv-box2"/><text x="625" y="41" text-anchor="middle" class="sv-tb">sécrétion</text><text x="625" y="58" text-anchor="middle" class="sv-ts">ou membrane</text>
+<rect x="560" y="134" width="130" height="44" rx="10" class="sv-box2"/><text x="625" y="161" text-anchor="middle" class="sv-tb">lysosome</text>
+<g class="sv-le"><path d="M106 100h20" marker-end="url(#b2-fl)"/><path d="M240 100h20" marker-end="url(#b2-fl)"/><path d="M334 100h20" marker-end="url(#b2-fl)"/><path d="M436 100h14" marker-end="url(#b2-fl)"/><path d="M518 92 L558 50" marker-end="url(#b2-fl)"/><path d="M518 108 L558 150" marker-end="url(#b2-fl)"/></g>
+<text x="350" y="192" text-anchor="middle" class="sv-ts">voie antérograde (sécrétoire) : de gauche à droite · voie rétrograde : du Golgi vers le RE</text>
+</svg>
+</div>
+<figcaption><b>Schéma 1</b> Le trajet d'une protéine dans le système endomembranaire (voie de sécrétion).</figcaption>
+</figure>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Diapos 8 à 17</p>
+        <h2>Le noyau</h2>
+      </header>
+
+      <article class="notion" id="b2-noyau">
+        <h3><span class="num">2.1</span> Le noyau et ses pores <span class="src">diapos 8 à 17</span></h3>
+<p>Le <b>noyau</b> est <b>caractéristique des cellules eucaryotes</b>. Il contient l'<b>information génétique</b> (l'ADN) et c'est le lieu de la <b>réplication</b> (copie de l'ADN) et de la <b>transcription</b> (ADN → ARN). L'<b>ARN messager</b> fabriqué dans le noyau <b>rejoint ensuite le cytosol</b>, où il sera traduit en protéine.</p>
+<ul><li>Il est entouré d'une <b>enveloppe nucléaire</b> (deux membranes) qui est <b>en lien direct avec le réticulum endoplasmique</b> : la membrane externe du noyau se continue avec celle du RE.</li><li>L'enveloppe est percée de <b>pores nucléaires</b>, faits de <b>nucléoporines</b> (plus de 50 protéines différentes).</li></ul>
+<div class="table-wrap"><table><caption>Comment on traverse un pore nucléaire <span class="src">diapo 16</span></caption><thead><tr><th>Ce qui passe</th><th>Comment</th></tr></thead><tbody><tr><td><b>Petites molécules</b> (&lt; 40 kDa) et <b>ions</b></td><td><b>diffusion facilitée</b> par des canaux latéraux du pore</td></tr><tr><td><b>Grosses molécules</b> (protéines, ARN)</td><td>par le <b>transporteur central</b> du pore, avec des <b>importines</b> (pour entrer) et des <b>exportines</b> (pour sortir), contrôlées par une <b>protéine G</b> monomérique de la famille <b>Ran</b></td></tr></tbody></table></div>
+<div class="note ex">
+<p class="tag">Exemple concret · les ordres de grandeur des molécules</p>
+<p>1 acide aminé ≈ <b>100 daltons</b> (Da) = 0,1 kDa ; un atome ≈ 0,1 nm. Une protéine de 400 acides aminés pèse donc environ 40 kDa : c'est la limite pour passer seule les pores.</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Noyau = <b>réplication + transcription</b>. La <b>traduction</b> (ARN → protéine) ne se fait <b>jamais</b> dans le noyau, mais dans le cytosol ou sur le RE.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie3">
+      <header>
+        <p class="eyebrow">Diapos 18 à 50</p>
+        <h2>Le réticulum endoplasmique</h2>
+      </header>
+
+      <article class="notion" id="b2-re">
+        <h3><span class="num">3.1</span> Structure : RE rugueux et RE lisse <span class="src">diapos 18 à 23</span></h3>
+<p>Le <b>réticulum endoplasmique</b> est un réseau de <b>tubules</b> et de saccules issus de la <b>membrane nucléaire</b>, auxquels ils <b>restent connectés</b>. Il représente <b>plus de 50 % des membranes</b> de la cellule et environ <b>10 % du volume</b> cellulaire. Il existe sous <b>deux formes</b> selon son activité :</p>
+<div class="duo">
+<div class="note def">
+<p class="tag">RE rugueux (granuleux)</p>
+<p>Couvert de <b>ribosomes</b> (d'où son aspect granuleux) : <b>synthèse protéique</b> (traduction des protéines destinées au RE, au Golgi, aux lysosomes, à la membrane ou à la sécrétion).</p>
+</div>
+<div class="note def">
+<p class="tag">RE lisse</p>
+<p>Sans ribosomes : <b>synthèse lipidique</b> (phospholipides des membranes, stéroïdes). Complément hors cours : il stocke aussi le calcium (dans le muscle) et détoxifie certains médicaments (dans le foie).</p>
+</div>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>La synthèse des <b>lipides</b> se fait dans le RE <b>lisse</b>, pas dans le rugueux. Et le RE rugueux doit son nom à ses <b>ribosomes</b>, pas à des lipides accumulés.</p>
+</div>
+      </article>
+      <article class="notion" id="b2-entree-re">
+        <h3><span class="num">3.2</span> Comment une protéine entre dans le RE : signal, SRP, translocation <span class="src">diapos 25 à 32</span></h3>
+<ol class="steps"><li><span>La <b>synthèse</b> de toute protéine <b>commence dans le cytoplasme</b>, sur un ribosome libre.</span></li><li><span>Si la protéine possède au début de sa chaîne une <b>séquence signal</b> (un petit morceau de peptide « adresse »), celle-ci est reconnue par la <b>SRP</b> (particule de reconnaissance du signal), qui arrête un moment la traduction.</span></li><li><span>La SRP amène le ribosome jusqu'au RE, sur un <b>complexe de translocation</b> (le translocon) de la membrane du RE.</span></li><li><span>La traduction <b>reprend</b> et la chaîne passe <b>à travers la membrane</b> du RE pendant sa fabrication : c'est la <b>translocation</b>.</span></li><li><span>La <b>séquence signal est coupée</b> (amputée) pendant la translocation.</span></li></ol>
+<ul><li><b>La destination décide du lieu de traduction</b> : une protéine qui doit rester dans le cytosol, aller dans le noyau, la mitochondrie ou le peroxysome est <b>entièrement</b> traduite dans le cytosol ; une protéine destinée au RE, au Golgi, aux lysosomes, à la membrane plasmique ou à l'extérieur <b>termine</b> sa traduction dans le RE.</li><li>Des <b>séquences signal internes</b> décident de l'<b>orientation</b> de la protéine dans la membrane du RE (protéines transmembranaires).</li></ul>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>La SRP, c'est le « <b>taxi</b> » : elle repère l'adresse (le signal), arrête le ribosome et l'emmène à la porte du RE (le translocon).</p>
+</div>
+      </article>
+      <article class="notion" id="b2-activite-re">
+        <h3><span class="num">3.3</span> Ce qui se passe dans le RE : repliement, contrôle qualité, glycosylation <span class="src">diapos 33 à 41</span></h3>
+<ul><li><b>Amputation</b> de la séquence signal (pendant la translocation).</li><li><b>Repliement</b> : formation des structures <b>secondaire, tertiaire et quaternaire</b> (la forme 3D).</li><li><b>Association</b> avec d'autres molécules (sucres, lipides).</li><li><b>Glycosylation</b> : ajout de chaînes de sucres → formation de <b>glycoprotéines</b> (le plus souvent destinées à la <b>sécrétion</b> ou à la <b>face externe</b> de la membrane).</li></ul>
+<div class="note def">
+<p class="tag">BiP, une protéine chaperonne</p>
+<p><b>BiP</b> (*Binding Protein*) est une <b>protéine chaperonne</b> du RE : elle aide les chaînes à se replier correctement et <b>contrôle la qualité</b>. Si la protéine est <b>bien repliée</b>, BiP la <b>libère</b> → départ vers l'appareil de Golgi. Si elle reste <b>mal repliée</b>, BiP la <b>séquestre</b> → elle est <b>dégradée</b>.</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Le RE : <b>réplication</b> (dans le noyau, en continuité), <b>traduction</b>, <b>maturation des protéines</b>, <b>synthèse des lipides membranaires</b>. Les produits quittent le RE dans des vésicules pour le Golgi : c'est la <b>voie de sécrétion</b> (voie sécrétoire = <b>voie antérograde</b>).</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie4">
+      <header>
+        <p class="eyebrow">Diapos 51 à 76</p>
+        <h2>L'ERGIC et l'appareil de Golgi</h2>
+      </header>
+
+      <article class="notion" id="b2-ergic">
+        <h3><span class="num">4.1</span> L'ERGIC et le réseau trans-golgien <span class="src">diapos 51 à 54</span></h3>
+<ul><li>L'<b>ERGIC</b> (*Endoplasmic Reticulum–Golgi Intermediate Compartment*) est un compartiment <b>intermédiaire</b> situé <b>entre le RE et la face cis</b> du Golgi : il trie les produits du RE (les « fugitifs » du RE y sont renvoyés). Il fait partie de la <b>voie sécrétoire</b>.</li><li>Le <b>réseau trans-golgien</b> (<b>RTG</b>), à la sortie du Golgi (face <b>trans</b>), est le lieu des <b>modifications</b>, du <b>tri</b> et de la <b>répartition</b> des produits vers leur destination finale.</li></ul>
+      </article>
+      <article class="notion" id="b2-golgi">
+        <h3><span class="num">4.2</span> L'appareil de Golgi : un organite orienté <span class="src">diapos 55 à 62</span></h3>
+<p>L'<b>appareil de Golgi</b> est un empilement de <b>saccules</b> (citernes) aplatis. Il est <b>orienté</b> et divisé en <b>3 zones</b> : la face <b>cis</b> (côté RE, entrée), les citernes <b>médianes</b>, la face <b>trans</b> (sortie), suivie du RTG. Chaque zone a des enzymes différentes : l'activité <b>n'est pas la même</b> dans chaque citerne. C'est le lieu de <b>maturation des protéines</b> et de leur <b>adressage</b> (envoi au bon compartiment). La <b>traduction ne s'y fait pas</b>.</p>
+<div class="table-wrap"><table><caption>Trois maturations du Golgi <span class="src">diapos 59 à 61</span></caption><thead><tr><th>Maturation</th><th>Où</th><th>Exemple</th></tr></thead><tbody><tr><td><b>Glycosylation</b> (modification des chaînes de sucres)</td><td>tout le Golgi</td><td>finition des glycoprotéines</td></tr><tr><td><b>Phosphorylation</b></td><td>face <b>cis</b></td><td>ajout de phosphate sur les sucres des protéines destinées aux <b>lysosomes</b> : c'est leur « <b>sceau</b> » d'adressage (mannose-6-phosphate)</td></tr><tr><td><b>Sulfatation</b> (ajout de sulfate)</td><td>face <b>trans</b></td><td>protéoglycanes de la matrice extracellulaire</td></tr></tbody></table></div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>L'ERGIC est du côté <b>cis</b> (près du RE), pas du côté trans. Et l'appareil de Golgi n'est <b>pas</b> en continuité membranaire avec le noyau : c'est le RE qui l'est.</p>
+</div>
+      </article>
+      <article class="notion" id="b2-voies">
+        <h3><span class="num">4.3</span> Les voies de transport : antérograde, constitutive, contrôlée, rétrograde <span class="src">diapos 63 à 67</span></h3>
+<div class="table-wrap"><table><caption>Les voies du trafic endomembranaire</caption><thead><tr><th>Voie</th><th>Sens</th><th>Ce qu'elle fait</th></tr></thead><tbody><tr><td><b>Voie antérograde</b> (sécrétoire, de biosynthèse)</td><td>RE → ERGIC → Golgi cis → trans → RTG → destination</td><td>envoie les produits fabriqués vers la membrane, l'extérieur ou les lysosomes</td></tr><tr><td><b>Sécrétion constitutive</b></td><td>permanente</td><td>en continu, sans signal (renouvellement de la membrane, collagène)</td></tr><tr><td><b>Sécrétion contrôlée</b> (régulée)</td><td>après réception d'un <b>signal</b></td><td>des vésicules stockées attendent un signal (insuline, enzymes digestives, neurotransmetteurs)</td></tr><tr><td><b>Voie rétrograde</b></td><td>Golgi → RE</td><td>ramène au RE ses protéines et ses membranes</td></tr><tr><td><b>Voie d'endocytose</b></td><td>membrane plasmique → endosomes → lysosomes</td><td>fait entrer des éléments extérieurs</td></tr></tbody></table></div>
+<ul><li>Entre les organites, le transport se fait par des <b>vésicules</b> entourées d'un <b>manteau protéique</b> qui <b>diffère selon l'origine et la destination</b> (complément : COPII du RE vers le Golgi, COPI pour la voie rétrograde, clathrine vers les lysosomes et pour l'endocytose).</li><li>Deux modèles expliquent le Golgi : le <b>modèle de maturation sacculaire</b> (les saccules eux-mêmes avancent de cis vers trans en mûrissant) et le <b>modèle de transport vésiculaire</b> (les saccules restent fixes et des vésicules transportent les protéines d'un saccule à l'autre).</li><li>Les vésicules qui sortent du Golgi par la voie antérograde vont à la <b>membrane plasmique</b> ou aux <b>lysosomes</b> (pas au RE ni au noyau).</li></ul>
+      </article>
+    </section>
+
+    <section class="chap" id="partie5">
+      <header>
+        <p class="eyebrow">Diapos 77 à 89</p>
+        <h2>Les lysosomes</h2>
+      </header>
+
+      <article class="notion" id="b2-lysosomes">
+        <h3><span class="num">5.1</span> Les lysosomes : l'usine de recyclage <span class="src">diapos 78 à 89</span></h3>
+<div class="table-wrap"><table><caption>Carte d'identité du lysosome <span class="src">diapo 80</span></caption><thead><tr><th>Caractéristique</th><th>Valeur</th></tr></thead><tbody><tr><td>Taille</td><td><b>Ø 0,05 à 0,5 µm</b></td></tr><tr><td>Membrane</td><td><b>simple</b> (une double couche lipidique)</td></tr><tr><td>pH intérieur</td><td><b>≈ 5</b> (acide), maintenu par une <b>ATPase</b> (pompe à protons)</td></tr><tr><td>Contenu</td><td>environ <b>50 enzymes</b> de dégradation : des <b>hydrolases acides</b></td></tr><tr><td>Rôle</td><td><b>dégradation</b> dans la cellule</td></tr></tbody></table></div>
+<ul><li>Le pH acide et les enzymes permettent ensemble la dégradation ; si une enzyme manque (anomalie génétique), la molécule non dégradée s'accumule : ce sont les <b>maladies de surcharge lysosomale</b>.</li><li><b>Formation</b> : les lysosomes sont au <b>carrefour entre la voie sécrétoire</b> (les enzymes, marquées dans le Golgi, arrivent par des vésicules du RTG) et la <b>voie endocytaire</b> (ce qui vient de l'extérieur).</li></ul>
+<div class="table-wrap"><table><caption>Trois façons d'amener quelque chose au lysosome</caption><thead><tr><th>Processus</th><th>Ce qui est dégradé</th><th>Exemple</th></tr></thead><tbody><tr><td><b>Phagocytose</b></td><td>de <b>grosses particules extérieures</b> englobées par la membrane (phagosome)</td><td>un globule blanc qui mange une bactérie</td></tr><tr><td><b>Autophagie</b></td><td>des <b>éléments de la cellule elle-même</b> (organites usés) dans un autophagosome</td><td>mitochondrie vieillie</td></tr><tr><td><b>Endocytose</b></td><td>des <b>molécules extérieures</b> entrées dans des vésicules (endosomes)</td><td>cholestérol des LDL</td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Phago</b> = je mange ; <b>auto</b> = moi-même ; <b>endo-cytose</b> = entrer dans la cellule ». Le lysosome est l'<b>estomac</b> de la cellule : acide et plein d'enzymes.</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Les lysosomes sont <b>acides</b> (pH 5), pas basiques, et n'ont <b>aucune activité de transcription</b>. Leur nombre varie (des centaines par cellule), il n'y en a pas « 3 exemplaires ».</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="plus">
+      <header>
+        <p class="eyebrow">Au cas où · hors cours</p>
+        <h2>Les notions voisines qui peuvent tomber</h2>
+      </header>
+
+      <article class="notion" id="b2-cytosquelette">
+        <h3><span class="num">A.1</span> Le cytosquelette, les rails du trafic <span class="src">hors cours</span></h3>
+<p>Les vésicules ne flottent pas au hasard : elles sont transportées le long du <b>cytosquelette</b>, un réseau de filaments protéiques.</p>
+<div class="table-wrap"><table><caption>Les 3 familles de filaments</caption><thead><tr><th>Filament</th><th>Protéine</th><th>Diamètre</th><th>Rôle</th></tr></thead><tbody><tr><td><b>Microfilaments</b></td><td><b>actine</b></td><td>≈ 7 nm</td><td>forme de la cellule, mouvement, contraction musculaire</td></tr><tr><td><b>Filaments intermédiaires</b></td><td>kératine, vimentine…</td><td>≈ 10 nm</td><td><b>résistance mécanique</b> (accrochés aux desmosomes)</td></tr><tr><td><b>Microtubules</b></td><td><b>tubuline</b></td><td>≈ 25 nm</td><td><b>rails</b> du transport des vésicules (moteurs kinésine et dynéine), fuseau de division</td></tr></tbody></table></div>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>On les voit en fluorescence (phalloïdine pour l'actine, anticorps anti-tubuline) dans le <a href="bio4.html">cours 4</a>.</p>
+</div>
+      </article>
+      <article class="notion" id="b2-maladies">
+        <h3><span class="num">A.2</span> Deux maladies qui illustrent le cours <span class="src">hors cours</span></h3>
+<ul><li><b>Maladie de Tay-Sachs</b> : une hydrolase acide lysosomale manque ; des lipides s'accumulent dans les neurones (maladie de surcharge lysosomale).</li><li><b>Mucoviscidose</b> : la protéine CFTR, mal repliée dans le RE, est retenue par le contrôle qualité (comme avec BiP) et dégradée au lieu d'aller à la membrane.</li></ul>
+<div class="serie" id="serie-plus">
+<header><h3>Au cas où · QCM</h3></header>
+<p class="consigne">Pour vérifier les compléments.</p>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">1</span><span class="q-body">Les vésicules sont transportées vers la membrane le long :</span></p>
+
+<ol class="opts"><li data-k="A">des microfilaments d'actine uniquement</li><li data-k="B">des filaments intermédiaires</li><li data-k="C">des microtubules</li><li data-k="D">de la paroi</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Ce sont surtout les microtubules.</li><li class="ko"><b>B — Faux.</b> Ils servent à la résistance.</li><li class="ok"><b>C — Vrai.</b> Avec les moteurs kinésine et dynéine.</li><li class="ko"><b>D — Faux.</b> Il n'y a pas de paroi chez l'animal.</li></ul></div>
+</div>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>Les quiz du cours corrigés, puis le type examen</h2>
+      </header>
+<div class="serie" id="serie-quiz">
+<header><h3>Les quiz des diapos</h3></header>
+<p class="consigne">Une ou plusieurs bonnes réponses.</p>
+<div class="qcm" data-answer="A">
+<p class="q"><span class="qn">1</span><span class="q-body">On trouve le système endomembranaire :</span></p>
+
+<ol class="opts"><li data-k="A">chez les cellules eucaryotes uniquement</li><li data-k="B">chez les cellules procaryotes uniquement</li><li data-k="C">chez les cellules eucaryotes et procaryotes</li><li data-k="D">dans les mitochondries</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Les procaryotes n'ont pas d'organites.</li><li class="ko"><b>B — Faux.</b> Non.</li><li class="ko"><b>C — Faux.</b> Non.</li><li class="ko"><b>D — Faux.</b> Elles n'en font pas partie.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">2</span><span class="q-body">Le RE :</span></p>
+
+<ol class="opts"><li data-k="A">peut exister sous 2 formes</li><li data-k="B">peut exister sous 1 seule forme</li><li data-k="C">est dans la continuité du noyau</li><li data-k="D">existe en plusieurs exemplaires dans la cellule</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Rugueux et lisse.</li><li class="ko"><b>B — Faux.</b> Non.</li><li class="ok"><b>C — Vrai.</b> Il reste connecté à la membrane nucléaire.</li><li class="ko"><b>D — Faux.</b> C'est un réseau unique et continu.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">3</span><span class="q-body">Sélectionner les affirmations correctes :</span></p>
+
+<ol class="opts"><li data-k="A">La transcription est le passage de l'ADN à l'ARN ; elle se fait dans le noyau</li><li data-k="B">La traduction se fait forcément dans le réticulum endoplasmique</li><li data-k="C">La fabrication des protéines peut se faire dans le RE ou dans le cytosol</li><li data-k="D">La synthèse lipidique se fait dans le RE rugueux</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Oui.</li><li class="ko"><b>B — Faux.</b> Elle commence toujours dans le cytosol et peut s'y terminer.</li><li class="ok"><b>C — Vrai.</b> Selon la destination.</li><li class="ko"><b>D — Faux.</b> Dans le RE lisse.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">4</span><span class="q-body">Le RE rugueux (granuleux) :</span></p>
+
+<ol class="opts"><li data-k="A">peut devenir du RE lisse et inversement</li><li data-k="B">est le lieu de la synthèse peptidique</li><li data-k="C">est nommé ainsi car il présente des complexes de translocation à sa surface</li><li data-k="D">est nommé ainsi car les lipides s'accumulent à sa surface</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Sa forme dépend de son activité.</li><li class="ok"><b>B — Vrai.</b> Grâce à ses ribosomes.</li><li class="ko"><b>C — Faux.</b> C'est à cause des ribosomes.</li><li class="ko"><b>D — Faux.</b> Non.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,C">
+<p class="q"><span class="qn">5</span><span class="q-body">La synthèse protéique dans le RE nécessite :</span></p>
+
+<ol class="opts"><li data-k="A">la présence d'un signal au sein de la protéine en cours de formation</li><li data-k="B">une particule de reconnaissance du signal</li><li data-k="C">un complexe de translocation</li><li data-k="D">des protéines BiP</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> La séquence signal.</li><li class="ok"><b>B — Vrai.</b> La SRP.</li><li class="ok"><b>C — Vrai.</b> Le translocon.</li><li class="ko"><b>D — Faux.</b> BiP intervient après, pour le repliement et le contrôle, pas pour la synthèse elle-même.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,D">
+<p class="q"><span class="qn">6</span><span class="q-body">Les BiP :</span></p>
+
+<ol class="opts"><li data-k="A">sont des protéines chaperonnes</li><li data-k="B">se situent, entre autres, dans le RE</li><li data-k="C">séquestrent la protéine une fois formée pour permettre sa maturation</li><li data-k="D">participent au contrôle de la maturation des peptides</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Oui.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Elles séquestrent les protéines <b>mal</b> repliées pour les faire dégrader ; elles libèrent celles qui sont correctes.</li><li class="ok"><b>D — Vrai.</b> Contrôle qualité.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">7</span><span class="q-body">L'ERGIC :</span></p>
+
+<ol class="opts"><li data-k="A">est la structure à l'origine du Golgi</li><li data-k="B">se trouve du côté des citernes trans du Golgi</li><li data-k="C">se trouve du côté des citernes cis du Golgi</li><li data-k="D">ne fait pas partie de la voie sécrétrice</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est un compartiment intermédiaire.</li><li class="ko"><b>B — Faux.</b> Côté cis.</li><li class="ok"><b>C — Vrai.</b> Entre le RE et le cis-Golgi.</li><li class="ko"><b>D — Faux.</b> Il en fait partie.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C,D">
+<p class="q"><span class="qn">8</span><span class="q-body">L'appareil de Golgi :</span></p>
+
+<ol class="opts"><li data-k="A">se situe dans la continuité membranaire du noyau</li><li data-k="B">est un lieu de traduction des protéines</li><li data-k="C">est un organite composé de saccules</li><li data-k="D">est un organite orienté</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est le RE qui l'est.</li><li class="ko"><b>B — Faux.</b> Il les fait mûrir, ne les traduit pas.</li><li class="ok"><b>C — Vrai.</b> Les citernes.</li><li class="ok"><b>D — Vrai.</b> Faces cis et trans.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A">
+<p class="q"><span class="qn">9</span><span class="q-body">L'appareil de Golgi :</span></p>
+
+<ol class="opts"><li data-k="A">est un lieu de maturation des protéines</li><li data-k="B">a une activité similaire dans chaque citerne</li><li data-k="C">est un lieu de traduction</li><li data-k="D">reçoit ses protéines directement du noyau</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Glycosylation, phosphorylation, sulfatation.</li><li class="ko"><b>B — Faux.</b> Chaque zone a ses enzymes.</li><li class="ko"><b>C — Faux.</b> Non.</li><li class="ko"><b>D — Faux.</b> Elles viennent du RE.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">10</span><span class="q-body">Les vésicules sortant du Golgi par la voie antérograde peuvent se rendre :</span></p>
+
+<ol class="opts"><li data-k="A">au RE</li><li data-k="B">à la membrane plasmique</li><li data-k="C">au noyau</li><li data-k="D">aux lysosomes</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est la voie rétrograde.</li><li class="ok"><b>B — Vrai.</b> Sécrétion.</li><li class="ko"><b>C — Faux.</b> Non.</li><li class="ok"><b>D — Vrai.</b> Via le RTG.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A">
+<p class="q"><span class="qn">11</span><span class="q-body">Les lysosomes :</span></p>
+
+<ol class="opts"><li data-k="A">sont plutôt acides</li><li data-k="B">sont plutôt basiques</li><li data-k="C">ont une activité de transcription</li><li data-k="D">existent en 3 exemplaires dans les cellules</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> pH ≈ 5.</li><li class="ko"><b>B — Faux.</b> Non.</li><li class="ko"><b>C — Faux.</b> Non.</li><li class="ko"><b>D — Faux.</b> Ils sont nombreux.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,C">
+<p class="q"><span class="qn">12</span><span class="q-body">L'activité de dégradation des lysosomes :</span></p>
+
+<ol class="opts"><li data-k="A">est permise par le pH de ces organites</li><li data-k="B">est permise par les enzymes contenues dans ces organites</li><li data-k="C">est une activité constitutive</li><li data-k="D">est une activité ponctuelle</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Les hydrolases acides fonctionnent à pH 5.</li><li class="ok"><b>B — Vrai.</b> Environ 50 hydrolases.</li><li class="ok"><b>C — Vrai.</b> Elle fonctionne en permanence.</li><li class="ko"><b>D — Faux.</b> Non, permanente.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Type examen</h3></header>
+<p class="consigne">Des questions qui demandent de raisonner ; une ou plusieurs bonnes réponses.</p>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">1</span><span class="q-body">L'insuline est une protéine sécrétée. Sa chaîne :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">est traduite entièrement dans le cytosol, puis importée dans le Golgi</li><li data-k="B">commence sa traduction dans le cytosol et la termine sur le RE rugueux</li><li data-k="C">possède une séquence signal reconnue par la SRP</li><li data-k="D">garde sa séquence signal jusqu'à la sortie de la cellule</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elle entre dans le RE pendant sa traduction.</li><li class="ok"><b>B — Vrai.</b> Toute traduction commence dans le cytosol.</li><li class="ok"><b>C — Vrai.</b> Oui.</li><li class="ko"><b>D — Faux.</b> Le signal est coupé dans le RE.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Une protéine mal repliée dans le RE :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">est retenue par BiP</li><li data-k="B">part quand même vers le Golgi</li><li data-k="C">est réparée dans le lysosome</li><li data-k="D">finit par être dégradée</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> BiP séquestre les protéines mal repliées.</li><li class="ko"><b>B — Faux.</b> Le contrôle qualité l'en empêche.</li><li class="ko"><b>C — Faux.</b> Le lysosome dégrade, il ne répare pas.</li><li class="ok"><b>D — Vrai.</b> Oui.</li></ul></div>
+</div>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">3</span><span class="q-body">Le trajet d'une protéine sécrétée est :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">RE → lysosome → Golgi → membrane</li><li data-k="B">Golgi → RE → vésicule → membrane</li><li data-k="C">RE → ERGIC → cis-Golgi → trans-Golgi → vésicule → membrane</li><li data-k="D">noyau → RE lisse → membrane</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Le lysosome n'est pas une étape de la sécrétion.</li><li class="ko"><b>B — Faux.</b> C'est le sens rétrograde.</li><li class="ok"><b>C — Vrai.</b> C'est la voie antérograde (sécrétoire).</li><li class="ko"><b>D — Faux.</b> Les protéines sont fabriquées sur le RE rugueux.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">4</span><span class="q-body">Le lysosome :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">a un pH neutre (7)</li><li data-k="B">contient environ 50 hydrolases acides</li><li data-k="C">est délimité par deux membranes</li><li data-k="D">reçoit des marchandises par la voie endocytaire et par la voie sécrétoire</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> pH 5, grâce à une pompe à protons.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Une seule membrane.</li><li class="ok"><b>D — Vrai.</b> C'est un carrefour.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Les mots du cours</h2>
+      </header>
+<dl class="lexique"><div><dt>Appareil de Golgi</dt><dd>Empilement orienté de saccules (cis, médian, trans) : maturation et adressage.</dd><dd class="etym">du médecin italien Camillo Golgi</dd></div><div><dt>Autophagie</dt><dd>Dégradation par la cellule de ses propres constituants.</dd><dd class="etym">grec <i>autos</i>, « soi-même »</dd></div><div><dt>Endocytose</dt><dd>Entrée de molécules extérieures dans des vésicules.</dd><dd class="etym">grec <i>kutos</i>, « cellule »</dd></div><div><dt>Enveloppe nucléaire</dt><dd>Double membrane du noyau, en continuité avec le RE.</dd></div><div><dt>ERGIC</dt><dd>Compartiment intermédiaire entre RE et Golgi (côté cis).</dd><dd class="etym"><i>ER–Golgi Intermediate Compartment</i></dd></div><div><dt>Glycosylation</dt><dd>Ajout de chaînes de sucres sur une protéine (glycoprotéine).</dd></div><div><dt>Hydrolase acide</dt><dd>Enzyme lysosomale qui coupe les molécules par l'eau, active à pH acide.</dd></div><div><dt>Importine / exportine</dt><dd>Transporteurs qui font entrer / sortir les grosses molécules du noyau.</dd></div><div><dt>Lysosome</dt><dd>Organite acide (pH 5) plein d'hydrolases : dégradation.</dd><dd class="etym">grec <i>lusis</i>, « dissolution », et <i>sôma</i>, « corps »</dd></div><div><dt>Maladie de surcharge lysosomale</dt><dd>Accumulation d'une molécule non dégradée faute d'une enzyme lysosomale.</dd></div><div><dt>Mannose-6-phosphate</dt><dd>« Sceau » ajouté dans le Golgi aux enzymes destinées aux lysosomes.</dd></div><div><dt>Phagocytose</dt><dd>Englobement de grosses particules extérieures.</dd><dd class="etym">grec <i>phagein</i>, « manger »</dd></div><div><dt>Pore nucléaire</dt><dd>Canal de l'enveloppe nucléaire fait de nucléoporines.</dd></div><div><dt>Protéine chaperonne</dt><dd>Protéine qui aide au repliement des autres protéines (BiP).</dd><dd class="etym">anglais <i>chaperone</i>, « accompagnatrice »</dd></div><div><dt>Ran</dt><dd>Protéine G monomérique qui contrôle le transport à travers les pores.</dd></div><div><dt>Réseau trans-golgien (RTG)</dt><dd>Zone de sortie du Golgi : tri et répartition.</dd></div><div><dt>Réticulum endoplasmique</dt><dd>Réseau de tubules et saccules en continuité avec le noyau ; rugueux (protéines) ou lisse (lipides).</dd><dd class="etym">latin <i>reticulum</i>, « petit filet »</dd></div><div><dt>Ribosome</dt><dd>Machine de traduction (sans membrane) ; libre ou fixée au RE rugueux.</dd></div><div><dt>Sécrétion constitutive / contrôlée</dt><dd>Permanente / déclenchée par un signal.</dd></div><div><dt>Séquence signal</dt><dd>Petit peptide « adresse » qui envoie la protéine vers le RE.</dd></div><div><dt>SRP</dt><dd>Particule de reconnaissance du signal qui amène le ribosome au RE.</dd><dd class="etym"><i>Signal Recognition Particle</i></dd></div><div><dt>Système endomembranaire</dt><dd>Compartiments à membrane simple qui échangent leurs membranes : noyau, RE, Golgi, lysosomes, vésicules.</dd><dd class="etym">grec <i>endon</i>, « dedans »</dd></div><div><dt>Traduction</dt><dd>Fabrication d'une protéine à partir de l'ARNm, sur un ribosome.</dd></div><div><dt>Transcription</dt><dd>Copie de l'ADN en ARN, dans le noyau.</dd><dd class="etym">latin <i>transcribere</i>, « recopier »</dd></div><div><dt>Translocation</dt><dd>Passage de la chaîne protéique à travers la membrane du RE pendant sa synthèse.</dd></div><div><dt>Translocon</dt><dd>Complexe de translocation de la membrane du RE.</dd></div><div><dt>Voie antérograde</dt><dd>Voie de sécrétion RE → Golgi → membrane ou lysosomes.</dd><dd class="etym">latin <i>antero</i>, « vers l'avant »</dd></div><div><dt>Voie rétrograde</dt><dd>Transport du Golgi vers le RE.</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span><b>Système endomembranaire</b> = compartiments à membrane simple qui <b>recyclent leurs membranes</b> : noyau, RE, Golgi, lysosomes, vésicules ; <b>eucaryotes</b> seulement ; <b>pas</b> mitochondries ni peroxysomes.</span></li><li><span><b>Noyau</b> : réplication + transcription ; enveloppe en continuité avec le RE ; <b>pores</b> (nucléoporines) : petites molécules &lt; 40 kDa par diffusion, grosses par importines/exportines + <b>Ran</b>.</span></li><li><span><b>RE</b> : > 50 % des membranes, 10 % du volume ; <b>rugueux</b> (ribosomes, protéines) / <b>lisse</b> (lipides).</span></li><li><span>Toute traduction <b>commence dans le cytosol</b> ; si <b>séquence signal</b> → <b>SRP</b> → <b>translocon</b> → <b>translocation</b>, signal coupé. La destination décide du lieu de traduction.</span></li><li><span>Dans le RE : repliement (structures 2ʳᵉ, 3ʳᵉ, 4ʳᵉ), <b>BiP</b> (chaperonne : libère les bonnes, séquestre les mauvaises → dégradation), <b>glycosylation</b>.</span></li><li><span><b>ERGIC</b> entre RE et cis-Golgi ; <b>Golgi</b> orienté (cis, médian, trans) : <b>glycosylation</b>, <b>phosphorylation</b> (cis, marque des lysosomes), <b>sulfatation</b> (trans) ; <b>RTG</b> = tri.</span></li><li><span>Voies : <b>antérograde</b> (sécrétoire, constitutive ou contrôlée), <b>rétrograde</b> (Golgi → RE), <b>endocytose</b> ; transport par <b>vésicules à manteau</b> ; modèles de <b>maturation sacculaire</b> et de <b>transport vésiculaire</b>.</span></li><li><span><b>Lysosome</b> : Ø 0,05-0,5 µm, membrane simple, <b>pH 5</b> (pompe à protons), <b>≈ 50 hydrolases acides</b> ; carrefour sécrétoire/endocytaire ; <b>phagocytose</b>, <b>autophagie</b>, <b>endocytose</b> ; maladies de surcharge.</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="bio1.html">← Cours 1 · La cellule</a>
+      <a href="bio3.html">Cours 3 · Mitochondries et peroxysomes →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>

@@ -71,6 +71,17 @@ MATIERES = {
             ("mesure3.html", "3 · Imagerie"),
         ],
     },
+    "bio": {
+        "mark": "UE2", "sub": "Biologie cellulaire",
+        "pages": [
+            ("index.html", "Mon cahier"),
+            ("bio.html", "Biologie cellulaire"),
+            ("bio1.html", "1 · La cellule"),
+            ("bio2.html", "2 · Endomembranes"),
+            ("bio3.html", "3 · Mitochondries"),
+            ("bio4.html", "4 · Fluorescence"),
+        ],
+    },
     "sae": {
         "mark": "SAé", "sub": "Alerte à l'ypérite",
         "pages": [

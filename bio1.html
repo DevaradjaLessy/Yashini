@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biologie cellulaire 1 · La cellule, unité du vivant</title>
+<meta name="description" content="Fiche de révision de biologie cellulaire (UE2 RA1) : niveaux d&#x27;organisation et ordres de grandeur, procaryotes et eucaryotes, endosymbiose, membrane et paroi, récepteurs, quorum sensing, jonctions, interactions entre organismes, biofilm et microbiotes, avec QCM corrigés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="bio.html"><span class="brand__mark">UE2</span><span class="brand__sub">Biologie cellulaire</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">Mon cahier</a>
+      <a href="bio.html">Biologie cellulaire</a>
+      <a href="bio1.html" aria-current="page">1 · La cellule</a>
+      <a href="bio2.html">2 · Endomembranes</a>
+      <a href="bio3.html">3 · Mitochondries</a>
+      <a href="bio4.html">4 · Fluorescence</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+
+  <aside class="toc">
+    <details>
+      <summary>Sommaire du cours</summary>
+      <ol>
+        <li><a href="#partie1">1 · Les ordres de grandeur</a>
+          <ol>
+            <li><a href="#b1-niveaux">1.1 Les 8 niveaux</a></li>
+            <li><a href="#b1-appareils">1.2 Appareils, organes, tissus</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie2">2 · Procaryotes et eucaryotes</a>
+          <ol>
+            <li><a href="#b1-theorie-cellulaire">2.1 La théorie cellulaire</a></li>
+            <li><a href="#b1-pro-eu">2.2 Procaryotes et eucaryotes</a></li>
+            <li><a href="#b1-endosymbiose">2.3 L'endosymbiose</a></li>
+            <li><a href="#b1-diversite">2.4 La diversité cellulaire</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie3">3 · La cellule et son voisinage</a>
+          <ol>
+            <li><a href="#b1-membrane">3.1 Membrane et paroi</a></li>
+            <li><a href="#b1-signaux">3.2 Percevoir et répondre</a></li>
+            <li><a href="#b1-jonctions">3.3 Les jonctions</a></li>
+          </ol>
+        </li>
+        <li><a href="#partie4">4 · Interactions, biofilm, microbiotes</a>
+          <ol>
+            <li><a href="#b1-interactions">4.1 Les interactions</a></li>
+            <li><a href="#b1-biofilm">4.2 Le biofilm</a></li>
+            <li><a href="#b1-microbiotes">4.3 Les microbiotes</a></li>
+          </ol>
+        </li>
+        <li><a href="#plus">Au cas où (hors cours)</a>
+          <ol>
+            <li><a href="#b1-echelle">A.1 Calculer une taille réelle</a></li>
+            <li><a href="#b1-cellule-vegetale">A.2 Animale ou végétale</a></li>
+          </ol>
+        </li>
+        <li><a href="#entrainement">Les quiz du cours, corrigés, puis des QCM en plus</a></li>
+        <li><a href="#lexique">Les mots du cours</a></li>
+        <li><a href="#resume">Ce qu'il faut savoir le jour du contrôle</a></li>
+      </ol>
+    </details>
+  </aside>
+
+  <main class="doc">
+    <section class="cours-head">
+      <p class="eyebrow">Cours 1 sur 4 · UE2 RA1 · Diversité et organisation du monde vivant à l'échelle cellulaire · M. Rousselet · 2 diaporamas (47 + 83 diapos)</p>
+      <h1>La cellule, unité du vivant</h1>
+<p class="lead">Tout être vivant est fait de <b>cellules</b>, de la bactérie du yaourt jusqu'à toi. Ce cours commence par te donner les <b>ordres de grandeur</b> (de l'atome au corps entier), puis il compare les deux grands plans de cellules (<b>procaryote</b> et <b>eucaryote</b>), et il montre qu'aucune cellule ne vit seule : elle a une frontière, elle perçoit des signaux, elle s'accroche à ses voisines et elle vit avec d'autres organismes (biofilms, microbiotes).</p>
+<div class="objectifs">
+<h2>Ce qu'il faut savoir faire à la fin</h2>
+<ul><li>Donner la <b>taille</b> de chaque niveau d'organisation et le vocabulaire associé.</li><li><b>Différencier</b> une cellule eucaryote et une cellule procaryote, une cellule animale et une cellule végétale.</li><li>Expliquer la <b>théorie endosymbiotique</b>.</li><li>Expliquer comment une cellule <b>perçoit</b> son environnement (récepteur, ligand, quorum sensing) et <b>s'accroche</b> (jonctions).</li><li><b>Identifier un type d'interaction</b> entre deux organismes, expliquer comment s'assemble un <b>biofilm</b> et ce qu'est le <b>microbiote</b>.</li></ul>
+</div>
+      <div class="legende" aria-label="Légende des encadrés"><span class="note-pill def">Définition</span><span class="note-pill ex">Exemple concret</span><span class="note-pill piege">Piège</span><span class="note-pill mnemo">Mnémo</span><span class="note-pill plus">Complément hors cours</span><span class="note-pill lien">Lien entre cours</span><span class="note-pill nuance">Nuance</span><span class="note-pill retenir">À retenir</span></div>
+    </section>
+
+    <section class="chap" id="partie1">
+      <header>
+        <p class="eyebrow">Diaporama « Ordres de grandeur »</p>
+        <h2>Les niveaux d'organisation du vivant</h2>
+      </header>
+
+      <article class="notion" id="b1-niveaux">
+        <h3><span class="num">1.1</span> De l'atome à l'organisme : 8 niveaux, 8 tailles <span class="src">diapos 2 à 40</span></h3>
+<p>Le vivant s'emboîte comme des poupées russes : chaque niveau est fait du niveau plus petit.</p>
+<div class="table-wrap"><table><caption>Les niveaux d'organisation et leur taille (à connaître dans les deux sens)</caption><thead><tr><th>Niveau</th><th>Ordre de grandeur</th><th>Ce qu'il faut savoir</th></tr></thead><tbody><tr><td><b>Organisme</b></td><td><b>mètre (m)</b></td><td>l'être vivant entier (cas de l'<b>Homme</b>)</td></tr><tr><td><b>Appareil</b></td><td><b>décimètre (dm)</b></td><td>ensemble d'organes qui assurent ensemble une grande fonction</td></tr><tr><td><b>Organe</b></td><td><b>centimètre (cm)</b></td><td>assure une <b>fonction définie</b> ; il est fait de plusieurs tissus</td></tr><tr><td><b>Tissu</b></td><td><b>millimètre (mm)</b></td><td>organisation <b>pluricellulaire</b> ; 4 grands types</td></tr><tr><td><b>Cellule</b></td><td><b>dizaine de micromètres (µm)</b></td><td>unité du vivant ; procaryote ou eucaryote</td></tr><tr><td><b>Organite</b></td><td><b>micromètre (µm) à nanomètre (nm)</b></td><td>structure spécialisée dans la cellule</td></tr><tr><td><b>Molécule</b></td><td><b>nanomètre (nm)</b></td><td>assemblage d'atomes (ex. le cholestérol) ; la membrane fait environ 7,5 nm d'épaisseur</td></tr><tr><td><b>Atome</b></td><td><b>ångström (Å)</b>, 1 Å = 0,1 nm = 10<sup>−10</sup> m</td><td>électrons, protons, neutrons (carbone, hydrogène…)</td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>Les unités, de 10 en 10… puis de 1 000 en 1 000 : <b>m → dm → cm → mm</b> (÷ 10 à chaque fois), puis <b>mm → µm → nm</b> (÷ 1 000), et <b>nm → Å</b> (÷ 10). Phrase : « <b>O</b>n <b>A</b>ime <b>O</b>bserver <b>T</b>out : <b>C</b>ellules, <b>O</b>rganites, <b>M</b>olécules, <b>A</b>tomes » (Organisme, Appareil, Organe, Tissu, Cellule, Organite, Molécule, Atome).</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>« <b>Homme</b> » avec une majuscule désigne l'<b>espèce humaine</b> (*Homo sapiens*, hommes et femmes) ; « <b>homme</b> » avec une minuscule désigne un <b>individu de sexe masculin</b>. Le cours demande de savoir faire la différence.</p>
+</div>
+      </article>
+      <article class="notion" id="b1-appareils">
+        <h3><span class="num">1.2</span> Appareils, organes, tissus : le vocabulaire <span class="src">diapos 4 à 30</span></h3>
+<ul><li>Les <b>appareils</b> du corps humain cités : squelette, <b>cardiovasculaire</b>, <b>musculaire</b>, <b>urinaire</b>, <b>reproducteur</b>, <b>digestif</b>, <b>lymphatique</b>, <b>endocrinien</b>, <b>nerveux</b>, <b>tégumentaire</b> (et respiratoire).</li><li><b>Appareil ou système ?</b> On parle souvent d'<b>appareil</b> pour des organes <b>de natures différentes</b> qui travaillent pour une même fonction (appareil digestif : bouche, estomac, intestins, foie…) et de <b>système</b> pour un ensemble d'organes <b>de même nature</b> (système nerveux, système osseux). Les deux mots sont souvent utilisés l'un pour l'autre.</li><li><b>Le hile</b> : la zone d'un organe par où <b>entrent et sortent</b> les vaisseaux sanguins, les nerfs et les conduits (hile du rein, du poumon, du foie).</li><li><b>Les 4 tissus</b> : <b>épithélial</b> (revêtement, glandes), <b>conjonctif</b> (soutien, liaison), <b>nerveux</b>, <b>musculaire</b>. Un tissu conjonctif particulier : les <b>fascias</b>, des enveloppes fibreuses qui entourent et relient muscles et organes.</li></ul>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>Les 4 tissus, les niveaux d'organisation et les 11 systèmes sont détaillés en physiologie : <a href="cours1.html#c1-niveaux">les 6 niveaux</a> et <a href="cours1.html#c1-tissus">les 4 tissus</a>.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · le quiz du cours</p>
+<p>« Le rein appartient à : A. l'appareil cardio-vasculaire ; B. l'appareil urinaire ; C. l'appareil reproducteur ; D. le système lymphatique » → <b>B</b>.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie2">
+      <header>
+        <p class="eyebrow">Diaporama « La cellule », partie I</p>
+        <h2>Cellules procaryotes et eucaryotes</h2>
+      </header>
+
+      <article class="notion" id="b1-theorie-cellulaire">
+        <h3><span class="num">2.1</span> La cellule, unité du vivant <span class="src">diapos 4 à 9</span></h3>
+<p>« La cellule représente l'<b>unité structurale et fonctionnelle</b> commune à l'organisation de tous les êtres vivants. » Exemples du cours : les bactéries du yaourt (*Lactobacillus bulgaricus*, *Streptococcus thermophilus*), le champignon du roquefort (*Penicillium roqueforti*), l'oignon (*Allium cepa*).</p>
+<ol class="steps"><li><span>Tous les organismes sont faits de petites unités : les <b>cellules</b>.</span></li><li><span>L'information qui permet le fonctionnement et la reproduction de la cellule est contenue sous forme d'<b>ADN</b>.</span></li><li><span>La <b>membrane plasmique</b> fait qu'il y a <b>individualité cellulaire</b> (un dedans et un dehors).</span></li><li><span><b>Toute cellule provient d'une autre cellule</b> (division cellulaire).</span></li><li><span>La cellule est une <b>unité vivante</b> et l'<b>unité de base</b> du vivant.</span></li></ol>
+<div class="note def">
+<p class="tag">LUCA</p>
+<p><dfn>LUCA</dfn> (<i>Last Universal Common Ancestor</i>) : le <b>dernier ancêtre commun universel</b>, hypothétique, d'où descendent les trois grandes branches du vivant : les <b>bactéries</b>, les <b>archées</b> et les <b>eucaryotes</b>. Les archées sont plus proches des eucaryotes que des bactéries.</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>LUCA est le <b>dernier</b> ancêtre commun (*last*), pas le « premier » être vivant. Et l'information génétique d'une cellule est sous forme d'<b>ADN</b>, pas d'ARN.</p>
+</div>
+      </article>
+      <article class="notion" id="b1-pro-eu">
+        <h3><span class="num">2.2</span> Procaryotes et eucaryotes : organisation et taille <span class="src">diapos 10 à 31</span></h3>
+<div class="table-wrap"><table><caption>Les deux plans d'organisation</caption><thead><tr><th></th><th>Procaryotes</th><th>Eucaryotes</th></tr></thead><tbody><tr><td>Origine du mot</td><td>grec <i>pro</i> = avant, <i>karyon</i> = noyau : « avant d'avoir un noyau »</td><td><i>eu</i> = bien : « ceux qui ont bien un noyau »</td></tr><tr><td>Noyau</td><td><b>non</b> (ADN libre dans le cytoplasme)</td><td><b>oui</b></td></tr><tr><td>Organites</td><td><b>non</b></td><td><b>oui</b></td></tr><tr><td>Nombre de cellules</td><td><b>unicellulaires</b></td><td>uni- ou <b>pluricellulaires</b></td></tr><tr><td>Taille</td><td><b>1 à 10 µm</b></td><td><b>10 à 100 µm</b></td></tr><tr><td>Exemples</td><td>bactéries, archées</td><td>animaux, végétaux, champignons (mycètes), protozoaires</td></tr></tbody></table></div>
+<div class="note def">
+<p class="tag">Organite</p>
+<p>Structure spécialisée de la cellule, <b>séparée du reste de la cellule par une membrane</b> (noyau, mitochondrie, réticulum…). À ne pas confondre avec un simple <b>élément cellulaire</b> (un ribosome, par exemple, n'a pas de membrane).</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · les records de taille</p>
+<p>La plus grosse bactérie connue, *Thiomargarita magnifica*, mesure environ <b>2 cm</b> : on la voit à l'œil nu. Mais en règle générale, une bactérie mesure quelques µm et une cellule humaine une dizaine à une centaine de µm.</p>
+</div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Le <b>noyau</b> possède sa propre membrane : c'est un <b>organite</b>. Il n'existe que chez les eucaryotes (et même pas dans toutes leurs cellules : les globules rouges matures n'en ont plus).</p>
+</div>
+<div class="note nuance">
+<p class="tag">Nuance · « les eucaryotes sont pluricellulaires »</p>
+<p>Le cours dit que les procaryotes sont généralement <b>unicellulaires</b> et les eucaryotes <b>pluricellulaires</b>. Il existe pourtant beaucoup d'eucaryotes <b>unicellulaires</b> : les levures, les paramécies, *Plasmodium* (le parasite du paludisme). Retiens : procaryotes <b>toujours</b> unicellulaires, eucaryotes <b>uni ou pluri</b>.</p>
+</div>
+      </article>
+      <article class="notion" id="b1-endosymbiose">
+        <h3><span class="num">2.3</span> La théorie endosymbiotique <span class="src">diapos 32 à 34</span></h3>
+<div class="note def">
+<p class="tag">Théorie (ou hypothèse) endosymbiotique</p>
+<p>Elle expliquerait l'apparition d'<b>organites complexes</b> comme les <b>mitochondries</b> et les <b>chloroplastes</b>, et donc la formation des <b>cellules eucaryotes</b> : une grande cellule ancestrale aurait <b>englobé une bactérie</b> sans la digérer ; les deux auraient vécu ensemble (<b>symbiose</b>, à l'intérieur : <b>endo</b>-symbiose) jusqu'à ce que la bactérie devienne un organite.</p>
+</div>
+<ul><li>Mitochondrie ← une bactérie qui respirait l'oxygène ; chloroplaste ← une <b>cyanobactérie</b> qui faisait la photosynthèse.</li><li>Les <b>preuves</b> (complément hors cours) : ces organites ont une <b>double membrane</b>, leur <b>propre ADN circulaire</b> (comme les bactéries), leurs propres ribosomes, et ils se <b>multiplient par division</b> (voir <a href="bio3.html#b3-adn-mito">cours 3</a>).</li></ul>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>L'endosymbiose n'explique <b>pas</b> la formation des procaryotes (ils existaient avant), et elle n'est <b>pas récente</b> : elle remonte à environ 1,5 à 2 milliards d'années.</p>
+</div>
+      </article>
+      <article class="notion" id="b1-diversite">
+        <h3><span class="num">2.4</span> La diversité cellulaire <span class="src">diapos 35-36</span></h3>
+<p>Le vivant cellulaire se répartit en <b>bactéries</b> et <b>archées</b> (procaryotes) et en <b>eucaryotes</b> : cellules <b>animales</b>, <b>végétales</b>, <b>mycètes</b> (champignons) et <b>protistes</b> (eucaryotes unicellulaires). Les <b>virus</b>, eux, <b>ne sont pas considérés comme des organismes vivants</b> : ils ne sont pas faits de cellules et ne peuvent pas se multiplier seuls (ils utilisent la machinerie d'une cellule).</p>
+      </article>
+    </section>
+
+    <section class="chap" id="partie3">
+      <header>
+        <p class="eyebrow">Diaporama « La cellule », partie II</p>
+        <h2>La cellule et son voisinage</h2>
+      </header>
+
+      <article class="notion" id="b1-membrane">
+        <h3><span class="num">3.1</span> La frontière de la cellule : membrane et paroi <span class="src">diapos 43-44</span></h3>
+<p>Nous sommes faits d'environ <b>30 000 milliards de cellules humaines</b>… et nous hébergeons environ <b>38 000 milliards de cellules bactériennes</b>. <b>Aucune cellule ne vit seule.</b> Chacune est délimitée par une <b>frontière sélective</b>.</p>
+<div class="table-wrap"><table><caption>Membrane et paroi selon le type de cellule <span class="src">diapo 44</span></caption><thead><tr><th></th><th>Bactéries</th><th>Mycètes</th><th>Cellule animale</th><th>Cellule végétale</th></tr></thead><tbody><tr><td><b>Membrane plasmique</b></td><td>oui</td><td>oui</td><td>oui</td><td>oui</td></tr><tr><td>Constitution</td><td>bicouche de <b>phospholipides + protéines</b></td><td>idem</td><td>idem</td><td>idem</td></tr><tr><td>Épaisseur</td><td><b>7 à 8 nm</b></td><td>7 à 8 nm</td><td>7 à 8 nm</td><td>7 à 8 nm</td></tr><tr><td><b>Paroi</b></td><td>oui : <b>peptidoglycane</b>, 2 à 80 nm</td><td>oui : <b>chitine</b>, 100 à 200 nm</td><td><b>non</b></td><td>oui : <b>cellulose</b>, 100 à 1 000 nm</td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>La <b>membrane plasmique</b> existe chez <b>tous</b> les types cellulaires. La <b>paroi</b> (rigide, à l'extérieur de la membrane) existe chez les bactéries, les champignons et les plantes, <b>mais pas chez les cellules animales</b>. La membrane ne laisse <b>pas</b> passer toutes les molécules de la même façon : elle est <b>sélective</b>.</p>
+</div>
+<div class="note lien">
+<p class="tag">Lien entre cours</p>
+<p>La bicouche de phospholipides est faite de molécules <b>amphiphiles</b> (tête polaire, queues hydrophobes) : voir le <a href="chimie6.html#c6-glycerides">chapitre 6 de chimie</a>.</p>
+</div>
+      </article>
+      <article class="notion" id="b1-signaux">
+        <h3><span class="num">3.2</span> Percevoir et répondre : récepteurs et quorum sensing <span class="src">diapos 45 à 48</span></h3>
+<div class="note def">
+<p class="tag">Récepteur et ligand</p>
+<p>Un <dfn>récepteur</dfn> est une protéine (souvent dans la membrane) qui reconnaît <b>spécifiquement</b> une molécule, le <dfn>ligand</dfn>, comme une serrure reconnaît sa clé. La fixation du ligand déclenche une <b>cascade moléculaire</b> : une suite de réactions à l'intérieur de la cellule qui aboutit à une réponse.</p>
+</div>
+<div class="note ex">
+<p class="tag">Exemple concret · l'insuline et les cellules animales</p>
+<p>Après un repas, l'<b>insuline</b> (le ligand) se fixe sur son <b>récepteur</b> à la surface des cellules du muscle ou du foie → cascade moléculaire à l'intérieur → les transporteurs de glucose montent vers la membrane → le <b>glucose entre</b> dans la cellule et la glycémie baisse.</p>
+</div>
+<div class="note def">
+<p class="tag">Le quorum sensing (chez les bactéries)</p>
+<p>Chaque bactérie sécrète une <b>molécule signal</b>. Plus les bactéries sont nombreuses (<b>densité de population</b>), plus la concentration de ce signal augmente. Au-delà d'un <b>seuil</b>, toutes les bactéries détectent le signal et <b>changent de comportement en même temps</b> (former un biofilm, produire de la lumière, devenir virulentes).</p>
+</div>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Le quorum sensing concerne les <b>bactéries</b>, pas les cellules eucaryotes. « Quorum » : comme dans une assemblée, on n'agit que quand on est assez nombreux.</p>
+</div>
+      </article>
+      <article class="notion" id="b1-jonctions">
+        <h3><span class="num">3.3</span> S'accrocher : les jonctions cellulaires <span class="src">diapos 49 à 53</span></h3>
+<p>Chez les organismes <b>pluricellulaires</b>, les cellules sont reliées par des <b>jonctions</b> qui ont trois grands rôles : <b>étanchéifier</b>, <b>résister</b>, <b>communiquer</b>.</p>
+<div class="table-wrap"><table><caption>Les jonctions à connaître <span class="src">diapo 49</span></caption><thead><tr><th>Type de jonction</th><th>Rôle</th><th>Exemple</th></tr></thead><tbody><tr><td><b>Jonction serrée</b></td><td><b>étanchéifier</b> : empêche le passage de substances <b>entre</b> deux cellules voisines</td><td>l'intestin : rien ne passe entre les entérocytes, tout passe à travers eux (contrôle)</td></tr><tr><td><b>Jonction adhérente</b></td><td>relier les cellules entre elles (liée à l'actine)</td><td>épithéliums</td></tr><tr><td><b>Desmosome</b></td><td><b>résister</b> : assure la <b>résistance mécanique</b> du tissu</td><td>la peau, qui est étirée et frottée</td></tr><tr><td><b>Jonction communicante</b> (gap)</td><td><b>communiquer</b> : laisse passer de <b>petites molécules</b> et des ions d'une cellule à l'autre</td><td>le cœur : le signal électrique passe d'une cellule à la suivante</td></tr><tr><td><b>Hémidesmosome</b>, jonction de matrice</td><td>accrocher la cellule à la <b>matrice extracellulaire</b></td><td>base des épithéliums</td></tr></tbody></table></div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>S</b>errée = <b>S</b>cellée ; <b>D</b>esmosome = <b>D</b>ur à arracher ; <b>C</b>ommunicante = <b>C</b>anal ».</p>
+</div>
+<div class="note plus">
+<p class="tag">Complément hors cours · et chez les plantes ?</p>
+<p>Les cellules végétales ne communiquent <b>pas</b> par des desmosomes : leur paroi est traversée par de petits canaux, les <b>plasmodesmes</b>, qui relient les cytoplasmes voisins.</p>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="partie4">
+      <header>
+        <p class="eyebrow">Diaporama « La cellule », partie III</p>
+        <h2>Les liens entre les cellules d'un même environnement</h2>
+      </header>
+
+      <article class="notion" id="b1-interactions">
+        <h3><span class="num">4.1</span> Les 7 types d'interactions entre organismes <span class="src">diapos 60 à 68</span></h3>
+<div class="table-wrap"><table><caption>Qui gagne, qui perd ? (+ bénéfice, − préjudice, 0 sans effet) <span class="src">diapo 60</span></caption><thead><tr><th>Interaction</th><th>Organisme A</th><th>Organisme B</th><th>Exemple du cours</th></tr></thead><tbody><tr><td><b>Mutualisme</b></td><td>+</td><td>+</td><td>*Rhizobium leguminosarum* (bactérie) et le pois *Pisum sativum* : la bactérie fixe l'azote, la plante la nourrit</td></tr><tr><td><b>Commensalisme</b></td><td>+</td><td>0</td><td>*Staphylococcus epidermidis* sur la peau de l'Homme</td></tr><tr><td><b>Parasitisme</b></td><td>+</td><td>−</td><td>*Plasmodium falciparum* (protozoaire du paludisme) et l'Homme</td></tr><tr><td><b>Prédation</b></td><td>+</td><td>−</td><td>*Didinium nasutum* qui mange *Paramecium caudatum*</td></tr><tr><td><b>Compétition</b></td><td>−</td><td>−</td><td>*Pseudomonas fluorescens* et *Bacillus subtilis* (deux bactéries pour les mêmes ressources)</td></tr><tr><td><b>Neutralisme</b></td><td>0</td><td>0</td><td>*Lactobacillus* et *Bifidobacterium*</td></tr><tr><td><b>Amensalisme</b></td><td>0</td><td>−</td><td>*Penicillium chrysogenum* (champignon) qui produit un antibiotique gênant *Micrococcus luteus*</td></tr></tbody></table></div>
+<div class="note retenir">
+<p class="tag">À retenir</p>
+<p>Un <b>parasite</b> vit <b>aux dépens</b> de son hôte mais n'a <b>pas intérêt à le tuer rapidement</b> (il perdrait son logement et sa nourriture) ; un <b>prédateur</b>, lui, tue sa proie. Le <b>neutralisme</b> est <b>difficile à démontrer</b> : il faut prouver qu'il n'y a <b>aucun</b> effet.</p>
+</div>
+<div class="note mnemo">
+<p class="tag">Mnémo</p>
+<p>« <b>Mu</b>tualisme = <b>Mu</b>tuel (+ +) ; <b>Com</b>mensalisme = « qui mange à la même table » (+ 0) ; <b>Am</b>ensalisme = « sans table » (0 −, l'un subit sans que l'autre y gagne) ».</p>
+</div>
+      </article>
+      <article class="notion" id="b1-biofilm">
+        <h3><span class="num">4.2</span> Le biofilm <span class="src">diapos 69 à 73</span></h3>
+<div class="note def">
+<p class="tag">Biofilm</p>
+<p>Communauté de micro-organismes (souvent <b>plusieurs espèces</b>) <b>fixée sur une surface</b> et enfermée dans une <b>matrice</b> qu'ils fabriquent eux-mêmes (une sorte de gel protecteur). C'est un exemple de <b>mutualisme</b> entre microbes.</p>
+</div>
+<ol class="steps"><li><span><b>Adhérence</b> : quelques bactéries (l'espèce principale) se fixent sur la surface.</span></li><li><span><b>Croissance</b> : elles se multiplient et forment des <b>microcolonies</b> ; d'autres espèces (secondaires) s'installent.</span></li><li><span><b>Maturation</b> : la <b>matrice</b> s'épaissit, le biofilm prend une structure en 3D ; les bactéries communiquent par <b>quorum sensing</b> et <b>changent leur expression génétique</b>.</span></li><li><span><b>Dispersion</b> : des bactéries se détachent pour aller coloniser d'autres surfaces.</span></li></ol>
+<div class="note ex">
+<p class="tag">Exemple concret · la plaque dentaire et les caries</p>
+<p>La <b>plaque dentaire</b> est un biofilm sur les dents. Ses bactéries fermentent les sucres et produisent des <b>acides</b> : le <b>pH baisse</b> localement, l'émail se déminéralise → <b>carie</b>. La carie est donc le résultat indirect d'une modification de <b>pH</b> (pas de température). Les biofilms existent aussi sur les sondes, cathéters et prothèses, où ils protègent les bactéries des antibiotiques.</p>
+</div>
+      </article>
+      <article class="notion" id="b1-microbiotes">
+        <h3><span class="num">4.3</span> Les microbiotes <span class="src">diapos 72 à 75</span></h3>
+<div class="note def">
+<p class="tag">Microbiote</p>
+<p>Ensemble des micro-organismes (<b>bactéries</b>, mais aussi <b>archées</b>, <b>champignons</b>, <b>virus</b>) qui vivent dans un milieu donné du corps : intestin, bouche, peau, vagin, poumons… Ce n'est donc <b>pas 100 % de bactéries</b>.</p>
+</div>
+<div class="table-wrap"><table><caption>Quelques chiffres de l'atlas des microbiotes <span class="src">diapos 72-73</span></caption><thead><tr><th>Lieu</th><th>Nombre de bactéries</th><th>Nombre d'espèces</th></tr></thead><tbody><tr><td><b>Intestin (côlon)</b></td><td><b>≈ 3,9 × 10<sup>13</sup></b></td><td>≈ 1 000</td></tr><tr><td>Peau</td><td>≈ 10<sup>12</sup></td><td>≈ 500</td></tr><tr><td>Bouche</td><td>≈ 10<sup>9</sup></td><td>≈ 700</td></tr><tr><td>Vagin</td><td>≈ 10<sup>8</sup> à 10<sup>9</sup></td><td>≈ 300</td></tr><tr><td>Poumon</td><td>≈ 10<sup>5</sup></td><td>≈ 140</td></tr></tbody></table></div>
+<ul><li>Le microbiote intestinal <b>aide à digérer</b> certaines substances (fibres), fabrique des vitamines, <b>protège</b> contre les microbes pathogènes (il occupe la place) et éduque le système immunitaire.</li><li>Il <b>peut être transféré</b> : la <b>transplantation fécale</b> (greffe de microbiote) soigne des infections intestinales graves et est étudiée pour améliorer l'immunothérapie des cancers.</li><li>Le lien « intestin-cerveau » est étudié dans certaines maladies neurodégénératives (« le ventre, notre deuxième cerveau »).</li></ul>
+      </article>
+    </section>
+
+    <section class="chap" id="plus">
+      <header>
+        <p class="eyebrow">Au cas où · hors cours</p>
+        <h2>Les notions voisines qui peuvent tomber</h2>
+      </header>
+<p class="muted" style="max-width: var(--measure)">Ce que le cours demande de savoir faire (calculer une taille réelle avec une échelle) et deux notions souvent associées.</p>
+      <article class="notion" id="b1-echelle">
+        <h3><span class="num">A.1</span> Calculer une taille réelle à partir d'une échelle <span class="src">compétence du cours</span></h3>
+<ol class="steps"><li><span>Mesure la <b>barre d'échelle</b> sur l'image avec ta règle (par exemple 2 cm pour « 10 µm »).</span></li><li><span>Mesure l'<b>objet</b> sur l'image (par exemple 6 cm).</span></li><li><span><b>Taille réelle = taille mesurée × (valeur de l'échelle / longueur de la barre)</b> = 6 × (10 / 2) = <b>30 µm</b>.</span></li><li><span>Le <b>grossissement</b> de l'image = taille sur l'image / taille réelle = 6 cm / 30 µm = 60 000 µm / 30 µm = <b>× 2 000</b>.</span></li></ol>
+<div class="note piege">
+<p class="tag">Piège</p>
+<p>Convertis les deux longueurs dans la <b>même unité</b> avant de diviser : 1 cm = 10 mm = 10 000 µm.</p>
+</div>
+      </article>
+      <article class="notion" id="b1-cellule-vegetale">
+        <h3><span class="num">A.2</span> Cellule animale et cellule végétale <span class="src">compétence du cours</span></h3>
+<div class="table-wrap"><table><caption>Les différences à connaître</caption><thead><tr><th></th><th>Cellule animale</th><th>Cellule végétale</th></tr></thead><tbody><tr><td>Paroi</td><td>non</td><td><b>oui</b> (cellulose)</td></tr><tr><td>Chloroplastes</td><td>non</td><td><b>oui</b> (photosynthèse)</td></tr><tr><td>Vacuole</td><td>petites vacuoles</td><td><b>une grande vacuole</b> centrale</td></tr><tr><td>Forme</td><td>variable, souvent arrondie</td><td>souvent <b>polyédrique</b> (anguleuse), rigide</td></tr><tr><td>Communication</td><td>jonctions communicantes</td><td><b>plasmodesmes</b></td></tr><tr><td>Réserve de glucose</td><td>glycogène</td><td>amidon</td></tr></tbody></table></div>
+<div class="serie" id="serie-plus">
+<header><h3>Au cas où · QCM</h3></header>
+<p class="consigne">Pour vérifier les compléments.</p>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">1</span><span class="q-body">Sur une photo, la barre d'échelle de 10 µm mesure 2 cm, et une cellule mesure 4 cm. Sa taille réelle est :</span></p>
+
+<ol class="opts"><li data-k="A">40 µm</li><li data-k="B">20 µm</li><li data-k="C">80 µm</li><li data-k="D">4 µm</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il faut tenir compte de l'échelle (2 cm pour 10 µm).</li><li class="ok"><b>B — Vrai.</b> 4 × 10 / 2.</li><li class="ko"><b>C — Faux.</b> L'échelle a été inversée.</li><li class="ko"><b>D — Faux.</b> Erreur de proportion.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">2</span><span class="q-body">Une cellule végétale, par rapport à une cellule animale :</span></p>
+
+<ol class="opts"><li data-k="A">possède une paroi de cellulose</li><li data-k="B">n'a pas de mitochondries</li><li data-k="C">possède des chloroplastes</li><li data-k="D">communique par des desmosomes</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Absente chez l'animal.</li><li class="ko"><b>B — Faux.</b> Elle en a aussi (respiration).</li><li class="ok"><b>C — Vrai.</b> Pour la photosynthèse.</li><li class="ko"><b>D — Faux.</b> Par des plasmodesmes.</li></ul></div>
+</div>
+</div>
+      </article>
+    </section>
+
+    <section class="chap" id="entrainement">
+      <header>
+        <p class="eyebrow">Entraînement</p>
+        <h2>Les quiz du cours, corrigés, puis des QCM en plus</h2>
+      </header>
+<div class="serie" id="serie-quiz">
+<header><h3>Les quiz des diapos, corrigés</h3></header>
+<p class="consigne">Une ou plusieurs bonnes réponses.</p>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">1</span><span class="q-body">Sélectionner les affirmations correctes :</span></p>
+
+<ol class="opts"><li data-k="A">La cellule est l'unité de base du vivant</li><li data-k="B">L'information génétique de la cellule est contenue sous forme d'ARN</li><li data-k="C">La présence d'une membrane plasmique fait qu'il y a individualité cellulaire</li><li data-k="D">Il existe 4 grands types cellulaires</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Principe de la théorie cellulaire.</li><li class="ko"><b>B — Faux.</b> Sous forme d'ADN.</li><li class="ok"><b>C — Vrai.</b> Elle sépare un dedans d'un dehors.</li><li class="ko"><b>D — Faux.</b> Non : on distingue d'abord procaryotes et eucaryotes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Sélectionner les affirmations correctes :</span></p>
+
+<ol class="opts"><li data-k="A">Les procaryotes sont le plus souvent unicellulaires</li><li data-k="B">Les procaryotes sont le plus souvent pluricellulaires</li><li data-k="C">Les eucaryotes sont le plus souvent unicellulaires</li><li data-k="D">Les eucaryotes sont le plus souvent pluricellulaires</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Ils le sont toujours.</li><li class="ko"><b>B — Faux.</b> Non.</li><li class="ko"><b>C — Faux.</b> Le cours retient « pluricellulaires » (même si des eucaryotes unicellulaires existent).</li><li class="ok"><b>D — Vrai.</b> Réponse attendue par le cours.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">3</span><span class="q-body">Au sein de l'arbre phylogénétique du vivant :</span></p>
+
+<ol class="opts"><li data-k="A">Les archées sont sur le même embranchement que les procaryotes</li><li data-k="B">Les archées sont sur le même embranchement que les eucaryotes</li><li data-k="C">LUCA est le 1er ancêtre commun universel</li><li data-k="D">Il n'y a pas de relations entre espèces une fois qu'elles ne sont plus sur la même branche</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elles sont procaryotes par leur organisation, mais forment une branche à part, plus proche des eucaryotes.</li><li class="ok"><b>B — Vrai.</b> Archées et eucaryotes partagent un ancêtre commun plus récent.</li><li class="ko"><b>C — Faux.</b> LUCA est le <b>dernier</b> ancêtre commun universel (<i>Last</i>).</li><li class="ko"><b>D — Faux.</b> Elles continuent d'interagir (symbioses, parasitisme…).</li></ul></div>
+</div>
+<div class="qcm" data-answer="C,D">
+<p class="q"><span class="qn">4</span><span class="q-body">Le noyau :</span></p>
+
+<ol class="opts"><li data-k="A">Est présent dans toutes les cellules</li><li data-k="B">Est présent dans toutes les cellules procaryotes</li><li data-k="C">Possède sa propre membrane</li><li data-k="D">Peut être considéré comme un organite cellulaire</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Pas chez les procaryotes (ni dans les globules rouges matures).</li><li class="ko"><b>B — Faux.</b> « Pro-karyon » : avant le noyau.</li><li class="ok"><b>C — Vrai.</b> L'enveloppe nucléaire.</li><li class="ok"><b>D — Vrai.</b> Structure délimitée par une membrane.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C">
+<p class="q"><span class="qn">5</span><span class="q-body">La théorie endosymbiotique :</span></p>
+
+<ol class="opts"><li data-k="A">Expliquerait la formation des cellules procaryotes</li><li data-k="B">Expliquerait la formation des cellules eucaryotes</li><li data-k="C">Expliquerait l'apparition de certains organites</li><li data-k="D">Se serait produite très récemment</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elles existaient avant.</li><li class="ok"><b>B — Vrai.</b> En leur apportant mitochondries et chloroplastes.</li><li class="ok"><b>C — Vrai.</b> Mitochondries et chloroplastes.</li><li class="ko"><b>D — Faux.</b> Il y a 1,5 à 2 milliards d'années.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B">
+<p class="q"><span class="qn">6</span><span class="q-body">La membrane plasmique :</span></p>
+
+<ol class="opts"><li data-k="A">Est présente chez tous les types cellulaires</li><li data-k="B">Mesure environ 8 nm d'épaisseur</li><li data-k="C">Est doublée d'une paroi chez les cellules animales</li><li data-k="D">Laisse passer toutes les molécules de la même façon</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Toutes les cellules en ont une.</li><li class="ok"><b>B — Vrai.</b> 7 à 8 nm.</li><li class="ko"><b>C — Faux.</b> Pas de paroi chez l'animal.</li><li class="ko"><b>D — Faux.</b> Elle est sélective.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,C">
+<p class="q"><span class="qn">7</span><span class="q-body">Les jonctions cellulaires :</span></p>
+
+<ol class="opts"><li data-k="A">Les jonctions serrées empêchent le passage de substances entre deux cellules voisines</li><li data-k="B">Les jonctions communicantes laissent passer de petites molécules d'une cellule à l'autre</li><li data-k="C">Les desmosomes assurent la résistance mécanique du tissu</li><li data-k="D">Les cellules végétales communiquent entre elles grâce à des desmosomes</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Étanchéité.</li><li class="ok"><b>B — Vrai.</b> Communication.</li><li class="ok"><b>C — Vrai.</b> Résistance.</li><li class="ko"><b>D — Faux.</b> Grâce aux plasmodesmes.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,B,D">
+<p class="q"><span class="qn">8</span><span class="q-body">Le quorum sensing :</span></p>
+
+<ol class="opts"><li data-k="A">Permet aux bactéries de détecter la densité de leur population</li><li data-k="B">Repose sur la sécrétion de molécules signal</li><li data-k="C">Concerne uniquement les cellules eucaryotes</li><li data-k="D">Déclenche un changement de comportement au-delà d'un seuil de concentration</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Par la concentration du signal.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Il concerne les bactéries.</li><li class="ok"><b>D — Vrai.</b> Définition.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">9</span><span class="q-body">Les types d'interaction :</span></p>
+
+<ol class="opts"><li data-k="A">Dans un mutualisme, les deux organismes tirent un bénéfice</li><li data-k="B">Un parasite a intérêt à tuer rapidement son hôte</li><li data-k="C">Dans l'amensalisme, un organisme est défavorisé et l'autre n'est ni avantagé ni défavorisé</li><li data-k="D">Le neutralisme est facile à démontrer expérimentalement</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> + / +.</li><li class="ko"><b>B — Faux.</b> Il a besoin de son hôte vivant.</li><li class="ok"><b>C — Vrai.</b> 0 / −.</li><li class="ko"><b>D — Faux.</b> Il est difficile de prouver une absence totale d'effet.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C,D">
+<p class="q"><span class="qn">10</span><span class="q-body">Le microbiote intestinal :</span></p>
+
+<ol class="opts"><li data-k="A">Est composé à 100 % de bactéries</li><li data-k="B">Contribue à la digestion de certaines substances</li><li data-k="C">Contribue à la protection de l'organisme humain</li><li data-k="D">Peut être transféré</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Aussi archées, champignons, virus.</li><li class="ok"><b>B — Vrai.</b> Les fibres, notamment.</li><li class="ok"><b>C — Vrai.</b> Il occupe la place des pathogènes.</li><li class="ok"><b>D — Vrai.</b> Transplantation fécale.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,C,D">
+<p class="q"><span class="qn">11</span><span class="q-body">La formation de biofilms :</span></p>
+
+<ol class="opts"><li data-k="A">Se fait uniquement entre bactéries d'une même espèce</li><li data-k="B">Entraîne des modifications au niveau des bactéries ayant formé le biofilm</li><li data-k="C">Se fait en 4 étapes dont la dernière est la dispersion</li><li data-k="D">Peut se faire, dans la bouche, au niveau des dents</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Souvent plusieurs espèces (principale et secondaires).</li><li class="ok"><b>B — Vrai.</b> Leur expression génétique change.</li><li class="ok"><b>C — Vrai.</b> Adhérence, croissance, maturation, dispersion.</li><li class="ok"><b>D — Vrai.</b> La plaque dentaire.</li></ul></div>
+</div>
+<div class="qcm" data-answer="A,C">
+<p class="q"><span class="qn">12</span><span class="q-body">Les caries :</span></p>
+
+<ol class="opts"><li data-k="A">Sont le résultat de la formation de biofilm</li><li data-k="B">Sont un exemple de commensalisme entre bactéries buccales et l'hôte</li><li data-k="C">Sont le résultat indirect d'une modification de pH de la bouche au niveau de la zone concernée</li><li data-k="D">Sont le résultat indirect d'une modification de température</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> La plaque dentaire.</li><li class="ko"><b>B — Faux.</b> Elles nuisent à l'hôte.</li><li class="ok"><b>C — Vrai.</b> Les acides bactériens déminéralisent l'émail.</li><li class="ko"><b>D — Faux.</b> C'est le pH.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n2">
+<header><h3>QCM en plus · ordres de grandeur</h3></header>
+<p class="consigne">Les tailles à connaître.</p>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">1</span><span class="q-body">Une cellule humaine mesure en général :</span></p>
+
+<ol class="opts"><li data-k="A">quelques ångströms</li><li data-k="B">quelques nanomètres</li><li data-k="C">une dizaine de micromètres</li><li data-k="D">un millimètre</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> C'est la taille d'un atome.</li><li class="ko"><b>B — Faux.</b> C'est la taille d'une molécule.</li><li class="ok"><b>C — Vrai.</b> 10 à 100 µm.</li><li class="ko"><b>D — Faux.</b> C'est l'échelle d'un tissu.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Quelles associations niveau / taille sont justes ?</span></p>
+
+<ol class="opts"><li data-k="A">Organe : millimètre</li><li data-k="B">Appareil : décimètre</li><li data-k="C">Molécule : micromètre</li><li data-k="D">Atome : ångström</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Organe : centimètre.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Molécule : nanomètre.</li><li class="ok"><b>D — Vrai.</b> 1 Å = 0,1 nm.</li></ul></div>
+</div>
+</div>
+<div class="serie" id="serie-n3">
+<header><h3>Type examen</h3></header>
+<p class="consigne">Des questions qui demandent de raisonner ; une ou plusieurs bonnes réponses.</p>
+<div class="qcm" data-answer="C">
+<p class="q"><span class="qn">1</span><span class="q-body">Une bactérie de 2 µm mesure 4 cm sur une photo. Le grossissement est :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">× 200</li><li data-k="B">× 2 000</li><li data-k="C">× 20 000</li><li data-k="D">× 200 000</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Refais la conversion : 4 cm = 40 000 µm.</li><li class="ko"><b>B — Faux.</b> 40 000 / 2 = 20 000.</li><li class="ok"><b>C — Vrai.</b> 4 cm = 40 000 µm, et 40 000 / 2 = 20 000.</li><li class="ko"><b>D — Faux.</b> Un zéro de trop.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B,D">
+<p class="q"><span class="qn">2</span><span class="q-body">Quels arguments soutiennent la théorie endosymbiotique ?</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">Les mitochondries ont un noyau</li><li data-k="B">Les mitochondries ont un ADN circulaire, comme les bactéries</li><li data-k="C">Toutes les cellules eucaryotes ont des chloroplastes</li><li data-k="D">Les mitochondries se multiplient par division, comme les bactéries</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Elles n'en ont pas.</li><li class="ok"><b>B — Vrai.</b> Oui.</li><li class="ko"><b>C — Faux.</b> Seulement les plantes et les algues.</li><li class="ok"><b>D — Vrai.</b> Oui (voir le cours 3).</li></ul></div>
+</div>
+<div class="qcm" data-answer="A">
+<p class="q"><span class="qn">3</span><span class="q-body">Les bactéries de ton intestin t'aident à digérer et reçoivent de la nourriture. C'est :</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">du mutualisme (+/+)</li><li data-k="B">du commensalisme (+/0)</li><li data-k="C">du parasitisme (+/−)</li><li data-k="D">de l'amensalisme (0/−)</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ok"><b>A — Vrai.</b> Les deux partenaires y gagnent.</li><li class="ko"><b>B — Faux.</b> Ici, toi aussi tu y gagnes.</li><li class="ko"><b>C — Faux.</b> Personne n'y perd.</li><li class="ko"><b>D — Faux.</b> Non.</li></ul></div>
+</div>
+<div class="qcm" data-answer="B">
+<p class="q"><span class="qn">4</span><span class="q-body">Quelle jonction empêche les molécules de passer entre deux cellules de l'intestin ?</span><span class="lvl n3">N3</span></p>
+
+<ol class="opts"><li data-k="A">Le desmosome</li><li data-k="B">La jonction serrée</li><li data-k="C">La jonction communicante</li><li data-k="D">L'hémidesmosome</li></ol>
+<div class="corr"><p class="tag">Correction</p><ul class="why"><li class="ko"><b>A — Faux.</b> Il sert à résister à l'étirement.</li><li class="ok"><b>B — Vrai.</b> Elle étanchéifie.</li><li class="ko"><b>C — Faux.</b> Elle fait communiquer deux cellules.</li><li class="ko"><b>D — Faux.</b> Il accroche la cellule à la matrice extracellulaire.</li></ul></div>
+</div>
+</div>
+    </section>
+
+    <section class="chap" id="lexique">
+      <header>
+        <p class="eyebrow">Lexique</p>
+        <h2>Les mots du cours</h2>
+      </header>
+<dl class="lexique"><div><dt>Amensalisme</dt><dd>L'un est défavorisé, l'autre n'est pas affecté (0/−).</dd></div><div><dt>Ångström (Å)</dt><dd>10<sup>−10</sup> m = 0,1 nm ; taille d'un atome.</dd><dd class="etym">du physicien suédois A. J. Ångström</dd></div><div><dt>Appareil</dt><dd>Ensemble d'organes qui assurent une grande fonction (≈ décimètre).</dd><dd class="etym">latin <i>apparatus</i>, « préparatif »</dd></div><div><dt>Archées</dt><dd>Procaryotes formant une branche du vivant plus proche des eucaryotes que des bactéries.</dd><dd class="etym">grec <i>arkhaios</i>, « ancien »</dd></div><div><dt>Biofilm</dt><dd>Communauté de micro-organismes fixée sur une surface dans une matrice qu'ils produisent.</dd></div><div><dt>Cascade moléculaire</dt><dd>Suite de réactions déclenchée dans la cellule par la fixation d'un ligand.</dd></div><div><dt>Chitine</dt><dd>Constituant de la paroi des champignons (et de la carapace des insectes).</dd><dd class="etym">grec <i>khitôn</i>, « tunique »</dd></div><div><dt>Commensalisme</dt><dd>L'un gagne, l'autre n'est pas affecté (+/0).</dd><dd class="etym">latin <i>cum mensa</i>, « avec la table »</dd></div><div><dt>Desmosome</dt><dd>Jonction qui assure la résistance mécanique.</dd><dd class="etym">grec <i>desmos</i>, « lien », et <i>sôma</i>, « corps »</dd></div><div><dt>Eucaryote</dt><dd>Cellule avec noyau et organites, 10-100 µm.</dd><dd class="etym">grec <i>eu</i>, « bien »</dd></div><div><dt>Fascia</dt><dd>Enveloppe de tissu conjonctif qui entoure et relie muscles et organes.</dd><dd class="etym">latin <i>fascia</i>, « bande »</dd></div><div><dt>Hile</dt><dd>Zone d'un organe par où entrent et sortent vaisseaux, nerfs et conduits.</dd><dd class="etym">latin <i>hilum</i>, « petite chose »</dd></div><div><dt>Jonction communicante</dt><dd>Jonction qui laisse passer petites molécules et ions d'une cellule à l'autre.</dd></div><div><dt>Jonction serrée</dt><dd>Jonction étanche qui empêche le passage entre deux cellules.</dd></div><div><dt>Ligand</dt><dd>Molécule qui se fixe spécifiquement sur un récepteur.</dd><dd class="etym">latin <i>ligare</i>, « lier »</dd></div><div><dt>LUCA</dt><dd>Dernier ancêtre commun universel du vivant.</dd><dd class="etym"><i>Last Universal Common Ancestor</i></dd></div><div><dt>Membrane plasmique</dt><dd>Bicouche de phospholipides et protéines (7-8 nm) qui délimite toute cellule.</dd></div><div><dt>Microbiote</dt><dd>Ensemble des micro-organismes d'un milieu du corps (bactéries, archées, champignons, virus).</dd></div><div><dt>Mutualisme</dt><dd>Interaction où les deux organismes gagnent (+/+).</dd></div><div><dt>Organe</dt><dd>Structure faite de plusieurs tissus, avec une fonction définie (≈ centimètre).</dd></div><div><dt>Organisme</dt><dd>Être vivant entier (≈ mètre pour l'Homme).</dd></div><div><dt>Organite</dt><dd>Structure spécialisée de la cellule délimitée par une membrane.</dd></div><div><dt>Parasitisme</dt><dd>L'un vit aux dépens de l'autre (+/−).</dd></div><div><dt>Paroi</dt><dd>Enveloppe rigide hors de la membrane : peptidoglycane (bactéries), chitine (champignons), cellulose (plantes).</dd></div><div><dt>Peptidoglycane</dt><dd>Constituant de la paroi bactérienne (sucres + peptides).</dd></div><div><dt>Plasmodesme</dt><dd>Canal qui traverse la paroi et relie deux cellules végétales.</dd></div><div><dt>Procaryote</dt><dd>Cellule sans noyau ni organites, unicellulaire (bactéries, archées), 1-10 µm.</dd><dd class="etym">grec <i>pro</i>, « avant », et <i>karyon</i>, « noyau »</dd></div><div><dt>Quorum sensing</dt><dd>Détection de la densité de population bactérienne par une molécule signal, avec changement de comportement au-delà d'un seuil.</dd></div><div><dt>Récepteur</dt><dd>Protéine qui reconnaît spécifiquement un ligand.</dd></div><div><dt>Système</dt><dd>Ensemble d'organes de même nature (système nerveux, osseux).</dd></div><div><dt>Théorie endosymbiotique</dt><dd>Origine des mitochondries et chloroplastes à partir de bactéries englobées.</dd><dd class="etym">grec <i>endon</i>, « dedans », <i>sun</i>, « avec », <i>bios</i>, « vie »</dd></div><div><dt>Tissu</dt><dd>Ensemble de cellules organisées (≈ millimètre) : épithélial, conjonctif, nerveux, musculaire.</dd></div><div><dt>Transplantation fécale</dt><dd>Transfert du microbiote intestinal d'un donneur sain à un malade.</dd></div></dl>
+    </section>
+
+    <section class="chap" id="resume">
+      <header>
+        <p class="eyebrow">L'essentiel</p>
+        <h2>Ce qu'il faut savoir le jour du contrôle</h2>
+      </header>
+<ol class="recap"><li><span>Niveaux : <b>organisme (m) → appareil (dm) → organe (cm) → tissu (mm) → cellule (dizaine de µm) → organite (µm-nm) → molécule (nm) → atome (Å)</b>.</span></li><li><span>Homme = espèce, homme = individu masculin ; <b>hile</b> = porte d'entrée d'un organe ; <b>4 tissus</b> : épithélial, conjonctif, nerveux, musculaire ; <b>fascias</b> = conjonctif d'enveloppe.</span></li><li><span>Théorie cellulaire : tout être vivant est fait de cellules, info génétique = <b>ADN</b>, <b>membrane</b> = individualité, <b>toute cellule vient d'une cellule</b>.</span></li><li><span><b>LUCA</b> = dernier ancêtre commun ; 3 branches : bactéries, archées, eucaryotes (archées plus proches des eucaryotes). Les <b>virus</b> ne sont pas vivants.</span></li><li><span><b>Procaryotes</b> : pas de noyau, pas d'organites, unicellulaires, <b>1-10 µm</b>. <b>Eucaryotes</b> : noyau, organites, uni ou pluricellulaires, <b>10-100 µm</b>.</span></li><li><span><b>Endosymbiose</b> : mitochondries et chloroplastes = anciennes bactéries englobées.</span></li><li><span><b>Membrane plasmique</b> partout (phospholipides + protéines, <b>7-8 nm</b>) ; <b>paroi</b> chez bactéries (peptidoglycane), champignons (chitine), plantes (cellulose), <b>pas chez l'animal</b>.</span></li><li><span><b>Récepteur + ligand → cascade moléculaire</b> (insuline) ; <b>quorum sensing</b> : molécule signal, densité, seuil, changement de comportement (bactéries).</span></li><li><span><b>Jonctions</b> : serrée (étanchéifier), desmosome (résister), communicante (communiquer), adhérente, hémidesmosome.</span></li><li><span>Interactions : mutualisme (+/+), commensalisme (+/0), parasitisme et prédation (+/−), compétition (−/−), neutralisme (0/0), amensalisme (0/−).</span></li><li><span><b>Biofilm</b> : adhérence → croissance → maturation → dispersion ; plaque dentaire, caries (pH).</span></li><li><span><b>Microbiote</b> : bactéries, archées, champignons, virus ; intestin ≈ 4 × 10<sup>13</sup> bactéries ; digestion, protection, transférable.</span></li></ol>
+    </section>
+
+    <nav class="pager" aria-label="Pages voisines">
+      <a href="bio.html">← Biologie cellulaire</a>
+      <a href="bio2.html">Cours 2 · Le système endomembranaire →</a>
+    </nav>
+    <footer class="foot">
+      <span>Fiches de révision personnelles · L1 Sciences pour la Santé · Université de La Réunion</span>
+      <span>D&#x27;après les documents du cours (diffusion interdite) · compléments signalés « hors cours »</span>
+    </footer>
+  </main>
+</div>
+
+<script src="quiz.js"></script>
+<script src="recherche.js"></script>
+</body>
+</html>
