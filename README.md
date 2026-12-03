@@ -20,6 +20,10 @@ La page d'accueil est un cahier général qui range les cours par matière. Quat
 
 En tout : 64 schémas, 313 mots au lexique, 114 QCM, 32 Vrai/Faux et 47 questions courtes, tous corrigés.
 
+## Nouveaux cours par mail
+
+Chaque soir, une tâche planifiée regarde si Yashini a envoyé un mail contenant **`#cahier`**. Si oui, elle crée le cours à partir des pièces jointes en suivant les consignes du mail, le publie sur le site et répond à Yashini avec le lien. Les règles suivies sont écrites dans `CLAUDE.md`.
+
 ## Les fichiers
 
 - `index.html` : le cahier général, la page d'accueil du site. Le mode d'emploi pour ajouter un cours est écrit en commentaire dans ce fichier.
