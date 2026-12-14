@@ -1,6 +1,6 @@
 ---
 name: finances-investissement
-description: Méthode et repères pour les questions de finances personnelles et d'investissement du propriétaire du dépôt, en France. Bourse, actions, ETF, PEA, compte-titres, assurance-vie, Livret A, LDDS, LEP, crypto, BoursoBank, Trade Republic, impôts sur les placements, calculs de versements mensuels et de rendement, avis d'analystes, captures d'écran de comptes ou de cours. À utiliser dès qu'une question porte sur l'argent ou l'investissement. Sans rapport avec le cahier de révision de Yashini : ne jamais s'en servir pour fabriquer un cours.
+description: Méthode et repères pour les questions de finances personnelles et d'investissement du propriétaire du dépôt, en France. Bourse, actions, ETF, PEA, compte-titres, assurance-vie, Livret A, LDDS, LEP, crypto, BoursoBank, Trade Republic, impôts sur les placements, calculs de versements mensuels et de rendement, analyse de cours (performances, volatilité, pire chute, moyennes mobiles, RSI), backtests, simulations Monte-Carlo, contrôle de répartition, avis d'analystes, captures d'écran de comptes ou de cours. À utiliser dès qu'une question porte sur l'argent ou l'investissement. Sans rapport avec le cahier de révision de Yashini : ne jamais s'en servir pour fabriquer un cours.
 ---
 
 # Finances et investissement
@@ -76,6 +76,9 @@ Quand on part de petites sommes, le moteur est **ce qu'on met de côté chaque m
 
 ## 7. Calculs
 
+Pour les cas courants, préférer les commandes de la section 8, qui reprennent ces formules.
+
+
 ```python
 def valeur(mensuel, annees, taux, depart=0.0):
     """Versement en début de mois, rendement annuel moyen `taux`."""
@@ -101,7 +104,33 @@ def plan_action(mensuel, prix_depart, prix_fin, mois=12):
 - **Action seule** : partir du cours du jour et des objectifs d'analystes datés, ajouter des scénarios de baisse **marqués comme des exemples, pas des prévisions**, et un scénario « baisse puis retour au point de départ » qui montre l'intérêt d'acheter chaque mois.
 - **Repères** : règle de 72 (à 7 % par an, l'argent double en environ 10 ans) ; retirer 3 à 4 % par an permet en général de faire durer un capital très longtemps.
 
-## 8. Biais et pièges à expliquer
+## 8. Outils d'analyse de marché
+
+Script `scripts/marche.py` : uniquement la bibliothèque standard de Python, résultats en tableaux Markdown. Le lancer depuis la racine du dépôt avec `python3 .claude/skills/finances-investissement/scripts/marche.py <commande> ...` (ou depuis le dossier de la compétence là où elle est installée). `--help` donne toutes les options.
+
+| Commande | Question à laquelle elle répond |
+|---|---|
+| `analyse --csv F` ou `--ticker nvda.us` | Comment le titre s'est comporté : performances de 1 mois à 10 ans, rendement annuel moyen, volatilité, pire chute, écart avec le plus haut, plus haut et plus bas sur 1 an, moyennes des 50 et 200 séances, RSI 14 |
+| `backtest --mensuel 300 --debut AAAA-MM-JJ [--frais 1 --impot 31.4]` | « Et si j'avais investi X € chaque mois depuis… » : versé, valeur, rendement annuel équivalent, pire moment en cours de route, comparaison avec tout investir d'un coup |
+| `scenarios --mensuel 300 --annees 30 [--depart 255 --taux 4,7,10]` | Versements mensuels à rendements fixes |
+| `montecarlo --mensuel 300 --annees 10 [--rendement 7 --volatilite 15]` | Fourchette réaliste (mauvais cas, cas médian, bon cas) et risque de finir en perte selon la durée |
+| `objectif --cible 300000 --annees 5` ou `--mensuel 300` | Versement mensuel nécessaire, ou durée nécessaire |
+| `plan-action --mensuel 50 --cours 125.57 --cibles 88,154,190 [--creux 88]` | Achat mensuel d'une action vers des cours cibles (objectifs d'analystes), avec le résultat après impôts |
+| `repartition portefeuille.csv --depenses 1500` | Contrôle cœur / satellites / crypto / épargne de secours, avec alertes |
+
+**Données de cours**
+- **Le plus fiable : un fichier CSV** que le propriétaire télécharge depuis son navigateur (page « historique » du titre sur stooq.com ou Yahoo Finance, ou export de son courtier), puis `--csv`. Pour le cours du jour et les nouvelles, utiliser la recherche web.
+- `--ticker` essaie de télécharger l'historique sur stooq.com (codes du type `nvda.us`). Au 14 décembre 2026, stooq.com impose une vérification de navigateur qui bloque les scripts : le script le signale, demander alors un CSV.
+- `--csv` accepte les exports de stooq.com, de Yahoo Finance, d'un courtier ou d'un tableur : une colonne de date et une colonne de clôture, séparateur `,` ou `;`, décimales avec point ou virgule.
+- Fichier de `repartition` : une ligne par placement, `nom;montant;categorie`, avec la catégorie `epargne`, `coeur`, `satellite` ou `crypto`. Il contient des montants personnels : le créer dans un dossier temporaire, **jamais dans ce dépôt**.
+
+**Bon usage**
+- Les indicateurs décrivent le passé. Ne jamais les présenter comme une prévision ni comme un signal d'achat : un RSI élevé ou un cours sous sa moyenne des 200 séances veut seulement dire que le cours a beaucoup monté, ou baissé, récemment.
+- Pour `montecarlo` : 7 % de rendement et 15 % de volatilité pour un ETF Monde ; pour une action seule, reprendre la volatilité mesurée par `analyse` (souvent 30 à 60 %).
+- Toujours rappeler la devise du titre et l'effet du taux de change pour un titre en dollars ou en yens.
+- La règle de conflits d'intérêts de la section 2 s'applique aussi aux résultats de ces outils.
+
+## 9. Biais et pièges à expliquer
 
 - **Ancrage** (« elle valait plus avant, elle va revenir »), **récence** (« elle a monté, elle va remonter »), **disponibilité** (on en parle partout), **belle histoire** (une excellente entreprise n'est pas forcément un excellent placement à ce prix), **biais du survivant**, peur de rater le train.
 - Exemples parlants : Cisco en 2000 (plus de 20 ans sans retrouver son record), Amazon en 2000-2001 (−94 % avant de devenir une immense réussite).
@@ -109,6 +138,6 @@ def plan_action(mensuel, prix_depart, prix_fin, mois=12):
 - **Asymétrie** : après −50 %, il faut +100 % pour revenir ; après −90 %, +900 %.
 - **Arnaques** : vérifier toute personne ou plateforme sur le site de l'AMF (listes noires) ; se méfier du « pump and dump » sur les petites actions.
 
-## 9. Confidentialité
+## 10. Confidentialité
 
 Ce dépôt est **public**. N'y écrire **aucun** montant, solde, numéro de compte, nom ou autre détail personnel du propriétaire. Les données personnelles restent dans la conversation.
