@@ -23,6 +23,7 @@ Site statique de révision pour **Yashini**, étudiante en L1 Sciences pour la S
 - **Nouvelle matière** : ajouter son entrée dans `MATIERES` de `_tools/make_cours.py` (onglets de la barre du haut), créer sa source hub et ses chapitres, ses dessins `dessins/<nom>.svg`, sa section et son onglet dans `index.html`, ses pages dans `PAGES` de `_tools/make_recherche.py`, puis mettre à jour `README.md`.
 - **Nouveau chapitre d'une matière existante** : nouvelle source, l'ajouter aux `pages` de sa matière, une carte de chapitre dans `index.html` et un bloc dans le hub. Pour la physiologie, ajouter une entrée `physio` dans `MATIERES` (marque `RA1`) et relier la page depuis `physio.html` et `index.html`.
 - Après toute modification : `python _tools/make_cours.py` puis `python _tools/make_recherche.py`.
+- `.claude/skills/finances-investissement/` est une compétence personnelle du propriétaire (finances et placements), sans lien avec le cahier : la tâche « #cahier » ne s'en sert pas et n'y touche pas.
 - **Vérifier avant de publier** : aucun lien ni ancre cassé (vérifier les `href` contre les `id`), aucun `id` en double, et un test Playwright des pages servies depuis le disque avec `context.route` (un serveur local en arrière-plan n'est pas autorisé dans cet environnement) : pas d'erreur JavaScript, QCM qui se corrigent, largeur 375 px sans défilement horizontal.
 
 ## 3. Confidentialité et droits
